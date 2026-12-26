@@ -12,9 +12,10 @@ const data = { notes, cases: cases.map((c) => c.slug), base,
   dates: exams.flatMap((e) => e.dates.map((d) => [d.date, d.label, e.id])) };
 ---
 <div class="fwc-desk not-content" data-desk={JSON.stringify(data)}>
-  <section class="nums"><p><b data-n-notes>0</b> of {notes.length} notes learnt</p><p><b data-n-cases>0</b> of {cases.length} cases closed</p><p><b data-n-saved>0</b> saved</p></section>
+  <section class="nums"><p><b data-n-notes>0</b> of {notes.length} notes learnt</p><p><b data-n-cases>0</b> of {cases.length} cases closed</p><p><b data-n-days>0</b> days in a row</p><p><b data-n-saved>0</b> saved</p></section>
   <a class="fwc-btn" data-next href={`${base}notes/`}>Start your first note</a>
   {data.dates.length > 0 && <section><h2>Coming up</h2><ul data-dates></ul><a href={`${base}exams/`}>All exams</a></section>}
+  <p class="links"><a class="fwc-btn line" href={`${base}daily/`}>Question of the day</a> <a class="fwc-btn line" href={`${base}revise/`}>Revision cards</a></p>
   <section><h2>Saved</h2><ul data-saved></ul></section>
   <section><h2>Your topics</h2><p>Choose what you follow. New headlines appear here.</p><div class="chips">{TOPICS.map(([id, n]) => <button type="button" data-follow={id} aria-pressed="false">{n}</button>)}</div><ul data-news></ul></section>
   <p class="fwc-muted">This desk is kept in this browser on this device only. Clearing your browser data removes it.</p>
@@ -27,7 +28,7 @@ const data = { notes, cases: cases.map((c) => c.slug), base,
   const li = (href: string, title: string, small: string, save?: string) => { const l = document.createElement('li'), box = document.createElement('div'), a = document.createElement('a'), s = document.createElement('small'); a.href = href; a.textContent = title; s.textContent = small; box.append(a, s); l.append(box); if (save) { const b = document.createElement('button'); b.type = 'button'; b.className = 'fwc-save'; b.textContent = 'Remove'; b.dataset.remove = save; l.append(b); } return l; };
   const empty = (t: string) => { const l = document.createElement('li'); l.textContent = t; return l; };
   const date = (s: string) => new Date(`${s}T00:00:00`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
-  const kinds: Record<string, string> = { note: 'Note', case: 'Case', news: 'News', exam: 'Exam', job: 'Job', fact: 'Fact', term: 'Glossary' };
+  const kinds: Record<string, string> = { note: 'Note', case: 'Case', lab: 'Lab', news: 'News', exam: 'Exam', job: 'Job', fact: 'Fact', term: 'Glossary' };
   const draw = () => {
     const learnt = get('fwc-learnt', {}), closed = get('fwc-cases', {}), saved = get('fwc-saved', {}), topics: string[] = get('fwc-topics', []);
     $('n-notes').textContent = String(d.notes.filter((n: string[]) => learnt[n[0]]).length); $('n-cases').textContent = String(d.cases.filter((c: string) => closed[c]).length);
@@ -36,6 +37,7 @@ const data = { notes, cases: cases.map((c) => c.slug), base,
     $('saved').replaceChildren(...(list.length ? list.map(([u, s]) => li(u, s.t, kinds[s.k] ?? '', u)) : [empty('Nothing saved yet. Tap Save on any note, headline or exam.')]));
     const next = d.notes.find((n: string[]) => !learnt[n[0]]), a = $('next') as HTMLAnchorElement;
     if (next) { a.href = `${d.base}${next[0]}/`; a.textContent = `Next note: ${next[1]}`; } else { a.href = `${d.base}cases/`; a.textContent = 'All notes learnt. Try the cases'; }
+    const run = get('fwc-daily', { day: 0, n: 0 }); $('n-days').textContent = String(run.day >= Math.floor((Date.now() + 19800000) / 864e5) - 1 ? run.n : 0);
     const today = new Date(); today.setHours(0, 0, 0, 0);
     const up = d.dates.filter((x: string[]) => Date.parse(`${x[0]}T00:00:00`) >= +today).sort();
     $('dates')?.replaceChildren(...(up.length ? up.map((x: string[]) => li(`${d.base}exams/#calendar`, x[1], `${date(x[0])}, ${Math.round((Date.parse(`${x[0]}T00:00:00`) - +today) / 864e5)} days to go`)) : [empty('No dates are announced right now.')]));
@@ -47,7 +49,7 @@ const data = { notes, cases: cases.map((c) => c.slug), base,
     const t = e.target as HTMLElement;
     if (t.dataset.follow) { const s: string[] = get('fwc-topics', []), f = t.dataset.follow; localStorage.setItem('fwc-topics', JSON.stringify(s.includes(f) ? s.filter((x) => x !== f) : [...s, f])); draw(); }
     if (t.dataset.remove) { const s = get('fwc-saved', {}); delete s[t.dataset.remove]; localStorage.setItem('fwc-saved', JSON.stringify(s)); draw(); }
-    if (t.hasAttribute('data-clear') && confirm('Remove your saved items, progress and topics from this device?')) { ['fwc-learnt', 'fwc-cases', 'fwc-saved', 'fwc-topics'].forEach((k) => localStorage.removeItem(k)); draw(); }
+    if (t.hasAttribute('data-clear') && confirm('Remove your saved items, progress and topics from this device?')) { ['fwc-daily', 'fwc-rev', 'fwc-bench', 'fwc-learnt', 'fwc-cases', 'fwc-saved', 'fwc-topics'].forEach((k) => localStorage.removeItem(k)); draw(); }
   });
   draw();
 </script>

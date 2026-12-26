@@ -57,3 +57,6 @@ test('evidence files are complete and every case has its own address', () => {
   const files = load('evidence-files.json'), slugs = [...load('cases.json'), ...files].map((c) => c.slug); assert.equal(new Set(slugs).size, slugs.length);
   for (const c of files) { assert.equal(new Set(c.deciding).size, 2, c.slug); assert.ok(c.deciding.every((n) => c.evidence[n - 1]) && c.questions.length && c.reasoning.length && c.answer && c.limits, c.slug); }
 });
+test('fingerprint answers sit on the picture', () => {
+  for (const p of load('prints.json').filter((x) => x.type === 'loop')) { assert.ok(p.ridges.length >= 5, p.id); for (const [x, y] of [p.core, p.delta, ...p.ridges]) assert.ok(x > 0 && x < 440 && y > 0 && y < 540, p.id); }
+});

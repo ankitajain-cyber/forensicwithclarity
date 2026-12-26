@@ -5,7 +5,7 @@ const msg = encodeURIComponent(`${title} | Forensic with Clarity\n${url}`);
 ---
 <div class="fwc-tools print:hidden">
   {pdf && <a class="main" href={pdf} download>Download PDF</a>}
-  <button type="button" data-save={Astro.url.pathname} data-title={title} data-kind={id.startsWith('notes') ? 'note' : 'case'}>Save</button>
+  <button type="button" data-save={Astro.url.pathname} data-title={title} data-kind={id.startsWith('notes') ? 'note' : id.startsWith('lab') ? 'lab' : 'case'}>Save</button>
   <a href={`https://wa.me/?text=${msg}`} rel="noopener">WhatsApp</a>
   <a href={`https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(title)}`} rel="noopener">Telegram</a>
   <button type="button" data-copy={url}>Copy link</button>

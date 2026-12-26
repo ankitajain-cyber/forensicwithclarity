@@ -16,7 +16,7 @@ export default defineConfig({
       title: 'Forensic with Clarity',
       description: 'Free, open-source forensic science notes, exam information, news and practice.',
       favicon: '/favicon.svg',
-      customCss: ['@fontsource/kalam/400.css', '@fontsource/kalam/700.css', '@fontsource-variable/playfair-display', './src/styles/custom.css'],
+      customCss: ['@fontsource/kalam/400.css', '@fontsource/kalam/700.css', '@fontsource-variable/playfair-display', './src/styles/custom.css', './src/styles/bench.css'],
       logo: { src: './src/assets/logo.webp', alt: '' },
       components: { Header: './src/components/Header.astro', PageTitle: './src/components/PageTitle.astro', Footer: './src/components/Footer.astro' },
       social: [
@@ -29,9 +29,11 @@ export default defineConfig({
         // New notes and subject folders appear here by themselves.
         { label: 'Notes', items: [{ autogenerate: { directory: 'notes' } }] },
         { label: 'Case files', slug: 'cases', attrs: { class: 'fwc-page' } },
-        { label: 'Time since death lab', slug: 'lab', attrs: { class: 'fwc-page' } },
+        { label: 'Lab', slug: 'lab', attrs: { class: 'fwc-page' } },
         { label: 'News', slug: 'news', attrs: { class: 'fwc-page' } },
         { label: 'Exams', slug: 'exams', attrs: { class: 'fwc-page' } },
+        { label: 'Question of the day', slug: 'daily', attrs: { class: 'fwc-page' } },
+        { label: 'Revision cards', slug: 'revise', attrs: { class: 'fwc-page' } },
         { label: 'Quiz', slug: 'practice', attrs: { class: 'fwc-page' } },
         { label: 'Careers', slug: 'careers', attrs: { class: 'fwc-page' } },
         { label: 'Contribute', slug: 'contribute', attrs: { class: 'fwc-page' } },

@@ -2,7 +2,7 @@
 import Default from '@astrojs/starlight/components/Footer.astro';
 import Cards from './Cards.astro';
 import { base } from '../lib/notes';
-const links = [['explore', 'Explore'], ['lab', 'Time since death lab'], ['practice', 'Quiz'], ['facts', 'Facts'], ['glossary', 'Glossary'], ['careers', 'Careers'], ['about', 'About'], ['contact', 'Contact'], ['policies', 'Disclaimer, corrections and privacy'], ['contribute', 'Contribute']];
+const links = [['explore', 'Explore'], ['lab', 'Lab'], ['daily', 'Question of the day'], ['revise', 'Revision cards'], ['practice', 'Quiz'], ['facts', 'Facts'], ['glossary', 'Glossary'], ['careers', 'Careers'], ['about', 'About'], ['contact', 'Contact'], ['policies', 'Disclaimer, corrections and privacy'], ['contribute', 'Contribute']];
 ---
 <Cards id={Astro.locals.starlightRoute.entry.id} />
 <Default />

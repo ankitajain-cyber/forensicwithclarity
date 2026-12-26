@@ -108,5 +108,281 @@
     ],
     "answer": 2,
     "why": "Wireshark opens and decodes packet captures."
+  },
+  {
+    "q": "What must you do before moving anything at a scene?",
+    "options": [
+      "Collect it",
+      "Clean around it",
+      "Photograph it",
+      "Seal the room and leave"
+    ],
+    "answer": 3,
+    "why": "Once an object moves, its original position is lost, so it is photographed first.",
+    "note": "forensic-medicine/introduction"
+  },
+  {
+    "q": "Which branch examines living people?",
+    "options": [
+      "Clinical forensic medicine",
+      "Forensic pathology",
+      "Forensic entomology",
+      "Forensic odontology only"
+    ],
+    "answer": 1,
+    "why": "Clinical forensic medicine deals with the living. Forensic pathology deals with deaths.",
+    "note": "forensic-medicine/introduction"
+  },
+  {
+    "q": "Which BNSS section covers a police inquest?",
+    "options": [
+      "Section 160",
+      "Section 194",
+      "Section 196",
+      "Section 302"
+    ],
+    "answer": 2,
+    "why": "Section 194 BNSS replaced Section 174 CrPC. Section 196 covers a Magistrate's inquest.",
+    "note": "forensic-medicine/inquest-and-dying-declaration"
+  },
+  {
+    "q": "In India, must a person expect to die for a dying declaration to count?",
+    "options": [
+      "Yes, always",
+      "Only if a doctor is present",
+      "Only if a Magistrate records it",
+      "No"
+    ],
+    "answer": 4,
+    "why": "Expecting death is the traditional English rule. Indian law does not need it.",
+    "note": "forensic-medicine/inquest-and-dying-declaration"
+  },
+  {
+    "q": "Which of these is a manner of death?",
+    "options": [
+      "Coma",
+      "Suicide",
+      "Sepsis",
+      "Stab wound"
+    ],
+    "answer": 2,
+    "why": "Manner is the circumstance: natural, accident, suicide or homicide. Coma is a mode of death.",
+    "note": "forensic-medicine/death"
+  },
+  {
+    "q": "Some cells are still alive after the person has died. What is this period called?",
+    "options": [
+      "Supravital period",
+      "Agonal period",
+      "Primary flaccidity",
+      "Suspended animation"
+    ],
+    "answer": 1,
+    "why": "It is the gap between somatic and molecular death.",
+    "note": "forensic-medicine/death"
+  },
+  {
+    "q": "Which electrolyte rises in the vitreous humour after death?",
+    "options": [
+      "Sodium",
+      "Chloride",
+      "Potassium",
+      "Calcium"
+    ],
+    "answer": 3,
+    "why": "Potassium leaks out of cells after death, so its level in the eye rises.",
+    "note": "forensic-medicine/signs-of-death"
+  },
+  {
+    "q": "What is cattle trucking?",
+    "options": [
+      "Dark patches on the sclera",
+      "Skin slippage",
+      "Stiffening of the neck",
+      "Blood in the retinal vessels breaking into segments"
+    ],
+    "answer": 4,
+    "why": "It is also called the Kevorkian sign.",
+    "note": "forensic-medicine/signs-of-death"
+  },
+  {
+    "q": "A body cooled from 37 °C to 30 °C at 0.7 °C per hour. About how long has it been?",
+    "options": [
+      "5 hours",
+      "10 hours",
+      "15 hours",
+      "20 hours"
+    ],
+    "answer": 2,
+    "why": "The fall is 7 °C. Divide 7 by 0.7 to get 10. It is only a rough estimate.",
+    "note": "forensic-medicine/algor-mortis"
+  },
+  {
+    "q": "What shape is the body's cooling curve?",
+    "options": [
+      "A straight line",
+      "A circle",
+      "An inverted S",
+      "A zigzag"
+    ],
+    "answer": 3,
+    "why": "There is a plateau first, then a quick fall, then a slow one.",
+    "note": "forensic-medicine/algor-mortis"
+  },
+  {
+    "q": "Cherry red staining suggests which poison?",
+    "options": [
+      "Carbon monoxide",
+      "Arsenic",
+      "Hydrogen sulphide",
+      "Aniline"
+    ],
+    "answer": 1,
+    "why": "Colour is only a clue. Toxicology is needed to confirm it.",
+    "note": "forensic-medicine/livor-mortis"
+  },
+  {
+    "q": "Fixed staining does not match the position of the body. What does it suggest?",
+    "options": [
+      "Death by poisoning",
+      "Death by drowning",
+      "The body was frozen",
+      "The body was moved after the staining was fixed"
+    ],
+    "answer": 4,
+    "why": "Blood settles in the lowest parts. Once fixed, the staining stays where it formed.",
+    "note": "forensic-medicine/livor-mortis"
+  },
+  {
+    "q": "Loss of which molecule leads to rigor mortis?",
+    "options": [
+      "Glucose",
+      "ATP",
+      "Oxygen",
+      "Lactic acid"
+    ],
+    "answer": 2,
+    "why": "Without ATP, actin and myosin cannot separate.",
+    "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "q": "Where is rigor usually visible first?",
+    "options": [
+      "Fingers",
+      "Knees",
+      "Eyelids",
+      "Toes"
+    ],
+    "answer": 3,
+    "why": "It is seen first in the small muscles of the eyelids, then spreads downwards.",
+    "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "q": "What gives decomposing skin its green colour?",
+    "options": [
+      "Sulphhaemoglobin",
+      "Carboxyhaemoglobin",
+      "Bilirubin",
+      "Melanin"
+    ],
+    "answer": 1,
+    "why": "Hydrogen sulphide made by bacteria combines with haemoglobin.",
+    "note": "forensic-medicine/decomposition"
+  },
+  {
+    "q": "Which organ is among the last to putrefy?",
+    "options": [
+      "Stomach",
+      "Brain",
+      "Spleen",
+      "Prostate"
+    ],
+    "answer": 4,
+    "why": "The prostate and the non-pregnant uterus resist putrefaction longest.",
+    "note": "forensic-medicine/decomposition"
+  },
+  {
+    "q": "Adipocere forms best in which condition?",
+    "options": [
+      "Hot and dry air",
+      "Moisture",
+      "Strong wind",
+      "Direct sunlight"
+    ],
+    "answer": 2,
+    "why": "Adipocere needs moisture. Dry, moving air favours mummification.",
+    "note": "forensic-medicine/late-changes"
+  },
+  {
+    "q": "Which parts of a body mummify first?",
+    "options": [
+      "Liver and spleen",
+      "Thighs",
+      "Face, hands and feet",
+      "Back"
+    ],
+    "answer": 3,
+    "why": "Exposed parts lose water first.",
+    "note": "forensic-medicine/late-changes"
+  },
+  {
+    "q": "About what percentage of blood is plasma?",
+    "options": [
+      "25%",
+      "35%",
+      "45%",
+      "55%"
+    ],
+    "answer": 4,
+    "why": "The remaining 45% or so is mostly red cells.",
+    "note": "forensic-biology/blood-and-its-components"
+  },
+  {
+    "q": "Which plasma protein is needed for clotting?",
+    "options": [
+      "Fibrinogen",
+      "Albumin",
+      "Globulin",
+      "Keratin"
+    ],
+    "answer": 1,
+    "why": "Fibrinogen is converted to fibrin, which forms the clot.",
+    "note": "forensic-biology/blood-and-its-components"
+  },
+  {
+    "q": "How long does a red blood cell live?",
+    "options": [
+      "About 10 days",
+      "About 120 days",
+      "About 1 year",
+      "About 3 days"
+    ],
+    "answer": 2,
+    "why": "Old red cells are removed mainly in the spleen.",
+    "note": "forensic-biology/blood-and-its-components"
+  },
+  {
+    "q": "How many haem groups does one HbA molecule hold?",
+    "options": [
+      "One",
+      "Two",
+      "Four",
+      "Eight"
+    ],
+    "answer": 3,
+    "why": "There is one haem group in each of its four globin chains.",
+    "note": "forensic-biology/haemoglobin"
+  },
+  {
+    "q": "Which chains make up fetal haemoglobin (HbF)?",
+    "options": [
+      "Two alpha and two beta",
+      "Two alpha and two delta",
+      "Four gamma",
+      "Two alpha and two gamma"
+    ],
+    "answer": 4,
+    "why": "HbA has two alpha and two beta chains.",
+    "note": "forensic-biology/haemoglobin"
   }
 ]

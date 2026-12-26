@@ -1,0 +1,43 @@
+---
+import prints from '../../data/prints.json';
+import { base } from '../../lib/notes';
+---
+<div class="fwc-bench not-content" data-prints={JSON.stringify(prints)} data-src={`${base}prints/`}>
+  <div class="desk"><svg class="print" viewBox="0 0 440 540" tabindex="0" role="application" aria-label="A fingerprint. Use the arrow keys to move the pointer and Enter to mark a point."><image width="440" height="540" /><g data-marks></g><g class="aim" data-aim><circle r="13" /><path d="M-20 0H-7M7 0H20M0-20V-7M0 7V20" /></g></svg></div>
+  <div class="side">
+    <p class="step" data-step></p><p class="say" data-say role="status"></p>
+    <div class="picks" data-types><button type="button" value="arch">Arch</button><button type="button" value="loop">Loop</button><button type="button" value="whorl">Whorl</button></div>
+    <form data-count hidden><label>Ridges you counted <input type="number" min="0" max="40" inputmode="numeric" required /></label><button class="fwc-btn gold">Check my count</button></form>
+    <button type="button" class="fwc-btn gold" data-next hidden>Next print</button>
+    <p class="score" data-score></p>
+  </div>
+</div>
+<script>
+  import { aim, el, mix, tried } from '../../lib/bench';
+  document.querySelectorAll<HTMLElement>('[data-prints]').forEach((root) => {
+    const $ = <T extends Element = HTMLElement>(s: string) => root.querySelector<T>(`[data-${s}]`)!;
+    const all = JSON.parse(root.dataset.prints!), svg = root.querySelector('svg')!, img = svg.querySelector('image')!, marks = $('marks'), form = $<HTMLFormElement>('count');
+    let pile: any[] = [], p: any, stage = '', right = 0, total = 0;
+    const why: Record<string, string> = { arch: 'Ridges enter on one side, rise and leave on the other. A plain arch has no delta.', loop: 'Ridges enter and leave on the same side, and there is one delta.', whorl: 'Ridges circle the centre, and there are two deltas.' };
+    const say = (step: string, t: string) => { $('step').textContent = step; $('say').textContent = t; };
+    const score = (ok: boolean) => { total++; if (ok) right++; $('score').textContent = `${right} of ${total} right`; };
+    const dot = (x: number, y: number, c: string, label = '') => { marks.append(el('circle', { cx: x, cy: y, r: 9, class: c })); if (label) marks.append(el('text', { x: x + 14, y: y + 6, class: c }, label)); };
+    const next = () => { if (!pile.length) pile = mix(all); p = pile.pop(); img.setAttribute('href', `${root.dataset.src}${p.id}.webp`); marks.replaceChildren(); stage = 'type'; $('types').hidden = false; $('next').hidden = true; form.hidden = true; svg.classList.remove('live'); say('1. Name the pattern', 'Follow the ridges with your eye. Do they pass through, turn back or go round?'); };
+    $('types').addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest('button'); if (!b) return; const ok = b.value === p.type; score(ok); $('types').hidden = true;
+      const t = `${ok ? 'Yes' : 'Not quite'}, this is ${p.type === 'arch' ? 'an arch' : `a ${p.type}`}. ${why[p.type]}`;
+      if (p.type === 'loop') { stage = 'delta'; svg.classList.add('live'); say('2. Tap the delta', `${t} The delta is where three sets of ridges meet, like a small triangle.`); } else { say('Pattern named', t); $('next').hidden = false; tried('fingerprint'); }
+    });
+    aim(svg, $<SVGElement>('aim'), (x, y) => {
+      if (stage !== 'delta' && stage !== 'core') return; const [tx, ty] = p[stage], near = Math.hypot(x - tx, y - ty) < 30; score(near);
+      dot(tx, ty, stage, stage === 'delta' ? 'Delta' : 'Core'); if (!near) marks.append(el('path', { d: `M${x} ${y}L${tx} ${ty}`, class: 'miss' }));
+      if (stage === 'delta') { stage = 'core'; say('3. Tap the core', `${near ? 'Good.' : 'The delta is here.'} Now find the core, at the top of the innermost loop.`); }
+      else { stage = 'count'; svg.classList.remove('live'); marks.append(el('path', { d: `M${p.delta}L${p.core}`, class: 'line' })); form.hidden = false; form.reset(); form.querySelector('input')!.focus({ preventScroll: true }); say('4. Count the ridges', `${near ? 'Good.' : 'The core is here.'} Count every dark ridge that the line crosses. Leave out the delta and the core.`); }
+    });
+    form.addEventListener('submit', (e) => {
+      e.preventDefault(); const n = Number(form.querySelector('input')!.value), t = p.ridges.length, d = Math.abs(n - t); score(d <= 1); p.ridges.forEach((r: number[]) => marks.append(el('circle', { cx: r[0], cy: r[1], r: 4, class: 'ridge' })));
+      stage = ''; form.hidden = true; $('next').hidden = false; tried('fingerprint'); say(`The ridge count is ${t}`, d === 0 ? 'Exactly right.' : d === 1 ? 'You were one away. Two examiners can differ by one, too.' : `You counted ${n}. The gold dots show each ridge that was crossed.`);
+    });
+    $('next').addEventListener('click', next); next();
+  });
+</script>

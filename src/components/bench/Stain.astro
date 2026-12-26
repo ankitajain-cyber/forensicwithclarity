@@ -1,0 +1,37 @@
+<div class="fwc-bench not-content" data-stain>
+  <div class="desk"><svg class="stain" viewBox="0 0 400 300" role="img" aria-label="A bloodstain on white card with a scale. A dashed oval shows your measurement."><rect width="400" height="300" fill="#fbf8ef" /><g data-drop></g><ellipse data-fit cx="200" cy="140" fill="none" stroke="#1c6e8c" stroke-width="2.5" stroke-dasharray="7 5" />
+    <g transform="translate(20 274)"><path d="M0 0H100M0-8V8M50-5V5M100-8V8" stroke="#173626" stroke-width="2" /><text x="110" y="5" font-size="14" fill="#173626">10 mm</text></g></svg></div>
+  <div class="side">
+    <p class="step">Fit the oval to the stain</p><p class="say">Leave out the thin tail. It would make the stain look longer than it is.</p>
+    <label>Length<input type="range" min="60" max="230" value="110" data-l /></label><label>Width<input type="range" min="30" max="210" value="90" data-w /></label><label>Turn<input type="range" min="-90" max="90" value="0" data-r /></label>
+    <p class="sum" data-sum></p><p class="say" data-say role="status" hidden></p>
+    <button type="button" class="fwc-btn gold" data-check>Check my angle</button><button type="button" class="fwc-btn gold" data-next hidden>Next stain</button><p class="score" data-score></p>
+  </div>
+</div>
+<h2 class="fwc-bench-h" id="origin">Where did it come from?</h2>
+<p>Five stains are on a wall. Their tails point the way each drop was moving. Trace them back and tap the spot where the paths meet.</p>
+<div class="fwc-bench wide not-content" data-origin>
+  <div class="desk"><svg class="live wall" viewBox="0 0 700 420" tabindex="0" role="application" aria-label="Five bloodstains on a wall. Use the arrow keys to move the pointer and Enter to choose a point."><rect width="700" height="420" fill="#fbf8ef" /><g data-lines></g><g data-drops></g><g class="aim" data-aim><circle r="13" /><path d="M-20 0H-7M7 0H20M0-20V-7M0 7V20" /></g></svg></div>
+  <div class="side row"><p class="say" data-say role="status">Tap the wall when you are ready.</p><button type="button" class="fwc-btn gold" data-next hidden>New wall</button></div>
+</div>
+<script>
+  import { aim, el, rnd, one, tried } from '../../lib/bench';
+  const INK = '#8d1f1f';
+  /** A stain with its tail pointing along +x. */
+  const drop = (l: number, w: number) => { const g = el('g', { fill: INK }), a = l / 2, b = w / 2, tail = Math.max(0, (l - w) * 0.35); g.append(el('ellipse', { rx: a, ry: b })); if (tail > 3) g.append(el('path', { d: `M${a * 0.72} ${-b * 0.62}Q${a + tail * 0.4} ${-b * 0.1} ${a + tail} 0Q${a + tail * 0.4} ${b * 0.1} ${a * 0.72} ${b * 0.62}Z` }), el('circle', { cx: a + tail + b * 0.22, cy: 0, r: Math.max(1.2, b * 0.09) })); return g; };
+  document.querySelectorAll<HTMLElement>('[data-stain]').forEach((root) => {
+    const $ = <T extends Element = HTMLElement>(s: string) => root.querySelector<T>(`[data-${s}]`)!; const L = $<HTMLInputElement>('l'), W = $<HTMLInputElement>('w'), R = $<HTMLInputElement>('r'), fit = $('fit'); let deg = 0, good = 0, n = 0;
+    const mine = () => Math.round((Math.asin(Math.min(1, Number(W.value) / Number(L.value))) * 180) / Math.PI);
+    const draw = () => { const l = Number(L.value), w = Number(W.value); fit.setAttribute('rx', String(l / 2)); fit.setAttribute('ry', String(w / 2)); fit.setAttribute('transform', `rotate(${R.value} 200 140)`); $('sum').textContent = w > l ? 'The width cannot be more than the length.' : `sin θ = ${(w / 10).toFixed(1)} mm ÷ ${(l / 10).toFixed(1)} mm = ${(w / l).toFixed(2)}, so θ is about ${mine()}°`; };
+    const next = () => { deg = Math.round(rnd(20, 68)); const s = Math.sin((deg * Math.PI) / 180), l = Math.min(200, rnd(130, 200)), turn = Math.round(rnd(-55, 55)) + one([0, 180]), g = drop(l, l * s); g.setAttribute('transform', `translate(200 140) rotate(${turn})`); $('drop').replaceChildren(g); L.value = '110'; W.value = '90'; R.value = '0'; [L, W, R].forEach((i) => (i.disabled = false)); $('say').hidden = true; $('check').hidden = false; $('next').hidden = true; draw(); };
+    [L, W, R].forEach((i) => i.addEventListener('input', draw));
+    $('check').addEventListener('click', () => { const d = Math.abs(mine() - deg), bad = Number(W.value) > Number(L.value); n++; if (d <= 4 && !bad) good++; const s = $('say'); s.hidden = false; s.textContent = `The drop hit the card at ${deg}°. ${bad ? 'Make the length the longer side.' : d <= 4 ? `You were ${d === 0 ? 'exactly right' : `${d}° away, which is close enough in practice`}.` : `You were ${d}° away. Check that the oval touches both edges and leaves out the tail.`} ${deg < 40 ? 'A long, thin stain means a low angle.' : 'A rounder stain means a steeper hit.'}`; $('score').textContent = `${good} of ${n} within 4°`; [L, W, R].forEach((i) => (i.disabled = true)); $('check').hidden = true; $('next').hidden = false; tried('blood-stain'); });
+    $('next').addEventListener('click', next); next();
+  });
+  document.querySelectorAll<HTMLElement>('[data-origin]').forEach((root) => {
+    const $ = <T extends Element = HTMLElement>(s: string) => root.querySelector<T>(`[data-${s}]`)!; let o = [0, 0], open = true, pts: number[][] = [];
+    const next = () => { o = [rnd(230, 470), rnd(165, 255)]; pts = []; const start = rnd(0, 6.28); $('lines').replaceChildren(); $('drops').replaceChildren(...[0, 1, 2, 3, 4].map((i) => { const a = start + i * 1.2566 + rnd(-0.25, 0.25), room = Math.min(...[[Math.cos(a), o[0], 700], [Math.sin(a), o[1], 420]].map(([c, v, m]) => (c > 0 ? (m - 58 - v) / c : (v - 58) / -c))), d = Math.min(room, rnd(110, 210)), x = o[0] + Math.cos(a) * d, y = o[1] + Math.sin(a) * d, w = rnd(13, 18), g = drop(w * (1.3 + d / 130), w); pts.push([x, y]); g.setAttribute('transform', `translate(${x} ${y}) rotate(${(a * 180) / Math.PI})`); return g; })); open = true; $('next').hidden = true; $('say').textContent = 'Tap the wall when you are ready.'; };
+    aim(root.querySelector('svg')!, $<SVGElement>('aim'), (x, y) => { if (!open) return; open = false; const cm = Math.round(Math.hypot(x - o[0], y - o[1]) / 4); $('lines').replaceChildren(...pts.map(([a, b]) => el('path', { d: `M${a} ${b}L${o[0]} ${o[1]}`, class: 'line' })), el('circle', { cx: o[0], cy: o[1], r: 9, class: 'core' })); $('say').textContent = `You were ${cm} cm away. ${cm <= 6 ? 'Good eye.' : 'Follow each stain from its tail back through its rounded end.'} This spot is the area of convergence. It is flat on the wall. Adding the impact angles gives the height in front of it.`; $('next').hidden = false; tried('blood-stain'); });
+    $('next').addEventListener('click', next); next();
+  });
+</script>

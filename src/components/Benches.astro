@@ -1,0 +1,22 @@
+---
+import { BENCHES } from '../lib/benches';
+import { base } from '../lib/notes';
+---
+<div class="fwc-tiles not-content">
+  {BENCHES.map((b) => (
+    <a href={`${base}lab/${b.id}/`} data-bench={b.id}>
+      <span class="art" aria-hidden="true">
+        {b.id === 'fingerprint' && <img src={`${base}prints/p6.webp`} alt="" width="440" height="540" loading="lazy" />}
+        {b.id === 'blood-stain' && <svg viewBox="0 0 200 110"><g fill="#8d1f1f"><g transform="translate(78 62) rotate(-24)"><ellipse rx="44" ry="20" /><path d="M30-13Q54-3 74 0 54 3 30 13Z" /><circle cx="82" r="2.6" /></g></g><ellipse cx="78" cy="62" rx="44" ry="20" transform="rotate(-24 78 62)" fill="none" stroke="#1c6e8c" stroke-width="2.5" stroke-dasharray="6 4" /><path d="M20 98H70M20 94V102M70 94V102" stroke="#173626" stroke-width="2" /></svg>}
+        {b.id === 'dna-match' && <svg viewBox="0 0 200 110"><path d="M10 88H190" stroke="#173626" stroke-opacity=".5" /><g fill="#24513b">{[[28, 52], [44, 60], [84, 40], [126, 66], [140, 58], [174, 48]].map(([x, h]) => <path d={`M${x - 7} 88Q${x - 1.5} 88 ${x} ${88 - h}Q${x + 1.5} 88 ${x + 7} 88Z`} />)}</g></svg>}
+        {b.id === 'scene-mistakes' && <svg viewBox="0 0 200 110"><path d="M28 92L48 26H78L98 92ZM104 92L124 26H154L174 92Z" fill="#edc676" stroke="#8a6416" stroke-width="3" /><g font-size="44" font-weight="800" fill="#2a1f08" text-anchor="middle"><text x="63" y="78">3</text><text x="139" y="78">3</text></g></svg>}
+        {b.id === 'digital-evidence' && <span class="code">FF D8 FF E0<br />00 10 4A 46<br /><mark>4D 5A</mark> 90 00</span>}
+      </span>
+      <strong>{b.name}</strong><span>{b.text}</span><em>Open</em>
+    </a>
+  ))}
+</div>
+<script>
+  import { load } from '../lib/bench';
+  const d = load<Record<string, 1>>('fwc-bench', {}); document.querySelectorAll<HTMLElement>('[data-bench]').forEach((a) => { if (d[a.dataset.bench!]) a.querySelector('em')!.textContent = 'Tried. Go again'; });
+</script>

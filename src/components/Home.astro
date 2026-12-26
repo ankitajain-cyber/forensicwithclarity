@@ -1,5 +1,7 @@
 ---
 import Lab from './Lab.astro';
+import Benches from './Benches.astro';
+import Daily from './Daily.astro';
 import CaseFolders from './CaseFolders.astro';
 import Notebook from './Notebook.astro';
 import { exams } from '../lib/exams';
@@ -16,6 +18,8 @@ const pins = [...(await getSubjects()).flatMap((s) => s.notes.filter((n) => n.pi
     <Lab />
   </section>
   {pins.length > 0 && <section class="fwc-lists fwc-pins"><div><header><h2>Pinned</h2></header><ul>{pins.map((p) => <li><a href={p.url}>{p.title}</a><span>{p.small}</span></li>)}</ul></div></section>}
+  <section><header><h2>Do it yourself</h2><a href={`${base}lab/`}>Open the lab</a></header><Benches /></section>
+  <section><Daily /></section>
   <section><header><h2>Solve a case</h2><a href={`${base}cases/`}>All case files</a></header><CaseFolders /></section>
   <section class="fwc-pair"><div><header><h2>Read the notebook</h2><a href={`${base}notes/`}>All notes</a></header><Notebook /></div>
     <div class="fwc-sticky" data-fact-here><h2>Did you know?</h2><p data-t></p><a data-l></a><button type="button">Tell me another</button></div></section>

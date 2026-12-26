@@ -4,7 +4,8 @@ import { base, minutes, getSubjects } from '../lib/notes';
 const { entry, lastUpdated } = Astro.locals.starlightRoute;
 const parts = Astro.url.pathname.slice(base.length).split('/').filter(Boolean);
 const own = parts.length === 0 || (parts[0] === 'notes' && parts.length === 2); // these pages draw their own heading
-const isCase = parts[0] === 'cases' && parts.length === 2;
+const isBench = parts[0] === 'lab' && parts.length === 2;
+const isCase = isBench || parts[0] === 'cases' && parts.length === 2;
 const when = lastUpdated?.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
 const isNote = parts[0] === 'notes' && parts.length === 3;
 const subject = isNote ? (await getSubjects()).find((s) => s.slug === parts[1]) : undefined;
@@ -13,6 +14,7 @@ const at = subject ? subject.notes.findIndex((n) => n.id === entry.id) + 1 : 0;
 {own ? <span class="fwc-wide fwc-own" /> : (
   <div class:list={['fwc-title', !isNote && 'fwc-wide']}>
     {subject && <p class="fwc-crumb"><a href={`${base}notes/`}>Notes</a> / <a href={`${base}notes/${subject.slug}/`}>{subject.name}</a></p>}
+    {isBench && <p class="fwc-crumb"><a href={`${base}lab/`}>Lab</a></p>}
     <h1 id="_top">{entry.data.title}</h1>
     {entry.data.description && <p class="lede">{entry.data.description}</p>}
     {at > 0 && <p class="fwc-muted">By Ankita Jain, MSc Cyber Forensics student{when && `. Updated ${when}`}<br />Note {at} of {subject!.notes.length}, {minutes(entry.body)} min read</p>}

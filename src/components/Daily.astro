@@ -1,0 +1,27 @@
+---
+import quiz from '../data/quiz.json';
+import { base } from '../lib/notes';
+const url = new URL(`${base}daily/`, Astro.site).href;
+---
+<div class="fwc-daily not-content" data-daily={JSON.stringify(quiz)} data-base={base} data-url={url}>
+  <p class="top"><strong>Question of the day</strong><span data-run></span></p>
+  <p class="q" data-q>Loading today's question.</p>
+  <div class="opts" data-o></div>
+  <div class="why" data-why role="status" hidden></div>
+  <p class="acts" data-acts hidden><a class="fwc-btn gold" rel="noopener" data-share>Challenge a friend on WhatsApp</a><a class="fwc-btn ghost" href={`${base}practice/`}>Ten more questions</a></p>
+</div>
+<script>
+  import { dayNo, keep, load } from '../lib/bench';
+  type Run = { day: number; n: number; best: number; pick?: number };
+  document.querySelectorAll<HTMLElement>('[data-daily]').forEach((root) => {
+    const $ = <T extends HTMLElement = HTMLElement>(s: string) => root.querySelector<T>(`[data-${s}]`)!; const bank = JSON.parse(root.dataset.daily!), today = dayNo();
+    // Steps through the whole bank before any question comes back.
+    let step = 7; const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : a); while (gcd(step, bank.length) > 1) step++;
+    const q = bank[(today * step) % bank.length]; let run = load<Run>('fwc-daily', { day: 0, n: 0, best: 0 });
+    const label = () => { const n = run.day >= today - 1 ? run.n : 0; $('run').textContent = n ? `${n} ${n === 1 ? 'day' : 'days'} in a row` : 'New every day'; };
+    $('q').textContent = q.q;
+    const show = (i: number) => { [...$('o').children].forEach((b, j) => { (b as HTMLButtonElement).disabled = true; b.classList.toggle('yes', j === q.answer - 1); b.classList.toggle('no', j === i && i !== q.answer - 1); }); const w = $('why'), s = document.createElement('strong'); s.textContent = i === q.answer - 1 ? 'Correct. ' : 'Not quite. '; w.replaceChildren(s, q.why); if (q.note) { const a = document.createElement('a'); a.href = `${root.dataset.base}notes/${q.note}/`; a.textContent = 'Read the note'; w.append(' ', a); } w.hidden = false; $('acts').hidden = false; $<HTMLAnchorElement>('share').href = `https://wa.me/?text=${encodeURIComponent(`${i === q.answer - 1 ? 'I got today\'s forensic question right.' : 'Today\'s forensic question caught me out.'} Can you get it?\n\n${q.q}\n${root.dataset.url}`)}`; label(); };
+    $('o').replaceChildren(...q.options.map((o: string, i: number) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = o; b.addEventListener('click', () => { const n = run.day === today - 1 ? run.n + 1 : 1; run = { day: today, n, best: Math.max(run.best, n), pick: i }; keep('fwc-daily', run); show(i); }); return b; }));
+    label(); if (run.day === today && run.pick !== undefined) show(run.pick);
+  });
+</script>

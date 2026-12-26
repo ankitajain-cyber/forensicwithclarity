@@ -1,0 +1,32 @@
+<div class="fwc-bench wide not-content" data-dna>
+  <div class="side row"><div><p class="step" data-step></p><p class="say" data-lead></p></div></div>
+  <div class="desk"><table><thead data-head></thead><tbody data-body></tbody></table></div>
+  <div class="side"><p class="say">Tap a cell to cross it out when its numbers do not fit the evidence.</p><div class="picks" data-ans></div><p class="say" data-say role="status" hidden></p><button type="button" class="fwc-btn gold" data-next hidden>Next profile</button><p class="score" data-score></p></div>
+</div>
+<script>
+  import { el, int, mix, one, rnd, tried } from '../../lib/bench';
+  const LOCI: [string, number, number][] = [['D3S1358', 14, 18], ['vWA', 14, 19], ['FGA', 19, 26], ['D8S1179', 10, 16], ['D21S11', 27, 32], ['TH01', 6, 10], ['D13S317', 8, 14], ['D5S818', 9, 13]];
+  type P = number[][];
+  const some = (): P => LOCI.map(([, a, b]) => [int(a, b), int(a, b)].sort((x, y) => x - y));
+  const child = (m: P, f: P): P => LOCI.map((_, i) => [one(m[i]), one(f[i])].sort((x, y) => x - y));
+  const misfit = (p: P, e: number[][]) => LOCI.filter((_, i) => p[i].some((a) => !e[i].includes(a)) || (e[i].length && e.single && p[i].join() !== e.gen[i].join())).map((l) => l[0]);
+  type E = number[][] & { single?: boolean; gen: P };
+  document.querySelectorAll<HTMLElement>('[data-dna]').forEach((root) => {
+    const $ = (s: string) => root.querySelector<HTMLElement>(`[data-${s}]`)!; let truth = -1, people: P[] = [], ev: E, round = 0, good = 0;
+    const cell = (t: string, tag = 'td') => { const c = document.createElement(tag); c.textContent = t; if (tag === 'th') c.setAttribute('scope', 'col'); return c; };
+    const peaks = (a: number[], [, lo, hi]: [string, number, number], h: number[]) => { const s = el('svg', { viewBox: '0 0 170 50', role: 'img', 'aria-label': `Peaks at ${a.join(' and ')}` }); s.append(el('path', { d: 'M4 34H166', stroke: 'currentColor', 'stroke-opacity': 0.4 })); a.forEach((v, i) => { const x = 14 + ((v - lo) / (hi - lo)) * 140; s.append(el('path', { d: `M${x - 6} 34Q${x - 1.5} 34 ${x} ${34 - h[i]}Q${x + 1.5} 34 ${x + 6} 34Z`, fill: '#edc676' }), el('text', { x, y: 47, 'text-anchor': 'middle' }, String(v))); }); return s; };
+    const next = () => {
+      const mixed = round % 2 === 1; round++; let ok = false, victim: P = [];
+      while (!ok) { const m = some(), f = some(), real = child(m, f), sib = child(m, f), other = some(), hidden = Math.random() < 0.25; victim = some(); people = mix([hidden ? some() : real, sib, other]); truth = hidden ? -1 : people.indexOf(real);
+        ev = LOCI.map((_, i) => [...new Set(mixed ? [...victim[i], ...real[i]] : real[i])].sort((a, b) => a - b)) as E; ev.single = !mixed; ev.gen = real; ok = people.every((p, i) => i === truth || misfit(p, ev).length >= 2); }
+      const names = ['A', 'B', 'C']; $('step').textContent = mixed ? 'A mixture of two people' : 'One person\'s DNA'; $('lead').textContent = mixed ? 'A swab holds the victim\'s DNA and one other person\'s. Who could the other person be?' : 'A stain gave this clean profile. Who could have left it? It may be none of them.';
+      const hr = document.createElement('tr'); hr.append(cell('Marker', 'th'), cell('Evidence', 'th'), ...(mixed ? [cell('Victim', 'th')] : []), ...names.map((n) => cell(n, 'th'))); $('head').replaceChildren(hr);
+      $('body').replaceChildren(...LOCI.map((l, i) => { const r = document.createElement('tr'), th = cell(l[0], 'th'), e = document.createElement('td'); th.setAttribute('scope', 'row'); const nums = document.createElement('b'); nums.className = 'nums'; nums.setAttribute('aria-hidden', 'true'); nums.textContent = ev[i].join(', '); e.append(peaks(ev[i], l, ev[i].map(() => rnd(17, 28))), nums); r.append(th, e, ...(mixed ? [cell(victim[i].join(', '))] : []), ...people.map((p, j) => { const t = document.createElement('td'), b = document.createElement('button'); b.type = 'button'; b.textContent = p[i].join(', '); b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', `${l[0]}, person ${names[j]}: ${p[i].join(', ')}. Cross out`); b.addEventListener('click', () => b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') === 'false'))); t.append(b); return t; })); return r; }));
+      $('ans').hidden = false; $('ans').replaceChildren(...[...names, 'None of them'].map((n, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = i < 3 ? `Person ${n}` : n; b.addEventListener('click', () => {
+        const right = truth === (i < 3 ? i : -1); if (right) good++; $('ans').hidden = true; const s = $('say'); s.hidden = false; s.replaceChildren(); const strong = document.createElement('strong'); strong.textContent = `${right ? 'Correct.' : 'Not this time.'} ${truth < 0 ? 'All three are excluded.' : `Person ${names[truth]} cannot be excluded.`} `; s.append(strong, people.map((p, j) => (j === truth ? '' : `${names[j]} does not fit at ${misfit(p, ev).slice(0, 3).join(', ')}.`)).filter(Boolean).join(' ') + ' "Cannot be excluded" is not "guilty". A laboratory also works out how rare the profile is, and DNA does not say when or how it got there.');
+        root.querySelectorAll<HTMLTableRowElement>('tbody tr').forEach((r, k) => people.forEach((p, j) => { if (j !== truth) { const bad = misfit(p, ev).includes(LOCI[k][0]); r.querySelectorAll('button')[j].classList.toggle('bad', bad); } })); $('next').hidden = false; $('score').textContent = `${good} of ${round} right`; tried('dna-match'); }); return b; }));
+      $('say').hidden = true; $('next').hidden = true;
+    };
+    $('next').addEventListener('click', () => { next(); root.scrollIntoView({ block: 'start' }); }); next();
+  });
+</script>

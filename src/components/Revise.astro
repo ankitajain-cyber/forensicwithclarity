@@ -1,0 +1,28 @@
+---
+import sets from '../data/cards.json';
+import { base, getSubjects } from '../lib/notes';
+const names = Object.fromEntries((await getSubjects()).flatMap((s) => s.notes.map((n) => [n.id.replace('notes/', ''), n.title])));
+const cards = sets.flatMap((s) => s.cards.map((c) => [c.q, c.a, s.note, names[s.note] ?? 'the note']));
+---
+<div class="fwc-daily not-content" data-rev={JSON.stringify(cards)} data-base={base}>
+  <p class="top"><strong data-from></strong><span data-left></span></p>
+  <p class="q" data-q></p><div class="why" data-a role="status" hidden></div>
+  <p class="acts"><button type="button" class="fwc-btn gold" data-show>Show answer</button><button type="button" class="fwc-btn ghost" data-g="0" hidden>I forgot</button><button type="button" class="fwc-btn ghost" data-g="1" hidden>I knew it</button><button type="button" class="fwc-btn ghost" data-g="2" hidden>Too easy</button></p>
+</div>
+<p class="fwc-muted not-content" data-rev-sum></p>
+<script>
+  import { dayNo, keep, load, mix } from '../lib/bench';
+  document.querySelectorAll<HTMLElement>('[data-rev]').forEach((root) => {
+    const $ = (s: string) => root.querySelector<HTMLElement>(`[data-${s}]`)!, all: string[][] = JSON.parse(root.dataset.rev!), today = dayNo(), GAP = [1, 3, 7, 16, 35];
+    const mem = load<Record<string, [number, number]>>('fwc-rev', {}); let pile: string[][] = [], c: string[] | undefined;
+    const due = () => all.filter((x) => mem[x[0]] && mem[x[0]][1] <= today), fresh = () => all.filter((x) => !mem[x[0]]);
+    const fill = () => { pile = mix([...due(), ...mix(fresh())].slice(0, 10)); };
+    const buttons = (on: boolean) => { root.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => (b.hidden = !on)); $('show').hidden = on; $('a').hidden = !on; };
+    const next = () => { c = pile[0]; buttons(false); const known = all.length - fresh().length; document.querySelector('[data-rev-sum]')!.textContent = `${known} of ${all.length} cards started. Cards you know come back after 1, 3, 7, 16 and 35 days. This is saved on this device only.`;
+      if (!c) { const f = fresh().length, wait = Math.min(...Object.values(mem).map((m) => m[1])) - today; $('from').textContent = 'Done for now'; $('left').textContent = ''; $('q').textContent = f ? `Good work. ${f} new cards are still waiting.` : `You are up to date. The next card is due ${wait <= 1 ? 'tomorrow' : `in ${wait} days`}.`; $('show').textContent = 'Do ten more'; $('show').hidden = !f; return; }
+      $('from').textContent = c[3]; $('left').textContent = `${pile.length} left`; $('q').textContent = c[0]; $('show').textContent = 'Show answer'; };
+    $('show').addEventListener('click', () => { if (!c) { fill(); return next(); } const a = document.createElement('a'); a.href = `${root.dataset.base}notes/${c[2]}/`; a.textContent = 'Read the note'; $('a').replaceChildren(c[1], ' ', a); buttons(true); root.querySelector<HTMLElement>('[data-g="1"]')!.focus({ preventScroll: true }); });
+    root.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => b.addEventListener('click', () => { const g = Number(b.dataset.g), k = c![0], box = mem[k]?.[0] ?? 0; pile.shift(); if (!g) { mem[k] = [0, today]; pile.push(c!); } else { const n = Math.min(4, box + g - 1); mem[k] = [Math.min(4, n + 1), today + GAP[n]]; } keep('fwc-rev', mem); next(); $('show').focus({ preventScroll: true }); }));
+    fill(); next();
+  });
+</script>
