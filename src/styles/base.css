@@ -18,6 +18,8 @@ html:has([data-world='biology']) { --field: #b5121b; --field-ink: #ffffff; --fie
 html[data-theme='dark']:has([data-world='biology']) { --field: #8d0d15; --field-2: #4d0509; --bg: #170808; --sheet: #250f0f; --ink: #fbe9e6; --accent: #ff9d95; --soft: #3d1615; }
 html:has([data-world='cctv']) { --field: #0c0e10; --field-ink: #f3f5f6; --field-2: #000000; --bg: #eceff1; --ink: #111517; --accent: #111517; --soft: #d5dbdf; --title-width: 82%; --title-weight: 700; }
 html[data-theme='dark']:has([data-world='cctv']) { --field: #000000; --bg: #0e1113; --sheet: #191d20; --ink: #e9edef; --accent: #ffcd1a; --soft: #272d31; }
+html:has([data-world='lips']) { --field: #f6c1cd; --field-ink: #45081f; --field-2: #45081f; --bg: #fffafa; --ink: #2b0714; --accent: #a30d43; --soft: #fbe1e6; --title-width: 122%; --title-weight: 430; }
+html[data-theme='dark']:has([data-world='lips']) { --field: #5c0f30; --field-ink: #ffe6ec; --field-2: #2b0616; --bg: #170910; --sheet: #241019; --ink: #f8e6eb; --accent: #ff9dbb; --soft: #3a1826; }
 
 :root, :root[data-theme] {
   --sl-color-white: var(--ink); --sl-color-gray-1: var(--ink); --sl-color-gray-2: var(--ink); --sl-color-gray-3: var(--mute); --sl-color-gray-4: var(--mute); --sl-color-gray-5: var(--line); --sl-color-gray-6: var(--soft); --sl-color-gray-7: var(--soft); --sl-color-black: var(--bg);
@@ -100,3 +102,7 @@ main, .main-pane main { padding-bottom: 0 !important; } body:has(.bare) .ground 
 .sl-anchor-link { opacity: 0 !important; } .sl-heading-wrapper:hover .sl-anchor-link, .sl-anchor-link:focus-visible { opacity: 1 !important; }
 @media (max-width: 50rem) { .title-art { top: auto; height: 11rem; } .title:has(~ .title-art), .title:has(.title-art) { padding-bottom: 11.5rem; } }
 .title[data-world='medicine'] .lede { max-width: 33rem; } .title[data-world='medicine'] .meta { max-width: 27rem; } @media (min-width: 50.01rem) and (max-width: 74rem) { .title-art.sheet { opacity: 0.3; } }
+/* The lip print stands to the right of the title, and below the tools on a phone. */
+.title-art.lipart { inset: auto 0 0 auto; width: min(48%, 48rem); height: auto; aspect-ratio: 1000 / 560; top: 50%; translate: -2% -50%; rotate: -5deg; } .title[data-world='lips'] :is(.lede, .meta) { max-width: 31rem; } .title[data-world='lips'] h1 { max-width: 12ch; font-size: clamp(2.3rem, 5.6vw, 4.4rem); }
+@media (min-width: 50.01rem) and (max-width: 74rem) { .title-art.lipart { opacity: 0.3; } }
+@media (max-width: 50rem) { .title-art.lipart { top: auto; bottom: 0.4rem; width: 19rem; height: auto; translate: 0.6rem 0; } }

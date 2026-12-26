@@ -11,7 +11,7 @@ import { base, getSubjects } from '../lib/notes';
 import { worldOf } from '../lib/worlds';
 const fmt = (d: string) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
 const subjects = await getSubjects(), news = getNews(), items = news.slice(0, 5);
-const order = ['medicine', 'cctv', 'biology', 'room'], shown = [...subjects].sort((a, b) => order.indexOf(worldOf(a.name)) - order.indexOf(worldOf(b.name)));
+const order = ['medicine', 'lips', 'cctv', 'biology', 'room'], shown = [...subjects].sort((a, b) => order.indexOf(worldOf(a.name)) - order.indexOf(worldOf(b.name)));
 const pins = [...subjects.flatMap((s) => s.notes.filter((n) => n.pinned).map((n) => ({ title: n.title, url: `${base}${n.id}/`, small: s.name }))), ...news.filter((n) => n.pinned).map((n) => ({ title: n.title, url: n.url, small: n.source }))];
 ---
 <div class="home not-content">

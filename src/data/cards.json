@@ -229,5 +229,131 @@
         "a": "Chromosome 11, on the short arm."
       }
     ]
+  },
+  {
+    "note": "lip-prints/anatomy-of-the-lips",
+    "cards": [
+      {
+        "q": "Which part of the lip carries the grooves?",
+        "a": "The vermilion."
+      },
+      {
+        "q": "What is the philtrum?",
+        "a": "The shallow vertical groove above the centre of the upper lip."
+      },
+      {
+        "q": "Into how many areas are the lips divided for comparison?",
+        "a": "Six: left, middle and right on each lip."
+      },
+      {
+        "q": "Which glands are absent from the vermilion, and why does it matter?",
+        "a": "Sweat glands. Reagents that act on sweat, such as ninhydrin, are of little use."
+      }
+    ]
+  },
+  {
+    "note": "lip-prints/history-of-cheiloscopy",
+    "cards": [
+      {
+        "q": "Who first described furrows on the red part of the lips, and when?",
+        "a": "R. Fischer, in 1902."
+      },
+      {
+        "q": "Who recommended lip prints for identification in 1932?",
+        "a": "Edmond Locard."
+      },
+      {
+        "q": "What did McDonell report in 1972?",
+        "a": "That two identical twins had different lip prints."
+      },
+      {
+        "q": "In which book did Cottone describe cheiloscopy in 1981?",
+        "a": "Outline of Forensic Dentistry."
+      }
+    ]
+  },
+  {
+    "note": "lip-prints/classification-of-lip-prints",
+    "cards": [
+      {
+        "q": "Name the four simple types of Santos.",
+        "a": "Straight, curved, angled and sine-shaped lines."
+      },
+      {
+        "q": "What is Type I′ of Suzuki and Tsuchihashi?",
+        "a": "A vertical groove over part of the width of the lip only."
+      },
+      {
+        "q": "Which type is a reticular pattern?",
+        "a": "Type IV."
+      },
+      {
+        "q": "Which type is a branched groove?",
+        "a": "Type II."
+      },
+      {
+        "q": "How many letters does the system of Renaud use?",
+        "a": "Ten, from A to J."
+      }
+    ]
+  },
+  {
+    "note": "lip-prints/lip-prints-at-the-scene",
+    "cards": [
+      {
+        "q": "Name the three forms of lip print.",
+        "a": "Visible, invisible, and three-dimensional or plastic."
+      },
+      {
+        "q": "Which form is left in butter or wax?",
+        "a": "Three-dimensional, or plastic."
+      },
+      {
+        "q": "What should be considered before powder is applied to a possible lip print?",
+        "a": "Sampling for DNA, because the surface may hold saliva."
+      }
+    ]
+  },
+  {
+    "note": "lip-prints/developing-lip-prints",
+    "cards": [
+      {
+        "q": "What is a lysochrome?",
+        "a": "A dye that dissolves in fat, such as Sudan black."
+      },
+      {
+        "q": "Why does ninhydrin fail on lip prints?",
+        "a": "It reacts with the amino acids of sweat, and the vermilion has no sweat glands."
+      },
+      {
+        "q": "Which fluorescent dye suits porous and multicoloured surfaces?",
+        "a": "Nile red."
+      },
+      {
+        "q": "What is spread on the area in the X-ray method?",
+        "a": "Fine lead powder."
+      }
+    ]
+  },
+  {
+    "note": "lip-prints/comparison-and-court",
+    "cards": [
+      {
+        "q": "How many individual features did Kasprzak describe?",
+        "a": "Twenty-three."
+      },
+      {
+        "q": "How is a powdered lip print lifted?",
+        "a": "With transparent tape."
+      },
+      {
+        "q": "Are lip prints generally accepted as proof of identity?",
+        "a": "No. They are best treated as corroborative evidence."
+      },
+      {
+        "q": "Why are several reference prints taken?",
+        "a": "Pressure and the position of the mouth change the pattern."
+      }
+    ]
   }
 ]

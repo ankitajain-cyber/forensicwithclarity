@@ -60,6 +60,11 @@
     "note": "forensic-medicine/introduction"
   },
   {
+    "term": "Cheiloscopy",
+    "text": "The forensic study of lip prints for identification.",
+    "note": "lip-prints/history-of-cheiloscopy"
+  },
+  {
     "term": "Coma",
     "text": "A mode of death in which the brain fails first.",
     "note": "forensic-medicine/death"
@@ -125,9 +130,19 @@
     "note": "forensic-medicine/inquest-and-dying-declaration"
   },
   {
+    "term": "Latent print",
+    "text": "A print that cannot be seen until it has been developed.",
+    "note": "lip-prints/lip-prints-at-the-scene"
+  },
+  {
     "term": "Livor mortis",
     "text": "The purple staining that appears on the lowest parts of the body after death.",
     "note": "forensic-medicine/livor-mortis"
+  },
+  {
+    "term": "Lysochrome",
+    "text": "A dye that dissolves in fat, such as Sudan black or Oil Red O, used to develop latent lip prints.",
+    "note": "lip-prints/developing-lip-prints"
   },
   {
     "term": "Maceration",
@@ -168,6 +183,11 @@
     "term": "Petechiae",
     "text": "Tiny pinpoint bleeding spots in the skin or eyes.",
     "note": "forensic-medicine/introduction"
+  },
+  {
+    "term": "Philtrum",
+    "text": "The shallow vertical groove above the centre of the upper lip.",
+    "note": "lip-prints/anatomy-of-the-lips"
   },
   {
     "term": "Plasma",
@@ -233,5 +253,10 @@
     "term": "Tache noire",
     "text": "Dark patches on the white of the eye when the eyes stay open after death.",
     "note": "forensic-medicine/signs-of-death"
+  },
+  {
+    "term": "Vermilion",
+    "text": "The reddish part of the lip, which carries the grooves recorded in a lip print.",
+    "note": "lip-prints/anatomy-of-the-lips"
   }
 ]

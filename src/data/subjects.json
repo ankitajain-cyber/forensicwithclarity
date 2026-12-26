@@ -43,5 +43,10 @@
     "name": "CCTV and Video Forensics",
     "text": "Cameras and recorders, acquisition, authentication, enhancement and video analytics.",
     "art": "cctv"
+  },
+  {
+    "name": "Lip Prints",
+    "text": "Cheiloscopy: the grooves of the lips, their classification and development, and their value as evidence.",
+    "art": "lips"
   }
 ]

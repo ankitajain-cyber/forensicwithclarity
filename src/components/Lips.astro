@@ -1,0 +1,16 @@
+---
+/** The lip prints subject: one print divided into its six areas, with a note in each. */
+import { base } from '../lib/notes';
+import { AREAS, VIEW, region } from '../lib/lips';
+const { notes } = Astro.props;
+---
+<div class="lips not-content" data-lips>
+  <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id} data-i={i}><b aria-hidden="true">{AREAS[i]?.id ?? i + 1}</b><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+  <div class="press" aria-hidden="true">
+    <svg class="under" viewBox={VIEW}>{AREAS.map((a, i) => <path data-i={i} d={region(a.lip, a.a, a.b)} />)}</svg>
+    <canvas data-lip="0" width="1600" height="896"></canvas>
+    <svg class="over" viewBox={VIEW}>{AREAS.map((a, i) => notes[i] && <a href={`${base}${notes[i].id}/`} tabindex="-1" data-i={i}><path d={region(a.lip, a.a, a.b)} /></a>)}</svg>
+  </div>
+  <button type="button" class="again">Take a print from another person</button>
+</div>
+<script>import { mountLips } from '../lib/lips'; mountLips();</script>

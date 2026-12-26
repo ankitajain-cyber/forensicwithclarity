@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -33,4 +33,13 @@ export const FIGS: Fig[] = [
   { id: 'plate', note: `${cam}number-plates-and-faces`, after: 'number-plate-recognition', title: 'When does a plate become readable?', text: 'Move the vehicle closer and reduce the blur.' },
   { id: 'faces', note: `${cam}number-plates-and-faces`, after: 'sources-of-error-in-face-recognition', title: 'Set the match threshold', text: 'Every threshold trades one kind of error for the other.' },
   { id: 'track', note: `${cam}tracking-and-surveillance`, after: 'forms-of-tracking', title: 'Follow the person', text: 'Steer the PTZ camera and keep the walking figure in frame.' },
+  { id: 'lip-map', note: `${lip}anatomy-of-the-lips`, after: 'external-landmarks', title: 'Name the landmark', text: 'Select the structure on the drawing that matches the description.' },
+  { id: 'lip-history', note: `${lip}history-of-cheiloscopy`, after: 'development-of-the-subject', title: 'Place it on the scale', text: 'Match each contribution to its year.' },
+  { id: 'santos', note: `${lip}classification-of-lip-prints`, after: 'santos', title: 'Draw a groove', text: 'Draw one line on the lip. It is measured and placed in one of the four types.' },
+  { id: 'lip-groove', note: `${lip}classification-of-lip-prints`, after: 'suzuki-and-tsuchihashi', title: 'Which type is it?', text: 'Classify the groove shown in black.' },
+  { id: 'lip-chart', note: `${lip}classification-of-lip-prints`, after: 'reliability', title: 'Record a whole print', text: 'Assign the predominant type to each of the six areas.' },
+  { id: 'lip-forms', note: `${lip}lip-prints-at-the-scene`, after: 'forms-of-lip-print', title: 'What form would you expect?', text: 'Consider how each object met the lips.' },
+  { id: 'lip-develop', note: `${lip}developing-lip-prints`, after: 'choosing-a-method', title: 'Develop the print', text: 'A latent print lies on this surface. Choose a method, then brush over it.' },
+  { id: 'lip-features', note: `${lip}comparison-and-court`, after: 'individual-features', title: 'Find the feature', text: 'Select the symbol that matches the name.' },
+  { id: 'lip-overlay', note: `${lip}comparison-and-court`, after: 'comparing-two-prints', title: 'Whose lips touched the glass?', text: 'Align each reference print with the questioned print before you decide.' },
 ];

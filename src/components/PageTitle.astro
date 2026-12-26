@@ -19,6 +19,7 @@ const world = await worldAt(Astro.url.pathname);
     {isNote && world === 'cctv' && <canvas class="title-art" data-street="title" aria-hidden="true"></canvas>}
     {isNote && world === 'biology' && <canvas class="title-art" data-cells aria-hidden="true"></canvas>}
     {isNote && world === 'medicine' && <Sheet />}
+    {isNote && world === 'lips' && <canvas class="title-art lipart" data-lip={at} width="1000" height="560" aria-hidden="true"></canvas>}
     {subject && <p class="crumb"><a href={`${base}notes/${subject.slug}/`}>{subject.name}</a></p>}
     {isBench && <p class="crumb"><a href={`${base}lab/`}>Lab</a></p>}
     {isCase && <p class="crumb"><a href={`${base}cases/`}>Case files</a></p>}
@@ -32,3 +33,4 @@ const world = await worldAt(Astro.url.pathname);
   import { mountStreets } from '../lib/street'; import { mountCells } from '../lib/cells';
   mountStreets(); mountCells();
 </script>}
+{isNote && world === 'lips' && <script>import { mountLips } from '../lib/lips'; mountLips();</script>}

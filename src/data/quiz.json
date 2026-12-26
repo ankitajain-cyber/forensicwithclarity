@@ -384,5 +384,38 @@
     "answer": 4,
     "why": "HbA has two alpha and two beta chains.",
     "note": "forensic-biology/haemoglobin"
+  },
+  {
+    "q": "In the classification of Suzuki and Tsuchihashi, which type is a branched groove?",
+    "options": [
+      "Type I",
+      "Type II",
+      "Type III",
+      "Type IV"
+    ],
+    "answer": 2,
+    "why": "Type II is branched, Type III intersected and Type IV reticular."
+  },
+  {
+    "q": "Which reagent is least useful for a latent lip print?",
+    "options": [
+      "Sudan black",
+      "Nile red",
+      "Ninhydrin",
+      "Oil Red O"
+    ],
+    "answer": 3,
+    "why": "Ninhydrin reacts with the amino acids of sweat, and the vermilion has no sweat glands. The other three act on fats."
+  },
+  {
+    "q": "Who recommended the use of lip prints for identification in 1932?",
+    "options": [
+      "R. Fischer",
+      "Edmond Locard",
+      "Martin Santos",
+      "Cottone"
+    ],
+    "answer": 2,
+    "why": "Fischer described the furrows in 1902. Locard recommended their use in 1932."
   }
 ]
