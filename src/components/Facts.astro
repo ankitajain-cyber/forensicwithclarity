@@ -1,0 +1,30 @@
+---
+import facts from '../data/facts.json';
+import { base } from '../lib/notes';
+const list = facts.map((f: any) => [f.t, f.n ? `${base}notes/${f.n}/` : f.s, f.n ? 'Read the note' : 'Source']);
+---
+<aside class="fwc-fact not-content print:hidden" data-fact data-list={JSON.stringify(list)} aria-label="Did you know" data-pagefind-ignore hidden>
+  <h2>Did you know?</h2><p data-t role="status"></p><a data-l></a>
+  <div><button type="button" data-more>Another one</button><button type="button" data-close>Close</button><button type="button" data-off>Stop these</button></div>
+</aside>
+<script>
+  // A new fact appears after every 2 minutes of active scrolling. Time without scrolling is not counted.
+  const EVERY = 120, IDLE = 15000;
+  const box = document.querySelector<HTMLElement>('[data-fact]')!;
+  const list: string[][] = JSON.parse(box.dataset.list!);
+  const get = (s: Storage, k: string) => { try { return s.getItem(k); } catch { return null; } };
+  const put = (s: Storage, k: string, v: string) => { try { s.setItem(k, v); } catch {} };
+  let seconds = Number(get(sessionStorage, 'fwc-sec')) || 0, moved = -IDLE;
+  const next = () => { const i = (Number(get(localStorage, 'fwc-fact') ?? Math.floor(Math.random() * list.length)) + 1) % list.length; put(localStorage, 'fwc-fact', String(i)); return list[i]; };
+  const fill = (el: HTMLElement) => { const [t, href, label] = next(); el.querySelector('[data-t]')!.textContent = t; const a = el.querySelector<HTMLAnchorElement>('[data-l]')!; a.href = href; a.textContent = label; };
+  addEventListener('scroll', () => (moved = Date.now()), { passive: true });
+  setInterval(() => {
+    if (document.hidden || !box.hidden || Date.now() - moved > IDLE || get(localStorage, 'fwc-facts-off')) return;
+    if (++seconds >= EVERY) { seconds = 0; box.hidden = false; fill(box); }
+    put(sessionStorage, 'fwc-sec', String(seconds));
+  }, 1000);
+  box.querySelector('[data-more]')!.addEventListener('click', () => fill(box));
+  box.querySelector('[data-close]')!.addEventListener('click', () => (box.hidden = true));
+  box.querySelector('[data-off]')!.addEventListener('click', () => { put(localStorage, 'fwc-facts-off', '1'); box.hidden = true; });
+  document.querySelectorAll<HTMLElement>('[data-fact-here]').forEach((el) => { fill(el); el.querySelector('button')!.addEventListener('click', () => fill(el)); });
+</script>

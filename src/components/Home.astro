@@ -1,28 +1,25 @@
 ---
-import Art from './Art.astro';
-import SubjectGrid from './SubjectGrid.astro';
+import Lab from './Lab.astro';
+import CaseFolders from './CaseFolders.astro';
+import Notebook from './Notebook.astro';
 import exams from '../data/exams.json';
 import news from '../data/news.json';
 import { base } from '../lib/notes';
 const fmt = (d: string) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
-const items = (news.items as { title: string; url: string; source: string; date: string }[]).slice(0, 3);
+const items = (news.items as { title: string; url: string; source: string; date: string }[]).slice(0, 4);
 ---
 <div class="fwc-home not-content">
-  <section class="fwc-hero">
-    <div class="say">
-      <h1 id="_top">Forensic science, with clarity</h1>
-      <p>Book-based notes, exam information, news and practice for forensic students and professionals. Free and open to everyone.</p>
-      <p class="acts"><a class="fwc-btn" href={`${base}notes/`}>Read the notes</a><a class="fwc-btn line" href={`${base}practice/`}>Practise questions</a></p>
-      <p class="by"><img src={`${base}logo.webp`} alt="Forensic with Clarity logo" width="56" height="56" /><span>by Ankita Jain<br /><a href="https://www.instagram.com/forensicwithclarity/">@forensicwithclarity</a></span></p>
-    </div>
-    <Art name="hero" />
+  <section class="fwc-open">
+    <h1 id="_top">When did this person die?</h1>
+    <p>Move the hours and watch what changes after death. Then try to work out the time yourself.</p>
+    <Lab />
   </section>
-  <section><header><h2>Choose a subject</h2><a href={`${base}notes/`}>See all notes</a></header><SubjectGrid /></section>
-  <section><header><h2>Exams in India</h2><a href={`${base}exams/`}>Full details</a></header>
-    <div class="fwc-exams">{exams.map((e) => <a href={`${base}exams/#${e.id}`}><strong>{e.name}</strong><span>{e.status}</span></a>)}</div>
+  <section><header><h2>Solve a case</h2><a href={`${base}cases/`}>All case files</a></header><CaseFolders /></section>
+  <section class="fwc-pair"><div><header><h2>Read the notebook</h2><a href={`${base}notes/`}>All notes</a></header><Notebook /></div>
+    <div class="fwc-sticky" data-fact-here><h2>Did you know?</h2><p data-t></p><a data-l></a><button type="button">Tell me another</button></div></section>
+  <section class="fwc-lists">
+    <div><header><h2>Exams</h2><a href={`${base}exams/`}>Full details</a></header><ul>{exams.map((e) => <li><a href={`${base}exams/#${e.id}`}>{e.name}</a><span>{e.status}</span></li>)}</ul></div>
+    <div><header><h2>News</h2><a href={`${base}news/`}>More headlines</a></header><ul>{items.map((n) => <li><a href={n.url} rel="noopener nofollow">{n.title}</a><span>{n.source}, {fmt(n.date)}</span></li>)}</ul></div>
   </section>
-  <section><header><h2>In the news</h2><a href={`${base}news/`}>More headlines</a></header>
-    <div class="fwc-stories">{items.map((n) => <a href={n.url} rel="noopener nofollow"><small>{fmt(n.date)}, {n.source}</small><strong>{n.title}</strong></a>)}</div>
-  </section>
-  <section class="fwc-join"><div><h2>Know something we missed?</h2><p>Add a note, correct a mistake or share an exam update.</p></div><a class="fwc-btn gold" href={`${base}contribute/`}>Contribute</a></section>
+  <section class="fwc-by"><img src={`${base}logo.webp`} alt="Forensic with Clarity logo" width="84" height="84" /><p><strong>Forensic with Clarity, by Ankita Jain</strong><br />Free and open to everyone. <a href={`${base}about/`}>About</a>, <a href={`${base}careers/`}>careers</a>, <a href={`${base}contribute/`}>contribute a note</a>, <a href="https://www.instagram.com/forensicwithclarity/">Instagram</a></p></section>
 </div>

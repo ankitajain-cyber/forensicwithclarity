@@ -1,0 +1,8 @@
+---
+import cases from '../data/cases.json';
+import { base } from '../lib/notes';
+---
+<div class="fwc-folders not-content">{cases.map((c, i) => <a href={`${base}cases/${c.slug}/`} data-case={c.slug}><i>Case {i + 1}</i><span><strong>{c.title}</strong><span>{c.hook}</span><em>Open the file</em></span></a>)}</div>
+<script>
+  try { const d = JSON.parse(localStorage.getItem('fwc-cases') || '{}'); document.querySelectorAll<HTMLElement>('[data-case]').forEach((a) => { const s = d[a.dataset.case!]; if (s) a.querySelector('em')!.textContent = `Closed: ${s} right`; }); } catch {}
+</script>

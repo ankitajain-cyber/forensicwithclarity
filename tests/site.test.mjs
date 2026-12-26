@@ -33,3 +33,8 @@ test('exams have an https official link and a valid check date', () => {
     assert.ok(!Number.isNaN(Date.parse(e.lastChecked)), e.name);
   }
 });
+test('case answers, cards and facts are complete', () => {
+  for (const c of load('cases.json')) for (const s of c.steps) assert.ok(s.o[s.a] && s.why && s.n, c.slug);
+  for (const [id, cards] of Object.entries(load('cards.json'))) assert.ok(cards.length && cards.every((x) => x.length === 2), id);
+  for (const f of load('facts.json')) assert.ok(f.t && (f.n || /^https:/.test(f.s)), f.t);
+});

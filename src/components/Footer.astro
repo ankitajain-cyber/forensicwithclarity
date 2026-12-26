@@ -1,0 +1,6 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import Cards from './Cards.astro';
+---
+<Cards id={Astro.locals.starlightRoute.entry.id} />
+<Default />

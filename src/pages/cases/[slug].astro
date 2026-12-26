@@ -1,0 +1,42 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import cases from '../../data/cases.json';
+import { base } from '../../lib/notes';
+export const getStaticPaths = () => cases.map((c, i) => ({ params: { slug: c.slug }, props: { c, next: cases[(i + 1) % cases.length] } }));
+const { c, next } = Astro.props;
+---
+<StarlightPage frontmatter={{ title: c.title, description: c.hook, tableOfContents: false, editUrl: false, lastUpdated: false, prev: false, next: false }}>
+  <div class="fwc-case not-content" data-play-case={c.slug}>
+    {c.steps.map((s, i) => (
+      <section data-step data-a={s.a}>
+        <p class="clue">{s.clue}</p>
+        <h2>{s.q}</h2>
+        <div class="opts">{s.o.map((o, j) => <button type="button" data-o={j}>{o}</button>)}</div>
+        <div class="why" role="status" data-why hidden><strong></strong> {s.why} <a href={`${base}notes/forensic-medicine/${s.n}/`}>Read the note</a></div>
+        {i < c.steps.length - 1 && <button type="button" class="fwc-btn" data-go hidden>Next clue</button>}
+      </section>
+    ))}
+    <section class="end" data-end><h2>Case closed</h2><p>{c.end}</p><p data-total></p><a class="fwc-btn gold" href={`${base}cases/${next.slug}/`}>Next case: {next.title}</a></section>
+  </div>
+  <p class="fwc-muted">This case is fictional and made for practice.</p>
+</StarlightPage>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-play-case]').forEach((root) => {
+    const steps = [...root.querySelectorAll<HTMLElement>('[data-step]')], end = root.querySelector<HTMLElement>('[data-end]')!;
+    let right = 0; steps.slice(1).forEach((s) => (s.hidden = true)); end.hidden = true;
+    const open = (el: HTMLElement) => { el.hidden = false; el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); };
+    steps.forEach((s, i) => {
+      const btns = [...s.querySelectorAll<HTMLButtonElement>('[data-o]')], go = s.querySelector<HTMLButtonElement>('[data-go]');
+      btns.forEach((b) => b.addEventListener('click', () => {
+        const ok = b.dataset.o === s.dataset.a; if (ok) right++;
+        btns.forEach((x) => { x.disabled = true; if (x.dataset.o === s.dataset.a) x.classList.add('yes'); }); if (!ok) b.classList.add('no');
+        const w = s.querySelector<HTMLElement>('[data-why]')!; w.querySelector('strong')!.textContent = ok ? 'Correct.' : 'Not quite.'; w.hidden = false;
+        if (go) { go.hidden = false; go.focus({ preventScroll: true }); } else {
+          end.hidden = false; root.querySelector('[data-total]')!.textContent = `You got ${right} of ${steps.length} right.`;
+          try { const d = JSON.parse(localStorage.getItem('fwc-cases') || '{}'); d[root.dataset.playCase!] = `${right} of ${steps.length}`; localStorage.setItem('fwc-cases', JSON.stringify(d)); } catch {}
+        }
+      }));
+      go?.addEventListener('click', () => { go.hidden = true; open(steps[i + 1]); });
+    });
+  });
+</script>

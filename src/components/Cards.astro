@@ -1,0 +1,31 @@
+---
+import all from '../data/cards.json';
+const { id } = Astro.props;
+const cards = (all as Record<string, string[][]>)[id.replace(/^notes\//, '')];
+---
+{cards && (
+  <section class="fwc-cards not-content" data-cards={id} data-list={JSON.stringify(cards)} data-pagefind-ignore>
+    <h2>Do you remember it?</h2>
+    <div class="card"><p class="q" data-q></p><p class="a" data-a role="status" hidden></p></div>
+    <div class="acts"><button type="button" class="fwc-btn" data-show>Show answer</button><button type="button" class="fwc-btn" data-yes hidden>I knew it</button><button type="button" class="fwc-btn line" data-no hidden>Ask me again</button><span class="fwc-muted" data-left></span></div>
+  </section>
+)}
+<script>
+  const KEY = 'fwc-learnt';
+  const done = (): Record<string, 1> => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } };
+  document.querySelectorAll<HTMLElement>('[data-cards]').forEach((root) => {
+    const $ = (s: string) => root.querySelector<HTMLElement>(`[data-${s}]`)!;
+    const all: string[][] = JSON.parse(root.dataset.list!); let pile = [...all];
+    const ask = () => {
+      const end = !pile.length; $('a').hidden = true; $('yes').hidden = $('no').hidden = true; $('show').hidden = false;
+      $('q').textContent = end ? 'You remembered them all. This note is ticked in your notebook.' : pile[0][0]; $('show').textContent = end ? 'Go again' : 'Show answer';
+      $('left').textContent = end ? '' : `${pile.length} left`;
+      if (end) try { localStorage.setItem(KEY, JSON.stringify({ ...done(), [root.dataset.cards!]: 1 })); } catch {}
+    };
+    $('show').addEventListener('click', () => { if (!pile.length) { pile = [...all]; return ask(); } $('a').textContent = pile[0][1]; $('a').hidden = false; $('show').hidden = true; $('yes').hidden = $('no').hidden = false; $('yes').focus({ preventScroll: true }); });
+    $('yes').addEventListener('click', () => { pile.shift(); ask(); $('show').focus({ preventScroll: true }); });
+    $('no').addEventListener('click', () => { pile.push(pile.shift()!); ask(); $('show').focus({ preventScroll: true }); });
+    ask();
+  });
+  const d = done(); document.querySelectorAll<HTMLElement>('[data-note]').forEach((a) => { if (d[a.dataset.note!]) { a.classList.add('learnt'); a.title = 'Learnt'; } });
+</script>

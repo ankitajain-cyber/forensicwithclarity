@@ -3,5 +3,5 @@ import { base } from '../lib/notes';
 const { notes } = Astro.props;
 ---
 <ol class="fwc-rows not-content">
-  {notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`}><b>{i + 1}</b><span><strong>{n.title}</strong><small>{n.text}</small></span><em>{n.min} min</em></a></li>)}
+  {notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><b>{i + 1}</b><span><strong>{n.title}</strong><small>{n.text}</small></span><em>{n.min} min</em></a></li>)}
 </ol>

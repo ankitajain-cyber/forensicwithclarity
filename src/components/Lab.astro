@@ -1,0 +1,85 @@
+---
+import { base } from '../lib/notes';
+const n = (s: string) => `${base}notes/forensic-medicine/${s}/`;
+const joints = [[52, -66, 3], [92, -58, 4], [118, -38, 6], [262, -36, 8], [500, -36, 10], [388, -18, 12], [630, -48, 12]];
+---
+<div class="fwc-lab not-content" data-lab>
+  <svg class="scene" viewBox="0 0 1000 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A body on an examination table. Its colour and shape change as the hours pass.">
+    <defs>
+      <linearGradient id="lw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4231" /><stop offset="1" stop-color="#2b6147" /></linearGradient>
+      <radialGradient id="lg"><stop offset="0" stop-color="#4f7d3a" /><stop offset=".6" stop-color="#5f8a45" stop-opacity=".75" /><stop offset="1" stop-color="#5f8a45" stop-opacity="0" /></radialGradient>
+      <clipPath id="lb"><path d="M10 0C-8-16-6-58 20-70C32-77 42-78 50-75L58-88 67-76C73-74 72-70 78-68C86-70 93-64 95-56C101-46 112-44 122-48C142-74 176-88 216-86C262-84 286-68 322-68C352-68 366-62 386-64C430-70 470-66 502-54C540-50 580-38 608-34L620-74C627-84 642-80 641-68L643-8C641 0 632 0 622 0Z" /><ellipse data-belly cx="322" cy="-50" rx="82" ry="20" /></clipPath>
+    </defs>
+    <rect width="1000" height="420" fill="url(#lw)" /><rect y="352" width="1000" height="68" fill="#12291e" />
+    <g data-hide><rect x="806" y="40" width="150" height="176" rx="6" fill="#fbf5e6" /><rect data-sky x="816" y="50" width="130" height="156" fill="#9cc9d8" /><circle data-sun cx="880" cy="90" r="17" fill="#edc676" /><path d="M881 50v156M816 128h130" stroke="#fbf5e6" stroke-width="7" />
+      <circle cx="96" cy="118" r="60" fill="#c9963b" /><circle cx="96" cy="118" r="50" fill="#fbf5e6" /><g stroke="#173626" stroke-linecap="round"><path d="M96 74v7M96 155v7M52 118h7M133 118h7" stroke-width="4" /><path data-hour d="M96 118V90" stroke-width="7" /><path data-min d="M96 118V80" stroke-width="4" /></g></g>
+    <path d="M500 0v52" stroke="#12291e" stroke-width="5" /><path d="M430 84a70 34 0 0 1 140 0z" fill="#edc676" /><path d="M432 84L230 300H790L568 84z" fill="#fff3cf" opacity=".09" />
+    <rect x="130" y="300" width="740" height="17" rx="4" fill="#d9dfd6" /><rect x="130" y="311" width="740" height="8" fill="#9fb0a4" /><path d="M200 319v70M800 319v70" stroke="#9fb0a4" stroke-width="15" />
+    <g transform="translate(178 300)">
+      <g clip-path="url(#lb)">
+        <rect data-skin x="-20" y="-150" width="700" height="160" fill="#e5bd9c" />
+        <ellipse data-green cx="348" cy="-52" rx="60" ry="42" fill="url(#lg)" opacity="0" /><rect data-spread x="-20" y="-150" width="700" height="160" fill="#6f7f45" opacity="0" />
+        <g data-livor opacity="0"><path d="M-20 10V-22q90 10 180-3t190 3 180-1 150-2V10z" fill="#7f3d6c" /><g fill="#efd3bb"><ellipse cx="34" cy="0" rx="22" ry="11" /><ellipse cx="184" cy="0" rx="52" ry="13" /><ellipse cx="398" cy="0" rx="44" ry="13" /><ellipse cx="530" cy="0" rx="40" ry="9" /><ellipse cx="630" cy="0" rx="13" ry="9" /></g></g>
+        <path data-veins opacity="0" d="M170-84q14 22 6 44m2-22q18 6 26 26m24-48q8 20-6 40m10-20q22 4 30 26m26-46q4 20-10 36m8-18q20 6 34 24m30-40q-2 18-14 30m12-12q18 4 30 18m40-26q8 14 40 20m-20-12q10 12 6 24" fill="none" stroke="#5a2b46" stroke-width="3" stroke-linecap="round" />
+      </g>
+      <path data-arm d="M168-44Q250-30 296-26T392-16" fill="none" stroke="#d3a581" stroke-width="22" stroke-linecap="round" />
+      <path d="M36-71q8 5 15 0" fill="none" stroke="#5b3b2a" stroke-width="3" stroke-linecap="round" /><path d="M8-6C-10-24-6-60 20-71q-6 26 2 42T8-6z" fill="#3b2a22" />
+      {joints.map(([x, y, s]) => <circle data-joint={s} cx={x} cy={y} r="8" fill="none" stroke="#fff" stroke-width="2.5" />)}
+    </g>
+  </svg>
+  <div class="panel">
+    <div class="time"><output data-time aria-live="polite">6 hours</output><span data-say>after death</span></div>
+    <input type="range" min="0" max="72" step="1" value="6" aria-label="Hours since death" data-range />
+    <div class="ends" aria-hidden="true"><span>Death</span><span>1 day</span><span>2 days</span><span>3 days</span></div>
+    <dl><div><dt><a href={n('algor-mortis')}>Temperature</a></dt><dd data-temp></dd></div><div><dt><a href={n('livor-mortis')}>Staining</a></dt><dd data-livor-t></dd></div><div><dt><a href={n('rigor-mortis')}>Stiffness</a></dt><dd data-rigor-t></dd></div><div><dt><a href={n('decomposition')}>Decomposition</a></dt><dd data-decay-t></dd></div></dl>
+    <p class="result" data-result role="status" hidden></p>
+    <div class="acts"><button class="fwc-btn gold" type="button" data-play>Test me: guess the time</button><button class="fwc-btn ghost" type="button" data-back hidden>Back to exploring</button><span data-streak></span></div>
+    <p class="fine">White dots turn gold when that part is stiff. A study model for a 25 °C room in summer. Real bodies vary a lot.</p>
+  </div>
+</div>
+<script>
+  import { signs, stiff } from '../lib/lab';
+  document.querySelectorAll<HTMLElement>('[data-lab]').forEach((root) => {
+    const $ = <T extends Element = HTMLElement>(s: string) => root.querySelector<T & HTMLElement>(`[${s}]`)!;
+    const range = $<HTMLInputElement>('data-range');
+    const clamp = (x: number) => Math.max(0, Math.min(1, x));
+    const words = (h: number) => (h === 1 ? '1 hour' : `${h} hours`);
+    let target = -1, answered = false, streak = 0, last = -1;
+    const draw = (h: number) => {
+      const s = signs(h);
+      $('data-temp').textContent = s.temp; $('data-livor-t').textContent = s.livor; $('data-rigor-t').textContent = s.rigor; $('data-decay-t').textContent = s.decay;
+      const set = (k: string, a: string, v: string | number) => $(k).setAttribute(a, String(v));
+      set('data-livor', 'opacity', clamp((h - 0.4) / 8) * 0.92);
+      set('data-green', 'opacity', clamp((h - 10) / 6)); 
+      set('data-spread', 'opacity', clamp((h - 16) / 50) * 0.75);
+      set('data-veins', 'opacity', clamp((h - 32) / 12) * 0.85);
+      const g = clamp((h - 18) / 24); set('data-belly', 'ry', 20 + g * 34); set('data-belly', 'cy', -50 - g * 6);
+      const pale = clamp(h / 8); $('data-skin').setAttribute('fill', `rgb(${229 + pale * 4},${189 + pale * 13},${156 + pale * 20})`);
+      set('data-arm', 'stroke', h < 24 ? '#d8ad8b' : h < 40 ? '#b7a071' : '#98905c');
+      root.querySelectorAll('[data-joint]').forEach((j) => { const on = stiff(Number((j as SVGElement).dataset.joint), h); j.setAttribute('fill', on ? '#edc676' : 'none'); j.setAttribute('stroke', on ? '#173626' : '#fff'); });
+      const t = (18 + h) % 24; // death at 6 pm
+      set('data-hour', 'transform', `rotate(${t * 30} 96 118)`);
+      const light = clamp(Math.sin(((t - 6) / 12) * Math.PI) * 1.6); set('data-sky', 'fill', `rgb(${22 + light * 134},${36 + light * 165},${62 + light * 154})`);
+      const day = t >= 6 && t < 18, p = day ? (t - 6) / 12 : ((t + 6) % 24) / 12;
+      set('data-sun', 'cx', 830 + p * 100); set('data-sun', 'cy', 120 - Math.sin(p * Math.PI) * 45); set('data-sun', 'fill', day ? '#edc676' : '#f4f1e4');
+    };
+    const show = () => { $('data-time').textContent = words(+range.value); if (target < 0) draw(+range.value); };
+    const mode = (on: boolean) => {
+      root.classList.toggle('testing', on); $('data-hide').style.visibility = on ? 'hidden' : ''; $('data-back').hidden = !on; $('data-result').hidden = true;
+      $('data-say').textContent = on ? 'is your guess' : 'after death';
+      $('data-play').textContent = on ? 'Check my guess' : 'Test me: guess the time';
+    };
+    const ask = () => { do target = 2 + Math.floor(Math.random() * 58); while (Math.abs(target - last) < 6); last = target; answered = false; range.value = '0'; mode(true); draw(target); show(); };
+    range.addEventListener('input', show);
+    $('data-play').addEventListener('click', () => {
+      if (target < 0 || answered) return ask();
+      const g = +range.value, off = Math.abs(g - target), ok = off <= (target < 24 ? 3 : 8);
+      streak = ok ? streak + 1 : 0; answered = true;
+      const s = signs(target), clue = target < 12 ? `The best clue was the muscles. ${s.rigor}.` : target < 27 ? `The best clues were full stiffness and the abdomen. ${s.decay}.` : `The best clue was decomposition. ${s.decay}.`;
+      const r = $('data-result'); r.hidden = false; r.textContent = `${ok ? (off === 0 ? 'Exactly right.' : 'Good estimate.') : 'Not this time.'} It was ${words(target)}. ${clue}`;
+      $('data-play').textContent = 'Next body'; $('data-streak').textContent = streak > 1 ? `${streak} in a row` : '';
+    });
+    $('data-back').addEventListener('click', () => { target = -1; mode(false); range.value = '6'; show(); });
+    show();
+  });
+</script>
