@@ -19,6 +19,8 @@ Death is the permanent and irreversible end of the functions that keep an organi
 
 The gap between the two is the **supravital period**. It matters for organ transplantation.
 
+![Timeline from life to somatic death, then the supravital period, then molecular death](./death-timeline.svg)
+
 ## Suspended animation
 
 Heartbeat and breathing are too weak to detect by routine examination, so the person looks dead. The brain stem is still working, and they may recover.

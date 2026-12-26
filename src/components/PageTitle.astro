@@ -1,0 +1,17 @@
+---
+import { base, minutes, getSubjects } from '../lib/notes';
+const { entry } = Astro.locals.starlightRoute;
+const parts = Astro.url.pathname.slice(base.length).split('/').filter(Boolean);
+const own = parts.length === 0 || (parts[0] === 'notes' && parts.length === 2); // these pages draw their own heading
+const isNote = parts[0] === 'notes' && parts.length === 3;
+const subject = isNote ? (await getSubjects()).find((s) => s.slug === parts[1]) : undefined;
+const at = subject ? subject.notes.findIndex((n) => n.id === entry.id) + 1 : 0;
+---
+{own ? <span class="fwc-wide fwc-own" /> : (
+  <div class:list={['fwc-title', !isNote && 'fwc-wide']}>
+    {subject && <p class="fwc-crumb"><a href={`${base}notes/`}>Notes</a> / <a href={`${base}notes/${subject.slug}/`}>{subject.name}</a></p>}
+    <h1 id="_top">{entry.data.title}</h1>
+    {entry.data.description && <p class="lede">{entry.data.description}</p>}
+    {at > 0 && <p class="fwc-muted">Note {at} of {subject!.notes.length}, {minutes(entry.body)} min read</p>}
+  </div>
+)}

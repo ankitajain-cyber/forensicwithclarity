@@ -9,6 +9,8 @@ Livor mortis is the bluish or purplish-red colour that appears on the lowest par
 
 **Other names:** postmortem staining, lividity, hypostasis.
 
+![Side view of a body lying on its back. The upper side is pale, the lower side is purple, and areas pressed on the table stay pale.](./livor-body.svg)
+
 ## Development
 
 | Time after death | Change |

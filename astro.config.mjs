@@ -17,6 +17,8 @@ export default defineConfig({
       description: 'Free, open-source forensic science notes, exam information, news and practice.',
       favicon: '/favicon.svg',
       customCss: ['@fontsource-variable/playfair-display', './src/styles/custom.css'],
+      logo: { src: './src/assets/logo.webp', alt: '' },
+      components: { Header: './src/components/Header.astro', PageTitle: './src/components/PageTitle.astro' },
       social: [
         { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/forensicwithclarity/' },
         { icon: 'github', label: 'GitHub', href: repoUrl },
@@ -26,12 +28,12 @@ export default defineConfig({
       sidebar: [
         // New notes and subject folders appear here by themselves.
         { label: 'Notes', items: [{ autogenerate: { directory: 'notes' } }] },
-        { label: 'News', slug: 'news' },
-        { label: 'Exams', slug: 'exams' },
-        { label: 'Practice', slug: 'practice' },
-        { label: 'Careers', slug: 'careers' },
-        { label: 'Contribute', slug: 'contribute' },
-        { label: 'About', slug: 'about' },
+        { label: 'News', slug: 'news', attrs: { class: 'fwc-page' } },
+        { label: 'Exams', slug: 'exams', attrs: { class: 'fwc-page' } },
+        { label: 'Practice', slug: 'practice', attrs: { class: 'fwc-page' } },
+        { label: 'Careers', slug: 'careers', attrs: { class: 'fwc-page' } },
+        { label: 'Contribute', slug: 'contribute', attrs: { class: 'fwc-page' } },
+        { label: 'About', slug: 'about', attrs: { class: 'fwc-page' } },
       ],
     }),
   ],

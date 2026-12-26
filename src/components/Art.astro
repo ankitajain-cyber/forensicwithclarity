@@ -1,0 +1,61 @@
+---
+interface Props { name: string }
+const { name } = Astro.props;
+// Fingerprint ridges, drawn as nested loops.
+const ridge = (r: number) => `M${-r * 0.82} ${r * 1.15 + 18}C${-r * 1.15} ${-r * 0.2} ${-r * 0.75} ${-r * 1.15} 0 ${-r * 1.15}S${r * 1.15} ${-r * 0.2} ${r * 0.82} ${r * 1.15 + 18}`;
+const ridges = (n: number, step: number) => Array.from({ length: n }, (_, i) => ridge(6 + i * step)).join('');
+const cells = [[70, 60, 26], [250, 48, 22], [276, 140, 30], [60, 160, 20], [205, 182, 17]];
+---
+{name === 'hero' && (
+  <svg viewBox="0 0 640 540" role="img" aria-label="A notebook page with a fingerprint under a magnifying glass" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b6147" /><stop offset="1" stop-color="#173626" /></linearGradient>
+      <linearGradient id="hl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf6" /><stop offset="1" stop-color="#e3ece2" /></linearGradient>
+      <clipPath id="lens"><circle cx="372" cy="262" r="108" /></clipPath>
+    </defs>
+    <rect width="640" height="540" fill="url(#hg)" />
+    <g transform="rotate(-7 320 270)">
+      <rect x="112" y="56" width="400" height="470" rx="10" fill="#0f261b" opacity=".45" />
+      <rect x="98" y="40" width="400" height="470" rx="10" fill="#fbf5e6" />
+      <g stroke="#cbd9d3" stroke-width="2">{Array.from({ length: 13 }, (_, i) => <path d={`M98 ${96 + i * 32}H498`} />)}</g>
+      <path d="M158 40V510" stroke="#d98276" stroke-width="2.5" />
+      <g fill="#173626">{Array.from({ length: 8 }, (_, i) => <circle cx="98" cy={74 + i * 57} r="9" />)}</g>
+      <g fill="none" stroke="#c9ac6c" stroke-width="7" stroke-linecap="round">{Array.from({ length: 8 }, (_, i) => <path d={`M82 ${70 + i * 57}q-10 14 17 6`} />)}</g>
+      <g transform="translate(325 262)" fill="none" stroke="#2f4e40" stroke-width="5" stroke-linecap="round"><path d={ridges(11, 11)} /></g>
+      <g fill="#173626"><rect x="180" y="455" width="280" height="22" fill="#fff" stroke="#173626" stroke-width="2" />{Array.from({ length: 7 }, (_, i) => <rect x={180 + i * 40} y="455" width="20" height="22" />)}</g>
+      <path d="M182 82h150M182 114h94" stroke="#24513b" stroke-width="9" stroke-linecap="round" />
+    </g>
+    <path d="M452 344l98 108" stroke="#0f261b" stroke-width="42" stroke-linecap="round" opacity=".35" transform="translate(8 14)" />
+    <path d="M448 340l102 112" stroke="#c9963b" stroke-width="36" stroke-linecap="round" />
+    <path d="M456 336l98 108" stroke="#edc676" stroke-width="7" stroke-linecap="round" />
+    <circle cx="372" cy="262" r="112" fill="url(#hl)" />
+    <g clip-path="url(#lens)"><g transform="translate(334 288) rotate(-7) scale(1.75)" fill="none" stroke="#173626" stroke-width="5.6" stroke-linecap="round"><path d={ridges(11, 11)} /></g>
+      <path d="M296 190q40-46 104-42" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".75" /></g>
+    <circle cx="372" cy="262" r="112" fill="none" stroke="#c9963b" stroke-width="17" />
+    <path d="M272 212a112 112 0 0 1 90-60" fill="none" stroke="#f3d999" stroke-width="6" stroke-linecap="round" />
+    <g transform="rotate(12 548 104)"><path d="M548 62q14-50 62-62" fill="none" stroke="#e9dcc0" stroke-width="4" /><path d="M506 78l22-24h40l22 24v104h-84z" fill="#edc676" /><circle cx="548" cy="76" r="8" fill="#173626" /><path d="M524 112h48M524 134h48M524 156h30" stroke="#6b4c14" stroke-width="6" stroke-linecap="round" /></g>
+  </svg>
+)}
+{name === 'medicine' && (
+  <svg viewBox="0 0 320 220" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+    <rect width="320" height="220" fill="#24513b" /><circle cx="250" cy="210" r="130" fill="#1b4030" />
+    <circle cx="122" cy="116" r="74" fill="#102a1e" opacity=".5" /><circle cx="114" cy="108" r="74" fill="#c9963b" /><circle cx="114" cy="108" r="62" fill="#fbf5e6" />
+    <path d="M114 108V52a56 56 0 0 1 48 84z" fill="#d9e4d8" />
+    <g stroke="#173626" stroke-width="5" stroke-linecap="round">{Array.from({ length: 12 }, (_, i) => <path d="M114 54v7" transform={`rotate(${i * 30} 114 108)`} />)}<path d="M114 108V68M114 108l30 17" stroke-width="7" /></g><circle cx="114" cy="108" r="6" fill="#b3402f" />
+    <g transform="rotate(14 240 110)"><rect x="226" y="24" width="30" height="138" rx="15" fill="#fbf5e6" /><circle cx="241" cy="164" r="25" fill="#fbf5e6" /><circle cx="241" cy="164" r="16" fill="#b3402f" /><rect x="236" y="86" width="10" height="76" rx="5" fill="#b3402f" /><g stroke="#173626" stroke-width="3" stroke-linecap="round"><path d="M262 48h10M262 68h16M262 88h10M262 108h16M262 128h10" stroke="#fbf5e6" /></g></g>
+  </svg>
+)}
+{name === 'biology' && (
+  <svg viewBox="0 0 320 220" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+    <rect width="320" height="220" fill="#f0d9c4" /><circle cx="60" cy="30" r="130" fill="#f6e6d5" />
+    {cells.map(([x, y, r]) => <g><ellipse cx={x} cy={y} rx={r} ry={r * 0.8} fill="#c4513f" /><ellipse cx={x} cy={y + 1} rx={r * 0.5} ry={r * 0.36} fill="#9c3022" /></g>)}
+    <path d="M160 22c30 46 56 72 56 106a56 56 0 0 1-112 0c0-34 26-60 56-106z" fill="#a22c20" />
+    <path d="M160 22c30 46 56 72 56 106a56 56 0 0 1-56 56c26-20 30-90 0-162z" fill="#841f16" />
+    <path d="M124 128a37 37 0 0 0 20 34" fill="none" stroke="#e9988b" stroke-width="8" stroke-linecap="round" />
+  </svg>
+)}
+{!['hero', 'medicine', 'biology'].includes(name) && (
+  <svg viewBox="0 0 320 220" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+    <rect width="320" height="220" fill="#edc676" /><g transform="translate(160 112)" fill="none" stroke="#173626" stroke-width="6" stroke-linecap="round"><path d={ridges(8, 12)} /></g>
+  </svg>
+)}

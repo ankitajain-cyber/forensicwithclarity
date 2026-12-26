@@ -1,0 +1,14 @@
+---
+import Search from 'virtual:starlight/components/Search';
+import SiteTitle from 'virtual:starlight/components/SiteTitle';
+import SocialIcons from 'virtual:starlight/components/SocialIcons';
+import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
+import { base } from '../lib/notes';
+const here = Astro.url.pathname.slice(base.length).split('/')[0];
+---
+<div class="fwc-bar">
+  <SiteTitle />
+  <nav aria-label="Main">{['Notes', 'News', 'Exams', 'Practice', 'Careers', 'About'].map((n) => <a href={`${base}${n.toLowerCase()}/`} aria-current={here === n.toLowerCase() ? 'true' : undefined}>{n}</a>)}</nav>
+  <div class="find"><Search /></div>
+  <div class="extra"><span class="soc"><SocialIcons /></span><ThemeSelect /></div>
+</div>

@@ -1,0 +1,28 @@
+---
+import Art from './Art.astro';
+import SubjectGrid from './SubjectGrid.astro';
+import exams from '../data/exams.json';
+import news from '../data/news.json';
+import { base } from '../lib/notes';
+const fmt = (d: string) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
+const items = (news.items as { title: string; url: string; source: string; date: string }[]).slice(0, 3);
+---
+<div class="fwc-home not-content">
+  <section class="fwc-hero">
+    <div class="say">
+      <h1 id="_top">Forensic science, with clarity</h1>
+      <p>Book-based notes, exam information, news and practice for forensic students and professionals. Free and open to everyone.</p>
+      <p class="acts"><a class="fwc-btn" href={`${base}notes/`}>Read the notes</a><a class="fwc-btn line" href={`${base}practice/`}>Practise questions</a></p>
+      <p class="by"><img src={`${base}logo.webp`} alt="Forensic with Clarity logo" width="56" height="56" /><span>by Ankita Jain<br /><a href="https://www.instagram.com/forensicwithclarity/">@forensicwithclarity</a></span></p>
+    </div>
+    <Art name="hero" />
+  </section>
+  <section><header><h2>Choose a subject</h2><a href={`${base}notes/`}>See all notes</a></header><SubjectGrid /></section>
+  <section><header><h2>Exams in India</h2><a href={`${base}exams/`}>Full details</a></header>
+    <div class="fwc-exams">{exams.map((e) => <a href={`${base}exams/#${e.id}`}><strong>{e.name}</strong><span>{e.status}</span></a>)}</div>
+  </section>
+  <section><header><h2>In the news</h2><a href={`${base}news/`}>More headlines</a></header>
+    <div class="fwc-stories">{items.map((n) => <a href={n.url} rel="noopener nofollow"><small>{fmt(n.date)}, {n.source}</small><strong>{n.title}</strong></a>)}</div>
+  </section>
+  <section class="fwc-join"><div><h2>Know something we missed?</h2><p>Add a note, correct a mistake or share an exam update.</p></div><a class="fwc-btn gold" href={`${base}contribute/`}>Contribute</a></section>
+</div>

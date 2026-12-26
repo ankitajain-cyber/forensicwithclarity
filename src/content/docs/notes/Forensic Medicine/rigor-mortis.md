@@ -22,6 +22,8 @@ Rigor begins when ATP falls to about 85% of normal, and is complete at about 15%
 
 A common rule for hot climates is **12 – 12 – 12**: about 12 hours to develop, 12 hours to stay, and 12 hours to pass off.
 
+![Stiffness develops over 12 hours, stays for 12 hours and passes off over the next 12 hours](./rigor-timeline.svg)
+
 - **Total duration in summer:** 18–36 hours
 - **Total duration in winter:** 24–48 hours
 
