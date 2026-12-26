@@ -14,6 +14,8 @@
 h1, h2, h3, .site-title { font-family: 'Playfair Display Variable', Georgia, serif; }
 .fwc-byline { font-size: var(--sl-text-lg); font-style: italic; }
 
+.fwc-logo { width: 200px; height: 200px; border-radius: 50%; border: 6px solid #1d3b2c; box-shadow: 0 0 0 2px #faf6ed, 0 0 0 4px #1d3b2c; margin: 4px; }
+
 .fwc-links { list-style: none; padding: 0; margin: 2rem 0; border-top: 1px solid var(--sl-color-gray-5); }
 .fwc-links li { margin: 0; border-bottom: 1px solid var(--sl-color-gray-5); }
 .fwc-links a { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: 1rem 0.25rem; text-decoration: none; color: var(--sl-color-gray-2); }
