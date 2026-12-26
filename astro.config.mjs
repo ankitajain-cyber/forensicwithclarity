@@ -13,18 +13,19 @@ export default defineConfig({
   vite: { define: { 'import.meta.env.PUBLIC_REPO_URL': JSON.stringify(repoUrl) } },
   integrations: [
     starlight({
-      title: 'Forensic With Clarity',
+      title: 'Forensic with Clarity',
       description: 'Free, open-source forensic science notes, exam information, news and practice.',
       favicon: '/favicon.svg',
-      customCss: ['./src/styles/custom.css'],
-      social: [{ icon: 'github', label: 'GitHub', href: repoUrl }],
+      customCss: ['@fontsource-variable/playfair-display', './src/styles/custom.css'],
+      social: [
+        { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/forensicwithclarity/' },
+        { icon: 'github', label: 'GitHub', href: repoUrl },
+      ],
       editLink: { baseUrl: `${repoUrl}/edit/main/` },
       lastUpdated: true,
       sidebar: [
-        { label: 'Notes', items: [
-          { label: 'All subjects', slug: 'notes' },
-          { label: 'Cyber forensics', items: [{ autogenerate: { directory: 'notes/cyber' } }] },
-        ] },
+        // New notes and subject folders appear here by themselves.
+        { label: 'Notes', items: [{ autogenerate: { directory: 'notes' } }] },
         { label: 'News', slug: 'news' },
         { label: 'Exams', slug: 'exams' },
         { label: 'Practice', slug: 'practice' },

@@ -1,4 +1,4 @@
-# Forensic With Clarity
+# Forensic with Clarity
 
 Free, open-source forensic science notes, exam information, news and practice.
 
@@ -12,11 +12,11 @@ After that, every change to `main` is published automatically, and news is refre
 
 ## Add a note in your browser
 
-1. Open `src/content/docs/notes/cyber/` on GitHub and choose **Add file > Create new file**.
-2. Name it like `mobile-forensics.md` and paste in `NOTE_TEMPLATE.md`.
+1. Open `src/content/docs/notes/` on GitHub and choose **Add file > Create new file**.
+2. Name it with its subject folder, like `toxicology/common-poisons.md`, and paste in `NOTE_TEMPLATE.md`.
 3. Write your note and choose **Commit changes**. It appears in the sidebar by itself.
 
-To add a subject, create a folder such as `notes/toxicology/` and add a matching line to the sidebar in `astro.config.mjs`.
+New subject folders also appear by themselves. Notes should come from standard books or trusted sources, not AI.
 
 ## Other content
 

@@ -1,16 +1,13 @@
 ---
-title: Notes
-description: Forensic science notes by subject.
+title: All notes
+description: Book-based forensic science notes.
+tableOfContents: false
+sidebar:
+  order: 0
 ---
 
-## Available now
+Notes written from standard books and trusted sources, in simple language.
 
-**Cyber forensics**
+The first notes are being added. Until then, see the handwritten pages on [Instagram](https://www.instagram.com/forensicwithclarity/).
 
-- [Chain of custody and hashing](./cyber/chain-of-custody-and-hashing/)
-- [Order of volatility](./cyber/order-of-volatility/)
-- [Windows artefacts](./cyber/windows-artefacts/)
-
-## Contributors wanted
-
-There are no notes yet for forensic biology and DNA, toxicology and chemistry, fingerprints, questioned documents, ballistics, forensic medicine or crime scene investigation. If you study or work in one of these, [add the first note](../contribute/).
+Do you study or work in forensic science? You can [contribute a note](../contribute/).

@@ -1,9 +1,18 @@
 :root, :root[data-theme='dark'] {
-  --sl-color-accent-low: #0c3540;
-  --sl-color-accent: #1c7f95;
-  --sl-color-accent-high: #a9dbe6;
+  --sl-color-accent-low: #1d3529;
+  --sl-color-accent: #3b7355;
+  --sl-color-accent-high: #c3dccd;
 }
-:root[data-theme='light'] { --sl-color-accent-low: #d5e8ec; --sl-color-accent: #0f5e70; --sl-color-accent-high: #0b3a46; }
+:root[data-theme='light'] {
+  --sl-color-accent-low: #dfe8dd;
+  --sl-color-accent: #24513b;
+  --sl-color-accent-high: #173626;
+  --sl-color-bg: #faf6ed;
+  --sl-color-bg-nav: #f3ecdd;
+  --sl-color-bg-sidebar: #faf6ed;
+}
+h1, h2, h3, .site-title { font-family: 'Playfair Display Variable', Georgia, serif; }
+.fwc-byline { font-size: var(--sl-text-lg); font-style: italic; }
 
 .fwc-links { list-style: none; padding: 0; margin: 2rem 0; border-top: 1px solid var(--sl-color-gray-5); }
 .fwc-links li { margin: 0; border-bottom: 1px solid var(--sl-color-gray-5); }
