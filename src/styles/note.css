@@ -54,6 +54,6 @@
 [data-world='cctv'] .reader .base { height: 100%; background: repeating-linear-gradient(90deg, #ffffff26 0 1px, transparent 1px 2%); } [data-world='cctv'] .reader .fill { height: 100%; } [data-world='cctv'] .reader .fill i { background: #2f6fed59; border-inline-end: 0; } [data-world='cctv'] .reader .head { position: absolute; top: 0; bottom: 0; width: 3px; background: #ff3b30; left: calc(var(--p, 0) * 100%); }
 @media (max-width: 40rem) { .reader { height: 3.25rem; } .reader .now { min-width: 0; padding-inline: 0.8rem; } }
 .reader { overflow-x: clip; }
-@media (max-width: 50rem) { .sl-markdown-content > table:not(.not-content, .not-content *) { display: block; overflow-x: auto; } }
+@media (max-width: 50rem) { .sl-markdown-content > table:not(.not-content, .not-content *) { font-size: 0.95rem; } .sl-markdown-content > table:not(.not-content, .not-content *) :is(th, td) { padding-inline: 0 0.6rem; overflow-wrap: anywhere; hyphens: auto; } }
 /* Lip prints: a stroke of lipstick, marked by grooves. */
 [data-world='lips'] .reader .base { height: 1.1rem; background: #ffffff24; border-radius: 0 0.6rem 0.6rem 0; } [data-world='lips'] .reader .fill { height: 1.1rem; } [data-world='lips'] .reader .fill i { background: repeating-linear-gradient(97deg, #e23b75 0 0.7rem, #45081f 0.7rem 0.78rem, #e23b75 0.78rem 1.3rem, #45081f 1.3rem 1.36rem); }
