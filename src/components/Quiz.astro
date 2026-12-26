@@ -1,0 +1,37 @@
+---
+import questions from '../data/quiz.json';
+---
+<form class="fwc-quiz not-content" data-quiz>
+  {questions.map((item, i) => (
+    <fieldset data-correct={item.answer}>
+      <legend>{i + 1}. {item.q}</legend>
+      {item.options.map((o, j) => <label><input type="radio" name={`q${i}`} value={j} /><span>{o}</span></label>)}
+      <div data-answer hidden><strong data-verdict></strong> The answer is <strong>{item.options[item.answer]}</strong>. {item.why}</div>
+    </fieldset>
+  ))}
+  <button type="submit">Check answers</button> <button type="reset">Start again</button>
+  <p role="status" data-score></p>
+</form>
+<noscript>This quiz needs JavaScript to check your answers.</noscript>
+<script>
+  document.querySelectorAll<HTMLFormElement>('[data-quiz]').forEach((form) => {
+    const sets = [...form.querySelectorAll('fieldset')];
+    const score = form.querySelector<HTMLElement>('[data-score]')!;
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      let right = 0;
+      sets.forEach((set) => {
+        const picked = set.querySelector<HTMLInputElement>('input:checked');
+        const ok = picked?.value === set.dataset.correct;
+        if (ok) right++;
+        set.querySelector('[data-verdict]')!.textContent = !picked ? 'Not answered.' : ok ? 'Correct.' : 'Not quite.';
+        set.querySelector<HTMLElement>('[data-answer]')!.hidden = false;
+      });
+      score.textContent = `You scored ${right} out of ${sets.length}.`;
+    });
+    form.addEventListener('reset', () => {
+      form.querySelectorAll<HTMLElement>('[data-answer]').forEach((a) => (a.hidden = true));
+      score.textContent = '';
+    });
+  });
+</script>

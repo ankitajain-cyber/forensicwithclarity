@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import test from 'node:test';
+import { mergeItems, parseFeed } from '../scripts/news-lib.mjs';
+
+const load = (f) => JSON.parse(readFileSync(new URL(`../src/data/${f}`, import.meta.url)));
+const item = (t, l, d = 'Fri, 25 Dec 2026 10:00:00 GMT', extra = '') => `<item><title>${t}</title><link>${l}</link><pubDate>${d}</pubDate>${extra}</item>`;
+const rss = (body) => `<rss version="2.0"><channel>${body}</channel></rss>`;
+
+test('reads RSS, entities and the source name', () => {
+  const [i] = parseFeed(rss(item('DNA &amp; crime &#8211; new - The Paper', 'https://a.test/?x=1&amp;y=2', undefined, '<source url="https://a.test">The Paper</source>')), 'Feed');
+  assert.deepEqual(i, { title: 'DNA & crime – new', url: 'https://a.test/?x=1&y=2', source: 'The Paper', date: '2026-12-25T10:00:00.000Z' });
+});
+test('reads Atom', () => {
+  const [i] = parseFeed('<feed><entry><title>T</title><link rel="alternate" href="https://a.test/"/><updated>2026-12-25T10:00:00Z</updated></entry></feed>', 'Feed');
+  assert.equal(i.url, 'https://a.test/');
+});
+test('drops unsafe links and bad dates, rejects non-feeds', () => {
+  assert.equal(parseFeed(rss(item('x', 'javascript:alert(1)') + item('y', 'https://a.test', 'nope')), 'F').length, 0);
+  assert.throws(() => parseFeed('<html></html>', 'F'));
+});
+test('merges newest first, without duplicates', () => {
+  const a = { title: 'A', url: 'https://a.test/1', source: 's', date: '2026-01-01T00:00:00.000Z' };
+  const b = { title: 'B', url: 'https://a.test/2', source: 's', date: '2026-01-02T00:00:00.000Z' };
+  assert.deepEqual(mergeItems([a, b, { ...a, url: 'https://a.test/3' }]), [b, a]);
+});
+test('quiz answers point at real options', () => {
+  for (const q of load('quiz.json')) assert.ok(q.options[q.answer] && q.why, q.q);
+});
+test('exams have an https official link and a valid check date', () => {
+  for (const e of load('exams.json')) {
+    assert.match(e.officialUrl, /^https:\/\//);
+    assert.ok(!Number.isNaN(Date.parse(e.lastChecked)), e.name);
+  }
+});

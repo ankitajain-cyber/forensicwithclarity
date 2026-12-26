@@ -1,0 +1,16 @@
+---
+import news from '../data/news.json';
+type Item = { title: string; url: string; source: string; date: string };
+const items = news.items as Item[];
+const fmt = (d: string) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
+---
+{items.length === 0 ? (
+  <p>No headlines yet. They appear after the first automatic news update.</p>
+) : (
+  <>
+    <p class="fwc-muted">Updated {fmt(news.updated!)}.</p>
+    <ul class="fwc-news not-content">
+      {items.map((i) => <li><a href={i.url} rel="noopener nofollow">{i.title}</a><div class="fwc-muted">{i.source}, {fmt(i.date)}</div></li>)}
+    </ul>
+  </>
+)}

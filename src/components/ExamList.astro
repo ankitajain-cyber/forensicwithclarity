@@ -1,0 +1,17 @@
+---
+import exams from '../data/exams.json';
+const fmt = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+{exams.map((e) => (
+  <section class="fwc-exam not-content">
+    <h2 id={e.id}>{e.name}</h2>
+    <dl>
+      <dt>Status</dt><dd>{e.status}</dd>
+      <dt>For</dt><dd>{e.purpose}</dd>
+      <dt>Eligibility</dt><dd>{e.eligibility}</dd>
+      <dt>Last cycle</dt><dd>{e.lastCycle}</dd>
+      <dt>Official site</dt><dd><a href={e.officialUrl} rel="noopener">{new URL(e.officialUrl).hostname}</a></dd>
+    </dl>
+    <p class="fwc-muted">Last checked {fmt(e.lastChecked)}. {e.checkNote}</p>
+  </section>
+))}

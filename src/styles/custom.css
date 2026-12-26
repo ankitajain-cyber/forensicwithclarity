@@ -1,0 +1,29 @@
+:root, :root[data-theme='dark'] {
+  --sl-color-accent-low: #0c3540;
+  --sl-color-accent: #1c7f95;
+  --sl-color-accent-high: #a9dbe6;
+}
+:root[data-theme='light'] { --sl-color-accent-low: #d5e8ec; --sl-color-accent: #0f5e70; --sl-color-accent-high: #0b3a46; }
+
+.fwc-links { list-style: none; padding: 0; margin: 2rem 0; border-top: 1px solid var(--sl-color-gray-5); }
+.fwc-links li { margin: 0; border-bottom: 1px solid var(--sl-color-gray-5); }
+.fwc-links a { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: 1rem 0.25rem; text-decoration: none; color: var(--sl-color-gray-2); }
+.fwc-links a:hover { background: var(--sl-color-accent-low); }
+.fwc-links strong { color: var(--sl-color-text-accent); }
+.fwc-exam { border-top: 1px solid var(--sl-color-gray-5); padding-top: 1rem; }
+.fwc-exam dl { display: grid; grid-template-columns: 8rem 1fr; gap: 0.4rem 1rem; }
+.fwc-exam dt { font-weight: 600; color: var(--sl-color-white); margin: 0; }
+.fwc-exam dd { margin: 0; }
+.fwc-muted { color: var(--sl-color-gray-3); font-size: var(--sl-text-sm); }
+.fwc-news { list-style: none; padding: 0; }
+.fwc-news li { padding: 0.75rem 0; border-bottom: 1px solid var(--sl-color-gray-5); }
+.fwc-quiz fieldset { border: 0; border-top: 1px solid var(--sl-color-gray-5); padding: 1.25rem 0; margin: 0; }
+.fwc-quiz legend { float: left; width: 100%; font-weight: 600; color: var(--sl-color-white); margin-bottom: 0.5rem; }
+.fwc-quiz label { display: flex; gap: 0.6rem; clear: both; padding: 0.4rem 0; margin: 0; cursor: pointer; }
+.fwc-quiz [data-answer] { margin-top: 0.5rem; padding-inline-start: 0.75rem; border-inline-start: 3px solid var(--sl-color-accent); }
+.fwc-quiz button { background: var(--sl-color-accent); color: #fff; border: 0; border-radius: 0.4rem; padding: 0.6rem 1.1rem; font: inherit; cursor: pointer; }
+@media (max-width: 36rem) {
+  .fwc-links a, .fwc-exam dl { grid-template-columns: 1fr; gap: 0.25rem; }
+  .fwc-exam dd { margin-bottom: 0.6rem; }
+}
+.fwc-exam a, .fwc-news a { color: var(--sl-color-text-accent); }

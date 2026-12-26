@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ugc-net",
+    "name": "UGC NET Forensic Science (subject code 82)",
+    "status": "December 2026 exams are over. June 2027 dates not found yet.",
+    "purpose": "Assistant Professor eligibility, Junior Research Fellowship and PhD admission.",
+    "eligibility": "Set by category and qualification. Read the current information bulletin before applying.",
+    "lastCycle": "December 2026 session ran 14 to 21 December 2026. Forensic Science was reported for 18 December, afternoon shift.",
+    "officialUrl": "https://ugcnet.nta.nic.in/",
+    "lastChecked": "2026-12-26",
+    "checkNote": "Dates came from education news sites, not the official notice."
+  },
+  {
+    "id": "fact",
+    "name": "FACT and FACT Plus",
+    "status": "No official 2027 notification found yet.",
+    "purpose": "National forensic aptitude tests conducted by NFSU, Delhi Campus.",
+    "eligibility": "Postgraduate degree in a specified discipline. Rules differ by subject, so check the current brochure.",
+    "lastCycle": "2026 registration was advertised for 7 April to 10 May. FACT was listed for 24 May 2026, and the brochure gave a revised FACT Plus date of 30 May 2026.",
+    "officialUrl": "https://www.nfsu.ac.in/fact",
+    "lastChecked": "2026-12-26",
+    "checkNote": "2026 dates came from search extracts of NFSU's advertisement and brochure."
+  },
+  {
+    "id": "nfsu-admission",
+    "name": "NFSU admissions",
+    "status": "Check NFSU for the 2027-28 process.",
+    "purpose": "Undergraduate and postgraduate programmes at National Forensic Sciences University.",
+    "eligibility": "Depends on the programme.",
+    "lastCycle": "For 2026-27, several education sites reported that NFAT was cancelled and that admission used national exams such as CUET, JEE Main, GATE, CAT or CLAT, depending on the programme.",
+    "officialUrl": "https://www.nfsu.ac.in/",
+    "lastChecked": "2026-12-26",
+    "checkNote": "The NFAT change has not been confirmed on the official site."
+  }
+]

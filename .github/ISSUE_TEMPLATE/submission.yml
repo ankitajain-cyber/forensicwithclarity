@@ -1,0 +1,28 @@
+name: Send a note, exam update or opportunity
+description: Suggest something for the site. No coding needed.
+title: "[Submission] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you sending?
+      options: [Note, Exam update, Job or internship, Correction]
+    validations: { required: true }
+  - type: textarea
+    id: content
+    attributes:
+      label: Content
+      description: Write in your own words. This is public, so do not include personal details.
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes:
+      label: Source or official link
+    validations: { required: true }
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Please confirm
+      options:
+        - label: This is my own wording, contains no case material, and can be shared under CC BY 4.0.
+          required: true
