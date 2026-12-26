@@ -38,5 +38,10 @@
     "name": "Cyber Forensics",
     "text": "Evidence from computers, phones and networks.",
     "art": "print"
+  },
+  {
+    "name": "CCTV and Video Forensics",
+    "text": "Cameras, recorders, collecting footage, hashing, enhancement and video analytics.",
+    "art": "print"
   }
 ]
