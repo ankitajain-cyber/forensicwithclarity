@@ -1,23 +1,28 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import cases from '../../data/cases.json';
+import files from '../../data/evidence-files.json';
+import EvidenceFile from '../../components/EvidenceFile.astro';
 import { base } from '../../lib/notes';
-export const getStaticPaths = () => cases.map((c, i) => ({ params: { slug: c.slug }, props: { c, next: cases[(i + 1) % cases.length] } }));
+export const getStaticPaths = () => {
+  const all: any[] = [...cases, ...files];
+  return all.map((c, i) => ({ params: { slug: c.slug }, props: { c, next: all[(i + 1) % all.length] } }));
+};
 const { c, next } = Astro.props;
 ---
 <StarlightPage frontmatter={{ title: c.title, description: c.hook, tableOfContents: false, editUrl: false, lastUpdated: false, prev: false, next: false }}>
-  <div class="fwc-case not-content" data-play-case={c.slug}>
-    {c.steps.map((s, i) => (
+  {c.evidence ? <EvidenceFile c={c} next={next} /> : <div class="fwc-case not-content" data-play-case={c.slug}>
+    {c.steps.map((s: any, i: number) => (
       <section data-step data-a={s.a - 1}>
         <p class="clue">{s.clue}</p>
         <h2>{s.q}</h2>
-        <div class="opts">{s.o.map((o, j) => <button type="button" data-o={j}>{o}</button>)}</div>
+        <div class="opts">{s.o.map((o: string, j: number) => <button type="button" data-o={j}>{o}</button>)}</div>
         <div class="why" role="status" data-why hidden><strong></strong> {s.why} <a href={`${base}notes/${s.n}/`}>Read the note</a></div>
         {i < c.steps.length - 1 && <button type="button" class="fwc-btn" data-go hidden>Next clue</button>}
       </section>
     ))}
     <section class="end" data-end><h2>Case closed</h2><p>{c.end}</p><p data-total></p><a class="fwc-btn gold" href={`${base}cases/${next.slug}/`}>Next case: {next.title}</a></section>
-  </div>
+  </div>}
   <p class="fwc-muted">This case is fictional and made for practice.</p>
 </StarlightPage>
 <script>

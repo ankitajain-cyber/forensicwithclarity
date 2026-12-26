@@ -1,0 +1,34 @@
+---
+import { base } from '../lib/notes';
+const { c, next } = Astro.props;
+---
+<div class="fwc-file not-content" data-file={c.slug} data-key={c.deciding.join(' ')}>
+  <p class="fwc-muted">{c.skills}. {c.level}. {c.time} to solve.</p>
+  <section><h2>What happened</h2><p class="scene">{c.scenario}</p></section>
+  <section><h2>The evidence</h2><p data-left role="status">Mark the two items that decide the case.</p>
+    <ol class="items">{c.evidence.map((e: string, i: number) => <li><label><input type="checkbox" value={i + 1} autocomplete="off" /><b>{i + 1}</b><span>{e}</span></label></li>)}</ol></section>
+  <section><h2>Your turn</h2><ol class="ask">{c.questions.map((q: string) => <li>{q}</li>)}</ol></section>
+  <details data-pagefind-ignore>
+    <summary class="fwc-btn">Reveal solution</summary>
+    <div class="sol"><p data-verdict role="status"></p><p class="big">{c.answer}</p>
+      <h3>How the evidence leads there</h3><ul class="steps">{c.reasoning.map((r: string) => <li>{r}</li>)}</ul>
+      <h3>The principle</h3><p>{c.principle}</p>
+      <h3>What this evidence cannot tell you</h3><p>{c.limits}</p>
+      <a class="fwc-btn" href={`${base}cases/${next.slug}/`}>Next case: {next.title}</a></div>
+  </details>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-file]').forEach((root) => {
+    const boxes = [...root.querySelectorAll<HTMLInputElement>('.items input')], key = root.dataset.key!.split(' '), left = root.querySelector('[data-left]')!, d = root.querySelector('details')!;
+    const picked = () => boxes.filter((b) => b.checked);
+    boxes.forEach((b) => b.addEventListener('change', () => { const n = picked().length; boxes.forEach((x) => (x.disabled = n >= 2 && !x.checked)); left.textContent = n === 0 ? 'Mark the two items that decide the case.' : n === 1 ? 'One marked. Choose one more.' : 'Two marked. Now reveal the solution.'; }));
+    d.addEventListener('toggle', () => {
+      if (!d.open || root.dataset.done) return; root.dataset.done = '1';
+      const p = picked(), right = p.filter((b) => key.includes(b.value)).length;
+      boxes.forEach((b) => { b.disabled = true; if (key.includes(b.value)) b.closest('label')!.classList.add('key'); }); root.querySelector('.items')!.classList.add('shown');
+      left.textContent = `Items ${key.join(' and ')} decide the case.`;
+      root.querySelector('[data-verdict]')!.textContent = !p.length ? `The deciding items are ${key.join(' and ')}.` : right === 2 ? 'You marked both deciding items.' : `You marked ${right} of the 2 deciding items. They are ${key.join(' and ')}.`;
+      try { const s = JSON.parse(localStorage.getItem('fwc-cases') || '{}'); s[root.dataset.file!] = `${right} of 2`; localStorage.setItem('fwc-cases', JSON.stringify(s)); } catch {}
+    });
+  });
+</script>

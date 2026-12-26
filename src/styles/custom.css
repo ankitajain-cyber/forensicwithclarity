@@ -284,3 +284,28 @@ html:has(.fwc-facts), html:has(.fwc-find) { --sl-content-width: 64rem; }
   :root { --sl-color-bg: #fff !important; } .main-frame { padding: 0 !important; } body { padding: 0; }
   tr, img, blockquote { break-inside: avoid; } h2, h3 { break-after: avoid; } .content-panel { padding-block: 0.75rem !important; }
 }
+
+/* ---------- Full evidence files ---------- */
+.fwc-folders small { font-size: var(--sl-text-sm); font-weight: 600; }
+.fwc-file { display: grid; gap: 2.25rem; margin-bottom: 1.5rem; }
+.fwc-file h2 { margin: 0 0 0.9rem; font-size: 1.6rem; color: var(--sl-color-white); }
+.fwc-file h3 { margin: 1.4rem 0 0.5rem; font-size: 1.2rem; color: inherit; }
+.fwc-file p { margin: 0; }
+.fwc-file .scene { font-size: 1.12rem; line-height: 1.7; }
+.fwc-file .items { list-style: none; margin: 0.9rem 0 0; padding: 0; display: grid; gap: 0.75rem; }
+.fwc-file .items li { margin: 0; }
+.fwc-file label { display: grid; grid-template-columns: auto auto 1fr; gap: 0.9rem; align-items: start; background: var(--fwc-paper); border: 2px solid var(--fwc-line); border-radius: 0.5rem; padding: 1rem 1.1rem; cursor: pointer; line-height: 1.6; overflow-wrap: anywhere; }
+.fwc-file label:hover, .fwc-file label:has(:focus-visible) { border-color: var(--sl-color-text-accent); }
+.fwc-file label:has(:checked) { border-color: #d9ae5c; background: color-mix(in srgb, #edc676 22%, var(--fwc-paper)); }
+.fwc-file .shown label.key { border-color: #24513b; background: var(--fwc-tint); }
+.fwc-file label b { font: 700 1.3rem/1.35 var(--fwc-serif); font-variant-numeric: lining-nums; color: var(--sl-color-text-accent); }
+.fwc-file input { width: 1.25rem; height: 1.25rem; margin: 0.2rem 0 0; accent-color: #24513b; }
+.fwc-file :is(.ask, .steps) { margin: 0; padding-inline-start: 1.4rem; display: grid; gap: 0.6rem; }
+.fwc-file summary { list-style: none; width: fit-content; cursor: pointer; }
+.fwc-file summary::-webkit-details-marker { display: none; }
+.fwc-file details[open] summary { margin-bottom: 1.25rem; }
+.fwc-file .sol { background: var(--fwc-tint); border-radius: 1rem; padding: 1.6rem; }
+.fwc-file .sol .big { font: 650 1.35rem/1.4 var(--fwc-serif); color: var(--sl-color-white); }
+.fwc-file [data-verdict] { font-weight: 700; color: var(--sl-color-text-accent); margin-bottom: 0.8rem; }
+.fwc-file .sol .fwc-btn { margin-top: 1.5rem; }
+@media (max-width: 24rem) { .site-title { font-size: 1.12rem !important; gap: 0.5rem !important; } }

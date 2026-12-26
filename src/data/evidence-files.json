@@ -1,0 +1,123 @@
+[
+  {
+    "slug": "letterhead-arrived-too-early",
+    "title": "The Letterhead That Arrived Too Early",
+    "skills": "Questioned documents",
+    "level": "Easy",
+    "time": "5–8 minutes",
+    "hook": "The signature is genuine. The date is not so sure.",
+    "topics": [
+      "documents"
+    ],
+    "scenario": "The owner of a small hardware shop dies of a long illness in January 2024. A month later, the suspect, a local moneylender, shows the family a loan receipt for INR 8,00,000. It is on the shop's letterhead, dated 14 March 2022, and carries the owner's signature. The suspect says, \"He printed and signed it in front of me that day.\" The family says there was no loan.",
+    "evidence": [
+      "The questioned signature agrees with 12 genuine signatures in letter shapes, slant, pen lifts and line quality. The examiner finds no signs of tracing.",
+      "The receipt text comes from a laser printer. The signature is in blue ballpoint ink.",
+      "The bottom edge of the letterhead carries a tiny printer's code: \"0923\".",
+      "The printing press's records show that code 0923 means September 2023. The design, with the shop's new logo, was first made that month.",
+      "The shop's older letterhead, used throughout 2022, has a different logo and no code.",
+      "The suspect's bank statement shows a cash withdrawal of INR 50,000 on 10 March 2022."
+    ],
+    "deciding": [
+      3,
+      4
+    ],
+    "questions": [
+      "Is the suspect's account of the receipt true?",
+      "Which evidence proves it?",
+      "What would you examine next?"
+    ],
+    "answer": "No. The receipt could not have been made on 14 March 2022, because that letterhead did not exist until September 2023.",
+    "reasoning": [
+      "Item 3 gives the sheet a production code.",
+      "Item 4 dates that code and design to September 2023, about 18 months after the date on the receipt.",
+      "Item 5 supports this, because the shop used a different letterhead in 2022.",
+      "Item 1 is the trap. A genuine signature shows who signed, not when, or what was on the page at the time.",
+      "Item 6 does not help the suspect. The amount is far smaller, and a withdrawal does not show who received the money.",
+      "Next step: use ESDA (Electrostatic Detection Apparatus), which reveals pressure marks left by writing on a sheet above. Also examine under a microscope any point where the signature crosses the printed text, to study which came first."
+    ],
+    "principle": "A document cannot be older than the materials used to make it. An item out of its time is called an anachronism.",
+    "limits": "The evidence proves a false date, not who typed the receipt. The owner may have signed a blank sheet, or signed a backdated receipt in late 2023. It also does not prove that no loan ever existed. The press records should be verified with invoices or design files. Educational content only."
+  },
+  {
+    "slug": "server-log-kept-another-time",
+    "title": "The Server Log That Kept Another Time",
+    "skills": "Cyber forensics, timeline analysis",
+    "level": "Medium",
+    "time": "8–12 minutes",
+    "hook": "One download, one login, and two people who say it was not them.",
+    "topics": [
+      "cyber"
+    ],
+    "scenario": "A coaching institute in Jaipur finds its unreleased test paper on a messaging group. The server log shows one download, at 14:10, from the office assistant's account. The manager says, \"I was in a meeting until 5 pm. Only the assistant was at the desk at 2:10 pm. I left at 5:30 pm and did not come back.\" The assistant denies downloading the file.",
+    "evidence": [
+      "Server log entry: 2026-08-04T14:10:22Z, user: assistant, file: mock_test_7.pdf, IP: 192.168.1.24. The server clock was checked and found accurate.",
+      "The office network record shows that 192.168.1.24 was assigned to the front-desk computer all day.",
+      "CCTV, checked against Indian Standard Time (IST), shows the assistant leaving the building at 18:05 and not returning.",
+      "The door system, also in IST, shows the manager's card entering at 19:22 and leaving at 19:58. No other card was used after 18:30.",
+      "The front-desk computer recorded a USB drive being connected at 19:43 IST.",
+      "The assistant's password was written on a note stuck to the front-desk monitor."
+    ],
+    "deciding": [
+      1,
+      4
+    ],
+    "questions": [
+      "Whose statement does the evidence contradict?",
+      "Which evidence proves it?",
+      "What would you do next with the front-desk computer?"
+    ],
+    "answer": "The manager's. The download took place at 7:40 pm IST, when the assistant had left and the manager's card was in use.",
+    "reasoning": [
+      "The \"Z\" in item 1 means UTC (Coordinated Universal Time), not Indian time. IST is UTC + 5 hours 30 minutes, so 14:10 UTC is 19:40 IST.",
+      "Item 3 shows the assistant had left 95 minutes earlier.",
+      "Item 4 places the manager's card inside from 19:22 to 19:58, although the manager claims not to have returned.",
+      "Item 5 fits the timeline: a USB drive was connected three minutes after the download.",
+      "Item 6 explains how someone else could have used the assistant's account.",
+      "Next step: make a forensic image (an exact copy) through a write blocker, which prevents changes to the original. Record its hash value, a digital fingerprint of the data. Then look for the USB drive's serial number and traces of the file."
+    ],
+    "principle": "Convert all timestamps to one time zone before building a timeline. An account name identifies a login, not a person.",
+    "limits": "A door card can be lent or stolen, so CCTV from 19:22 to 19:58 is needed to confirm who entered. The USB record shows a connection, not that the paper was copied. The person who posted the paper is also still unknown. Educational content only."
+  },
+  {
+    "slug": "blood-made-its-own-alcohol",
+    "title": "The Blood That Made Its Own Alcohol",
+    "skills": "Forensic toxicology",
+    "level": "Hard",
+    "time": "12–15 minutes",
+    "hook": "The blood report says he was drunk. The rest of the body disagrees.",
+    "topics": [
+      "toxicology",
+      "medicine"
+    ],
+    "scenario": "In May, the victim, a godown owner, is found dead at the foot of a ladder in a hot, closed godown. He was last seen four days earlier. The post-mortem gives a head injury from a fall as the cause of death. The caretaker says, \"He drank whisky steadily from 6 pm to 8 pm, then climbed up and fell.\" The insurance company cites a blood alcohol report and says he was drunk.",
+    "evidence": [
+      "Blood from the chest cavity, collected without preservative, contains ethanol (drinking alcohol) at 62 mg per 100 mL. The method was headspace gas chromatography, which separates and measures volatile substances.",
+      "The same blood contains n-propanol, a different alcohol that bacteria can produce during decomposition.",
+      "The body shows green discolouration, marbling and bloating.",
+      "No ethanol is detected in vitreous humour, the gel inside the eye, or in urine.",
+      "Urine is negative for ethyl glucuronide (EtG) and ethyl sulphate (EtS), two substances the body makes after drinking alcohol.",
+      "A half-empty whisky bottle stands near the ladder. One ladder rung is freshly broken."
+    ],
+    "deciding": [
+      4,
+      5
+    ],
+    "questions": [
+      "Does the evidence support the claim that the victim was drunk?",
+      "Which evidence matters most?",
+      "What further tests or steps would you ask for?"
+    ],
+    "answer": "No. The blood alcohol was most likely produced by microbes after death, and the caretaker's account is not supported.",
+    "reasoning": [
+      "Items 2 and 3 show decomposition, when microbes can turn glucose into ethanol.",
+      "Item 1 is a weak sample. Chest cavity blood is easily contaminated, and without sodium fluoride, a preservative, ethanol can also form in the tube.",
+      "Item 4 is a deciding clue. After two hours of drinking, ethanol should be present in both vitreous humour and urine.",
+      "Item 5 is the other deciding clue. EtG and EtS form when a living body processes alcohol, and both are absent.",
+      "Item 6 can mislead. A bottle shows that whisky was present, not who drank it. The broken rung offers another explanation for the fall.",
+      "Next step: test femoral (thigh vein) blood kept in fluoride, repeat EtG and EtS, check the bottle for fingerprints and DNA, and examine the broken rung."
+    ],
+    "principle": "Ethanol found after death is not always ethanol that was drunk. Compare several body fluids and look for markers of drinking.",
+    "limits": "n-Propanol suggests microbial activity but does not prove that all the ethanol came from it. Bacteria can break down EtG, so a negative result alone is not enough. EtS is generally more stable. Vitreous humour is better protected than blood, but it also changes with time. A wrong statement may be a mistake rather than a lie. Educational content only."
+  }
+]

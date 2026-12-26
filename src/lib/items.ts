@@ -3,6 +3,7 @@ import { exams } from './exams';
 import jobs from '../data/jobs.json';
 import facts from '../data/facts.json';
 import cases from '../data/cases.json';
+import files from '../data/evidence-files.json';
 import glossary from '../data/glossary.json';
 import { base, getSubjects } from './notes';
 import { topicsOf } from './topics';
@@ -16,6 +17,7 @@ export async function getItems(): Promise<Item[]> {
   return [
     ...notes,
     ...cases.map((c) => ({ type: 'case', title: c.title, text: c.hook, url: `${base}cases/${c.slug}/`, topics: topicsOf(`${c.title} ${c.hook} ${c.steps.map((s) => s.clue + s.why).join(' ')}`) })),
+    ...files.map((c) => ({ type: 'case', title: c.title, text: `${c.skills}. ${c.level}. ${c.hook}`, url: `${base}cases/${c.slug}/`, topics: c.topics?.length ? c.topics : topicsOf(`${c.title} ${c.skills} ${c.scenario}`) })),
     ...exams.map((e) => ({ type: 'exam', title: e.name, text: e.status, url: `${base}exams/#${e.id}`, topics: [] })),
     ...jobs.map((j) => ({ type: 'job', title: j.title, text: `${j.org}, ${j.posts}`, url: `${base}careers/#recent`, date: j.closes, topics: ['labs'] })),
     ...getNews().map((n) => ({ type: 'news', title: n.title, text: n.text ? `${n.source}. ${n.text}` : n.source, url: n.url, date: n.date.slice(0, 10), topics: n.topics })),

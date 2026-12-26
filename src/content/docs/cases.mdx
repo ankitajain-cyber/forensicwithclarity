@@ -6,5 +6,17 @@ editUrl: false
 lastUpdated: false
 ---
 import CaseFolders from '../../components/CaseFolders.astro';
+import files from '../../data/evidence-files.json';
+import cases from '../../data/cases.json';
+
+## Clue by clue
+
+Make a decision after each clue.
 
 <CaseFolders />
+
+## Full evidence files
+
+Read everything first. Mark the two items that decide the case, then reveal the solution.
+
+<CaseFolders list={files} from={cases.length} />

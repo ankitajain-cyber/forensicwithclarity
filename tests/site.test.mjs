@@ -53,3 +53,7 @@ test('topics, subjects and news picks are well formed', () => {
   const names = load('subjects.json').map((s) => s.name.toLowerCase()); assert.equal(new Set(names).size, names.length);
   for (const p of load('picks.json')) assert.ok(p.title && p.source && /^https:/.test(p.url) && /^\d{4}-\d\d-\d\d/.test(p.date), p.title);
 });
+test('evidence files are complete and every case has its own address', () => {
+  const files = load('evidence-files.json'), slugs = [...load('cases.json'), ...files].map((c) => c.slug); assert.equal(new Set(slugs).size, slugs.length);
+  for (const c of files) { assert.equal(new Set(c.deciding).size, 2, c.slug); assert.ok(c.deciding.every((n) => c.evidence[n - 1]) && c.questions.length && c.reasoning.length && c.answer && c.limits, c.slug); }
+});

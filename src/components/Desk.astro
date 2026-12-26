@@ -1,10 +1,12 @@
 ---
 import { getNews } from '../lib/news';
 import { exams } from '../lib/exams';
-import cases from '../data/cases.json';
+import steps from '../data/cases.json';
+import files from '../data/evidence-files.json';
 import { base, getSubjects } from '../lib/notes';
 import { TOPICS } from '../lib/topics';
 const notes = (await getSubjects()).flatMap((s) => s.notes.map((n) => [n.id, n.title]));
+const cases = [...steps, ...files];
 const data = { notes, cases: cases.map((c) => c.slug), base,
   news: getNews().slice(0, 60).map((n) => [n.title, n.url, n.date.slice(0, 10), n.topics]),
   dates: exams.flatMap((e) => e.dates.map((d) => [d.date, d.label, e.id])) };
