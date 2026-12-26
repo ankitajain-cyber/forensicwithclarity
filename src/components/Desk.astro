@@ -14,7 +14,7 @@ const data = { notes, cases: cases.map((c) => c.slug), base,
 <div class="fwc-desk not-content" data-desk={JSON.stringify(data)}>
   <section class="nums"><p><b data-n-notes>0</b> of {notes.length} notes learnt</p><p><b data-n-cases>0</b> of {cases.length} cases closed</p><p><b data-n-saved>0</b> saved</p></section>
   <a class="fwc-btn" data-next href={`${base}notes/`}>Start your first note</a>
-  <section><h2>Coming up</h2><ul data-dates></ul><a href={`${base}exams/`}>All exams</a></section>
+  {data.dates.length > 0 && <section><h2>Coming up</h2><ul data-dates></ul><a href={`${base}exams/`}>All exams</a></section>}
   <section><h2>Saved</h2><ul data-saved></ul></section>
   <section><h2>Your topics</h2><p>Choose what you follow. New headlines appear here.</p><div class="chips">{TOPICS.map(([id, n]) => <button type="button" data-follow={id} aria-pressed="false">{n}</button>)}</div><ul data-news></ul></section>
   <p class="fwc-muted">This desk is kept in this browser on this device only. Clearing your browser data removes it.</p>
@@ -38,7 +38,7 @@ const data = { notes, cases: cases.map((c) => c.slug), base,
     if (next) { a.href = `${d.base}${next[0]}/`; a.textContent = `Next note: ${next[1]}`; } else { a.href = `${d.base}cases/`; a.textContent = 'All notes learnt. Try the cases'; }
     const today = new Date(); today.setHours(0, 0, 0, 0);
     const up = d.dates.filter((x: string[]) => Date.parse(`${x[0]}T00:00:00`) >= +today).sort();
-    $('dates').replaceChildren(...(up.length ? up.map((x: string[]) => li(`${d.base}exams/#calendar`, x[1], `${date(x[0])}, ${Math.round((Date.parse(`${x[0]}T00:00:00`) - +today) / 864e5)} days to go`)) : [empty('No dates are announced right now.')]));
+    $('dates')?.replaceChildren(...(up.length ? up.map((x: string[]) => li(`${d.base}exams/#calendar`, x[1], `${date(x[0])}, ${Math.round((Date.parse(`${x[0]}T00:00:00`) - +today) / 864e5)} days to go`)) : [empty('No dates are announced right now.')]));
     root.querySelectorAll<HTMLElement>('[data-follow]').forEach((b) => b.setAttribute('aria-pressed', String(topics.includes(b.dataset.follow!))));
     const news = d.news.filter((n: any) => n[3].some((t: string) => topics.includes(t))).slice(0, 8);
     $('news').replaceChildren(...(topics.length ? (news.length ? news.map((n: any) => li(n[1], n[0], date(n[2]))) : [empty('No recent headlines on these topics.')]) : []));

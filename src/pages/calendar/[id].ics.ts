@@ -2,7 +2,7 @@ import type { APIRoute } from 'astro';
 import { exams } from '../../lib/exams';
 
 const all = exams.flatMap((e) => e.dates.map((d) => ({ ...d, exam: e })));
-export const getStaticPaths = () => [{ params: { id: 'all' }, props: { list: all } }, ...all.map((d) => ({ params: { id: `${d.exam.id}-${d.date}` }, props: { list: [d] } }))];
+export const getStaticPaths = () => [...(all.length ? [{ params: { id: 'all' }, props: { list: all } }] : []), ...all.map((d) => ({ params: { id: `${d.exam.id}-${d.date}` }, props: { list: [d] } }))];
 const day = (d: string, add = 0) => new Date(Date.parse(d) + add * 864e5).toISOString().slice(0, 10).replaceAll('-', '');
 const esc = (s: string) => s.replace(/[\\;,]/g, '\\$&').replace(/\n/g, '\\n');
 const fold = (l: string) => l.replace(/(.{60})(?=.)/gu, '$1\r\n ');

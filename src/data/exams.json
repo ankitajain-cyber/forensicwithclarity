@@ -45,37 +45,27 @@
   {
     "id": "nfsu-admission",
     "name": "NFSU admissions",
-    "status": "Applications for 2027-28 are reported to open on 7 January 2027.",
+    "status": "Dates for 2027-28 are not confirmed here. Check the official site.",
     "purpose": "Undergraduate and postgraduate programmes at National Forensic Sciences University.",
     "eligibility": "Depends on the programme.",
     "lastCycle": "For 2026-27, several education sites reported that NFAT was cancelled and that admission used national exams such as CUET, JEE Main, GATE, CAT or CLAT, depending on the programme.",
     "officialUrl": "https://www.nfsu.ac.in/",
     "lastChecked": "2026-12-26",
-    "checkNote": "The opening date comes from education news sites. The closing date is not announced yet.",
-    "dates": [
-      {
-        "label": "NFSU applications open",
-        "date": "2027-01-07"
-      }
-    ],
+    "checkNote": "Look for the current admission notice on the official site.",
+    "dates": [],
     "links": []
   },
   {
     "id": "opsc-so",
     "name": "OPSC Scientific Officer, Odisha (89 posts)",
-    "status": "Applications closed on 26 November 2026. Written exam reported for 17 January 2027.",
+    "status": "Applications have closed. Check the official site for the exam date.",
     "purpose": "Group B officer posts in Odisha's State Forensic Science Service, across 10 divisions.",
     "eligibility": "Depends on the division. Read Advertisement No. 14 of 2026-27.",
     "lastCycle": "Applications ran from 6 to 26 November 2026.",
     "officialUrl": "https://www.opsc.gov.in/",
     "lastChecked": "2026-12-26",
-    "checkNote": "One site lists 7 February 2027 for the exam. Confirm the date on the official site.",
-    "dates": [
-      {
-        "label": "OPSC Scientific Officer written exam",
-        "date": "2027-01-17"
-      }
-    ],
+    "checkNote": "Look for the exam programme on the official site.",
+    "dates": [],
     "links": []
   }
 ]
