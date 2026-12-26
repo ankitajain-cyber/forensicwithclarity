@@ -16,6 +16,6 @@ const at = subject ? subject.notes.findIndex((n) => n.id === entry.id) + 1 : 0;
     <h1 id="_top">{entry.data.title}</h1>
     {entry.data.description && <p class="lede">{entry.data.description}</p>}
     {at > 0 && <p class="fwc-muted">By Ankita Jain, MSc Cyber Forensics student{when && `. Updated ${when}`}<br />Note {at} of {subject!.notes.length}, {minutes(entry.body)} min read</p>}
-    {(at > 0 || isCase) && <NoteTools id={parts.join('/')} title={entry.data.title} pdf={at > 0 ? `${base}pdf/${parts[2]}.pdf` : undefined} />}
+    {(at > 0 || isCase) && <NoteTools id={parts.join('/')} title={entry.data.title} pdf={at > 0 ? `${base}pdf/${parts[1]}/${parts[2]}.pdf` : undefined} />}
   </div>
 )}

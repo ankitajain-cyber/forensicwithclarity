@@ -8,11 +8,11 @@ const { c, next } = Astro.props;
 <StarlightPage frontmatter={{ title: c.title, description: c.hook, tableOfContents: false, editUrl: false, lastUpdated: false, prev: false, next: false }}>
   <div class="fwc-case not-content" data-play-case={c.slug}>
     {c.steps.map((s, i) => (
-      <section data-step data-a={s.a}>
+      <section data-step data-a={s.a - 1}>
         <p class="clue">{s.clue}</p>
         <h2>{s.q}</h2>
         <div class="opts">{s.o.map((o, j) => <button type="button" data-o={j}>{o}</button>)}</div>
-        <div class="why" role="status" data-why hidden><strong></strong> {s.why} <a href={`${base}notes/forensic-medicine/${s.n}/`}>Read the note</a></div>
+        <div class="why" role="status" data-why hidden><strong></strong> {s.why} <a href={`${base}notes/${s.n}/`}>Read the note</a></div>
         {i < c.steps.length - 1 && <button type="button" class="fwc-btn" data-go hidden>Next clue</button>}
       </section>
     ))}

@@ -1,4 +1,42 @@
-{
-  "forensic-medicine": { "text": "Death and what follows it: scene, inquest, signs of death, rigor, livor and decomposition.", "art": "medicine" },
-  "forensic-biology": { "text": "Blood as evidence: its components, haemoglobin and the values worth remembering.", "art": "biology" }
-}
+[
+  {
+    "name": "Forensic Medicine",
+    "text": "Death and what follows it: scene, inquest, signs of death, rigor, livor and decomposition.",
+    "art": "medicine"
+  },
+  {
+    "name": "Forensic Biology",
+    "text": "Blood as evidence: its components, haemoglobin and the values worth remembering.",
+    "art": "biology"
+  },
+  {
+    "name": "Introduction to Forensic Science",
+    "text": "What forensic science is, its history, principles and branches.",
+    "art": "print"
+  },
+  {
+    "name": "Toxicology",
+    "text": "Poisons, drugs and how they are found.",
+    "art": "print"
+  },
+  {
+    "name": "Fingerprints",
+    "text": "Patterns, development and comparison of prints.",
+    "art": "print"
+  },
+  {
+    "name": "Ballistics",
+    "text": "Firearms, ammunition and the marks they leave.",
+    "art": "print"
+  },
+  {
+    "name": "Questioned Documents",
+    "text": "Handwriting, signatures, inks and altered documents.",
+    "art": "print"
+  },
+  {
+    "name": "Cyber Forensics",
+    "text": "Evidence from computers, phones and networks.",
+    "art": "print"
+  }
+]

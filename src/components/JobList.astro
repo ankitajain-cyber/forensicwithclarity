@@ -4,4 +4,4 @@ const today = new Date().toISOString().slice(0, 10);
 const fmt = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const list = [...jobs].sort((a, b) => b.closes.localeCompare(a.closes));
 ---
-<ul class="fwc-jobs not-content">{list.map((j) => <li><div><strong>{j.title}</strong><span>{j.org}, {j.posts}</span></div><div><b class={j.closes >= today ? 'open' : ''}>{j.closes >= today ? `Open until ${fmt(j.closes)}` : `Closed ${fmt(j.closes)}`}</b>{j.url && <a href={j.url} rel="noopener">Official site</a>}</div></li>)}</ul>
+<ul class="fwc-jobs not-content">{list.map((j) => <li><div><strong>{j.title}</strong><span>{j.org}, {j.posts}</span></div><div><b class={j.closes >= today ? 'open' : ''}>{j.closes >= today ? `Open until ${fmt(j.closes)}` : `Closed ${fmt(j.closes)}`}</b>{(j as { url?: string }).url && <a href={(j as { url?: string }).url} rel="noopener">Official site</a>}</div></li>)}</ul>

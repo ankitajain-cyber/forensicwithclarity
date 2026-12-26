@@ -20,7 +20,6 @@ const root = `http://127.0.0.1:${server.address().port}${base}notes/`;
 const notes = [];
 for (const s of await readdir('dist/notes', { withFileTypes: true })) if (s.isDirectory())
   for (const n of await readdir(join('dist/notes', s.name), { withFileTypes: true })) if (n.isDirectory()) notes.push([s.name, n.name]);
-if (new Set(notes.map(([, n]) => n)).size !== notes.length) throw new Error('Two notes have the same file name');
 
 await mkdir('dist/pdf', { recursive: true });
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome', args: ['--no-sandbox'] });
@@ -28,7 +27,7 @@ const page = await browser.newPage({ colorScheme: 'light', serviceWorkers: 'bloc
 for (const [s, n] of notes) {
   const r = await page.goto(`${root}${s}/${n}/`, { waitUntil: 'networkidle' });
   if (!r.ok()) throw new Error(`${s}/${n}: HTTP ${r.status()}`);
-  await page.pdf({ path: `dist/pdf/${n}.pdf`, format: 'A4', printBackground: true, displayHeaderFooter: true, headerTemplate: '<span></span>', margin: { top: '14mm', bottom: '18mm', left: '8mm', right: '8mm' },
+  await page.pdf({ path: `dist/pdf/${s}/${n}.pdf`, format: 'A4', printBackground: true, displayHeaderFooter: true, headerTemplate: '<span></span>', margin: { top: '14mm', bottom: '18mm', left: '8mm', right: '8mm' },
     footerTemplate: '<div style="font:8px sans-serif;width:100%;padding:0 14mm;color:#555;display:flex;justify-content:space-between"><span>Forensic with Clarity, by Ankita Jain. CC BY 4.0. Study material, not legal advice.</span><span class="pageNumber"></span></div>' });
 }
 await browser.close(); server.close();

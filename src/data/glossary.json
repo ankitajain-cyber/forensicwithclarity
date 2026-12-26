@@ -1,237 +1,237 @@
 [
- {
-  "term": "Actin and myosin",
-  "text": "The muscle proteins that slide past each other to make a muscle contract.",
-  "note": "forensic-medicine/rigor-mortis"
- },
- {
-  "term": "Adipocere",
-  "text": "A waxy substance formed from body fat after death. Also called grave wax.",
-  "note": "forensic-medicine/late-changes"
- },
- {
-  "term": "Albumin",
-  "text": "The most abundant protein in blood plasma, made in the liver.",
-  "note": "forensic-biology/blood-and-its-components"
- },
- {
-  "term": "Algor mortis",
-  "text": "Cooling of the body after death until it matches its surroundings.",
-  "note": "forensic-medicine/algor-mortis"
- },
- {
-  "term": "Asphyxia",
-  "text": "A mode of death in which the lungs or breathing fail first.",
-  "note": "forensic-medicine/death"
- },
- {
-  "term": "Autolysis",
-  "text": "Breakdown of tissues by the body's own enzymes, without bacteria.",
-  "note": "forensic-medicine/decomposition"
- },
- {
-  "term": "Blanching",
-  "text": "Fading of staining when pressed, seen before livor is fixed.",
-  "note": "forensic-medicine/livor-mortis"
- },
- {
-  "term": "Cadaveric spasm",
-  "text": "Muscles that stay contracted from the moment of death, with no loose stage first.",
-  "note": "forensic-medicine/rigor-mortis"
- },
- {
-  "term": "Casper's dictum",
-  "text": "A rough rule: 1 week in air equals 2 weeks in water or 8 weeks in earth.",
-  "note": "forensic-medicine/decomposition"
- },
- {
-  "term": "Cattle trucking",
-  "text": "Blood in the retinal vessels breaking into segments after death. Also called the Kevorkian sign.",
-  "note": "forensic-medicine/signs-of-death"
- },
- {
-  "term": "Cause of death",
-  "text": "The disease or injury that led to death.",
-  "note": "forensic-medicine/death"
- },
- {
-  "term": "Chain of custody",
-  "text": "The record of everyone who handled an item of evidence, and when.",
-  "note": "forensic-medicine/introduction"
- },
- {
-  "term": "Coma",
-  "text": "A mode of death in which the brain fails first.",
-  "note": "forensic-medicine/death"
- },
- {
-  "term": "Contact pallor",
-  "text": "Pale areas in staining where the body pressed against a surface.",
-  "note": "forensic-medicine/livor-mortis"
- },
- {
-  "term": "Coroner",
-  "text": "An official who inquires into unnatural or suspicious deaths in some countries.",
-  "note": "forensic-medicine/inquest-and-dying-declaration"
- },
- {
-  "term": "Degloving",
-  "text": "Skin peeling off the hand like a glove during decomposition.",
-  "note": "forensic-medicine/decomposition"
- },
- {
-  "term": "Dying declaration",
-  "text": "A statement by a person about the cause of their own death.",
-  "note": "forensic-medicine/inquest-and-dying-declaration"
- },
- {
-  "term": "Fibrinogen",
-  "text": "The plasma protein needed for blood to clot.",
-  "note": "forensic-biology/blood-and-its-components"
- },
- {
-  "term": "Forensic pathology",
-  "text": "The branch that interprets autopsy findings in medico-legal deaths.",
-  "note": "forensic-medicine/introduction"
- },
- {
-  "term": "Gastromalacia",
-  "text": "Softening of the stomach wall by digestive juices after death.",
-  "note": "forensic-medicine/decomposition"
- },
- {
-  "term": "Haemoglobin",
-  "text": "The iron-containing protein in red cells that carries oxygen.",
-  "note": "forensic-biology/haemoglobin"
- },
- {
-  "term": "HbA",
-  "text": "The main adult haemoglobin, with two alpha and two beta chains.",
-  "note": "forensic-biology/haemoglobin"
- },
- {
-  "term": "HbF",
-  "text": "Fetal haemoglobin, with two alpha and two gamma chains.",
-  "note": "forensic-biology/haemoglobin"
- },
- {
-  "term": "Heat stiffening",
-  "text": "Stiffness caused by heat coagulating muscle proteins.",
-  "note": "forensic-medicine/rigor-mortis"
- },
- {
-  "term": "Inquest",
-  "text": "A legal inquiry into a sudden, suspicious or unnatural death.",
-  "note": "forensic-medicine/inquest-and-dying-declaration"
- },
- {
-  "term": "Livor mortis",
-  "text": "The purple staining that appears on the lowest parts of the body after death.",
-  "note": "forensic-medicine/livor-mortis"
- },
- {
-  "term": "Maceration",
-  "text": "Autolysis, without bacteria, of a fetus that died in the uterus.",
-  "note": "forensic-medicine/decomposition"
- },
- {
-  "term": "Manner of death",
-  "text": "The circumstances: natural, accident, suicide or homicide.",
-  "note": "forensic-medicine/death"
- },
- {
-  "term": "Marbling",
-  "text": "A branching pattern of stained surface veins during putrefaction.",
-  "note": "forensic-medicine/decomposition"
- },
- {
-  "term": "Mechanism of death",
-  "text": "What went wrong in the body, such as sepsis.",
-  "note": "forensic-medicine/death"
- },
- {
-  "term": "Molecular death",
-  "text": "Death of individual cells, about 2 to 3 hours after somatic death.",
-  "note": "forensic-medicine/death"
- },
- {
-  "term": "Mummification",
-  "text": "Drying and shrivelling of a body, which preserves its features.",
-  "note": "forensic-medicine/late-changes"
- },
- {
-  "term": "Nysten's law",
-  "text": "The order in which rigor appears, from the head downwards.",
-  "note": "forensic-medicine/rigor-mortis"
- },
- {
-  "term": "Petechiae",
-  "text": "Tiny pinpoint bleeding spots in the skin or eyes.",
-  "note": "forensic-medicine/introduction"
- },
- {
-  "term": "Plasma",
-  "text": "The straw-coloured liquid part of blood.",
-  "note": "forensic-biology/blood-and-its-components"
- },
- {
-  "term": "Platelets",
-  "text": "Cell fragments that help blood to clot.",
-  "note": "forensic-biology/blood-and-its-components"
- },
- {
-  "term": "Postmortem caloricity",
-  "text": "A rise in body temperature for a while after death.",
-  "note": "forensic-medicine/algor-mortis"
- },
- {
-  "term": "Pugilistic attitude",
-  "text": "The boxer-like pose of a burnt body, caused by heat.",
-  "note": "forensic-medicine/rigor-mortis"
- },
- {
-  "term": "Putrefaction",
-  "text": "Breakdown of the body by bacteria.",
-  "note": "forensic-medicine/decomposition"
- },
- {
-  "term": "Rigor mortis",
-  "text": "Stiffening of the muscles after death.",
-  "note": "forensic-medicine/rigor-mortis"
- },
- {
-  "term": "Skin slippage",
-  "text": "Loosening and peeling of the outer skin during decomposition.",
-  "note": "forensic-medicine/decomposition"
- },
- {
-  "term": "Somatic death",
-  "text": "Death of the person as a whole, when brain, heart and lungs stop for good.",
-  "note": "forensic-medicine/death"
- },
- {
-  "term": "Sulphhaemoglobin",
-  "text": "The green pigment formed from hydrogen sulphide and haemoglobin.",
-  "note": "forensic-medicine/decomposition"
- },
- {
-  "term": "Supravital period",
-  "text": "The time between somatic and molecular death.",
-  "note": "forensic-medicine/death"
- },
- {
-  "term": "Suspended animation",
-  "text": "A state in which signs of life are too weak to detect by routine examination.",
-  "note": "forensic-medicine/death"
- },
- {
-  "term": "Syncope",
-  "text": "A mode of death in which the heart fails first.",
-  "note": "forensic-medicine/death"
- },
- {
-  "term": "Tache noire",
-  "text": "Dark patches on the white of the eye when the eyes stay open after death.",
-  "note": "forensic-medicine/signs-of-death"
- }
+  {
+    "term": "Actin and myosin",
+    "text": "The muscle proteins that slide past each other to make a muscle contract.",
+    "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Adipocere",
+    "text": "A waxy substance formed from body fat after death. Also called grave wax.",
+    "note": "forensic-medicine/late-changes"
+  },
+  {
+    "term": "Albumin",
+    "text": "The most abundant protein in blood plasma, made in the liver.",
+    "note": "forensic-biology/blood-and-its-components"
+  },
+  {
+    "term": "Algor mortis",
+    "text": "Cooling of the body after death until it matches its surroundings.",
+    "note": "forensic-medicine/algor-mortis"
+  },
+  {
+    "term": "Asphyxia",
+    "text": "A mode of death in which the lungs or breathing fail first.",
+    "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Autolysis",
+    "text": "Breakdown of tissues by the body's own enzymes, without bacteria.",
+    "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Blanching",
+    "text": "Fading of staining when pressed, seen before livor is fixed.",
+    "note": "forensic-medicine/livor-mortis"
+  },
+  {
+    "term": "Cadaveric spasm",
+    "text": "Muscles that stay contracted from the moment of death, with no loose stage first.",
+    "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Casper's dictum",
+    "text": "A rough rule: 1 week in air equals 2 weeks in water or 8 weeks in earth.",
+    "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Cattle trucking",
+    "text": "Blood in the retinal vessels breaking into segments after death. Also called the Kevorkian sign.",
+    "note": "forensic-medicine/signs-of-death"
+  },
+  {
+    "term": "Cause of death",
+    "text": "The disease or injury that led to death.",
+    "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Chain of custody",
+    "text": "The record of everyone who handled an item of evidence, and when.",
+    "note": "forensic-medicine/introduction"
+  },
+  {
+    "term": "Coma",
+    "text": "A mode of death in which the brain fails first.",
+    "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Contact pallor",
+    "text": "Pale areas in staining where the body pressed against a surface.",
+    "note": "forensic-medicine/livor-mortis"
+  },
+  {
+    "term": "Coroner",
+    "text": "An official who inquires into unnatural or suspicious deaths in some countries.",
+    "note": "forensic-medicine/inquest-and-dying-declaration"
+  },
+  {
+    "term": "Degloving",
+    "text": "Skin peeling off the hand like a glove during decomposition.",
+    "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Dying declaration",
+    "text": "A statement by a person about the cause of their own death.",
+    "note": "forensic-medicine/inquest-and-dying-declaration"
+  },
+  {
+    "term": "Fibrinogen",
+    "text": "The plasma protein needed for blood to clot.",
+    "note": "forensic-biology/blood-and-its-components"
+  },
+  {
+    "term": "Forensic pathology",
+    "text": "The branch that interprets autopsy findings in medico-legal deaths.",
+    "note": "forensic-medicine/introduction"
+  },
+  {
+    "term": "Gastromalacia",
+    "text": "Softening of the stomach wall by digestive juices after death.",
+    "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Haemoglobin",
+    "text": "The iron-containing protein in red cells that carries oxygen.",
+    "note": "forensic-biology/haemoglobin"
+  },
+  {
+    "term": "HbA",
+    "text": "The main adult haemoglobin, with two alpha and two beta chains.",
+    "note": "forensic-biology/haemoglobin"
+  },
+  {
+    "term": "HbF",
+    "text": "Fetal haemoglobin, with two alpha and two gamma chains.",
+    "note": "forensic-biology/haemoglobin"
+  },
+  {
+    "term": "Heat stiffening",
+    "text": "Stiffness caused by heat coagulating muscle proteins.",
+    "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Inquest",
+    "text": "A legal inquiry into a sudden, suspicious or unnatural death.",
+    "note": "forensic-medicine/inquest-and-dying-declaration"
+  },
+  {
+    "term": "Livor mortis",
+    "text": "The purple staining that appears on the lowest parts of the body after death.",
+    "note": "forensic-medicine/livor-mortis"
+  },
+  {
+    "term": "Maceration",
+    "text": "Autolysis, without bacteria, of a fetus that died in the uterus.",
+    "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Manner of death",
+    "text": "The circumstances: natural, accident, suicide or homicide.",
+    "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Marbling",
+    "text": "A branching pattern of stained surface veins during putrefaction.",
+    "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Mechanism of death",
+    "text": "What went wrong in the body, such as sepsis.",
+    "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Molecular death",
+    "text": "Death of individual cells, about 2 to 3 hours after somatic death.",
+    "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Mummification",
+    "text": "Drying and shrivelling of a body, which preserves its features.",
+    "note": "forensic-medicine/late-changes"
+  },
+  {
+    "term": "Nysten's law",
+    "text": "The order in which rigor appears, from the head downwards.",
+    "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Petechiae",
+    "text": "Tiny pinpoint bleeding spots in the skin or eyes.",
+    "note": "forensic-medicine/introduction"
+  },
+  {
+    "term": "Plasma",
+    "text": "The straw-coloured liquid part of blood.",
+    "note": "forensic-biology/blood-and-its-components"
+  },
+  {
+    "term": "Platelets",
+    "text": "Cell fragments that help blood to clot.",
+    "note": "forensic-biology/blood-and-its-components"
+  },
+  {
+    "term": "Postmortem caloricity",
+    "text": "A rise in body temperature for a while after death.",
+    "note": "forensic-medicine/algor-mortis"
+  },
+  {
+    "term": "Pugilistic attitude",
+    "text": "The boxer-like pose of a burnt body, caused by heat.",
+    "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Putrefaction",
+    "text": "Breakdown of the body by bacteria.",
+    "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Rigor mortis",
+    "text": "Stiffening of the muscles after death.",
+    "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Skin slippage",
+    "text": "Loosening and peeling of the outer skin during decomposition.",
+    "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Somatic death",
+    "text": "Death of the person as a whole, when brain, heart and lungs stop for good.",
+    "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Sulphhaemoglobin",
+    "text": "The green pigment formed from hydrogen sulphide and haemoglobin.",
+    "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Supravital period",
+    "text": "The time between somatic and molecular death.",
+    "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Suspended animation",
+    "text": "A state in which signs of life are too weak to detect by routine examination.",
+    "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Syncope",
+    "text": "A mode of death in which the heart fails first.",
+    "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Tache noire",
+    "text": "Dark patches on the white of the eye when the eyes stay open after death.",
+    "note": "forensic-medicine/signs-of-death"
+  }
 ]

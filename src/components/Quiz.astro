@@ -3,10 +3,10 @@ import questions from '../data/quiz.json';
 ---
 <form class="fwc-quiz not-content" data-quiz>
   {questions.map((item, i) => (
-    <fieldset data-correct={item.answer}>
+    <fieldset data-correct={item.answer - 1}>
       <legend>{i + 1}. {item.q}</legend>
       {item.options.map((o, j) => <label><input type="radio" name={`q${i}`} value={j} /><span>{o}</span></label>)}
-      <div data-answer hidden><strong data-verdict></strong> The answer is <strong>{item.options[item.answer]}</strong>. {item.why}</div>
+      <div data-answer hidden><strong data-verdict></strong> The answer is <strong>{item.options[item.answer - 1]}</strong>. {item.why}</div>
     </fieldset>
   ))}
   <button type="submit">Check answers</button> <button type="reset">Start again</button>

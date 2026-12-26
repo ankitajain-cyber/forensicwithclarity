@@ -1,12 +1,112 @@
 [
-  {"q":"Which item should normally be collected first from a running computer?","options":["Archived backups","Contents of RAM","Files on the hard disk","Printed documents"],"answer":1,"why":"RAM is lost when power is removed, so it is collected before disk data and backups."},
-  {"q":"What is the main purpose of hashing a forensic image?","options":["To encrypt it","To compress it","To show whether it has changed","To recover deleted files"],"answer":2,"why":"Matching hash values support the claim that the copy is unchanged. Hashing does not hide or recover data."},
-  {"q":"What does a hardware write blocker do?","options":["Prevents changes to the source drive","Cracks passwords","Speeds up imaging","Repairs bad sectors"],"answer":0,"why":"It lets the examiner read a drive while blocking write commands to it."},
-  {"q":"Which Windows Security event ID records a failed logon?","options":["4624","4625","4688","1102"],"answer":1,"why":"4625 is a failed logon. 4624 is a successful logon, 4688 is process creation and 1102 is a cleared Security log."},
-  {"q":"How long is a SHA-256 hash value?","options":["128 bits","160 bits","256 bits","512 bits"],"answer":2,"why":"SHA-256 gives 256 bits, usually written as 64 hexadecimal characters."},
-  {"q":"Locard's exchange principle is commonly summarised as:","options":["Every contact leaves a trace","No two people are alike","Evidence never lies","The simplest answer is correct"],"answer":0,"why":"When people or objects make contact, material can transfer between them."},
-  {"q":"Which file contains the main records of files on an NTFS volume?","options":["$LogFile","$MFT","pagefile.sys","NTUSER.DAT"],"answer":1,"why":"The Master File Table, $MFT, holds at least one record for every file and folder on the volume."},
-  {"q":"Which record shows who handled an item of evidence, and when?","options":["Hash set","Chain of custody","Search warrant","Lab manual"],"answer":1,"why":"Chain of custody documents each transfer and each person who had control of the evidence."},
-  {"q":"What is slack space?","options":["Unused RAM","Space between the end of a file and the end of its last cluster","A deleted partition","An encrypted folder"],"answer":1,"why":"Files are stored in whole clusters, so the unused end of the last cluster may hold older data."},
-  {"q":"Which tool is mainly used to inspect captured network packets?","options":["FTK Imager","Wireshark","Nessus","Process Explorer"],"answer":1,"why":"Wireshark opens and decodes packet captures."}
+  {
+    "q": "Which item should normally be collected first from a running computer?",
+    "options": [
+      "Archived backups",
+      "Contents of RAM",
+      "Files on the hard disk",
+      "Printed documents"
+    ],
+    "answer": 2,
+    "why": "RAM is lost when power is removed, so it is collected before disk data and backups."
+  },
+  {
+    "q": "What is the main purpose of hashing a forensic image?",
+    "options": [
+      "To encrypt it",
+      "To compress it",
+      "To show whether it has changed",
+      "To recover deleted files"
+    ],
+    "answer": 3,
+    "why": "Matching hash values support the claim that the copy is unchanged. Hashing does not hide or recover data."
+  },
+  {
+    "q": "What does a hardware write blocker do?",
+    "options": [
+      "Prevents changes to the source drive",
+      "Cracks passwords",
+      "Speeds up imaging",
+      "Repairs bad sectors"
+    ],
+    "answer": 1,
+    "why": "It lets the examiner read a drive while blocking write commands to it."
+  },
+  {
+    "q": "Which Windows Security event ID records a failed logon?",
+    "options": [
+      "4624",
+      "4625",
+      "4688",
+      "1102"
+    ],
+    "answer": 2,
+    "why": "4625 is a failed logon. 4624 is a successful logon, 4688 is process creation and 1102 is a cleared Security log."
+  },
+  {
+    "q": "How long is a SHA-256 hash value?",
+    "options": [
+      "128 bits",
+      "160 bits",
+      "256 bits",
+      "512 bits"
+    ],
+    "answer": 3,
+    "why": "SHA-256 gives 256 bits, usually written as 64 hexadecimal characters."
+  },
+  {
+    "q": "Locard's exchange principle is commonly summarised as:",
+    "options": [
+      "Every contact leaves a trace",
+      "No two people are alike",
+      "Evidence never lies",
+      "The simplest answer is correct"
+    ],
+    "answer": 1,
+    "why": "When people or objects make contact, material can transfer between them."
+  },
+  {
+    "q": "Which file contains the main records of files on an NTFS volume?",
+    "options": [
+      "$LogFile",
+      "$MFT",
+      "pagefile.sys",
+      "NTUSER.DAT"
+    ],
+    "answer": 2,
+    "why": "The Master File Table, $MFT, holds at least one record for every file and folder on the volume."
+  },
+  {
+    "q": "Which record shows who handled an item of evidence, and when?",
+    "options": [
+      "Hash set",
+      "Chain of custody",
+      "Search warrant",
+      "Lab manual"
+    ],
+    "answer": 2,
+    "why": "Chain of custody documents each transfer and each person who had control of the evidence."
+  },
+  {
+    "q": "What is slack space?",
+    "options": [
+      "Unused RAM",
+      "Space between the end of a file and the end of its last cluster",
+      "A deleted partition",
+      "An encrypted folder"
+    ],
+    "answer": 2,
+    "why": "Files are stored in whole clusters, so the unused end of the last cluster may hold older data."
+  },
+  {
+    "q": "Which tool is mainly used to inspect captured network packets?",
+    "options": [
+      "FTK Imager",
+      "Wireshark",
+      "Nessus",
+      "Process Explorer"
+    ],
+    "answer": 2,
+    "why": "Wireshark opens and decodes packet captures."
+  }
 ]

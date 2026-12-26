@@ -1,0 +1,86 @@
+---
+// The posting panel. Saving here commits to GitHub, which rebuilds the site.
+import subjects from '../data/subjects.json';
+import topics from '../data/topics.json';
+import { base, getSubjects } from '../lib/notes';
+
+const repo = import.meta.env.PUBLIC_REPO_URL.replace('https://github.com/', '');
+const noteList = (await getSubjects()).flatMap((s) => s.notes.map((n) => ({ label: `${s.name}: ${n.title}`, value: n.id.replace('notes/', '') })));
+const str = (name: string, label: string, o = {}) => ({ name, label, widget: 'string', ...o });
+const text = (name: string, label: string, o = {}) => ({ name, label, widget: 'text', ...o });
+const day = (name: string, label: string, o = {}) => ({ name, label, widget: 'datetime', time_format: false, date_format: 'YYYY-MM-DD', format: 'YYYY-MM-DD', ...o });
+const link = (name: string, label: string, o = {}) => str(name, label, { pattern: ['^https://\\S+$', 'Paste a full link that starts with https://'], ...o });
+const pick = (name: string, label: string, options: unknown[], o = {}) => ({ name, label, widget: 'select', options, ...o });
+const list = (name: string, label: string, one: string, summary: string, fields: unknown[], o = {}) => ({ name, label, label_singular: one, widget: 'list', collapsed: true, summary, fields, ...o });
+const opt = { required: false };
+const topicPick = pick('topics', 'Topics', topics.map((t) => ({ label: t.name, value: t.id })), { multiple: true, ...opt, hint: 'Leave empty to choose topics automatically from the title.' });
+const pinned = { name: 'pinned', label: 'Pin to the home page', widget: 'boolean', ...opt };
+const notePick = (o = {}) => pick('note', 'Note', noteList, o);
+const right = (name: string) => ({ name, label: 'Number of the right option', hint: '1 for the first option, 2 for the second', widget: 'number', value_type: 'int', min: 1, max: 6 });
+/** One data file that holds one list. */
+const file = (name: string, label: string, one: string, summary: string, fields: unknown[], description = '') => ({ name, label, description, file: `src/data/${name}.json`, format: 'json', fields: [list('items', label, one, summary, fields, { root: true, add_to_top: true })] });
+
+const config = {
+  load_config_file: false,
+  app_title: 'Forensic with Clarity',
+  logo: { src: `${base}logo.webp` },
+  site_url: new URL(base, Astro.site).href,
+  backend: { name: 'github', repo, branch: 'main', auth_methods: ['token'] },
+  media_folder: 'public/uploads',
+  public_folder: `${base}uploads`,
+  media_libraries: { default: { config: { max_file_size: 10_000_000, slugify_filename: true, transformations: { raster_image: { format: 'webp', quality: 82, width: 1600, height: 2200 } } } } },
+  slug: { encoding: 'ascii', clean_accents: true, maxlength: 70 },
+  editor: { assistant: false },
+  output: { omit_empty_optional_fields: true, yaml: { quote: 'double' } },
+  collections: [
+    ...subjects.map((s) => ({
+      name: `notes-${s.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, label: `${s.name} notes`, label_singular: 'note', folder: `src/content/docs/notes/${s.name}`,
+      create: true, extension: 'md', format: 'yaml-frontmatter', slug: '{{title}}', media_folder: '', public_folder: '', summary: '{{title}}', preview_path: `notes/${s.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}/{{slug}}/`,
+      fields: [
+        str('title', 'Title'),
+        str('description', 'One line about this note'),
+        { name: 'body', label: 'Note', widget: 'markdown' },
+        { name: 'sidebar', label: 'Position', widget: 'object', ...opt, fields: [{ name: 'order', label: 'Place in the list', hint: '1 comes first', widget: 'number', value_type: 'int', min: 1, ...opt }] },
+        day('publishDate', 'Publish on', { ...opt, hint: 'Leave empty to publish now. With a later date, the note appears that morning, at about 7:15 am in India.' }),
+        { name: 'draft', label: 'Draft, keep it off the site', widget: 'boolean', ...opt },
+        pinned, topicPick,
+      ],
+    })),
+    { name: 'updates', label: 'News, exams and jobs', files: [
+      file('picks', 'My news posts', 'news post', '{{title}}', [str('title', 'Headline'), link('url', 'Link to the source'), str('source', 'Name of the source'), day('date', 'Date', { hint: 'A later date keeps the post hidden until that day.' }), text('text', 'Why it matters, in your words', opt), topicPick, pinned], 'Shown with the automatic headlines.'),
+      file('exams', 'Exams', 'exam', '{{name}}', [str('id', 'Short id', { pattern: ['^[a-z0-9-]+$', 'Use small letters, numbers and hyphens'], hint: 'Used in links. Do not change it later.' }), str('name', 'Name'), text('status', 'Status now'), text('purpose', 'What it is for'), text('eligibility', 'Eligibility'), text('lastCycle', 'Last cycle'), link('officialUrl', 'Official site'), day('lastChecked', 'Last checked'), text('checkNote', 'What to confirm'), list('dates', 'Dates', 'date', '{{date}}: {{label}}', [str('label', 'What happens'), day('date', 'Date')], opt), list('links', 'Syllabus and papers', 'link', '{{name}}', [str('name', 'Name'), link('url', 'Link')], opt)], 'Dates here become countdowns and calendar reminders.'),
+      file('jobs', 'Jobs', 'job', '{{title}}, {{org}}', [str('title', 'Post'), str('org', 'Organisation'), str('posts', 'Number of posts', { hint: 'For example: 20 posts' }), str('place', 'State or city'), day('closes', 'Last date to apply'), link('url', 'Official link', opt)], 'A job shows as closed by itself after its last date.'),
+    ] },
+    { name: 'study', label: 'Facts, cards and quiz', files: [
+      file('facts', 'Facts', 'fact', '{{t}}', [text('t', 'Fact'), link('s', 'Source link', opt), pick('n', 'Or a note it comes from', noteList, opt)], 'Every fact needs a source link or a note.'),
+      file('glossary', 'Glossary', 'term', '{{term}}', [str('term', 'Term'), text('text', 'Meaning in one line'), notePick(opt)]),
+      file('cards', 'Memory cards', 'set', '{{note}}', [notePick(), list('cards', 'Cards', 'card', '{{q}}', [str('q', 'Question'), str('a', 'Answer')], { min: 1 })], 'Shown at the end of each note.'),
+      file('quiz', 'Quiz', 'question', '{{q}}', [str('q', 'Question'), { name: 'options', label: 'Options', widget: 'list', min: 2, max: 6, field: str('option', 'Option') }, right('answer'), text('why', 'Why')]),
+      file('cases', 'Case files', 'case', '{{title}}', [str('slug', 'Short id', { pattern: ['^[a-z0-9-]+$', 'Use small letters, numbers and hyphens'] }), str('title', 'Title'), str('hook', 'Opening line'), list('steps', 'Clues', 'clue', '{{q}}', [text('clue', 'Clue'), str('q', 'Question'), { name: 'o', label: 'Options', widget: 'list', min: 2, max: 6, field: str('option', 'Option') }, right('a'), text('why', 'Why'), pick('n', 'Note to read', noteList)], { min: 1 }), text('end', 'How the case ends')], 'Fictional cases only. Never use real case details.'),
+    ] },
+    { name: 'setup', label: 'Subjects, topics and About', files: [
+      file('subjects', 'Subjects', 'subject', '{{name}}', [str('name', 'Name', { hint: 'After you publish a new subject, wait about 3 minutes and reload this panel. Do not rename a subject that has notes.', pattern: ['^[A-Za-z0-9 -]+$', 'Use letters, numbers and spaces'] }), str('text', 'One line about it'), pick('art', 'Drawing', [{ label: 'Fingerprint', value: 'print' }, { label: 'Medicine', value: 'medicine' }, { label: 'Biology', value: 'biology' }])], 'A subject appears on the site when it has its first note.'),
+      file('topics', 'Topics', 'topic', '{{name}}', [str('id', 'Short id', { pattern: ['^[a-z-]+$', 'Use small letters and hyphens'], hint: 'Do not change it later.' }), str('name', 'Name'), { name: 'words', label: 'Words that point to this topic', widget: 'list', min: 1, field: str('word', 'Word') }], 'Used to tag news and notes automatically.'),
+      { name: 'about', label: 'About page', file: 'src/content/docs/about.md', format: 'yaml-frontmatter', fields: [str('title', 'Title'), str('description', 'One line'), { name: 'tableOfContents', widget: 'hidden', default: false }, { name: 'body', label: 'Text', widget: 'markdown' }] },
+    ] },
+  ],
+};
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Admin | Forensic with Clarity</title>
+  </head>
+  <body>
+    <noscript>This panel needs JavaScript.</noscript>
+    <script type="application/json" id="cms-config" set:html={JSON.stringify(config).replace(/</g, '\\u003c')} />
+    <script>
+      import CMS from '@sveltia/cms';
+      CMS.init({ config: JSON.parse(document.getElementById('cms-config')!.textContent!) });
+    </script>
+  </body>
+</html>

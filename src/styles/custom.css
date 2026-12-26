@@ -280,7 +280,7 @@ html:has(.fwc-facts), html:has(.fwc-find) { --sl-content-width: 64rem; }
   body { padding-bottom: 4rem; } .fwc-fact { bottom: 4.5rem; }
 }
 @media print {
-  .header, .sidebar, .right-sidebar-container, mobile-starlight-toc, .fwc-cards, .fwc-foot, .fwc-tabs, .fwc-tools, .fwc-fact, footer .meta, footer .pagination-links, .fwc-crumb, .sl-skip-link { display: none !important; }
+  .fwc-plain, .header, .sidebar, .right-sidebar-container, mobile-starlight-toc, .fwc-cards, .fwc-foot, .fwc-tabs, .fwc-tools, .fwc-fact, footer .meta, footer .pagination-links, .fwc-crumb, .sl-skip-link { display: none !important; }
   :root { --sl-color-bg: #fff !important; } .main-frame { padding: 0 !important; } body { padding: 0; }
   tr, img, blockquote { break-inside: avoid; } h2, h3 { break-after: avoid; } .content-panel { padding-block: 0.75rem !important; }
 }

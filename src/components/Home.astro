@@ -2,11 +2,12 @@
 import Lab from './Lab.astro';
 import CaseFolders from './CaseFolders.astro';
 import Notebook from './Notebook.astro';
-import exams from '../data/exams.json';
-import news from '../data/news.json';
-import { base } from '../lib/notes';
+import { exams } from '../lib/exams';
+import { getNews } from '../lib/news';
+import { base, getSubjects } from '../lib/notes';
 const fmt = (d: string) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
-const items = (news.items as { title: string; url: string; source: string; date: string }[]).slice(0, 4);
+const news = getNews(), items = news.slice(0, 4);
+const pins = [...(await getSubjects()).flatMap((s) => s.notes.filter((n) => n.pinned).map((n) => ({ title: n.title, url: `${base}${n.id}/`, small: s.name }))), ...news.filter((n) => n.pinned).map((n) => ({ title: n.title, url: n.url, small: n.source }))];
 ---
 <div class="fwc-home not-content">
   <section class="fwc-open">
@@ -14,6 +15,7 @@ const items = (news.items as { title: string; url: string; source: string; date:
     <p>Move the hours and watch what changes after death. Then try to work out the time yourself.</p>
     <Lab />
   </section>
+  {pins.length > 0 && <section class="fwc-lists fwc-pins"><div><header><h2>Pinned</h2></header><ul>{pins.map((p) => <li><a href={p.url}>{p.title}</a><span>{p.small}</span></li>)}</ul></div></section>}
   <section><header><h2>Solve a case</h2><a href={`${base}cases/`}>All case files</a></header><CaseFolders /></section>
   <section class="fwc-pair"><div><header><h2>Read the notebook</h2><a href={`${base}notes/`}>All notes</a></header><Notebook /></div>
     <div class="fwc-sticky" data-fact-here><h2>Did you know?</h2><p data-t></p><a data-l></a><button type="button">Tell me another</button></div></section>

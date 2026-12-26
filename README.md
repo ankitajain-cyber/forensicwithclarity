@@ -10,21 +10,23 @@ Free, open-source forensic science notes, exam information, news and practice.
 
 After that, every change to `main` is published automatically, and news is refreshed daily.
 
-## Add a note in your browser
+## Post from your browser
 
-1. Open `src/content/docs/notes/` on GitHub and choose **Add file > Create new file**.
-2. Name it with its subject folder, like `toxicology/common-poisons.md`, and paste in `NOTE_TEMPLATE.md`.
-3. Write your note and choose **Commit changes**. It appears in the sidebar by itself.
+Open `/admin/` on the live site. You can add notes with photos, schedule or pin them, and edit news posts, exams, jobs, facts, cards, the quiz, cases, subjects and topics.
 
-New subject folders also appear by themselves. Notes should come from standard books or trusted sources, not AI.
+**First time only:** the panel needs a GitHub access token.
 
-## Other content
+1. On the panel, choose **Sign In Using Access Token** and open the link to the GitHub settings page.
+2. Choose an expiry date. Under **Repository access**, choose **Only select repositories** and pick this one.
+3. Under **Permissions**, check that **Contents** is **Read and write**. Create the token and paste it into the panel.
 
-| To change | Edit |
-|---|---|
-| Exams | `src/data/exams.json` (update `lastChecked` too) |
-| Quiz | `src/data/quiz.json` (`answer` counts from 0) |
-| News sources | `src/data/feeds.json` |
+Treat the token like a password. The panel keeps it in that browser, so use your own device. If it leaks, delete it in GitHub settings.
+
+Saving publishes in about 3 minutes. If something is wrong, for example a fact without a source, the live site stays as it was and the reason is under **Actions**.
+
+Scheduled notes and drafts are hidden on the site, but this repository is public, so their files can be seen on GitHub.
+
+Notes should come from standard books or trusted sources, not AI.
 
 ## Run it on your computer
 

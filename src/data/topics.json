@@ -1,0 +1,174 @@
+[
+  {
+    "id": "cyber",
+    "name": "Cyber and digital",
+    "words": [
+      "cyber",
+      "digital",
+      "phone",
+      "mobile",
+      "video",
+      "cctv",
+      "hard drive",
+      "bitlocker",
+      "passware",
+      "dvr",
+      "x-ways",
+      "s21",
+      "data recovery",
+      "hash",
+      "online",
+      "hack",
+      "ransom",
+      "malware",
+      "infotainment",
+      "belkasoft",
+      "semantics",
+      "imei"
+    ]
+  },
+  {
+    "id": "dna",
+    "name": "DNA and biology",
+    "words": [
+      "dna",
+      "blood",
+      "haemoglobin",
+      "hemoglobin",
+      "paternity",
+      "ivf",
+      "serolog",
+      "plasma",
+      "platelet",
+      "semen"
+    ]
+  },
+  {
+    "id": "medicine",
+    "name": "Forensic medicine",
+    "words": [
+      "death",
+      "autopsy",
+      "postmortem",
+      "post-mortem",
+      "mortis",
+      "murder",
+      "body",
+      "bodies",
+      "suicide",
+      "inquest",
+      "decompos",
+      "putrefac",
+      "adipocere",
+      "rigor",
+      "livor",
+      "algor",
+      "skelet",
+      "patholog"
+    ]
+  },
+  {
+    "id": "toxicology",
+    "name": "Toxicology",
+    "words": [
+      "toxic",
+      "poison",
+      "drug",
+      "liquor",
+      "hooch",
+      "narcot",
+      "alcohol",
+      "chemical",
+      "carbon monoxide"
+    ]
+  },
+  {
+    "id": "fingerprints",
+    "name": "Fingerprints",
+    "words": [
+      "fingerprint",
+      "latent print"
+    ]
+  },
+  {
+    "id": "ballistics",
+    "name": "Ballistics",
+    "words": [
+      "ballistic",
+      "firearm",
+      "bullet",
+      "gun",
+      "cartridge",
+      "shooting",
+      "blast",
+      "explosive"
+    ]
+  },
+  {
+    "id": "documents",
+    "name": "Documents",
+    "words": [
+      "document",
+      "handwriting",
+      "signature",
+      "forge",
+      "forgery",
+      "paper leak",
+      "counterfeit"
+    ]
+  },
+  {
+    "id": "law",
+    "name": "Courts and law",
+    "words": [
+      "court",
+      "hc",
+      "judge",
+      "bail",
+      "trial",
+      "convict",
+      "acquit",
+      "law",
+      "legal",
+      "section",
+      "supreme",
+      "magistrate",
+      "declaration",
+      "inquest"
+    ]
+  },
+  {
+    "id": "labs",
+    "name": "Laboratories",
+    "words": [
+      "lab",
+      "laborator",
+      "fsl",
+      "cfsl",
+      "nfsu"
+    ]
+  },
+  {
+    "id": "police",
+    "name": "Police",
+    "words": [
+      "police",
+      "cops",
+      "arrest",
+      "cbi",
+      "investigat"
+    ]
+  },
+  {
+    "id": "finance",
+    "name": "Fraud and finance",
+    "words": [
+      "audit",
+      "fraud",
+      "sebi",
+      "nbfc",
+      "crore",
+      "lakh"
+    ]
+  }
+]

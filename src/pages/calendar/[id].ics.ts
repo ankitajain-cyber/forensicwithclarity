@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import exams from '../../data/exams.json';
+import { exams } from '../../lib/exams';
 
 const all = exams.flatMap((e) => e.dates.map((d) => ({ ...d, exam: e })));
 export const getStaticPaths = () => [{ params: { id: 'all' }, props: { list: all } }, ...all.map((d) => ({ params: { id: `${d.exam.id}-${d.date}` }, props: { list: [d] } }))];

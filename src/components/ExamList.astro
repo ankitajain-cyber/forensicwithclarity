@@ -1,5 +1,5 @@
 ---
-import exams from '../data/exams.json';
+import { exams } from '../lib/exams';
 import { base } from '../lib/notes';
 const fmt = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const today = new Date().toISOString().slice(0, 10);
@@ -21,7 +21,7 @@ const g = (d: any) => `https://calendar.google.com/calendar/render?action=TEMPLA
       <dt>For</dt><dd>{e.purpose}</dd>
       <dt>Eligibility</dt><dd>{e.eligibility}</dd>
       <dt>Last cycle</dt><dd>{e.lastCycle}</dd>
-      {e.links.length > 0 && <><dt>Syllabus and papers</dt><dd class="links">{(e.links as string[][]).map(([n, u]) => <a href={u} rel="noopener">{n}</a>)}</dd></>}
+      {e.links.length > 0 && <><dt>Syllabus and papers</dt><dd class="links">{e.links.map((l) => <a href={l.url} rel="noopener">{l.name}</a>)}</dd></>}
       <dt>Official site</dt><dd><a href={e.officialUrl} rel="noopener">{new URL(e.officialUrl).hostname}</a></dd>
     </dl>
     <p class="fwc-muted">Last checked {fmt(e.lastChecked)}. {e.checkNote}</p>

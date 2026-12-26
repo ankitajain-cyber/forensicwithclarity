@@ -1,22 +1,190 @@
 [
-{"slug":"rented-room","title":"The rented room","hook":"He is lying on his back. The staining says otherwise.","steps":[
- {"clue":"8 am. A landlord opens a locked room. A man lies on his back on the floor. You turn him slightly. The purple staining is on his chest and the front of his thighs. His back is pale. The colour does not fade when you press it.","q":"What does the staining tell you?","o":["He died on his back","He was turned over after the staining was fixed","He was strangled","Nothing useful"],"a":1,"why":"Blood settles in the lowest parts. Staining on the front means he lay face down until it was fixed, then someone turned him.","n":"livor-mortis"},
- {"clue":"His whole body is stiff, from the eyelids to the toes. There is no green patch on the abdomen. It is summer.","q":"What is the best rough estimate of time since death?","o":["Under 2 hours","About 12 to 18 hours","About 3 days","Over a week"],"a":1,"why":"Rigor takes about 12 hours to develop fully. In summer, a green patch usually appears at 12 to 18 hours, and there is none yet.","n":"rigor-mortis"},
- {"clue":"The staining is not the usual colour. It is cherry red. A coal burner stands in the corner, and the window is taped shut.","q":"What do you do next?","o":["Write 'carbon monoxide poisoning' as the final cause","Ask for toxicology to test for carbon monoxide","Record it as a natural death","Ignore the colour"],"a":1,"why":"Cherry red suggests carbon monoxide, but colour is only a clue. Toxicology has to confirm it.","n":"livor-mortis"}],
- "end":"You found three things: he was face down first, someone moved him, and carbon monoxide needs testing. Now the police have a real question to ask: who turned him over?"},
-{"slug":"river-weeds","title":"Weeds in the river","hook":"One closed hand can show whether they entered the water alive.","steps":[
- {"clue":"A body is taken out of a river soon after a person was seen in the water. The arms and legs are still loose. But the right hand is clenched hard around a bunch of river weeds.","q":"What explains the hand?","o":["Rigor mortis","Cadaveric spasm","Cold stiffening","Gas stiffening"],"a":1,"why":"The rest of the body is still loose, so rigor has not set in. A single muscle group gripping from the moment of death is cadaveric spasm.","n":"rigor-mortis"},
- {"clue":"The weeds match those growing on the river bed.","q":"What does the grip suggest?","o":["The person was alive when they entered the water","The person died days earlier on land","The weeds were placed there later","The person was asleep"],"a":0,"why":"Cadaveric spasm shows the last act before death. Gripping weeds suggests the person was alive in the water.","n":"rigor-mortis"},
- {"clue":"The staining on the body is pink. A young officer says, 'That is poison.'","q":"What do you tell the officer?","o":["Yes, it must be cyanide","Cold water can also make staining pink","Pink staining never happens","It means the body was moved"],"a":1,"why":"Pink staining is seen in bodies recovered from cold water, and after refrigeration or hypothermia.","n":"livor-mortis"}],
- "end":"The grip points to a person who was alive in the water. It does not tell you whether they slipped, jumped or were pushed. That needs more evidence."},
-{"slug":"burnt-car","title":"The burnt car","hook":"His fists are up like a boxer. Was he fighting?","steps":[
- {"clue":"A burnt car is found at the side of a road. The driver's arms are bent, with fists raised in front of the chest.","q":"What explains the position?","o":["He was fighting someone","Heat made the muscle proteins coagulate","Rigor mortis","Cadaveric spasm"],"a":1,"why":"Heat stiffening bends the limbs into the pugilistic attitude. It is not a sign of a fight.","n":"rigor-mortis"},
- {"clue":"The insurance officer asks, 'So the pose proves that he burned to death?'","q":"What is the right answer?","o":["Yes","No. It can happen whether he was alive or already dead","Only if he was young","Only in summer"],"a":1,"why":"The pose comes from heat acting on muscle. It does not show whether burning was before or after death.","n":"rigor-mortis"},
- {"clue":"The staining that can still be seen is cherry red.","q":"What does this suggest?","o":["Carbon monoxide in the blood","Hydrogen sulphide","Normal staining","Aniline"],"a":0,"why":"Cherry red suggests carbon monoxide. If toxicology confirms it, it supports the view that he was breathing during the fire.","n":"livor-mortis"}],
- "end":"The pose told you about the heat, not about the man. The blood may say more. That is why the laboratory result matters most here."},
-{"slug":"hospital-statement","title":"The hospital statement","hook":"She names the person who hurt her. Then she recovers.","steps":[
- {"clue":"A badly injured woman in hospital wants to say who attacked her. A Magistrate has arrived.","q":"What must be checked before recording?","o":["That she is mentally fit, certified by a doctor","That she is expecting to die","That a lawyer is present","That the accused is present"],"a":0,"why":"A doctor certifies that she is mentally fit. In Indian law she does not need to be expecting death.","n":"inquest-and-dying-declaration"},
- {"clue":"She cannot speak clearly. She answers some questions by nodding.","q":"What should the Magistrate do?","o":["Stop the recording","Record the question and the nod","Write what she probably meant","Let a relative answer"],"a":1,"why":"Every question is recorded, with every answer, sign or gesture.","n":"inquest-and-dying-declaration"},
- {"clue":"Three weeks later, she has recovered.","q":"What is her statement worth now?","o":["It is still a dying declaration","It is useless","It can corroborate her evidence under Section 160 BSA","It proves the case by itself"],"a":2,"why":"She survived, so it is not a dying declaration. It can still corroborate what she says in court.","n":"inquest-and-dying-declaration"}],
- "end":"A careful recording was useful even though its legal role changed. That is why every question and every nod is written down."}
+  {
+    "slug": "rented-room",
+    "title": "The rented room",
+    "hook": "He is lying on his back. The staining says otherwise.",
+    "steps": [
+      {
+        "clue": "8 am. A landlord opens a locked room. A man lies on his back on the floor. You turn him slightly. The purple staining is on his chest and the front of his thighs. His back is pale. The colour does not fade when you press it.",
+        "q": "What does the staining tell you?",
+        "o": [
+          "He died on his back",
+          "He was turned over after the staining was fixed",
+          "He was strangled",
+          "Nothing useful"
+        ],
+        "a": 2,
+        "why": "Blood settles in the lowest parts. Staining on the front means he lay face down until it was fixed, then someone turned him.",
+        "n": "forensic-medicine/livor-mortis"
+      },
+      {
+        "clue": "His whole body is stiff, from the eyelids to the toes. There is no green patch on the abdomen. It is summer.",
+        "q": "What is the best rough estimate of time since death?",
+        "o": [
+          "Under 2 hours",
+          "About 12 to 18 hours",
+          "About 3 days",
+          "Over a week"
+        ],
+        "a": 2,
+        "why": "Rigor takes about 12 hours to develop fully. In summer, a green patch usually appears at 12 to 18 hours, and there is none yet.",
+        "n": "forensic-medicine/rigor-mortis"
+      },
+      {
+        "clue": "The staining is not the usual colour. It is cherry red. A coal burner stands in the corner, and the window is taped shut.",
+        "q": "What do you do next?",
+        "o": [
+          "Write 'carbon monoxide poisoning' as the final cause",
+          "Ask for toxicology to test for carbon monoxide",
+          "Record it as a natural death",
+          "Ignore the colour"
+        ],
+        "a": 2,
+        "why": "Cherry red suggests carbon monoxide, but colour is only a clue. Toxicology has to confirm it.",
+        "n": "forensic-medicine/livor-mortis"
+      }
+    ],
+    "end": "You found three things: he was face down first, someone moved him, and carbon monoxide needs testing. Now the police have a real question to ask: who turned him over?"
+  },
+  {
+    "slug": "river-weeds",
+    "title": "Weeds in the river",
+    "hook": "One closed hand can show whether they entered the water alive.",
+    "steps": [
+      {
+        "clue": "A body is taken out of a river soon after a person was seen in the water. The arms and legs are still loose. But the right hand is clenched hard around a bunch of river weeds.",
+        "q": "What explains the hand?",
+        "o": [
+          "Rigor mortis",
+          "Cadaveric spasm",
+          "Cold stiffening",
+          "Gas stiffening"
+        ],
+        "a": 2,
+        "why": "The rest of the body is still loose, so rigor has not set in. A single muscle group gripping from the moment of death is cadaveric spasm.",
+        "n": "forensic-medicine/rigor-mortis"
+      },
+      {
+        "clue": "The weeds match those growing on the river bed.",
+        "q": "What does the grip suggest?",
+        "o": [
+          "The person was alive when they entered the water",
+          "The person died days earlier on land",
+          "The weeds were placed there later",
+          "The person was asleep"
+        ],
+        "a": 1,
+        "why": "Cadaveric spasm shows the last act before death. Gripping weeds suggests the person was alive in the water.",
+        "n": "forensic-medicine/rigor-mortis"
+      },
+      {
+        "clue": "The staining on the body is pink. A young officer says, 'That is poison.'",
+        "q": "What do you tell the officer?",
+        "o": [
+          "Yes, it must be cyanide",
+          "Cold water can also make staining pink",
+          "Pink staining never happens",
+          "It means the body was moved"
+        ],
+        "a": 2,
+        "why": "Pink staining is seen in bodies recovered from cold water, and after refrigeration or hypothermia.",
+        "n": "forensic-medicine/livor-mortis"
+      }
+    ],
+    "end": "The grip points to a person who was alive in the water. It does not tell you whether they slipped, jumped or were pushed. That needs more evidence."
+  },
+  {
+    "slug": "burnt-car",
+    "title": "The burnt car",
+    "hook": "His fists are up like a boxer. Was he fighting?",
+    "steps": [
+      {
+        "clue": "A burnt car is found at the side of a road. The driver's arms are bent, with fists raised in front of the chest.",
+        "q": "What explains the position?",
+        "o": [
+          "He was fighting someone",
+          "Heat made the muscle proteins coagulate",
+          "Rigor mortis",
+          "Cadaveric spasm"
+        ],
+        "a": 2,
+        "why": "Heat stiffening bends the limbs into the pugilistic attitude. It is not a sign of a fight.",
+        "n": "forensic-medicine/rigor-mortis"
+      },
+      {
+        "clue": "The insurance officer asks, 'So the pose proves that he burned to death?'",
+        "q": "What is the right answer?",
+        "o": [
+          "Yes",
+          "No. It can happen whether he was alive or already dead",
+          "Only if he was young",
+          "Only in summer"
+        ],
+        "a": 2,
+        "why": "The pose comes from heat acting on muscle. It does not show whether burning was before or after death.",
+        "n": "forensic-medicine/rigor-mortis"
+      },
+      {
+        "clue": "The staining that can still be seen is cherry red.",
+        "q": "What does this suggest?",
+        "o": [
+          "Carbon monoxide in the blood",
+          "Hydrogen sulphide",
+          "Normal staining",
+          "Aniline"
+        ],
+        "a": 1,
+        "why": "Cherry red suggests carbon monoxide. If toxicology confirms it, it supports the view that he was breathing during the fire.",
+        "n": "forensic-medicine/livor-mortis"
+      }
+    ],
+    "end": "The pose told you about the heat, not about the man. The blood may say more. That is why the laboratory result matters most here."
+  },
+  {
+    "slug": "hospital-statement",
+    "title": "The hospital statement",
+    "hook": "She names the person who hurt her. Then she recovers.",
+    "steps": [
+      {
+        "clue": "A badly injured woman in hospital wants to say who attacked her. A Magistrate has arrived.",
+        "q": "What must be checked before recording?",
+        "o": [
+          "That she is mentally fit, certified by a doctor",
+          "That she is expecting to die",
+          "That a lawyer is present",
+          "That the accused is present"
+        ],
+        "a": 1,
+        "why": "A doctor certifies that she is mentally fit. In Indian law she does not need to be expecting death.",
+        "n": "forensic-medicine/inquest-and-dying-declaration"
+      },
+      {
+        "clue": "She cannot speak clearly. She answers some questions by nodding.",
+        "q": "What should the Magistrate do?",
+        "o": [
+          "Stop the recording",
+          "Record the question and the nod",
+          "Write what she probably meant",
+          "Let a relative answer"
+        ],
+        "a": 2,
+        "why": "Every question is recorded, with every answer, sign or gesture.",
+        "n": "forensic-medicine/inquest-and-dying-declaration"
+      },
+      {
+        "clue": "Three weeks later, she has recovered.",
+        "q": "What is her statement worth now?",
+        "o": [
+          "It is still a dying declaration",
+          "It is useless",
+          "It can corroborate her evidence under Section 160 BSA",
+          "It proves the case by itself"
+        ],
+        "a": 3,
+        "why": "She survived, so it is not a dying declaration. It can still corroborate what she says in court.",
+        "n": "forensic-medicine/inquest-and-dying-declaration"
+      }
+    ],
+    "end": "A careful recording was useful even though its legal role changed. That is why every question and every nod is written down."
+  }
 ]

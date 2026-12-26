@@ -1,34 +1,34 @@
 [
- {
-  "title": "Scientific Officer and Scientific Assistant",
-  "org": "DFSL Maharashtra",
-  "posts": "2 posts",
-  "place": "Maharashtra",
-  "closes": "2026-12-11",
-  "url": "https://dfsl.maharashtra.gov.in/"
- },
- {
-  "title": "Scientific Officer (Group B)",
-  "org": "Odisha State Forensic Science Service, through OPSC",
-  "posts": "89 posts",
-  "place": "Odisha",
-  "closes": "2026-11-26",
-  "url": "https://www.opsc.gov.in/"
- },
- {
-  "title": "Scientific posts in the DNA Division",
-  "org": "FSL Haryana",
-  "posts": "20 posts",
-  "place": "Haryana",
-  "closes": "2026-11-10",
-  "url": ""
- },
- {
-  "title": "Scientific and Laboratory Assistant",
-  "org": "Uttar Pradesh FSL, through UPSSSC",
-  "posts": "208 posts",
-  "place": "Uttar Pradesh",
-  "closes": "2026-08-24",
-  "url": "https://upsssc.gov.in/"
- }
+  {
+    "title": "Scientific Officer and Scientific Assistant",
+    "org": "DFSL Maharashtra",
+    "posts": "2 posts",
+    "place": "Maharashtra",
+    "closes": "2026-12-11",
+    "url": "https://dfsl.maharashtra.gov.in/"
+  },
+  {
+    "title": "Scientific Officer (Group B)",
+    "org": "Odisha State Forensic Science Service, through OPSC",
+    "posts": "89 posts",
+    "place": "Odisha",
+    "closes": "2026-11-26",
+    "url": "https://www.opsc.gov.in/"
+  },
+  {
+    "title": "Scientific posts in the DNA Division",
+    "org": "FSL Haryana",
+    "posts": "20 posts",
+    "place": "Haryana",
+    "closes": "2026-11-10",
+    "url": ""
+  },
+  {
+    "title": "Scientific and Laboratory Assistant",
+    "org": "Uttar Pradesh FSL, through UPSSSC",
+    "posts": "208 posts",
+    "place": "Uttar Pradesh",
+    "closes": "2026-08-24",
+    "url": "https://upsssc.gov.in/"
+  }
 ]

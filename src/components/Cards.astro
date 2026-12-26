@@ -1,9 +1,12 @@
 ---
 import all from '../data/cards.json';
 const { id } = Astro.props;
-const cards = (all as Record<string, string[][]>)[id.replace(/^notes\//, '')];
+const note = id.replace(/^notes\//, '');
+const cards = all.find((c) => c.note === note)?.cards.map((c) => [c.q, c.a]);
+const plain = !cards?.length && id.startsWith('notes/') && id.split('/').length === 3;
 ---
-{cards && (
+{plain && <p class="fwc-plain not-content print:hidden"><button type="button" class="fwc-btn line" data-learn={id}>I have learnt this note</button></p>}
+{cards && cards.length > 0 && (
   <section class="fwc-cards not-content" data-cards={id} data-list={JSON.stringify(cards)} data-pagefind-ignore>
     <h2>Do you remember it?</h2>
     <div class="card"><p class="q" data-q></p><p class="a" data-a role="status" hidden></p></div>
@@ -26,6 +29,10 @@ const cards = (all as Record<string, string[][]>)[id.replace(/^notes\//, '')];
     $('yes').addEventListener('click', () => { pile.shift(); ask(); $('show').focus({ preventScroll: true }); });
     $('no').addEventListener('click', () => { pile.push(pile.shift()!); ask(); $('show').focus({ preventScroll: true }); });
     ask();
+  });
+  document.querySelectorAll<HTMLElement>('[data-learn]').forEach((b) => {
+    const id = b.dataset.learn!, show = () => { b.textContent = done()[id] ? 'Learnt. Tap to undo' : 'I have learnt this note'; };
+    b.addEventListener('click', () => { const x = done(); if (x[id]) delete x[id]; else x[id] = 1; try { localStorage.setItem(KEY, JSON.stringify(x)); } catch {} show(); }); show();
   });
   const d = done(); document.querySelectorAll<HTMLElement>('[data-note]').forEach((a) => { if (d[a.dataset.note!]) { a.classList.add('learnt'); a.title = 'Learnt'; } });
 </script>
