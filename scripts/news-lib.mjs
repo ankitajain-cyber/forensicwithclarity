@@ -27,10 +27,17 @@ export function parseFeed(xml, feedName) {
   });
 }
 
-export function mergeItems(items, limit = 40, now = Date.now()) {
+/** Headlines that only look forensic, such as share prices and film earnings. */
+const NOISE = /box office|share price|stock price|market cap|\bFSL\.NS\b|firstsource/i;
+
+/** Kept off a study site: sexual crime, self-harm and stories about children. */
+const HARSH = /\brap(e|es|ed|ist)\b|sexual|molest|pocso|pregnan|suicide|su\*c|\b(minor|child|girl|boy|toddler|infant)\b/i;
+const ABOUT = /forensic|cyber|\bDNA\b|\bC?FSL\b|\bNFSU\b|fingerprint|autopsy|post-?mortem|toxicolog|ballistic|crime lab/i;
+
+export function mergeItems(items, limit = 90, now = Date.now()) {
   const seen = new Set();
   return items
-    .filter((i) => Date.parse(i.date) <= now + 86_400_000)
+    .filter((i) => !NOISE.test(i.title) && !HARSH.test(i.title) && (i.source === 'Forensic Focus' || ABOUT.test(i.title)) && Date.parse(i.date) <= now + 86_400_000)
     .sort((a, b) => b.date.localeCompare(a.date))
     .filter((i) => {
       const key = i.title.toLowerCase();

@@ -1,4 +1,22 @@
 [
-  { "name": "Forensic Focus", "url": "https://www.forensicfocus.com/feed/" },
-  { "name": "Google News: forensic India", "url": "https://news.google.com/rss/search?q=intitle%3Aforensic%20india%20when%3A30d&hl=en-IN&gl=IN&ceid=IN:en" }
+ {
+  "name": "Forensic Focus",
+  "url": "https://www.forensicfocus.com/feed/"
+ },
+ {
+  "name": "Google News: forensic India",
+  "url": "https://news.google.com/rss/search?q=intitle%3Aforensic%20india%20when%3A30d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "name": "Google News: cyber crime",
+  "url": "https://news.google.com/rss/search?q=intitle%3A(%22cyber%20crime%22%20OR%20cybercrime)%20police%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "name": "Google News: DNA in court",
+  "url": "https://news.google.com/rss/search?q=intitle%3ADNA%20(court%20OR%20police%20OR%20forensic)%20when%3A30d&hl=en-IN&gl=IN&ceid=IN:en"
+ },
+ {
+  "name": "Google News: forensic laboratories",
+  "url": "https://news.google.com/rss/search?q=intitle%3A(%22forensic%20lab%22%20OR%20%22forensic%20laboratory%22%20OR%20%22FSL%20report%22)%20when%3A30d&hl=en-IN&gl=IN&ceid=IN:en"
+ }
 ]

@@ -1,6 +1,10 @@
 ---
 import Default from '@astrojs/starlight/components/Footer.astro';
 import Cards from './Cards.astro';
+import { base } from '../lib/notes';
+const links = [['explore', 'Explore'], ['lab', 'Time since death lab'], ['practice', 'Quiz'], ['facts', 'Facts'], ['glossary', 'Glossary'], ['careers', 'Careers'], ['about', 'About'], ['contact', 'Contact'], ['policies', 'Disclaimer, corrections and privacy'], ['contribute', 'Contribute']];
 ---
 <Cards id={Astro.locals.starlightRoute.entry.id} />
 <Default />
+<nav class="fwc-foot not-content print:hidden" aria-label="More pages">{links.map(([s, n]) => <a href={`${base}${s}/`}>{n}</a>)}</nav>
+<p class="fwc-muted fwc-legal not-content">Study material, not legal advice. By Ankita Jain, MSc Cyber Forensics student.</p>

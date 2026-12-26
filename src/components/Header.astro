@@ -3,9 +3,10 @@ import Search from 'virtual:starlight/components/Search';
 import SiteTitle from 'virtual:starlight/components/SiteTitle';
 import SocialIcons from 'virtual:starlight/components/SocialIcons';
 import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
+import Kit from './Kit.astro';
 import Facts from './Facts.astro';
 import { base } from '../lib/notes';
-const links = [['notes', 'Notes'], ['cases', 'Cases'], ['lab', 'Lab'], ['practice', 'Quiz'], ['exams', 'Exams'], ['news', 'News'], ['careers', 'Careers'], ['about', 'About']];
+const links = [['notes', 'Notes'], ['cases', 'Cases'], ['lab', 'Lab'], ['news', 'News'], ['exams', 'Exams'], ['careers', 'Careers'], ['explore', 'Explore'], ['desk', 'My desk']];
 const here = Astro.url.pathname.slice(base.length).split('/')[0];
 ---
 <div class="fwc-bar">
@@ -15,3 +16,4 @@ const here = Astro.url.pathname.slice(base.length).split('/')[0];
   <div class="extra"><span class="soc"><SocialIcons /></span><ThemeSelect /></div>
 </div>
 <Facts />
+<Kit />

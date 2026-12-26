@@ -1,0 +1,49 @@
+---
+import { getItems, TYPES } from '../lib/items';
+import { TOPICS, label } from '../lib/topics';
+import { base } from '../lib/notes';
+const { only } = Astro.props;
+const items = (await getItems()).filter((i) => !only || i.type === only);
+const used = TOPICS.filter(([id]) => items.some((i) => i.topics.includes(id)));
+const fmt = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+---
+<div class="fwc-find not-content" data-find>
+  <form role="search">
+    <label class="grow">Search<input type="search" id="find-q" name="q" placeholder={only === 'news' ? 'Search headlines' : 'Search everything'} /></label>
+    {!only && <label>Type<select id="find-type" name="type"><option value="">Everything</option>{Object.entries(TYPES).map(([v, n]) => <option value={v}>{n}</option>)}</select></label>}
+    <label>Topic<select id="find-topic" name="topic"><option value="">All topics</option>{used.map(([v, n]) => <option value={v}>{n}</option>)}</select></label>
+    <label>Date<select id="find-days" name="days"><option value="">Any time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select></label>
+  </form>
+  <p class="fwc-muted" role="status" data-count></p>
+  <ul>
+    {items.map((i) => (
+      <li data-type={i.type} data-topics={i.topics.join(' ')} data-date={i.date ?? ''}>
+        <div><small>{[!only && TYPES[i.type], i.type === 'job' ? `closed ${fmt(i.date!)}` : i.date && fmt(i.date)].filter(Boolean).join(', ')}</small>
+          <a class="t" href={i.url} rel={/^https?:/.test(i.url) ? 'noopener nofollow' : undefined}>{i.title}</a>{i.text && <span>{i.text}</span>}
+          {i.topics.length > 0 && <span class="tags">{i.topics.map((t) => <a href={`${base}explore/?topic=${t}`} data-topic={t}>{label(t)}</a>)}</span>}</div>
+        <button type="button" class="fwc-save" data-save={i.url} data-title={i.title} data-kind={i.type}>Save</button>
+      </li>
+    ))}
+  </ul>
+  <p data-none hidden>Nothing matches. Try fewer filters.</p>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-find]').forEach((root) => {
+    const form = root.querySelector('form')!, rows = [...root.querySelectorAll<HTMLElement>('li')];
+    const field = (n: string) => form.elements.namedItem(n) as HTMLInputElement | null;
+    const text = rows.map((r) => r.querySelector('div')!.textContent!.toLowerCase());
+    const names = ['q', 'type', 'topic', 'days'];
+    const run = () => {
+      const [q, type, topic, days] = names.map((n) => field(n)?.value.trim() ?? '');
+      const words = q.toLowerCase().split(/\s+/).filter(Boolean), since = days ? Date.now() - Number(days) * 864e5 : 0;
+      let n = 0;
+      rows.forEach((r, i) => { const ok = words.every((w) => text[i].includes(w)) && (!type || r.dataset.type === type) && (!topic || r.dataset.topics!.split(' ').includes(topic)) && (!since || Date.parse(r.dataset.date!) >= since); r.hidden = !ok; if (ok) n++; });
+      root.querySelector('[data-count]')!.textContent = `${n} ${n === 1 ? 'result' : 'results'}`; root.querySelector<HTMLElement>('[data-none]')!.hidden = n > 0;
+      const p = new URLSearchParams(); names.forEach((k) => { const v = field(k)?.value; if (v) p.set(k, v); }); history.replaceState(null, '', `${location.pathname}${p.size ? `?${p}` : ''}`);
+    };
+    const now = new URLSearchParams(location.search); names.forEach((k) => { const f = field(k); if (f && now.get(k)) f.value = now.get(k)!; });
+    form.addEventListener('input', run); form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+    root.addEventListener('click', (e) => { const a = (e.target as HTMLElement).closest<HTMLElement>('[data-topic]'); if (!a) return; e.preventDefault(); field('topic')!.value = a.dataset.topic!; run(); root.scrollIntoView({ block: 'start' }); });
+    run();
+  });
+</script>

@@ -20,8 +20,8 @@ test('drops unsafe links and bad dates, rejects non-feeds', () => {
   assert.throws(() => parseFeed('<html></html>', 'F'));
 });
 test('merges newest first, without duplicates', () => {
-  const a = { title: 'A', url: 'https://a.test/1', source: 's', date: '2026-01-01T00:00:00.000Z' };
-  const b = { title: 'B', url: 'https://a.test/2', source: 's', date: '2026-01-02T00:00:00.000Z' };
+  const a = { title: 'A forensic', url: 'https://a.test/1', source: 's', date: '2026-01-01T00:00:00.000Z' };
+  const b = { title: 'B forensic', url: 'https://a.test/2', source: 's', date: '2026-01-02T00:00:00.000Z' };
   assert.deepEqual(mergeItems([a, b, { ...a, url: 'https://a.test/3' }]), [b, a]);
 });
 test('quiz answers point at real options', () => {
@@ -37,4 +37,13 @@ test('case answers, cards and facts are complete', () => {
   for (const c of load('cases.json')) for (const s of c.steps) assert.ok(s.o[s.a] && s.why && s.n, c.slug);
   for (const [id, cards] of Object.entries(load('cards.json'))) assert.ok(cards.length && cards.every((x) => x.length === 2), id);
   for (const f of load('facts.json')) assert.ok(f.t && (f.n || /^https:/.test(f.s)), f.t);
+});
+test('exam dates, jobs and glossary are well formed', () => {
+  for (const e of load('exams.json')) { for (const d of e.dates) assert.match(d.date, /^\d{4}-\d\d-\d\d$/, e.id); for (const [n, u] of e.links) assert.ok(n && /^https:/.test(u), e.id); }
+  for (const j of load('jobs.json')) assert.ok(!Number.isNaN(Date.parse(j.closes)), j.title);
+  const terms = load('glossary.json').map((g) => g.term); assert.equal(new Set(terms).size, terms.length);
+});
+test('drops headlines that are not about forensics', () => {
+  const at = { source: 's', date: '2026-01-01T00:00:00.000Z' };
+  assert.equal(mergeItems([{ ...at, title: 'FSL share price today', url: 'https://a.test/1' }, { ...at, title: 'FSL report filed', url: 'https://a.test/2' }, { ...at, title: 'Two held for theft', url: 'https://a.test/3' }, { ...at, title: 'DNA test of minor girl', url: 'https://a.test/4' }]).length, 1);
 });

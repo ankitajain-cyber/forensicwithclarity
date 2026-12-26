@@ -1,7 +1,18 @@
 ---
 import exams from '../data/exams.json';
+import { base } from '../lib/notes';
 const fmt = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const today = new Date().toISOString().slice(0, 10);
+const next = exams.flatMap((e) => e.dates.map((d) => ({ ...d, e }))).filter((d) => d.date >= today).sort((a, b) => a.date.localeCompare(b.date));
+const plus = (d: string) => new Date(Date.parse(d) + 864e5).toISOString().slice(0, 10).replaceAll('-', '');
+const g = (d: any) => `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(d.label)}&dates=${d.date.replaceAll('-', '')}/${plus(d.date)}&details=${encodeURIComponent(`Confirm on the official site: ${d.e.officialUrl}`)}`;
 ---
+<section class="fwc-dates not-content">
+  <h2 id="calendar">Coming up</h2>
+  {next.length === 0 && <p>No dates are announced right now.</p>}
+  <ul>{next.map((d) => <li data-day={d.date}><div><strong>{fmt(d.date)}</strong><span>{d.label}</span><em data-togo></em></div><p><a href={`${base}calendar/${d.e.id}-${d.date}.ics`}>Add to phone calendar</a><a href={g(d)} rel="noopener">Google Calendar</a></p></li>)}</ul>
+  <p class="fwc-muted">The phone calendar file reminds you 7 days and 1 day before. These dates come from education news sites, so confirm them on the official site.</p>
+</section>
 {exams.map((e) => (
   <section class="fwc-exam not-content">
     <h2 id={e.id}>{e.name}</h2>
@@ -10,8 +21,13 @@ const fmt = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-IN'
       <dt>For</dt><dd>{e.purpose}</dd>
       <dt>Eligibility</dt><dd>{e.eligibility}</dd>
       <dt>Last cycle</dt><dd>{e.lastCycle}</dd>
+      {e.links.length > 0 && <><dt>Syllabus and papers</dt><dd class="links">{(e.links as string[][]).map(([n, u]) => <a href={u} rel="noopener">{n}</a>)}</dd></>}
       <dt>Official site</dt><dd><a href={e.officialUrl} rel="noopener">{new URL(e.officialUrl).hostname}</a></dd>
     </dl>
     <p class="fwc-muted">Last checked {fmt(e.lastChecked)}. {e.checkNote}</p>
+    <button type="button" class="fwc-save" data-save={`${base}exams/#${e.id}`} data-title={e.name} data-kind="exam">Save</button>
   </section>
 ))}
+<script>
+  document.querySelectorAll<HTMLElement>('[data-day]').forEach((li) => { const n = Math.ceil((Date.parse(`${li.dataset.day}T00:00:00`) - Date.now()) / 864e5); if (n < 0) li.hidden = true; li.querySelector('[data-togo]')!.textContent = n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : `${n} days to go`; });
+</script>

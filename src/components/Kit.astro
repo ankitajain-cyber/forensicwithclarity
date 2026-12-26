@@ -1,0 +1,24 @@
+---
+import { base } from '../lib/notes';
+const here = Astro.url.pathname.slice(base.length).split('/')[0];
+---
+<nav class="fwc-tabs print:hidden" aria-label="Quick menu">{[['notes', 'Notes'], ['cases', 'Cases'], ['news', 'News'], ['exams', 'Exams'], ['desk', 'My desk']].map(([s, n]) => <a href={`${base}${s}/`} aria-current={here === s ? 'true' : undefined}>{n}</a>)}</nav>
+<div data-base={base} hidden></div>
+<script>
+  // Saving, sharing and offline reading. Everything stays in this browser.
+  type Saved = Record<string, { t: string; k: string; at: number }>;
+  const base = document.querySelector<HTMLElement>('[data-base]')!.dataset.base!;
+  const read = (): Saved => { try { return JSON.parse(localStorage.getItem('fwc-saved') || '{}'); } catch { return {}; } };
+  const paint = () => { const s = read(); document.querySelectorAll<HTMLElement>('[data-save]').forEach((b) => { const on = !!s[b.dataset.save!]; b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'Saved' : 'Save'; }); };
+  document.addEventListener('click', async (e) => {
+    const el = e.target as HTMLElement, b = el.closest<HTMLElement>('[data-save]'), c = el.closest<HTMLElement>('[data-copy]');
+    if (b) {
+      const s = read(), u = b.dataset.save!;
+      if (s[u]) delete s[u]; else { s[u] = { t: b.dataset.title!, k: b.dataset.kind!, at: Date.now() }; if (u.startsWith(base) && 'caches' in window) caches.open('fwc-pages').then((x) => x.add(u.split('#')[0])).catch(() => {}); }
+      try { localStorage.setItem('fwc-saved', JSON.stringify(s)); } catch {} paint(); document.dispatchEvent(new Event('fwc-saved'));
+    }
+    if (c) { try { await navigator.clipboard.writeText(c.dataset.copy!); c.textContent = 'Link copied'; } catch { c.textContent = 'Copy did not work'; } setTimeout(() => (c.textContent = 'Copy link'), 2500); }
+  });
+  paint(); document.addEventListener('fwc-paint', paint);
+  if ('serviceWorker' in navigator && import.meta.env.PROD) addEventListener('load', () => navigator.serviceWorker.register(`${base}sw.js`).catch(() => {}));
+</script>

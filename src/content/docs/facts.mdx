@@ -1,0 +1,11 @@
+---
+title: Forensic facts
+description: Short facts, each with a source or a note to read.
+tableOfContents: false
+editUrl: false
+lastUpdated: false
+---
+import facts from '../../data/facts.json';
+export const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+
+<ul class="fwc-facts not-content">{facts.map((f, i) => <li id={`fact-${i + 1}`}><p>{f.t}</p><a href={f.n ? `${base}notes/${f.n}/` : f.s}>{f.n ? 'Read the note' : 'Source'}</a></li>)}</ul>

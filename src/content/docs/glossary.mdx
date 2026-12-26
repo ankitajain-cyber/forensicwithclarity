@@ -1,0 +1,12 @@
+---
+title: Glossary
+description: Forensic terms in one line each, linked to the notes.
+tableOfContents: false
+editUrl: false
+lastUpdated: false
+---
+import list from '../../data/glossary.json';
+import { slug } from '../../lib/items';
+export const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+
+<dl class="fwc-gloss not-content">{list.map((g) => <div id={slug(g.term)}><dt>{g.term}</dt><dd>{g.text} <a href={`${base}notes/${g.note}/`}>Read more</a></dd></div>)}</dl>
