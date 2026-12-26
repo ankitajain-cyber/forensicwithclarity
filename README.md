@@ -26,7 +26,7 @@ Saving publishes in about 3 minutes. If something is wrong, for example a fact w
 
 Scheduled notes and drafts are hidden on the site, but this repository is public, so their files can be seen on GitHub.
 
-Notes should come from standard books or trusted sources, not AI.
+Every note should name the source its facts can be checked against.
 
 ## Run it on your computer
 

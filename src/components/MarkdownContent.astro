@@ -1,0 +1,28 @@
+---
+import '@astrojs/starlight/style/markdown.css';
+import { FIGS } from '../lib/figs';
+const id = Astro.locals.starlightRoute.entry.id.replace(/^notes\//, '');
+const figs = FIGS.filter((f) => f.note === id);
+let html = await Astro.slots.render('default');
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+for (const f of figs) {
+  const fig = `<figure class="fig not-content" id="fig-${f.id}" data-fig="${f.id}" data-pagefind-ignore><figcaption><strong>${esc(f.title)}</strong><span>${esc(f.text)}</span></figcaption><div class="stage"></div><noscript>This figure needs JavaScript.</noscript></figure>`;
+  const from = f.after ? html.indexOf(`id="${f.after}"`) : 0;
+  if (from < 0) throw new Error(`Figure ${f.id}: no heading "${f.after}" in ${f.note}`);
+  // The section ends at the next heading. Starlight wraps headings in a div.
+  const next = html.slice(from + 1).search(/<div class="sl-heading-wrapper|<h[23][ >]/);
+  const at = next < 0 ? html.length : from + 1 + next;
+  html = html.slice(0, at) + fig + html.slice(at);
+  if (f.instead) html = html.replace(new RegExp(`<img(?=[^>]*(?:${f.instead}))`), '<img data-print');
+}
+---
+<div class="sl-markdown-content" set:html={html} />
+{figs.length > 0 && <script>
+  const all = import.meta.glob<{ default: (el: HTMLElement) => void }>('../figs/*.ts');
+  const start = async (f: HTMLElement) => {
+    const m = await all[`../figs/${f.dataset.fig}.ts`]();
+    m.default(f.querySelector<HTMLElement>('.stage')!); f.dataset.on = '';
+  };
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); start(e.target as HTMLElement); } }), { rootMargin: '600px' });
+  document.querySelectorAll<HTMLElement>('[data-fig]').forEach((f) => io.observe(f));
+</script>}

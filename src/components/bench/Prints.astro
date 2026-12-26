@@ -25,7 +25,7 @@ import { base } from '../../lib/notes';
     const next = () => { if (!pile.length) pile = mix(all); p = pile.pop(); img.setAttribute('href', `${root.dataset.src}${p.id}.webp`); marks.replaceChildren(); stage = 'type'; $('types').hidden = false; $('next').hidden = true; form.hidden = true; svg.classList.remove('live'); say('1. Name the pattern', 'Follow the ridges with your eye. Do they pass through, turn back or go round?'); };
     $('types').addEventListener('click', (e) => {
       const b = (e.target as HTMLElement).closest('button'); if (!b) return; const ok = b.value === p.type; score(ok); $('types').hidden = true;
-      const t = `${ok ? 'Yes' : 'Not quite'}, this is ${p.type === 'arch' ? 'an arch' : `a ${p.type}`}. ${why[p.type]}`;
+      const t = `${ok ? 'Correct' : 'Incorrect'}. This is ${p.type === 'arch' ? 'an arch' : `a ${p.type}`}. ${why[p.type]}`;
       if (p.type === 'loop') { stage = 'delta'; svg.classList.add('live'); say('2. Tap the delta', `${t} The delta is where three sets of ridges meet, like a small triangle.`); } else { say('Pattern named', t); $('next').hidden = false; tried('fingerprint'); }
     });
     aim(svg, $<SVGElement>('aim'), (x, y) => {

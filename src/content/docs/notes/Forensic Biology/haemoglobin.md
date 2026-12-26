@@ -1,109 +1,98 @@
 ---
 title: Haemoglobin
-description: Structure, globin genes, types and variants of haemoglobin.
+description: The structure and genetics of haemoglobin, its developmental forms, and its variants.
 ---
 
-Haemoglobin (Hb or Hgb) is a protein that contains iron and carries O₂. In vertebrates it is found inside RBCs. Some invertebrates also have it in their tissues.
+Haemoglobin (Hb or Hgb) is an iron-containing protein that transports oxygen. In vertebrates it is found inside the red blood cells, and some invertebrates carry it in their tissues. It binds oxygen at the lungs or gills and releases it in the tissues, where it is used by the cells.
 
-Hb picks up O₂ at the lungs or gills and gives it up in the tissues, where cells use it.
+## Structure
 
-## Key facts
-
-- Molecular weight: about 64,000 daltons, with a complex 3D structure
-- Two components: **haem** and **globin**
-- Normal level: about 14–16 g/100 ml, and lower on average in women
-- Share of a mammalian RBC: 97% of its dry content, or about 35% once water is included
-- O₂-binding capacity: 1.36–1.37 ml O₂ per gram of Hb
+The molecule has two components, **haem** and **globin**, and a complex three-dimensional structure with a molecular weight of about 64,000 daltons.
 
 ![Four globin chains, two alpha and two beta, each holding one haem group with iron](./haemoglobin-structure.svg)
 
 *Simplified structure of HbA*
 
-## Globin
+| Property | Value |
+|---|---|
+| Normal level | About 14–16 g/100 ml, lower on average in women |
+| Share of a mammalian red cell | 97% of its dry content, or about 35% including water |
+| Oxygen-binding capacity | 1.36–1.37 ml O₂ per gram of Hb |
 
-Globin is the protein part of Hb. It belongs to the globin superfamily: globular proteins that hold a haem group and can bind, carry or store O₂ and other ligands.
+## Globin chains and their genes
 
-The polypeptide chains include α, β, γ, δ, ε and ζ. Each is coded by a specific gene.
+Globin is the protein component of haemoglobin. It belongs to the globin superfamily, a group of globular proteins that contain a haem group and can bind, transport or store oxygen and other ligands.
 
-| Chain | Gene location |
+The polypeptide chains include α, β, γ, δ, ε and ζ, and each is coded by a specific gene.
+
+| Chain | Location of the gene |
 |---|---|
 | α and ζ | Short arm of chromosome 16 |
 | β | Short arm of chromosome 11 |
 | γ, δ and ε | Short arm of chromosome 11, on the 5′ side of the β gene |
 
-Expression of the different globin genes varies with the developmental period.
+Expression of these genes varies with the stage of development, and this variation produces the different types of haemoglobin.
 
-## Heterogeneity of haemoglobin
+## Heterogeneity
 
-| Type | Meaning |
+Haemoglobin is heterogeneous in three senses.
+
+| Type | Explanation |
 |---|---|
-| **Maturation** | The body normally makes different Hb as it develops: embryonic, then fetal, then adult. |
-| **Minor Hb** | At each stage, small amounts of other normal Hb, with a different structure, exist beside the main one. |
-| **Genetic** | Hb variants caused by point mutations. Rare. |
+| **Maturational** | The body normally produces different haemoglobins as it develops: embryonic, then fetal, then adult |
+| **Minor haemoglobins** | At each stage, small amounts of other normal haemoglobins of different structure accompany the main one |
+| **Genetic** | Variants arising from point mutations, which are rare |
 
-## Types by stage of development
+## Forms by stage of development
 
-| Type | When |
+| Form | Period |
 |---|---|
-| Embryonic Hb | Found from weeks 3–10 of prenatal life |
-| Fetal Hb (HbF) | The main Hb from about the 10th week until birth |
-| Adult Hb (HbA) | Reaches its maximum about 6 months after birth |
+| Embryonic | Weeks 3–10 of prenatal life |
+| Fetal (HbF) | The principal form from about the 10th week until birth |
+| Adult (HbA) | Reaches its maximum about 6 months after birth |
 
-In adults:
+In the embryonic period the α, ζ and ε genes are expressed. In the fetal period the ζ and ε genes are switched off and the γ gene is switched on, giving HbF. Towards the end of fetal life, expression of the γ gene is replaced by that of the β gene, giving HbA. The α gene remains active throughout.
 
-| Hb | Share of total Hb | Chains |
+### Embryonic haemoglobin
+
+Two forms are described. **Hb Gower I** consists of two ζ and two ε chains, and **Hb Gower II** of two α and two ε chains.
+
+The developmental forms are of forensic significance in cases of concealment of pregnancy and illegal abortion, and in estimating fetal age.
+
+### Fetal haemoglobin (HbF)
+
+HbF is the principal haemoglobin of the fetus from about 10 weeks of gestation. At birth it coexists with HbA and forms about 60–80% of the total, falling to a low level after about 6 months.
+
+The molecule contains two α and two γ chains. The γ chains are of two kinds, which differ at the 136th amino acid: glycine in ᴳγ and alanine in ᴬγ. A mutant ᴬγ chain, designated ᵀγ, has threonine in place of isoleucine at position 75. About 10% of HbF is acetylated at the N-terminus (HbF₁).
+
+### Adult haemoglobin (HbA)
+
+HbA is the principal haemoglobin of healthy adults, with a molecular weight of 64,450 daltons. It is composed of two α and two β chains. Each chain holds one haem group, so the complete molecule contains four.
+
+| | α chain | β chain |
+|---|---|---|
+| Helical segments | 7 | 8 |
+| Amino acids | 141 | 146 |
+
+In adults the haemoglobins are present in the following proportions.
+
+| Haemoglobin | Share of the total | Chains |
 |---|---|---|
 | HbA (major) | 95–98% | α₂β₂ |
 | HbA₂ (minor) | 2–3% | α₂δ₂ |
 | HbF (minor) | Up to 2% | α₂γ₂ |
 
-## Adult haemoglobin (HbA)
-
-- The main Hb in healthy adults, made of 4 chains: 2 α and 2 β.
-- Every chain holds one haem group, so a complete HbA molecule has 4.
-- Molecular weight: 64,450 daltons.
-- The α chain has 7 helical segments and 141 amino acids.
-- The β chain has a similar structure, but with 8 helical segments and 146 amino acids.
-
-## Embryonic haemoglobin
-
-- **Hb Gower I:** 2 ζ and 2 ε chains
-- **Hb Gower II:** 2 α and 2 ε chains
-
-These are produced in the embryonic period by expression of the α, ζ and ε genes.
-
-In the fetal period, the ζ and ε genes are switched off and the γ gene is switched on, giving HbF (α₂γ₂). At the end of the fetal period, expression of the γ gene is replaced by the β gene, giving HbA. The α gene stays active throughout development.
-
-**Forensic significance**
-
-1. Concealment of pregnancy
-2. Illegal abortion
-3. Fetal age
-
-## Fetal haemoglobin (HbF)
-
-- The main Hb of the fetus from about 10 weeks of gestation.
-- At birth it is found together with HbA, and makes up about 60–80% of total Hb. It falls to a low level after about 6 months.
-- Contains 2 α chains and 2 γ chains. The γ chains differ at the 136th amino acid, which is either glycine (ᴳγ) or alanine (ᴬγ).
-- A mutant ᴬγ chain, called ᵀγ, has threonine instead of isoleucine at position 75.
-- About 10% of HbF is acetylated at the N-terminus (HbF₁).
-
 ## Minor haemoglobins
 
-HbA is not the only Hb in adult red cells. Minor types include HbA₂ and HbA₁ (HbA1a, HbA1b and HbA1c).
-
-- **HbA₂ (α₂δ₂):** its level can be altered by pathological conditions.
-- **HbA1c:** HbA with glucose attached. Below 5.7% in adults without diabetes.
+HbA₂ (α₂δ₂) is present throughout adult life, and its level can be altered by pathological conditions. HbA₁ comprises HbA1a, HbA1b and HbA1c. **HbA1c** is HbA to which glucose has become attached, and is below 5.7% in adults without diabetes.
 
 ## Haemoglobin variants
 
-HbS, HbC and HbE are less common forms. A genetic change alters the amino acids in the chain, which can affect how strongly Hb binds O₂, its structure and behaviour, how fast it is made, or how stable it is.
+HbS, HbC and HbE are less common forms in which a genetic change alters the amino acids of the chain. The change may affect the affinity of haemoglobin for oxygen, its structure and behaviour, the rate at which it is produced, or its stability.
 
-- **Disease-causing:** HbS causes sickle cell anaemia, a **haemoglobinopathy**.
-- **Usually mild:** two copies of the HbE gene cause a mild haemolytic anaemia.
-- **Non-pathological:** some other variants cause no detectable disease.
+The clinical effect varies widely. HbS causes sickle cell anaemia, a **haemoglobinopathy**. Two copies of the HbE gene cause a mild haemolytic anaemia. Some other variants produce no detectable disease.
 
-## Values checked against
+## References checked
 
 - UCSF Health: [Hemoglobin electrophoresis](https://www.ucsfhealth.org/medical-tests/hemoglobin-electrophoresis)
 - NIDDK: [The A1C Test & Diabetes](https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test)

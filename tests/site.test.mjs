@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import { mergeItems, parseFeed } from '../scripts/news-lib.mjs';
 
@@ -59,4 +59,9 @@ test('evidence files are complete and every case has its own address', () => {
 });
 test('fingerprint answers sit on the picture', () => {
   for (const p of load('prints.json').filter((x) => x.type === 'loop')) { assert.ok(p.ridges.length >= 5, p.id); for (const [x, y] of [p.core, p.delta, ...p.ridges]) assert.ok(x > 0 && x < 440 && y > 0 && y < 540, p.id); }
+});
+test('every interactive figure has a note, a heading and a module', () => {
+  const root = new URL('../src/', import.meta.url), src = readFileSync(new URL('lib/figs.ts', root), 'utf8');
+  const figs = [...src.matchAll(/id: '([^']+)'/g)].map((m) => m[1]); assert.ok(figs.length > 20); assert.equal(new Set(figs).size, figs.length);
+  const files = readdirSync(new URL('figs/', root)).map((f) => f.replace(/\.ts$/, '')).sort(); assert.deepEqual(files, [...figs].sort());
 });

@@ -1,19 +1,29 @@
 ---
 import Search from 'virtual:starlight/components/Search';
-import SiteTitle from 'virtual:starlight/components/SiteTitle';
 import SocialIcons from 'virtual:starlight/components/SocialIcons';
 import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
 import Kit from './Kit.astro';
 import Facts from './Facts.astro';
-import { base } from '../lib/notes';
-const links = [['notes', 'Notes'], ['cases', 'Cases'], ['lab', 'Lab'], ['news', 'News'], ['exams', 'Exams'], ['careers', 'Careers'], ['explore', 'Explore'], ['desk', 'My desk']];
+import { base, getSubjects } from '../lib/notes';
+import { worldAt } from '../lib/worlds';
+const links = [['notes', 'Notes'], ['lab', 'Lab'], ['cases', 'Cases'], ['news', 'News'], ['exams', 'Exams'], ['desk', 'My desk']];
+const pages = [['lab', 'Lab'], ['cases', 'Case files'], ['daily', 'Question of the day'], ['practice', 'Quiz'], ['revise', 'Revision cards'], ['glossary', 'Glossary'], ['facts', 'Facts'], ['explore', 'Explore by topic'], ['desk', 'My desk'], ['news', 'News'], ['exams', 'Exams'], ['careers', 'Careers'], ['about', 'About'], ['contact', 'Contact'], ['contribute', 'Contribute'], ['policies', 'Policies']];
 const here = Astro.url.pathname.slice(base.length).split('/')[0];
+const world = await worldAt(Astro.url.pathname), subjects = await getSubjects();
 ---
-<div class="fwc-bar">
-  <SiteTitle />
+<div class="bar" data-world={world}>
+  <a class="brand" href={base}><img src={`${base}logo.webp`} alt="" width="84" height="84" />Forensic with Clarity</a>
   <nav aria-label="Main">{links.map(([slug, n]) => <a href={`${base}${slug}/`} aria-current={here === slug ? 'true' : undefined}>{n}</a>)}</nav>
   <div class="find"><Search /></div>
-  <div class="extra"><span class="soc"><SocialIcons /></span><ThemeSelect /></div>
+  <button class="open" type="button" popovertarget="index">Index</button>
+</div>
+<div id="index" popover class="not-content" data-pagefind-ignore>
+  <div class="in">
+    <header><strong>Index</strong><button type="button" popovertarget="index">Close</button></header>
+    <nav class="pages" aria-label="Pages"><h2>Pages</h2><ul>{pages.map(([s, n]) => <li><a href={`${base}${s}/`} aria-current={here === s ? 'page' : undefined}>{n}</a></li>)}</ul></nav>
+    {[...subjects].sort((a, b) => a.notes.length - b.notes.length).map((s) => <nav aria-label={s.name}><h2><a href={`${base}notes/${s.slug}/`}>{s.name}</a></h2><ul>{s.notes.map((n) => <li><a href={`${base}${n.id}/`} data-note={n.id} aria-current={Astro.url.pathname === `${base}${n.id}/` ? 'page' : undefined}>{n.title}</a></li>)}</ul></nav>)}
+    <div class="foot"><ThemeSelect /><SocialIcons /></div>
+  </div>
 </div>
 <Facts />
 <Kit />

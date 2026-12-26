@@ -1,8 +1,7 @@
 ---
 import { base } from '../lib/notes';
-const here = Astro.url.pathname.slice(base.length).split('/')[0];
 ---
-<nav class="fwc-tabs print:hidden" aria-label="Quick menu">{[['notes', 'Notes'], ['cases', 'Cases'], ['lab', 'Lab'], ['exams', 'Exams'], ['desk', 'My desk']].map(([s, n]) => <a href={`${base}${s}/`} aria-current={here === s ? 'true' : undefined}>{n}</a>)}</nav>
+
 <div data-base={base} hidden></div>
 <script>
   // Saving, sharing and offline reading. Everything stays in this browser.

@@ -1,54 +1,50 @@
 ---
 title: "Tracking, traffic and active surveillance"
-description: "Following people and vehicles, monitoring traffic, and watching CCTV live."
+description: "Tracking of people and vehicles, traffic monitoring, and the practice of live surveillance."
 sidebar:
   order: 13
 ---
 
-**Detection** finds something once. **Tracking** follows it over time, and sometimes across cameras.
+**Detection** establishes that an object is present at one moment. **Tracking** follows it through time, and sometimes from one camera to another.
 
-## Types of tracking
+## Forms of tracking
 
-| Type | What it does | Challenge |
+| Form | Function | Difficulty |
 |---|---|---|
-| **Indoor** | Follows people inside a building, and recognises the same person on different cameras | People hidden from view, and crowding |
+| **Indoor** | Follows people inside a building and recognises the same person on different cameras | People hidden from view, and crowding |
 | **Outdoor** | Follows people and vehicles across large open areas | Changes in size, light and weather, and long distances |
-| **PTZ auto-tracking** | One camera pans, tilts and zooms to follow a target by itself | Other areas may be left uncovered |
-| **Behaviour** | Studies movement over time to separate normal from unusual, such as running, fighting or a crowd scattering | |
+| **PTZ auto-tracking** | One camera pans, tilts and zooms to follow a target unaided | Other areas may be left uncovered |
+| **Behavioural** | Studies movement over time to separate normal from unusual conduct, such as running, fighting or a crowd scattering | |
 
-**Example:** at night, a PTZ camera follows a person who crossed a restricted line. The system logs their path for later review.
+At night, for instance, a PTZ camera may follow a person who has crossed a restricted line, while the system logs their path for later review.
 
 ## Traffic monitoring
 
-- Counts and classifies vehicles, and may estimate speed
-- Detects congestion and helps control signals
-- Detects danger: wrong-way driving, vehicles stopped where they should not be, erratic movement and accidents
-- Uses number plate recognition for enforcement and to find vehicles of interest
+Traffic systems count and classify vehicles and may estimate their speed. They detect congestion and help to control signals. They also detect danger, including wrong-way driving, vehicles stopped where they should not be, erratic movement and accidents. Number plate recognition is added for enforcement and to find vehicles of interest.
 
 ## Passive and active surveillance
 
-Active CCTV surveillance means footage is watched and analysed **as it is captured**, so that people can act at once.
+In active surveillance the footage is watched and analysed **as it is captured**, so that people can intervene at once.
 
 | | Passive | Active |
 |---|---|---|
-| **When** | Reviewed after the event | Watched as it happens |
-| **Goal** | Evidence and record | Prevention and quick response |
+| **Timing** | Reviewed after the event | Observed as it happens |
+| **Objective** | Evidence and record | Prevention and rapid response |
 | **Response** | Delayed | Immediate |
 
-**Ways of monitoring**
+### Methods of active monitoring
 
-- **Control room:** operators watch live feeds on a video wall.
-- **Analytics:** software raises alerts, so operators focus on flagged events.
-- **Remote:** authorised staff watch securely from another place.
-- **PTZ tracking:** an operator or the camera follows a target.
-- **Alarm verification:** an alarm or door event brings up the right camera.
-- **Patrol support:** live footage guides staff on the ground.
+| Method | Operation |
+|---|---|
+| Control room | Operators watch live feeds on a video wall |
+| Analytics | Software raises alerts, so that operators attend to flagged events |
+| Remote monitoring | Authorised staff watch securely from another place |
+| PTZ tracking | An operator or the camera itself follows a target |
+| Alarm verification | An alarm or door event brings up the relevant camera |
+| Patrol support | Live footage guides staff on the ground |
 
-**Example:** someone crosses a virtual line at a restricted laboratory entrance after 8 pm. The feed appears on the operator's screen at once.
+If someone crosses a virtual line at a restricted laboratory entrance after 8 pm, the feed appears on the operator's screen at once.
 
-## Where video analytics is going
+## Current directions
 
-- More deep learning and analysis inside the camera
-- Combining video with sound and other sensors
-- Predicting and understanding behaviour, and links with smart-city systems
-- More attention to privacy, regulation, bias and false alerts
+Analysis increasingly relies on deep learning and takes place inside the camera. Video is being combined with sound and other sensors, and systems are being developed to interpret and predict behaviour and to link with smart-city infrastructure. Privacy, regulation, bias and false alerts are receiving correspondingly more attention.

@@ -1,10 +1,6 @@
 ---
-import { base, getSubjects } from '../lib/notes';
+import Subject from './Subject.astro';
+import { getSubjects } from '../lib/notes';
 const subjects = await getSubjects();
 ---
-<div class="fwc-book not-content">
-  {subjects.map((s) => (
-    <section><h3><a href={`${base}notes/${s.slug}/`}>{s.name}</a></h3>
-      <ol>{s.notes.map((n) => <li><a href={`${base}${n.id}/`} data-note={n.id}>{n.title}</a></li>)}</ol></section>
-  ))}
-</div>
+{subjects.map((s) => <Subject s={s} />)}

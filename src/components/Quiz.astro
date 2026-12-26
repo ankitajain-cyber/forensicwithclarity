@@ -28,7 +28,7 @@ import { base } from '../lib/notes';
         const picked = set.querySelector<HTMLInputElement>('input:checked');
         const ok = picked?.value === set.dataset.correct;
         if (ok) right++;
-        set.querySelector('[data-verdict]')!.textContent = !picked ? 'Not answered.' : ok ? 'Correct.' : 'Not quite.';
+        set.querySelector('[data-verdict]')!.textContent = !picked ? 'Not answered.' : ok ? 'Correct.' : 'Incorrect.';
         set.querySelector<HTMLElement>('[data-answer]')!.hidden = false;
       });
       score.textContent = `You scored ${right} out of ${sets.length}.`;

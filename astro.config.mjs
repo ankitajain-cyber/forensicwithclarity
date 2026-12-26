@@ -16,9 +16,10 @@ export default defineConfig({
       title: 'Forensic with Clarity',
       description: 'Free, open-source forensic science notes, exam information, news and practice.',
       favicon: '/favicon.svg',
-      customCss: ['@fontsource/kalam/400.css', '@fontsource/kalam/700.css', '@fontsource-variable/playfair-display', './src/styles/custom.css', './src/styles/bench.css'],
+      customCss: ['@fontsource-variable/anek-latin/standard.css', './src/styles/base.css', './src/styles/note.css', './src/styles/parts.css', './src/styles/figs.css', './src/styles/print.css'],
       logo: { src: './src/assets/logo.webp', alt: '' },
-      components: { Header: './src/components/Header.astro', PageTitle: './src/components/PageTitle.astro', Footer: './src/components/Footer.astro' },
+      components: { Header: './src/components/Header.astro', PageTitle: './src/components/PageTitle.astro', Footer: './src/components/Footer.astro', MarkdownContent: './src/components/MarkdownContent.astro' },
+      routeMiddleware: './src/route.ts',
       social: [
         { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/forensicwithclarity/' },
         { icon: 'github', label: 'GitHub', href: repoUrl },

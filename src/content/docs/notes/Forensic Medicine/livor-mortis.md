@@ -1,54 +1,49 @@
 ---
 title: "Livor mortis"
-description: "Postmortem staining: development, fixation, colours and medico-legal importance."
+description: "Postmortem staining: its development, fixation, colour and medico-legal significance."
 sidebar:
   order: 6
 ---
 
-Livor mortis is the bluish or purplish-red colour that appears on the lowest parts of the body after death. When circulation stops, blood sinks under gravity into relaxed capillaries and venules. The upper parts look pale.
-
-**Other names:** postmortem staining, lividity, hypostasis.
+Livor mortis is the bluish or purplish-red discolouration that appears on the dependent parts of the body after death. Once circulation has stopped, blood settles under gravity into the relaxed capillaries and venules of the lowest regions, while the upper surfaces become pale. It is also known as postmortem staining, lividity or hypostasis.
 
 ![Side view of a body lying on its back. The upper side is pale, the lower side is purple, and areas pressed on the table stay pale.](./livor-body.svg)
 
-## Development
+## Development and fixation
 
-| Time after death | Change |
+| Time after death | Stage |
 |---|---|
 | 30 min – 1 hour | Patches 1–2 cm across |
-| 3–4 hours | Patches grow and join |
+| 3–4 hours | Patches enlarge and coalesce |
 | 5–6 hours | Well developed |
 | 8–12 hours | Fixed |
 
-- **Blanching:** before fixation, thumb pressure makes the area pale and the colour returns on release.
-- **Fixation:** red cells break down and pigment stains the tissue, so the colour no longer shifts. It is earlier in hot weather.
-- **Contact pallor (contact flattening):** areas pressed against a surface stay pale because their vessels are squeezed shut.
-- **More marked:** when there is more blood, or it stays fluid for longer.
+Before fixation the blood is still within the vessels. Pressure with the thumb displaces it, and the area **blanches** until the pressure is released. Later the red cells break down and their pigment stains the surrounding tissue, so that the colour can no longer be shifted. This is **fixation**, and it occurs earlier in hot weather.
+
+Areas in firm contact with a surface remain pale because their vessels are compressed. This is **contact pallor**, or contact flattening, and its outline can record the surface on which the body lay. Staining is more marked when the volume of blood is greater or when the blood remains fluid for longer.
 
 ## Colour
 
-| Colour | Suggests |
+| Colour | Association |
 |---|---|
-| Reddish-purple | Usual colour |
+| Reddish-purple | The usual appearance |
 | Bluish-purple | Asphyxia |
 | Cherry red | Carbon monoxide |
 | Bright red | Cyanide |
-| Pink | Hypothermia, refrigeration, body recovered from cold water |
+| Pink | Hypothermia, refrigeration, or recovery from cold water |
 | Brown | Chlorates, aniline, phosphorus |
 | Bluish-green | Hydrogen sulphide |
 
-Colour is only a clue. Toxicology is needed to confirm a poison.
+Colour raises a possibility and directs further testing. Toxicological analysis is required before any poison is named as the cause.
 
-## Medico-legal importance
+## Medico-legal significance
 
-- A sign of death
-- Rough estimate of time since death
-- Position of the body after death
-- Possible cause of death, from the colour
-- **Whether the body was moved:** staining that does not match the position suggests movement after fixation. Two patterns suggest movement before it was complete.
+Livor mortis is a sign of death. It permits a rough estimate of the time since death, indicates the position of the body after death, and may suggest the cause through its colour.
 
-**In hanging:** staining collects in the hands, forearms, legs and feet, called **glove and stocking** distribution.
+Its particular value lies in showing **whether the body was moved**. Staining that does not correspond to the position in which the body is found suggests movement after fixation. Two separate patterns suggest movement before fixation was complete.
 
-## Points checked against
+In hanging, staining collects in the hands, forearms, legs and feet, a pattern described as the **glove and stocking** distribution.
 
-- StatPearls: [NBK554464](https://www.ncbi.nlm.nih.gov/books/NBK554464/) and [NBK539741](https://www.ncbi.nlm.nih.gov/books/NBK539741/), articles on changes after death
+## References checked
+
+- StatPearls: [NBK554464](https://www.ncbi.nlm.nih.gov/books/NBK554464/) and [NBK539741](https://www.ncbi.nlm.nih.gov/books/NBK539741/), articles on postmortem changes

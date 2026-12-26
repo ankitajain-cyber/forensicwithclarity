@@ -1,0 +1,57 @@
+/* ---------- Reading pages ---------- */
+.sl-markdown-content { counter-reset: s; }
+.sl-markdown-content > :is(p, ul, ol, blockquote, h2, h3, h4, .sl-heading-wrapper, .starlight-aside) { max-width: var(--col); }
+.sl-markdown-content :is(h2, h3, h4) { color: var(--ink); } .sl-markdown-content h2 { font-size: clamp(1.6rem, 3.4vw, 2.15rem); }
+.sl-markdown-content > .sl-heading-wrapper.level-h2:not(:first-child) { margin-top: 3.4rem; } .sl-markdown-content > .sl-heading-wrapper.level-h3 { margin-top: 2.2rem; }
+.sl-markdown-content a:not(.not-content, .not-content *) { color: var(--accent); font-weight: 560; text-decoration: underline 2px; text-underline-offset: 0.2em; text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); } .sl-markdown-content a:not(.not-content, .not-content *):hover { background: var(--mark); color: var(--on-mark); }
+[data-world='cctv'] .sl-markdown-content a:not(.not-content, .not-content *), html:has([data-world='cctv']) .sl-markdown-content a:not(.not-content, .not-content *) { text-decoration-color: #d9a800; text-decoration-thickness: 3px; }
+.sl-markdown-content strong:not(.not-content, .not-content *) { font-weight: 700; color: var(--ink); }
+.sl-markdown-content blockquote { border: 0; margin-block: 1.6rem; padding: 1.1rem 1.4rem; background: var(--soft); font-size: 1.2rem; line-height: 1.4; font-weight: 560; } .sl-markdown-content blockquote strong { font-weight: 700; }
+.sl-markdown-content ol:not(.not-content, .not-content *) { list-style: none; padding: 0; counter-reset: n; } .sl-markdown-content ol:not(.not-content, .not-content *) > li { counter-increment: n; position: relative; padding-inline-start: 3.1rem; margin-top: 0.85rem; min-height: 2.1rem; }
+.sl-markdown-content ol:not(.not-content, .not-content *) > li::before { content: counter(n); position: absolute; inset-inline-start: 0; top: -0.1rem; width: 2.05rem; height: 2.15rem; display: grid; place-items: center; background: var(--mark); color: var(--on-mark); font-weight: 780; font-size: 1.12rem; line-height: 1; clip-path: polygon(14% 0, 86% 0, 100% 100%, 0 100%); }
+.sl-markdown-content ul:not(.not-content, .not-content *) { list-style: none; padding: 0; } .sl-markdown-content ul:not(.not-content, .not-content *) > li { position: relative; padding-inline-start: 1.3rem; margin-top: 0.45rem; } .sl-markdown-content ul:not(.not-content, .not-content *) > li::before { content: ''; position: absolute; inset-inline-start: 0; top: 0.62em; width: 0.62rem; height: 0.28rem; background: var(--accent); }
+.sl-markdown-content img:not(.not-content, .not-content *) { width: min(100%, 43rem); height: auto; border: 0; }
+@media screen { .sl-markdown-content img[data-print] { display: none; } }
+.starlight-aside { border: 0; background: var(--mark) !important; color: var(--on-mark) !important; padding: 1.1rem 1.4rem; } .starlight-aside * { color: inherit !important; }
+
+/* Tables: ruled like a printed reference, with a cover for self-testing. */
+.tbl { margin-block: 1.8rem; max-width: 62rem; } .tbl .cover { float: inline-end; font: inherit; font-size: 1rem; font-weight: 640; min-height: 2.75rem; background: none; border: 0; padding: 0 0.2rem; color: var(--ink); cursor: pointer; text-decoration: underline 2px var(--mark); text-underline-offset: 0.3em; } .tbl .cover:hover { background: var(--mark); color: var(--on-mark); }
+.tbl .scroll { clear: both; overflow-x: auto; position: relative; }
+.sl-markdown-content table:not(.not-content, .not-content *) { display: table; width: 100%; border-collapse: collapse; margin: 0; font-size: 1.02rem; line-height: 1.45; border-top: 4px solid var(--ink); border-bottom: 4px solid var(--ink); background: none; }
+.sl-markdown-content :is(th, td):not(.not-content, .not-content *) { padding: 0.72rem 1.4rem 0.72rem 0; border: 0; border-bottom: 1px solid var(--line); vertical-align: top; text-align: start; min-width: 8rem; }
+.sl-markdown-content th:not(.not-content, .not-content *) { font-weight: 640; color: var(--mute); border-bottom: 2px solid var(--ink); } .sl-markdown-content tr:nth-child(2n):not(.not-content, .not-content *) { background: none; }
+.sl-markdown-content td:first-child:not(.not-content, .not-content *) { font-weight: 660; color: var(--ink); } .sl-markdown-content tbody tr:hover:not(.not-content, .not-content *) { background: var(--soft); }
+.sl-markdown-content tbody tr:last-child td:not(.not-content, .not-content *) { border-bottom: 0; }
+.tbl.covered tbody td:not(:first-child):not(.shown) { cursor: pointer; } .tbl.covered tbody td:not(:first-child):not(.shown) > * { visibility: hidden; }
+.tbl.covered tbody td:not(:first-child):not(.shown) { color: transparent; background: repeating-linear-gradient(-45deg, var(--soft) 0 8px, color-mix(in srgb, var(--ink) 18%, var(--bg)) 8px 16px); background-clip: content-box; }
+@media (max-width: 40rem) {
+  /* Wide tables become labelled blocks on a phone, so nothing has to be scrolled sideways. */
+  .tbl.stack table, .tbl.stack tbody, .tbl.stack tr, .tbl.stack td { display: block !important; } .tbl.stack thead { position: absolute; width: 1px; clip-path: inset(50%); height: 1px; overflow: hidden; }
+  .tbl.stack tbody tr { padding: 0.8rem 0; border-bottom: 1px solid var(--line); } .tbl.stack td { border: 0 !important; padding: 0.12rem 0 !important; min-width: 0 !important; } .tbl.stack td:first-child { font-size: 1.15rem; padding-bottom: 0.25rem !important; } .tbl.stack td:empty { display: none !important; }
+  .tbl.stack td[data-h]:not(:first-child)::before { content: attr(data-h); display: block; font-size: 0.94rem; color: var(--mute); font-weight: 560; margin-top: 0.35rem; }
+}
+
+/* Glossary terms open a definition in place. */
+.term { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: help; border-bottom: 2px dotted var(--accent); line-height: inherit; } .term:hover { background: var(--mark); color: var(--on-mark); }
+#term { position: absolute; margin: 0; border: 0; max-width: min(22rem, calc(100vw - 2rem)); padding: 1rem 1.2rem; background: var(--mark); color: var(--on-mark); font-size: 1.05rem; line-height: 1.4; } #term strong { display: block; font-size: 1.2rem; } #term a { color: inherit; font-weight: 700; }
+
+/* ---------- Reading bar. One instrument per subject. ---------- */
+.reader { position: fixed; inset: auto 0 0; z-index: 9; height: 3.5rem; display: flex; align-items: stretch; background: var(--field-2); color: #fff; }
+.reader button { flex: none; font: inherit; font-weight: 700; min-width: 4.6rem; border: 0; background: var(--mark); color: #14110a; cursor: pointer; } .reader button:hover { background: #fff; }
+.reader .now { flex: none; align-self: center; padding-inline: 1rem; font-variant-numeric: tabular-nums; font-weight: 640; min-width: 6.3rem; } .reader .where { display: none; }
+.reader .track { position: relative; flex: 1; min-width: 0; cursor: pointer; margin-inline-end: 1rem; } .reader ol { list-style: none; margin: 0; padding: 0; position: absolute; inset: 0; }
+.reader li a { position: absolute; top: 0; bottom: 0; width: 1.6rem; margin-inline-start: -0.8rem; z-index: 2; } .reader li a::before { content: ''; position: absolute; inset-inline: 0.7rem; top: 0.9rem; bottom: 0.9rem; background: #fff; } .reader li a:hover::before, .reader li a[aria-current]::before { background: var(--mark); inset-inline: 0.6rem; }
+.reader li span { position: absolute; bottom: 100%; left: 50%; translate: -50% 0; background: var(--mark); color: #14110a; font-weight: 640; padding: 0.4rem 0.8rem; white-space: nowrap; opacity: 0; pointer-events: none; } .reader li a:is(:hover, :focus-visible) span { opacity: 1; } .reader li.end span { left: auto; right: 0; translate: 0 0; } .reader li.start span { left: 0; translate: 0 0; }
+.reader .fill { position: absolute; left: 0; top: 50%; translate: 0 -50%; height: 0.8rem; width: 100%; transform-origin: left; }
+.reader .base { position: absolute; inset-inline: 0; top: 50%; translate: 0 -50%; height: 0.8rem; background: #ffffff2b; }
+.reader .fill i { position: absolute; inset: 0; background: var(--mark); transform: scaleX(var(--p, 0)); transform-origin: left; }
+@media (min-width: 60rem) { .reader .where { display: block; align-self: center; width: 16rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding-inline-end: 1rem; } }
+/* Medicine: a clock of hours, with a scale. */
+[data-world='medicine'] .reader .base { background: repeating-linear-gradient(90deg, #fff 0 1.4%, #2a1228 1.4% 2.8%); opacity: 0.32; height: 0.9rem; } [data-world='medicine'] .reader .fill i { background: #d98fc6; }
+/* Biology: blood rising in a capillary tube. */
+[data-world='biology'] .reader .base { height: 1.2rem; border-radius: 1rem; background: #ffffff30; box-shadow: inset 0 0 0 2px #ffffffa0; } [data-world='biology'] .reader .fill { height: 1.2rem; clip-path: inset(3px round 1rem); } [data-world='biology'] .reader .fill i { background: #ff4a4f; }
+/* CCTV: the playback bar of a recorder. */
+[data-world='cctv'] .reader .base { height: 100%; background: repeating-linear-gradient(90deg, #ffffff26 0 1px, transparent 1px 2%); } [data-world='cctv'] .reader .fill { height: 100%; } [data-world='cctv'] .reader .fill i { background: #2f6fed59; border-inline-end: 0; } [data-world='cctv'] .reader .head { position: absolute; top: 0; bottom: 0; width: 3px; background: #ff3b30; left: calc(var(--p, 0) * 100%); }
+@media (max-width: 40rem) { .reader { height: 3.25rem; } .reader .now { min-width: 0; padding-inline: 0.8rem; } }
+.reader { overflow-x: clip; }
+@media (max-width: 50rem) { .sl-markdown-content > table:not(.not-content, .not-content *) { display: block; overflow-x: auto; } }

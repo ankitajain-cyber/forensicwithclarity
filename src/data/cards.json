@@ -7,16 +7,16 @@
         "a": "Clinical forensic medicine."
       },
       {
-        "q": "What must you do before moving anything at a scene?",
-        "a": "Photograph it."
+        "q": "What must be done before anything at a scene is moved?",
+        "a": "It must be photographed."
       },
       {
         "q": "What does FRO stand for?",
         "a": "First responding officer."
       },
       {
-        "q": "Should you clean a body before photographing it?",
-        "a": "No. Never clean it or change its condition before it is recorded."
+        "q": "May a body be cleaned before it is photographed?",
+        "a": "No. Its condition must not be altered before it has been recorded."
       }
     ]
   },
@@ -36,7 +36,7 @@
         "a": "No. That is the traditional English rule."
       },
       {
-        "q": "The person survives. What happens to the statement?",
+        "q": "The person survives. What is the status of the statement?",
         "a": "It is no longer a dying declaration, but can corroborate their evidence under Section 160 BSA."
       }
     ]
@@ -53,7 +53,7 @@
         "a": "Coma, syncope and asphyxia."
       },
       {
-        "q": "Cause or manner: which one is 'suicide'?",
+        "q": "Is 'suicide' a cause or a manner of death?",
         "a": "Manner."
       },
       {
@@ -66,7 +66,7 @@
     "note": "forensic-medicine/signs-of-death",
     "cards": [
       {
-        "q": "Which test ties a finger to check circulation?",
+        "q": "Which test of circulation uses a ligature around a finger?",
         "a": "Magnus's test."
       },
       {
@@ -95,12 +95,12 @@
         "a": "The rectum."
       },
       {
-        "q": "A body fell from 37 °C to 30 °C at 0.7 °C per hour. How long?",
+        "q": "A body fell from 37 °C to 30 °C at 0.7 °C per hour. How long has elapsed?",
         "a": "About 10 hours."
       },
       {
         "q": "What is postmortem caloricity?",
-        "a": "A rise in body temperature for a while after death."
+        "a": "A temporary rise in body temperature after death."
       }
     ]
   },
@@ -117,7 +117,7 @@
       },
       {
         "q": "Why are pressed areas pale?",
-        "a": "Their vessels are squeezed shut, so blood cannot collect there."
+        "a": "Their vessels are compressed, so blood cannot collect in them."
       },
       {
         "q": "Staining does not match the body's position. What does it suggest?",
@@ -175,7 +175,7 @@
         "a": "Adipocere."
       },
       {
-        "q": "Give another name for adipocere.",
+        "q": "By what other names is adipocere known?",
         "a": "Grave wax, corpse wax or mortuary wax."
       },
       {

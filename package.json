@@ -18,8 +18,7 @@
   "dependencies": {
     "@astrojs/markdown-remark": "^7.4.0",
     "@astrojs/starlight": "^0.43.4",
-    "@fontsource-variable/playfair-display": "^6.0.0",
-    "@fontsource/kalam": "^5.3.1",
+    "@fontsource-variable/anek-latin": "^6.0.0",
     "@sveltia/cms": "5.24.0",
     "astro": "^7.5.3",
     "fast-xml-parser": "^5.12.2",

@@ -1,58 +1,50 @@
 ---
 title: "CCTV basics"
-description: "What CCTV is, how it works, its parts, and what it can and cannot show."
+description: "The definition of CCTV, the path of a signal through the system, and the evidential value and limits of footage."
 sidebar:
   order: 1
 ---
 
-CCTV (closed-circuit television) is a video surveillance system that sends camera signals only to chosen devices, such as monitors, recorders or authorised network users. It is not broadcast openly.
+Closed-circuit television (CCTV) is a video surveillance system in which camera signals are sent only to selected devices, such as monitors, recorders or authorised network users. Unlike a television broadcast, the signal is not openly available. A system may be analogue or IP-based, wired or wireless, or a hybrid of these.
 
-A system may be analogue, IP-based, wired, wireless or a mix (hybrid).
-
-## How it works
+## The path of the signal
 
 ![Five steps in order: capture, process, transmit, record and view](./cctv-chain.svg)
 
-1. **Capture:** the lens directs light onto an image sensor, which turns it into an electrical signal.
-2. **Process:** the camera's electronics process the signal. Digital cameras convert it to digital data and may compress it.
-3. **Transmit:** video travels over coaxial cable, Ethernet, fibre-optic cable or a wireless link.
-4. **Record:** a DVR, NVR, server or storage in the camera saves the video.
-5. **View:** a monitor or authorised workstation shows live or recorded video, and can export it.
+1. **Capture.** The lens directs light onto an image sensor, which converts it into an electrical signal.
+2. **Processing.** The camera's electronics process the signal. A digital camera converts it to digital data and may compress it.
+3. **Transmission.** The video travels over coaxial cable, Ethernet, fibre-optic cable or a wireless link.
+4. **Recording.** A DVR, an NVR, a server or storage within the camera saves the video.
+5. **Viewing.** A monitor or authorised workstation displays live or recorded video and can export it.
 
-## Main components
+## Components
 
-| Component | What it does |
+| Component | Function |
 |---|---|
-| Lens | Collects and focuses light, and sets the field of view |
-| Image sensor | Turns light into electrical signals (CCD or CMOS) |
+| Lens | Collects and focuses light, and determines the field of view |
+| Image sensor | Converts light into electrical signals (CCD or CMOS) |
 | Processing electronics | Process the image, and encode or compress it in digital systems |
-| Transmission medium | Carries the video: coaxial, Ethernet, fibre or wireless |
-| DVR, NVR or server | Records video, and manages schedules and playback |
-| Storage | Keeps recordings: hard disk, SSD, camera memory, NAS, server or cloud |
-| Monitoring station | Shows live and recorded footage, with controlled access and export |
-| Network and power | Connect and power the devices, for example with PoE |
+| Transmission medium | Carries the video by coaxial cable, Ethernet, fibre or wireless link |
+| DVR, NVR or server | Records video and manages schedules and playback |
+| Storage | Holds recordings on hard disk, SSD, camera memory, NAS, server or cloud |
+| Monitoring station | Displays live and recorded footage, with controlled access and export |
+| Network and power | Connect and supply the devices, for example through PoE |
 
-Each part can be a source of evidence, and can also fail. Understand the whole system before collecting anything from it.
+Every component is a potential source of evidence and also a potential point of failure. The examiner should therefore understand the whole system before acquiring anything from it.
 
-## Forensic importance
+## Evidential value
 
-- Helps show what is visible, where and when an event may have happened, and the order of actions.
-- Supports investigation of theft, assault, vandalism, accidents and unauthorised entry.
+Footage can help to show what was visible, where and when an event may have occurred, and the order in which actions took place. It supports the investigation of theft, assault, vandalism, accidents and unauthorised entry.
 
 ## Limitations
 
-- Its value depends on image quality, camera position, lighting and unbroken recording.
-- The time shown may be wrong.
-- Faces or objects may be hidden.
-- CCTV does not identify a person automatically or prove intent. Conclusions must stay within what the footage and other evidence support.
+The value of a recording depends on image quality, camera position, lighting and continuity. Faces or objects may be obscured, and the displayed time may be wrong.
 
-## What the examiner should record
+Footage does not by itself identify a person or prove intent. Conclusions must remain within what the recording and the other evidence can support.
 
-- Camera or channel, and recorder
-- Time range, and how far the clock is from the correct time
-- Export method and file format
-- Any processing done
+## Particulars to be recorded by the examiner
 
-## Quick revision
-
-**Capture → Process → Transmit → Record → View**
+- the camera or channel, and the recorder
+- the time range, and the difference between the system clock and the correct time
+- the method of export and the file format
+- any processing carried out

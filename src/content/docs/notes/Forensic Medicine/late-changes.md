@@ -1,37 +1,40 @@
 ---
 title: "Adipocere, mummification and skeletonisation"
-description: "Late changes that preserve or reduce the body."
+description: "The late postmortem changes: the conditions that favour each, and their evidential value."
 sidebar:
   order: 9
 ---
 
+The environment determines which late change a body undergoes. Two of the three preserve it.
+
 | | Adipocere | Mummification | Skeletonisation |
 |---|---|---|---|
-| What happens | Fat turns into a waxy substance | Body dries and shrivels | Soft tissue is lost |
-| Conditions | Warm, moist, little air | Hot, dry, moving air | Varies widely |
-| Features kept | Yes | Yes | No |
+| Process | Body fat is converted to a waxy substance | The body dries and shrivels | Soft tissue is lost |
+| Conditions | Warm and moist, with little air | Hot and dry, with moving air | Varied |
+| Features preserved | Yes | Yes | No |
 
 ## Adipocere
 
-Also called grave wax, corpse wax or mortuary wax. From *adipo* (fat) and *cere* (wax).
+Adipocere is also known as grave wax, corpse wax or mortuary wax. The name combines *adipo* (fat) and *cere* (wax).
 
-**Mechanism**
+### Mechanism
 
-1. Body fat (triglycerides) is broken down by water: **hydrolysis**.
-2. Unsaturated fatty acids, such as oleic acid, are converted to saturated ones: **hydrogenation**.
-3. The result is mainly palmitic acid, with stearic and hydroxystearic acids.
+The triglycerides of body fat are first split by water (**hydrolysis**). Unsaturated fatty acids such as oleic acid are then converted to saturated ones (**hydrogenation**). The product consists mainly of palmitic acid, with stearic and hydroxystearic acids.
 
-| | Fresh | Old |
+### Properties
+
+| | Recent | Old |
 |---|---|---|
-| Texture | Soft, moist | Dry, brittle, cracked |
+| Texture | Soft and moist | Dry, brittle and cracked |
 | Colour | White, translucent | Yellowish |
 
-It floats in water, does not dissolve in it, and burns with a faint yellow flame.
+Adipocere floats on water but does not dissolve in it, and burns with a faint yellow flame. It is commonly found on the face, breasts, buttocks and abdomen.
 
-- **Common sites:** face, breasts, buttocks, abdomen
-- **Time:** may begin within about a week in hot, humid conditions. In temperate climates it starts at about 3 weeks and takes 3 months or more.
+### Time and conditions
 
-| Favours | Slows |
+In hot and humid conditions it may begin within about a week. In temperate climates it starts at about 3 weeks and takes 3 months or more.
+
+| Favours formation | Hinders formation |
 |---|---|
 | Warmth and moisture | Cold |
 | Body fat | Moving air |
@@ -40,30 +43,26 @@ It floats in water, does not dissolve in it, and burns with a faint yellow flame
 
 ## Mummification
 
-Rapid drying and shrivelling of the body, with its features preserved.
+Mummification is the rapid drying and shrivelling of the body with preservation of its features. It is favoured by hot, dry surroundings, moving air, and dry sandy soil that absorbs fluid. Chronic poisoning by arsenic or antimony is also said to favour it.
 
-- **Favoured by:** hot, dry surroundings, moving air, and dry sandy soil that absorbs fluid. Chronic arsenic or antimony poisoning is also said to favour it.
-- **Appearance:** thin, stiff, brittle and almost odourless. Skin is dry, leathery and rusty-brown to black, and stretched tightly over the bones.
-- **Starts in:** exposed parts such as the face, hands and feet
-- **Internal organs:** shrunken, hard and dark, and may not be recognisable
-- **Time:** usually 3–12 months, but can be shorter in very hot, dry places
+It begins in exposed parts such as the face, hands and feet. The body becomes thin, stiff, brittle and almost odourless, and the skin is dry, leathery, rusty-brown to black, and stretched tightly over the bones. The internal organs are shrunken, hard and dark, and may not be recognisable.
+
+The process usually takes 3–12 months, though it may be shorter in very hot, dry places.
 
 ## Skeletonisation
 
-Loss of soft tissue until only the skeleton remains. Teeth, hair and nails may also last for years.
+Skeletonisation is the loss of soft tissue until only the skeleton remains. Teeth, hair and nails may also persist for years.
 
-- The time varies greatly, from weeks to years.
-- It is usually faster when a body is exposed, warm and reached by insects or animals.
-- It is usually slower in buried bodies, often taking a year or more.
+The time required varies greatly, from weeks to years. It is usually shorter when the body is exposed, warm and accessible to insects or animals. It is longer in buried bodies, often a year or more.
 
-## Medico-legal importance
+## Medico-legal significance
 
-- **Identification:** adipocere and mummification can preserve features. Bones and teeth can help show age and sex.
-- **Injuries:** may still be visible
-- **Time since death:** rough estimate only
-- **Place:** may show where the body was kept
+- **Identification.** Adipocere and mummification may preserve the features. In skeletal remains, bones and teeth can indicate age and sex.
+- **Injury.** Injuries may still be visible.
+- **Time since death.** Only a rough estimate is possible.
+- **Place.** The type of change may indicate the environment in which the body was kept.
 
-## Points checked against
+## References checked
 
 - PubMed: [A practical review of adipocere](https://pubmed.ncbi.nlm.nih.gov/33596512/)
 - Texas State University: [Decomposition handout](https://docs.gato.txst.edu/689062/Decomposition%20Handout%202024.pdf)

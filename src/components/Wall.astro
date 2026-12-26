@@ -1,0 +1,7 @@
+---
+/** The CCTV subject as a monitor wall. Each camera leads to one note. */
+import { base } from '../lib/notes';
+const { notes, first = false } = Astro.props;
+---
+<ol class="wall not-content">{notes.map((n: any, i: number) => <li class:list={[i === 0 && first && 'big']}><a href={`${base}${n.id}/`} data-note={n.id}><canvas data-street={n.id.split('/').pop()} width="640" height="360" aria-hidden="true"></canvas><strong>{n.title}</strong><span>{n.min} min</span>{i === 0 && first && <small>{n.text}</small>}</a></li>)}</ol>
+<script>import { mountStreets } from '../lib/street'; mountStreets();</script>

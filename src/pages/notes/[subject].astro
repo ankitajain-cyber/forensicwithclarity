@@ -1,24 +1,12 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import Art from '../../components/Art.astro';
-import NoteRows from '../../components/NoteRows.astro';
-import { base, getSubjects } from '../../lib/notes';
+import Subject from '../../components/Subject.astro';
+import { getSubjects } from '../../lib/notes';
 export async function getStaticPaths() {
   return (await getSubjects()).map((s) => ({ params: { subject: s.slug }, props: { s } }));
 }
 const { s } = Astro.props;
-const total = s.notes.reduce((n, x) => n + x.min, 0);
 ---
 <StarlightPage frontmatter={{ title: s.name, description: s.info.text, tableOfContents: false, editUrl: false, lastUpdated: false, prev: false, next: false }}>
-  <section class="fwc-subject-head not-content">
-    <div>
-      <p class="fwc-crumb"><a href={`${base}notes/`}>Notes</a></p>
-      <h1 id="_top">{s.name}</h1>
-      <p>{s.info.text}</p>
-      <p class="fwc-muted">{s.notes.length} notes, about {total} minutes of reading</p>
-      <a class="fwc-btn" href={`${base}${s.notes[0].id}/`}>Start with the first note</a>
-    </div>
-    <Art name={s.info.art} />
-  </section>
-  <NoteRows notes={s.notes} />
+  <Subject s={s} page />
 </StarlightPage>

@@ -79,7 +79,7 @@
       },
       {
         "clue": "The staining on the body is pink. A young officer says, 'That is poison.'",
-        "q": "What do you tell the officer?",
+        "q": "What is the correct reply?",
         "o": [
           "Yes, it must be cyanide",
           "Cold water can also make staining pink",
@@ -138,7 +138,7 @@
         "n": "forensic-medicine/livor-mortis"
       }
     ],
-    "end": "The pose told you about the heat, not about the man. The blood may say more. That is why the laboratory result matters most here."
+    "end": "The posture is evidence of heat, not of the man. The blood may reveal more. That is why the laboratory result matters most here."
   },
   {
     "slug": "hospital-statement",

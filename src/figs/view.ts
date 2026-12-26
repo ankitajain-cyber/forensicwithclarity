@@ -1,0 +1,17 @@
+import { h, pick, range, say, svg } from '../lib/ui';
+type K = 'dome' | 'bullet' | 'ptz' | 'fish';
+const CAM: Record<K, [number, number, string]> = { dome: [95, 420, 'A fixed view, though people below cannot easily tell where it points.'], bullet: [42, 760, 'A narrow, long view that suits a gate. Its direction is plain to everyone.'], ptz: [30, 900, 'It can turn to any part of the room and zoom, but it records only where it points at that moment.'], fish: [180, 640, 'Nearly the whole room is covered, at the cost of strong distortion.'] };
+const B = [[330, 150, 70, 130], [520, 250, 150, 34]], P = [[150, 300, 'Till'], [440, 90, 'Shelf'], [610, 330, 'Door'], [250, 90, 'Counter'], [470, 330, 'Aisle']] as [number, number, string][];
+export default function (el: HTMLElement) {
+  const art = svg('0 0 720 400', 'Plan of a shop seen from above, with the floor that the camera covers', `<rect width="720" height="400" class="room"/><rect x="20" y="20" width="680" height="360" fill="none" stroke="currentColor" stroke-width="8"/><path d="M590 380h80" stroke="var(--mark)" stroke-width="10"/><path data-fov class="fov"/>${B.map(([x, y, w, hh]) => `<rect x="${x}" y="${y}" width="${w}" height="${hh}" class="shelf"/>`).join('')}<g data-people>${P.map(([x, y, n]) => `<g transform="translate(${x} ${y})"><circle r="13"/><text y="34" text-anchor="middle">${n}</text></g>`).join('')}</g><g data-cam><circle r="16" fill="#14110a" stroke="#fff" stroke-width="3"/><path d="M8-8L26-13V13L8 8Z" fill="#14110a" stroke="#fff" stroke-width="3"/></g>`, 'plan'); const s = say(), out = h('p', { class: 'big', role: 'status' }), X = 32, Y = 32;
+  const hits = (x: number, y: number) => x < 24 || x > 696 || y < 24 || y > 376 || B.some(([a, b, w, hh]) => x > a && x < a + w && y > b && y < b + hh);
+  const cast = (deg: number, far: number) => { const a = (deg * Math.PI) / 180, c = Math.cos(a), d = Math.sin(a); let r = 0; while (r < far && !hits(X + c * (r + 4), Y + d * (r + 4))) r += 4; return r; };
+  const draw = () => {
+    const [w, far, t] = CAM[kind.v], mid = turn.v, from = mid - w / 2, to = mid + w / 2; let d = `M${X} ${Y}`, area = 0, last = -1; for (let a = from; a <= to + 0.01; a += 1) { const r = cast(a, far), q = (a * Math.PI) / 180; d += `L${(X + Math.cos(q) * r).toFixed(1)} ${(Y + Math.sin(q) * r).toFixed(1)}`; if (last >= 0) area += 0.5 * r * last * Math.sin(Math.PI / 180); last = r; }
+    art.querySelector('[data-fov]')!.setAttribute('d', `${d}Z`); art.querySelector('[data-cam]')!.setAttribute('transform', `translate(${X} ${Y}) rotate(${mid})`); const floor = 672 * 352 - B.reduce((n, b) => n + b[2] * b[3], 0); let seen = 0;
+    art.querySelectorAll('[data-people] g').forEach((g, i) => { const [x, y] = P[i], dx = x - X, dy = y - Y, r = Math.hypot(dx, dy), a = (Math.atan2(dy, dx) * 180) / Math.PI, on = a >= from && a <= to && cast(a, far) >= r - 6; g.setAttribute('class', on ? 'on' : ''); if (on) seen++; });
+    out.textContent = `${seen} of 5 people recorded`; s.textContent = `${Math.min(100, Math.round((area / floor) * 100))}% of the floor is in view. ${t}`;
+  };
+  const kind = pick<K>('Camera', [['dome', 'Dome'], ['bullet', 'Bullet'], ['ptz', 'PTZ'], ['fish', 'Fish-eye']], 'dome', () => draw()), turn = range('Direction', 0, 90, 1, 45, (v) => `${v}°`, () => draw());
+  el.append(out, art, h('div', { class: 'ctl' }, kind.el, turn.el), s, h('p', { class: 'note' }, 'Angles of view are typical values chosen for the exercise. The shelves create blind spots for every camera.')); draw();
+}

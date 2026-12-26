@@ -1,0 +1,30 @@
+import { h, say, svg } from '../lib/ui';
+type K = 'neutrophil' | 'eosinophil' | 'basophil' | 'lymphocyte' | 'monocyte' | 'platelet';
+const INFO: Record<K, [string, string, string]> = {
+  neutrophil: ['Neutrophil', 'A nucleus of 2–5 lobes joined by thin strands, with very fine, pale lilac granules', '60–70% of white cells. It engulfs bacteria.'], eosinophil: ['Eosinophil', 'A nucleus of 2 lobes, and cytoplasm packed with large red-orange granules', '2–4% of white cells. It acts against parasites such as worms.'],
+  basophil: ['Basophil', 'Large, deep blue-purple granules', '0.5–1% of white cells. It releases heparin, histamine and serotonin.'], lymphocyte: ['Lymphocyte', 'A round nucleus that leaves only a rim of sky-blue cytoplasm', '20–25% of white cells. It mediates immune responses.'],
+  monocyte: ['Monocyte', 'The largest cell, with a kidney-shaped nucleus and blue-grey, foamy cytoplasm', '3–8% of white cells. It is phagocytic.'], platelet: ['Platelet', 'A small cell fragment, 2–3 µm across, with no nucleus', 'It forms the plug that helps to arrest bleeding.'],
+};
+const U = 5.2; // drawing units per micrometre
+const dots = (n: number, r: number, size: number, col: string, seed: number) => Array.from({ length: n }, (_, i) => { const a = i * 2.4 + seed, d = r * Math.sqrt((i + 0.5) / n); return `<circle cx="${(Math.cos(a) * d).toFixed(1)}" cy="${(Math.sin(a) * d).toFixed(1)}" r="${size}" fill="${col}"/>`; }).join('');
+const cell = (k: K) => { const r = { neutrophil: 5.5, eosinophil: 5.6, basophil: 4.6, lymphocyte: 4.3, monocyte: 8, platelet: 1.35 }[k] * U; return {
+  neutrophil: `<circle r="${r}" fill="#f0dbe6"/>${dots(60, r * 0.88, 0.9, '#c9a5cf', 1)}<g fill="#5d2f7d"><circle cx="-12" cy="-7" r="8"/><circle cx="1" cy="-13" r="7.4"/><circle cx="13" cy="-3" r="8"/><circle cx="4" cy="11" r="7.6"/></g><path d="M-12-7L1-13 13-3 4 11" stroke="#5d2f7d" stroke-width="2.4" fill="none"/>`,
+  eosinophil: `<circle r="${r}" fill="#f6cdb9"/>${dots(66, r * 0.88, 2.5, '#e0492d', 2)}<path d="M-9-4Q0 4 9-4" stroke="#5d2f7d" stroke-width="6" fill="none"/><circle cx="-11" cy="-6" r="9.6" fill="#5d2f7d"/><circle cx="11" cy="-6" r="9.6" fill="#5d2f7d"/>`,
+  basophil: `<circle r="${r}" fill="#dccbe8"/><circle cx="-5" cy="-3" r="9" fill="#8a63ab"/><circle cx="7" cy="3" r="9" fill="#8a63ab"/>${dots(30, r * 0.86, 3.2, '#2b1a6b', 3)}`,
+  lymphocyte: `<circle r="${r}" fill="#9fd0ef"/><circle cx="-1" cy="0" r="${r * 0.82}" fill="#4d2a78"/>`,
+  monocyte: `<path d="M-38-8Q-34-40 2-42Q40-38 42-2Q38 36 6 42Q-34 38-38-8Z" fill="#b9c3d4"/>${dots(24, 34, 2.3, '#d5dce7', 4)}<path d="M-22-12Q-16-30 8-28Q28-22 28 0Q26 22 12 22Q4 16 10 4Q8-8-4-6Q-20-2-22-12Z" fill="#6a4391"/>`,
+  platelet: `<ellipse rx="${r}" ry="${r * 0.78}" fill="#b48fc4"/>${dots(5, r * 0.5, 0.9, '#7b4f94', 1)}` }[k]; };
+export default function (el: HTMLElement) {
+  const keys = Object.keys(INFO) as K[], art = svg('0 0 900 520', 'A stained blood smear under the microscope', '<rect width="900" height="520" fill="#fdf1ec"/><g data-red></g><g data-cells></g><g data-mark></g>', 'smear'), q = h('p', { class: 'big' }), s = say(), left = h('span', { class: 'left' }); let ask: K[] = [], found = 0, miss = 0;
+  const deal = () => {
+    const pts: [number, number, number][] = [], place = (r: number) => { for (let i = 0; i < 900; i++) { const x = 30 + Math.random() * 840, y = 30 + Math.random() * 460; if (pts.every(([a, b, c]) => Math.hypot(a - x, b - y) > c + r + 3)) { pts.push([x, y, r]); return [x, y]; } } return null; };
+    const big = [...keys.filter((k) => k !== 'platelet').map((k) => [k, k === 'monocyte' ? 46 : 32] as const), ['platelet', 9] as const, ['platelet', 9] as const, ['platelet', 9] as const].map(([k, r]) => { const p = place(r)!; return `<g class="hot" data-c="${k}" tabindex="0" role="button" aria-label="A cell" transform="translate(${p[0]} ${p[1]}) rotate(${Math.round(Math.random() * 360)})"><circle r="${Math.max(22, r)}" fill="transparent"/>${cell(k)}</g>`; }).join('');
+    let red = ''; for (let i = 0; i < 150; i++) { const p = place(19.5); if (!p) break; red += `<g transform="translate(${p[0]} ${p[1]})"><circle r="19.5" fill="#e58a80"/><circle r="8.5" fill="#f3b9af"/></g>`; }
+    art.querySelector('[data-red]')!.innerHTML = red; art.querySelector('[data-cells]')!.innerHTML = big; art.querySelector('[data-mark]')!.innerHTML = '';
+    art.querySelectorAll<SVGElement>('[data-c]').forEach((g) => { const go = () => hit(g); g.addEventListener('click', go); g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { go(); e.preventDefault(); } }); });
+    ask = [...keys].sort(() => Math.random() - 0.5); found = miss = 0; next();
+  };
+  const next = () => { if (found === ask.length) { q.textContent = miss ? `All six identified, with ${miss} ${miss === 1 ? 'error' : 'errors'}` : 'All six identified without error'; left.textContent = ''; again.hidden = false; return; } again.hidden = true; q.textContent = `${INFO[ask[found]][1]}.`; left.textContent = `${found + 1} of 6`; };
+  const hit = (g: SVGElement) => { if (found === ask.length) return; const k = g.dataset.c as K, [n, , f] = INFO[k]; if (k === ask[found]) { const t = g.getAttribute('transform')!.split(' rotate')[0]; art.querySelector('[data-mark]')!.innerHTML += `<g transform="${t}" pointer-events="none"><circle r="${k === 'monocyte' ? 52 : k === 'platelet' ? 18 : 40}" fill="none" stroke="#14110a" stroke-width="9"/><circle r="${k === 'monocyte' ? 52 : k === 'platelet' ? 18 : 40}" fill="none" stroke="#ffcd1a" stroke-width="5"/></g>`; s.replaceChildren(h('strong', {}, `${n}. `), f); found++; next(); } else { miss++; s.replaceChildren(h('strong', {}, `That is a ${n.toLowerCase()}. `), 'Compare it with the description and look again.'); } };
+  const again = h('button', { type: 'button', class: 'fwc-btn', onclick: () => { s.textContent = ''; deal(); }, hidden: true }, 'New field'); el.append(left, q, art, s, again, h('p', { class: 'note' }, 'White cells are shown far more often than in a real smear, where red cells make up 99% of the cells.')); deal();
+}

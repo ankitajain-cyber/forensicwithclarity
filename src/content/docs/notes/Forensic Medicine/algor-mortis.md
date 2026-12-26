@@ -1,57 +1,54 @@
 ---
 title: "Algor mortis"
-description: "Cooling of the body after death and how it helps estimate time since death."
+description: "The postmortem fall in body temperature, the factors that govern it, and its use in estimating time since death."
 sidebar:
   order: 5
 ---
 
-Algor mortis is the cooling of the body after death until it matches its surroundings. The body stops producing heat and can no longer control its temperature.
+Algor mortis is the cooling of the body after death until it reaches the temperature of its surroundings. Heat production ceases with metabolism, and the mechanisms that regulate body temperature in life no longer operate.
+
+## The cooling curve
 
 ![Curve showing a plateau, a rapid fall and then a slow fall towards the temperature of the surroundings](./cooling-curve.svg)
 
-*Core temperature follows an inverted S-shaped (sigmoid) curve*
+Core temperature does not fall in a straight line. It follows an inverted S-shaped, or sigmoid, curve with three phases.
 
-| Phase | What happens |
+| Phase | Core temperature |
 |---|---|
-| **Isothermic (plateau)** | Skin cools, but core temperature stays steady for a time |
-| **Intermediate** | Core temperature falls quickly |
-| **Terminal** | Cooling slows as the body nears the temperature of its surroundings |
+| **Isothermic (plateau)** | Remains steady for a time while the skin cools |
+| **Intermediate** | Falls rapidly |
+| **Terminal** | Falls slowly as the body approaches the temperature of its surroundings |
 
-The plateau occurs because heat moves slowly from the core to the surface, and the core still makes a little heat.
+The plateau has two explanations. Heat is conducted slowly from the core to the surface, and the core continues to generate a small amount of heat for a while after death.
 
-## Time since death
+## Estimating time since death
 
-Temperature is usually taken from the **rectum**.
+Temperature is usually measured in the **rectum**, and the interval is estimated from the fall:
 
 > **Time since death (hours) = (normal temperature − measured rectal temperature) ÷ rate of fall per hour**
 
-**Example:** at 0.7 °C per hour, a fall from 37 °C to 25 °C takes 12 ÷ 0.7 = about 17 hours.
+At a rate of 0.7 °C per hour, for example, a fall from 37 °C to 25 °C represents 12 ÷ 0.7, or about 17 hours.
 
-In India the rate is often taken as 0.4–0.7 °C per hour. This gives only a rough estimate, because the rate is not constant and the temperature at death may not have been normal.
+In India the rate is often taken as 0.4–0.7 °C per hour. The result is only an approximation, for two reasons. The rate is not constant, as the curve shows, and the temperature at the moment of death may not have been normal. It may have been raised by exercise, struggle, heat stroke or infection, or lowered by severe bleeding, shock, exposure to cold or depressant drugs.
 
-- **Higher at death:** exercise, struggle, heat stroke, infection
-- **Lower at death:** severe bleeding, shock, exposure to cold, depressant drugs
-
-## Factors affecting cooling
+## Factors affecting the rate of cooling
 
 | Factor | Effect |
 |---|---|
-| Surroundings | Faster in cold surroundings |
+| Surrounding temperature | Cooling is faster in cold surroundings |
 | Air movement | Faster in a well-ventilated room |
-| Humidity | Faster in moist air than dry air |
-| Body build | Slower with more fat, faster in thin people |
+| Humidity | Faster in moist air than in dry air |
+| Body build | Slower where body fat is abundant, faster in thin persons |
 | Age | Faster in children |
-| Sex | Often slower in females, because of more body fat |
-| Position | Slower when curled up |
+| Sex | Often slower in females, owing to a greater proportion of body fat |
+| Position | Slower when the body is curled up |
 | Clothing | Slows cooling |
-| Medium | Water : air : buried in earth = about 4 : 2 : 1 |
+| Medium | Water, air and earth cool the body in the approximate ratio 4 : 2 : 1 |
 
 ## Postmortem caloricity
 
-Body temperature **rises** for a while after death, by up to about 2 °C, before cooling starts.
+In some deaths the body temperature **rises** by up to about 2 °C before cooling begins. This is seen in asphyxia, heat stroke, pontine haemorrhage and severe infection, and in poisoning by alcohol, datura or strychnine. Failure to recognise it leads to an underestimate of the time since death.
 
-**Seen in:** asphyxia, heat stroke, pontine haemorrhage, severe infection, and poisoning by alcohol, datura or strychnine.
+## References checked
 
-## Points checked against
-
-- StatPearls: [NBK554464](https://www.ncbi.nlm.nih.gov/books/NBK554464/) and [NBK539741](https://www.ncbi.nlm.nih.gov/books/NBK539741/), articles on changes after death
+- StatPearls: [NBK554464](https://www.ncbi.nlm.nih.gov/books/NBK554464/) and [NBK539741](https://www.ncbi.nlm.nih.gov/books/NBK539741/), articles on postmortem changes

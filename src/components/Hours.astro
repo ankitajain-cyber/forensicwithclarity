@@ -1,0 +1,29 @@
+---
+/** The medicine notes laid on a scale of time since death. The scale is logarithmic: minutes on the left, years on the right. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props;
+// Hours, taken from the notes themselves. A note without an entry is listed above the scale.
+const SPAN: Record<string, [number, number]> = { death: [0.1, 3], 'signs-of-death': [0.1, 6], 'algor-mortis': [0.5, 30], 'livor-mortis': [0.5, 12], 'rigor-mortis': [1, 48], decomposition: [12, 168], 'late-changes': [168, 26000] };
+const A = Math.log10(0.1), Z = Math.log10(26000), at = (h: number) => ((Math.log10(h) - A) / (Z - A)) * 100;
+const key = (n: any) => n.id.split('/').pop();
+const timed = notes.filter((n: any) => SPAN[key(n)]), rest = notes.filter((n: any) => !SPAN[key(n)]);
+const ticks: [string, number][] = [['10 min', 1 / 6], ['1 hour', 1], ['12 hours', 12], ['2 days', 48], ['1 week', 168], ['3 months', 2190], ['3 years', 26000]];
+---
+<div class="hours not-content" data-hours data-a={A} data-z={Z}>
+  {rest.length > 0 && <ul class="before">{rest.map((n: any) => <li><a href={`${base}${n.id}/`} data-note={n.id}><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ul>}
+  <div class="scale" data-scale>
+    <ul class="ticks" aria-hidden="true">{ticks.map(([t, h]) => <li style={`left:${at(h)}%`}>{t}</li>)}</ul>
+    <ol>{timed.map((n: any) => { const [a, b] = SPAN[key(n)]; return <li><a href={`${base}${n.id}/`} data-note={n.id}><i style={`left:${at(a)}%;right:${100 - at(b)}%`}></i><strong style={at(a) < 55 ? `left:${at(a)}%` : `right:${100 - at(b)}%`}>{n.title}</strong></a></li>; })}</ol>
+    <div class="cursor" data-cursor hidden><span data-when></span></div>
+  </div>
+  <p class="read" data-read>Move along the scale to read the body at any hour. Spans are approximate and vary with conditions.</p>
+</div>
+<script>
+  import { signs } from '../lib/lab';
+  document.querySelectorAll<HTMLElement>('[data-hours]').forEach((root) => {
+    const s = root.querySelector<HTMLElement>('[data-scale]')!, cur = root.querySelector<HTMLElement>('[data-cursor]')!, when = root.querySelector<HTMLElement>('[data-when]')!, read = root.querySelector<HTMLElement>('[data-read]')!, a = Number(root.dataset.a), z = Number(root.dataset.z);
+    const name = (h: number) => (h < 1 ? `${Math.round(h * 60)} min` : h < 48 ? `${Math.round(h)} h` : h < 336 ? `${Math.round(h / 24)} days` : h < 1460 ? `${Math.round(h / 168)} weeks` : h < 17520 ? `${Math.round(h / 730)} months` : `${Math.round(h / 8760)} years`);
+    s.addEventListener('pointermove', (e) => { const r = s.getBoundingClientRect(), p = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)), h = 10 ** (a + p * (z - a)); cur.hidden = false; cur.style.left = `${p * 100}%`; when.textContent = name(h); const x = signs(h);
+      read.textContent = h <= 72 ? `At ${name(h)}, in a warm room in summer: ${x.temp}. Staining: ${x.livor.toLowerCase()}. Muscles: ${x.rigor.replace('Muscles loose', 'loose').replace(/^[A-Z]/, (m) => m.toLowerCase())}. ${x.decay}.` : h < 168 ? `At ${name(h)}: the abdomen may burst, the teeth loosen and the tissues liquefy.` : h < 2190 ? `At ${name(h)}: adipocere may be forming where it is warm and moist.` : `At ${name(h)}: mummification, established adipocere or a skeleton, depending on the surroundings.`; });
+  });
+</script>

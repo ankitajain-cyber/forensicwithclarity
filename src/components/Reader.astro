@@ -1,0 +1,65 @@
+---
+/** The bar at the foot of a note: sections, position and hands-free scrolling. */
+import { minutes } from '../lib/notes';
+import { worldAt } from '../lib/worlds';
+import glossary from '../data/glossary.json';
+import { base } from '../lib/notes';
+const { entry, headings } = Astro.locals.starlightRoute;
+const world = await worldAt(Astro.url.pathname);
+const h2 = headings.filter((h) => h.depth === 2);
+const terms = glossary.map((g) => [g.term, g.text, g.note && `notes/${g.note}` !== entry.id ? g.note : '']);
+---
+<div data-world={world} class="print:hidden not-content" data-pagefind-ignore>
+  <nav class="reader" aria-label="Sections of this note" data-min={minutes(entry.body)}>
+    <button type="button" data-play aria-label="Scroll at reading speed">Play</button><span class="now" data-now>0:00</span><span class="where" data-where></span>
+    <div class="track"><div class="base"></div><div class="fill"><i></i></div><div class="head"></div><ol>{h2.map((h) => <li><a href={`#${h.slug}`}><span>{h.text}</span></a></li>)}</ol></div>
+  </nav>
+</div>
+<div id="term" popover data-terms={JSON.stringify(terms)} data-base={base}></div>
+<script>
+  const bar = document.querySelector<HTMLElement>('.reader')!, body = document.querySelector<HTMLElement>('.sl-markdown-content')!;
+  const $ = (s: string) => bar.querySelector<HTMLElement>(s)!, total = Number(bar.dataset.min) * 60, links = [...bar.querySelectorAll<HTMLAnchorElement>('li a')];
+  const heads = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))!), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let top = 0, span = 1, playing = 0, last = 0, y = 0;
+  const measure = () => {
+    const r = body.getBoundingClientRect(); top = r.top + scrollY - 90; span = Math.max(1, r.height - innerHeight + 160);
+    links.forEach((a, i) => { const p = Math.min(1, Math.max(0, (heads[i].getBoundingClientRect().top + scrollY - top - 90) / span)); a.style.left = `${p * 100}%`; a.parentElement!.className = p > 0.7 ? 'end' : p < 0.2 ? 'start' : ''; }); draw();
+  };
+  const draw = () => {
+    const p = Math.min(1, Math.max(0, (scrollY - top) / span)); bar.style.setProperty('--p', String(p));
+    const s = Math.round(p * total), t = (n: number) => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`; $('[data-now]').textContent = `${t(s)} / ${t(total)}`;
+    let at = -1; heads.forEach((h, i) => { if (h.getBoundingClientRect().top < innerHeight * 0.4) at = i; });
+    links.forEach((a, i) => (i === at ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'))); $('[data-where]').textContent = at < 0 ? '' : links[at].textContent;
+  };
+  addEventListener('scroll', draw, { passive: true }); addEventListener('resize', measure); new ResizeObserver(measure).observe(body); measure();
+  $('.track').addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) return; const r = $('.track').getBoundingClientRect(); scrollTo({ top: top + ((e.clientX - r.left) / r.width) * span, behavior: calm ? 'auto' : 'smooth' }); });
+  const play = $('[data-play]'), stop = () => { playing = 0; play.textContent = 'Play'; document.documentElement.style.scrollBehavior = ''; };
+  const tick = (t: number) => { if (!playing) return; if (last) y += ((t - last) / 1000) * (span / total); last = t; scrollTo(0, y); if (y >= top + span) return stop(); playing = requestAnimationFrame(tick); };
+  play.addEventListener('click', () => { if (playing) return stop(); document.documentElement.style.scrollBehavior = 'auto'; y = scrollY; last = 0; play.textContent = 'Pause'; playing = requestAnimationFrame(tick); });
+  (['wheel', 'touchstart', 'keydown'] as const).forEach((k) => addEventListener(k, (e) => { if (playing && !(e.target as HTMLElement).closest?.('.reader')) stop(); }, { passive: true }));
+
+  // Tables: a cover for self-testing, and column names for the phone layout.
+  body.querySelectorAll<HTMLTableElement>('table').forEach((t) => {
+    if (t.closest('.not-content')) return;
+    const heads = [...t.querySelectorAll('thead th')].map((h) => h.textContent!.trim()), box = document.createElement('div'), scroll = document.createElement('div'), b = document.createElement('button');
+    box.className = `tbl${heads.length > 2 ? ' stack' : ''}`; scroll.className = 'scroll'; b.type = 'button'; b.className = 'cover print:hidden'; b.textContent = 'Cover and recall'; t.before(box); scroll.append(t); box.append(b, scroll);
+    const cells = [...t.querySelectorAll<HTMLElement>('tbody td:not(:first-child)')].filter((c) => c.textContent!.trim());
+    t.querySelectorAll('tbody tr').forEach((r) => [...r.children].forEach((c, i) => heads[i] && c.setAttribute('data-h', heads[i])));
+    b.addEventListener('click', () => { const on = box.classList.toggle('covered'); b.textContent = on ? 'Uncover all' : 'Cover and recall'; cells.forEach((c) => { c.classList.remove('shown'); if (on) { c.tabIndex = 0; c.setAttribute('role', 'button'); c.setAttribute('aria-label', 'Covered. Select to reveal.'); } else ['tabindex', 'role', 'aria-label'].forEach((k) => c.removeAttribute(k)); }); });
+    const show = (e: Event) => { const c = (e.target as HTMLElement).closest('td'); if (box.classList.contains('covered') && c && cells.includes(c)) { c.classList.add('shown'); ['role', 'aria-label'].forEach((k) => c.removeAttribute(k)); } };
+    t.addEventListener('click', show); t.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { show(e); e.preventDefault(); } });
+  });
+
+  // The first use of each glossary term opens its meaning.
+  const pop = document.getElementById('term')!, terms: string[][] = JSON.parse(pop.dataset.terms!);
+  const walk = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, (n) => (n.parentElement!.closest('a, button, h1, h2, h3, h4, th, .not-content, .sl-heading-wrapper, blockquote, td:first-child') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT));
+  const texts: Text[] = []; while (walk.nextNode()) texts.push(walk.currentNode as Text);
+  const title = document.querySelector('h1')!.textContent!.toLowerCase();
+  for (const [name, text, note] of [...terms].sort((a, b) => b[0].length - a[0].length)) {
+    if (title.startsWith(name.toLowerCase())) continue;
+    const re = new RegExp(`(?<![\\w-])${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\w-])`, 'i');
+    const i = texts.findIndex((t) => re.test(t.data)); if (i < 0) continue;
+    const t = texts[i], m = re.exec(t.data)!, rest = t.splitText(m.index), b = document.createElement('button'); const after = rest.splitText(m[0].length); b.type = 'button'; b.className = 'term'; b.textContent = m[0]; rest.replaceWith(b); texts.splice(i, 1, t, after);
+    b.addEventListener('click', () => { const s = document.createElement('strong'); s.textContent = name; pop.replaceChildren(s, text); if (note) { const a = document.createElement('a'); a.href = `${pop.dataset.base}notes/${note}/`; a.textContent = 'Read the note'; pop.append(' ', a); } pop.showPopover(); const r = b.getBoundingClientRect(); pop.style.left = `${Math.max(16, Math.min(r.left, innerWidth - pop.offsetWidth - 16)) + scrollX}px`; pop.style.top = `${r.bottom + 8 + scrollY}px`; });
+  }
+</script>

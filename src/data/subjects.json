@@ -1,12 +1,12 @@
 [
   {
     "name": "Forensic Medicine",
-    "text": "Death and what follows it: scene, inquest, signs of death, rigor, livor and decomposition.",
+    "text": "Death and its investigation: the scene, the inquest, and the changes that follow.",
     "art": "medicine"
   },
   {
     "name": "Forensic Biology",
-    "text": "Blood as evidence: its components, haemoglobin and the values worth remembering.",
+    "text": "Blood as evidence: its composition, its cells, and the genetics of haemoglobin.",
     "art": "biology"
   },
   {
@@ -41,7 +41,7 @@
   },
   {
     "name": "CCTV and Video Forensics",
-    "text": "Cameras, recorders, collecting footage, hashing, enhancement and video analytics.",
-    "art": "print"
+    "text": "Cameras and recorders, acquisition, authentication, enhancement and video analytics.",
+    "art": "cctv"
   }
 ]

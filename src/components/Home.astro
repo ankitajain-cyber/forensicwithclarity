@@ -1,31 +1,28 @@
 ---
+import Room from './Room.astro';
 import Lab from './Lab.astro';
 import Benches from './Benches.astro';
 import Daily from './Daily.astro';
 import CaseFolders from './CaseFolders.astro';
-import Notebook from './Notebook.astro';
+import Subject from './Subject.astro';
 import { exams } from '../lib/exams';
 import { getNews } from '../lib/news';
 import { base, getSubjects } from '../lib/notes';
+import { worldOf } from '../lib/worlds';
 const fmt = (d: string) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
-const news = getNews(), items = news.slice(0, 4);
-const pins = [...(await getSubjects()).flatMap((s) => s.notes.filter((n) => n.pinned).map((n) => ({ title: n.title, url: `${base}${n.id}/`, small: s.name }))), ...news.filter((n) => n.pinned).map((n) => ({ title: n.title, url: n.url, small: n.source }))];
+const subjects = await getSubjects(), news = getNews(), items = news.slice(0, 5);
+const order = ['medicine', 'cctv', 'biology', 'room'], shown = [...subjects].sort((a, b) => order.indexOf(worldOf(a.name)) - order.indexOf(worldOf(b.name)));
+const pins = [...subjects.flatMap((s) => s.notes.filter((n) => n.pinned).map((n) => ({ title: n.title, url: `${base}${n.id}/`, small: s.name }))), ...news.filter((n) => n.pinned).map((n) => ({ title: n.title, url: n.url, small: n.source }))];
 ---
-<div class="fwc-home not-content">
-  <section class="fwc-open">
-    <h1 id="_top">When did this person die?</h1>
-    <p>Move the hours and watch what changes after death. Then try to work out the time yourself.</p>
-    <Lab />
+<div class="home not-content">
+  <Room />
+  {pins.length > 0 && <section class="band lists"><div><h2>Pinned</h2><ul>{pins.map((p) => <li><a href={p.url}>{p.title}</a><span>{p.small}</span></li>)}</ul></div></section>}
+  {shown.map((s) => <><Subject s={s} limit={worldOf(s.name) === 'cctv' ? 6 : undefined} />{worldOf(s.name) === 'medicine' && <section class="estimate" id="estimate"><header><h2>Estimate the time of death</h2><p>Move through three days and watch the body change. Then take the test and estimate the hour yourself.</p></header><Lab /></section>}</>)}
+  <section class="band"><header><h2><a href={`${base}lab/`}>The lab</a></h2><p>Five benches where the examination is yours to carry out.</p></header><Benches /></section>
+  <section class="band files"><header><h2><a href={`${base}cases/`}>Case files</a></h2><p>Fictional cases, decided on the evidence.</p></header><CaseFolders /></section>
+  <section class="daily"><Daily /></section>
+  <section class="band lists">
+    <div><h2><a href={`${base}exams/`}>Exams</a></h2><ul>{exams.map((e) => <li><a href={`${base}exams/#${e.id}`}>{e.name}</a><span>{e.status}</span></li>)}</ul></div>
+    <div><h2><a href={`${base}news/`}>News</a></h2><ul>{items.map((n) => <li><a href={n.url} rel="noopener nofollow">{n.title}</a><span>{n.source}, {fmt(n.date)}</span></li>)}</ul></div>
   </section>
-  {pins.length > 0 && <section class="fwc-lists fwc-pins"><div><header><h2>Pinned</h2></header><ul>{pins.map((p) => <li><a href={p.url}>{p.title}</a><span>{p.small}</span></li>)}</ul></div></section>}
-  <section><header><h2>Do it yourself</h2><a href={`${base}lab/`}>Open the lab</a></header><Benches /></section>
-  <section><Daily /></section>
-  <section><header><h2>Solve a case</h2><a href={`${base}cases/`}>All case files</a></header><CaseFolders /></section>
-  <section class="fwc-pair"><div><header><h2>Read the notebook</h2><a href={`${base}notes/`}>All notes</a></header><Notebook /></div>
-    <div class="fwc-sticky" data-fact-here><h2>Did you know?</h2><p data-t></p><a data-l></a><button type="button">Tell me another</button></div></section>
-  <section class="fwc-lists">
-    <div><header><h2>Exams</h2><a href={`${base}exams/`}>Full details</a></header><ul>{exams.map((e) => <li><a href={`${base}exams/#${e.id}`}>{e.name}</a><span>{e.status}</span></li>)}</ul></div>
-    <div><header><h2>News</h2><a href={`${base}news/`}>More headlines</a></header><ul>{items.map((n) => <li><a href={n.url} rel="noopener nofollow">{n.title}</a><span>{n.source}, {fmt(n.date)}</span></li>)}</ul></div>
-  </section>
-  <section class="fwc-by"><img src={`${base}logo.webp`} alt="Forensic with Clarity logo" width="84" height="84" /><p><strong>Forensic with Clarity, by Ankita Jain</strong><br />Free and open to everyone. <a href={`${base}about/`}>About</a>, <a href={`${base}careers/`}>careers</a>, <a href={`${base}contribute/`}>contribute a note</a>, <a href="https://www.instagram.com/forensicwithclarity/">Instagram</a></p></section>
 </div>

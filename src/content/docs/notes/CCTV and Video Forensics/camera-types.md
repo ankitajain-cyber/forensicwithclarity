@@ -1,42 +1,43 @@
 ---
 title: "Types of CCTV cameras"
-description: "Dome, bullet, PTZ, IP, fish-eye, drone and other cameras, with their uses and limits."
+description: "Dome, bullet, PTZ, IP, fish-eye and other cameras, with the applications and limitations of each."
 sidebar:
   order: 2
 ---
 
-A camera is chosen for the area to be watched, the lighting, the field of view and the surroundings. No single type is best for every place.
+A camera is selected according to the area to be covered, the lighting, the required field of view and the surroundings. No single type is best for every location. For the examiner, the type of camera explains much about what a recording can and cannot show.
 
-## By housing and function
+## Classification by housing and function
 
-| Camera | Key feature | Typical use |
+| Camera | Distinguishing feature | Typical application |
 |---|---|---|
-| **Dome** | Rounded cover, so its direction is hard to judge from outside | Shops, offices, corridors, reception |
-| **Bullet** | Long cylinder that visibly points at its target | Doorways, driveways, gates, perimeters |
-| **C-mount** | Standard lens mount that accepts different lenses | Where a special lens or viewing distance is needed |
-| **PTZ** | Pans (side to side), tilts (up and down) and zooms optically | Campuses, car parks, public spaces |
-| **Day/night** | Works in changing light, often with an IR-cut filter. May switch to black and white at night | Places where the light varies widely |
-| **Infrared (night vision)** | Sensitive to infrared light, often with its own IR LEDs. Usually black and white | Dark areas |
+| **Dome** | A rounded cover makes its direction difficult to judge from outside | Shops, offices, corridors, reception areas |
+| **Bullet** | A long cylindrical body points visibly at its target | Doorways, driveways, gates, perimeters |
+| **C-mount** | A standard lens mount accepts interchangeable lenses | Locations requiring a special lens or viewing distance |
+| **PTZ** | Pans horizontally, tilts vertically and zooms optically | Campuses, car parks, public spaces |
+| **Day/night** | Operates in changing light, often with an IR-cut filter, and may switch to monochrome at night | Locations where the light varies widely |
+| **Infrared (night vision)** | Sensitive to infrared light, often with its own IR LEDs, and usually monochrome | Dark areas |
 
-- **Infrared is not thermal imaging.**
-- **A PTZ camera cannot watch every direction at once.** It may miss an event while pointing elsewhere, so pair it with a fixed overview camera.
+A dome camera suits a shop ceiling, where people should not be able to tell exactly where it points. A bullet camera suits a gate, where a clear and visible line of view is wanted.
 
-**Example:** a dome camera suits a shop ceiling, where people should not be able to tell exactly where it points. A bullet camera suits a clear view of a gate.
+Two points are commonly misunderstood. Infrared imaging is **not** thermal imaging. A PTZ camera, for all its reach, **cannot observe every direction at once** and may miss an event while it points elsewhere. It should be paired with a fixed overview camera.
 
 ## Other types
 
-| Camera | Key feature | Keep in mind |
+| Camera | Distinguishing feature | Limitation |
 |---|---|---|
-| **Network (IP)** | Sends digital video over an IP network, by Ethernet or Wi-Fi | "IP" does not mean it can be reached from the public internet |
-| **Wireless** | Sends video by radio, often Wi-Fi. May still need a power cable | Affected by signal, distance and interference. Not automatically secure or stored in the cloud |
-| **High-definition (HD)** | Captures more pixels | Does not guarantee a face or number plate can be identified |
-| **Discreet** | Small, or built into another object | Privacy law applies. Small size can limit image quality |
-| **Fish-eye** | Ultra-wide lens, close to 180° or more | Strong distortion |
-| **Varifocal** | Adjustable focal length, so the view can be wider or narrower | The setting chosen affects which details are captured |
-| **Drone** | Films from a moving, raised position | Affected by height, vibration, weather and battery. Aviation and privacy law apply |
+| **Network (IP)** | Sends digital video over an IP network by Ethernet or Wi-Fi | The term "IP" does not mean that the camera is reachable from the public internet |
+| **Wireless** | Transmits by radio, often Wi-Fi, though it may still need a power cable | Affected by signal strength, distance and interference. It is not automatically secure or stored in the cloud |
+| **High-definition (HD)** | Captures more pixels | Does not guarantee that a face or number plate can be identified |
+| **Discreet** | Small, or built into another object | Privacy law applies, and small size can limit image quality |
+| **Fish-eye** | An ultra-wide lens covering close to 180° or more | Strong distortion |
+| **Varifocal** | An adjustable focal length allows a wider or narrower view | The setting chosen determines which details are captured |
+| **Drone** | Records from a moving, elevated position | Affected by height, vibration, weather and battery life. Aviation and privacy law apply |
 
-## Forensic points
+## Considerations for the examiner
 
-- **HD:** identification also depends on focus, lighting, motion blur, compression, distance and frame rate.
-- **Fish-eye:** software can flatten ("dewarp") the image. Record this if it is done.
-- **Discreet** describes how a camera looks, not how it forms an image.
+**Resolution is one factor among several.** Identification also depends on focus, lighting, motion blur, compression, distance and frame rate.
+
+**Fish-eye footage may be corrected.** Software can flatten, or "dewarp", the image. If this is done it must be recorded.
+
+**"Discreet" describes appearance only.** It says how the camera looks and nothing about how it forms an image.

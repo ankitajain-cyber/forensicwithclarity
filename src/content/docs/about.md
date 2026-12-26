@@ -6,7 +6,7 @@ tableOfContents: false
 
 Forensic with Clarity is a free learning site for forensic science students and professionals, created by Ankita Jain.
 
-Notes are based on standard books and trusted sources. Short updates are also posted on [Instagram](https://www.instagram.com/forensicwithclarity/).
+Notes list the references their facts were checked against, where these are available. Short updates are also posted on [Instagram](https://www.instagram.com/forensicwithclarity/).
 
 It is an independent project and is not connected to any university, laboratory, exam body or government department. The notes are for education. They are not legal advice or a replacement for your laboratory's procedures.
 

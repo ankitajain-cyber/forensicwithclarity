@@ -1,0 +1,8 @@
+---
+/** The biology subject: moving blood, with one panel for each note. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props;
+---
+<div class="blood not-content"><canvas data-cells aria-hidden="true"></canvas>
+  <ol>{notes.map((n: any) => <li><a href={`${base}${n.id}/`} data-note={n.id}><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol></div>
+<script>import { mountCells } from '../lib/cells'; mountCells();</script>

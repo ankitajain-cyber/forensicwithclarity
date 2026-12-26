@@ -35,7 +35,7 @@ const { c, next } = Astro.props;
       btns.forEach((b) => b.addEventListener('click', () => {
         const ok = b.dataset.o === s.dataset.a; if (ok) right++;
         btns.forEach((x) => { x.disabled = true; if (x.dataset.o === s.dataset.a) x.classList.add('yes'); }); if (!ok) b.classList.add('no');
-        const w = s.querySelector<HTMLElement>('[data-why]')!; w.querySelector('strong')!.textContent = ok ? 'Correct.' : 'Not quite.'; w.hidden = false;
+        const w = s.querySelector<HTMLElement>('[data-why]')!; w.querySelector('strong')!.textContent = ok ? 'Correct.' : 'Incorrect.'; w.hidden = false;
         if (go) { go.hidden = false; go.focus({ preventScroll: true }); } else {
           end.hidden = false; root.querySelector('[data-total]')!.textContent = `You got ${right} of ${steps.length} right.`;
           try { const d = JSON.parse(localStorage.getItem('fwc-cases') || '{}'); d[root.dataset.playCase!] = `${right} of ${steps.length}`; localStorage.setItem('fwc-cases', JSON.stringify(d)); } catch {}

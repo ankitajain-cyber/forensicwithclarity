@@ -1,79 +1,68 @@
 ---
 title: "Video management systems and CCTV networks"
-description: "What a VMS does, network layouts, system design and bandwidth."
+description: "The functions of a VMS, network topology, system design and the calculation of bandwidth."
 sidebar:
   order: 5
 ---
 
-## Video management system (VMS)
+## Video management systems
 
-A VMS is software used to manage, watch, record, search and export video from many cameras in one place. Banks, offices, airports and campuses use it.
+A video management system (VMS) is software used to manage, view, record, search and export video from many cameras in one place. Banks, offices, airports and campuses rely on such systems.
 
-| Component | What it does |
+| Component | Function |
 |---|---|
 | Cameras | Capture video |
 | VMS server and software | Manage streams, recording, playback and search |
-| Network | Switches, routers and cables that connect the devices |
-| Storage | Keeps recordings on HDD, SSD, NAS, SAN or cloud |
-| Client workstation | Lets operators view live and recorded video |
-| User management and audit logs | Control access and record what users do |
+| Network | Connects the devices through switches, routers and cables |
+| Storage | Holds recordings on HDD, SSD, NAS, SAN or cloud |
+| Client workstation | Allows operators to view live and recorded video |
+| User management and audit logs | Control access and record the actions of users |
 
-### How it works
+### Workflow
 
-1. **Capture**
-2. **Transmission**
-3. **Processing** and compression
-4. **Recording:** continuous, scheduled or triggered by an event
-5. **Management** of feeds and permissions
-6. **Retrieval** by camera, date or time
-7. **Export:** preserve the original and hash it
+Video is captured, transmitted, and then processed and compressed. Recording may be continuous, scheduled or triggered by an event. The system manages the feeds and the permissions attached to them, and allows footage to be retrieved by camera, date or time. On export, the original must be preserved and hashed.
 
-### Benefits
+### Advantages
 
-- Many cameras in one interface, including remote access
-- Fast search by camera, date, time or event
-- Access control and audit logs
-- Links with alarms and access-control systems
-- Can grow with the site
+A VMS brings many cameras into one interface, including for remote access, and allows rapid search by camera, date, time or event. It provides access control and audit logs, can be linked with alarms and access-control systems, and can grow with the site.
 
 A VMS makes footage easy to find. It does not prove that a recording is authentic.
 
-## Network layouts (topology)
+## Network topology
 
-Topology is how cameras, recorders, network equipment and monitoring stations are arranged and connected.
+Topology describes how cameras, recorders, network equipment and monitoring stations are arranged and connected.
 
-| Topology | Arrangement | Note |
+| Topology | Arrangement | Consequence |
 |---|---|---|
-| **Star** | All devices connect to a central switch | Easy to manage, but a switch failure affects many devices |
-| **Bus** | Devices share one backbone | A backbone fault disrupts communication. Uncommon in modern IP CCTV |
-| **Ring** | Devices form a closed loop | A redundant ring can reroute if a link fails |
+| **Star** | All devices connect to a central switch | Easy to manage, but failure of the switch affects many devices |
+| **Bus** | Devices share one backbone | A fault in the backbone disrupts communication. Uncommon in modern IP CCTV |
+| **Ring** | Devices form a closed loop | A redundant ring can reroute traffic if one link fails |
 | **Mesh** | Many interconnected paths | Resilient, but costly and complex |
-| **Hybrid** | A combination | Common in large institutions |
+| **Hybrid** | A combination of the above | Common in large institutions |
 
-**Why the examiner needs to know it**
+### Relevance to the examiner
 
-- Which camera recorded the incident
-- Whether that camera feeds a DVR or an NVR
-- Where the recording is stored: locally or remotely
-- Whether the cameras' clocks are synchronised
+The topology shows which camera recorded the incident, whether that camera feeds a DVR or an NVR, whether the recording is stored locally or remotely, and whether the cameras' clocks are synchronised.
 
-**The camera often does not hold the original recording.** It may be on a DVR, NVR, SD card or remote server, so find out before collecting evidence.
+**The camera often does not hold the original recording.** It may be on a DVR, an NVR, an SD card or a remote server, and its location should be established before any evidence is collected.
 
-## Designing a system
+## System design
 
-- **Purpose:** general monitoring, identifying faces and reading number plates have different needs.
-- **Placement:** cover key areas and reduce blind spots.
-- **Resolution and frame rate:** match the detail and movement expected. Higher settings need more bandwidth and storage.
-- **Lighting:** dark areas may need infrared or low-light cameras.
-- **Storage:** enough for the required retention period.
-- **Network:** able to carry the total bitrate, secure, and with synchronised time.
+| Consideration | Requirement |
+|---|---|
+| Purpose | General monitoring, identification of faces and reading of number plates make different demands |
+| Placement | Key areas must be covered and blind spots reduced |
+| Resolution and frame rate | Matched to the detail and movement expected. Higher settings need more bandwidth and storage |
+| Lighting | Dark areas may need infrared or low-light cameras |
+| Storage | Sufficient for the required retention period |
+| Network | Secure, with synchronised time and capacity for the total bitrate |
 
-CCTV can also be linked with access control (door and card events), alarms, video analytics and a central control room.
+CCTV may also be integrated with access control (door and card events), alarms, video analytics and a central control room.
 
 ## Bandwidth
 
-Bandwidth is the amount of data carried per unit of time, in Mbps or Gbps. It depends on resolution, frame rate, compression, how busy the scene is and the number of cameras.
+Bandwidth is the quantity of data carried per unit of time, expressed in Mbps or Gbps. It depends on resolution, frame rate, compression, the amount of activity in the scene and the number of cameras.
 
-**Example:** 12 cameras × 4 Mbps = **48 Mbps**, plus spare capacity for overhead, playback, exports and changes in bitrate.
+Twelve cameras at 4 Mbps each require **48 Mbps**, together with spare capacity for overhead, playback, exports and variation in bitrate.
 
-Too little bandwidth can cause **dropped frames**, which matters when judging whether a recording is complete.
+Insufficient bandwidth can cause **dropped frames**, a matter of direct importance when the completeness of a recording is in question.

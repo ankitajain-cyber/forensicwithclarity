@@ -8,7 +8,7 @@ const plain = !cards?.length && id.startsWith('notes/') && id.split('/').length 
 {plain && <p class="fwc-plain not-content print:hidden"><button type="button" class="fwc-btn line" data-learn={id}>I have learnt this note</button></p>}
 {cards && cards.length > 0 && (
   <section class="fwc-cards not-content" data-cards={id} data-list={JSON.stringify(cards)} data-pagefind-ignore>
-    <h2>Do you remember it?</h2>
+    <h2>Recall</h2>
     <div class="card"><p class="q" data-q></p><p class="a" data-a role="status" hidden></p></div>
     <div class="acts"><button type="button" class="fwc-btn" data-show>Show answer</button><button type="button" class="fwc-btn" data-yes hidden>I knew it</button><button type="button" class="fwc-btn line" data-no hidden>Ask me again</button><span class="fwc-muted" data-left></span></div>
   </section>

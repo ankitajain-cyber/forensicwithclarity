@@ -1,0 +1,16 @@
+---
+/** A covered body on a mortuary table. The scale beneath it counts hours. */
+---
+<svg class="title-art sheet" viewBox="0 0 1600 520" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+  <rect width="1600" height="520" fill="var(--field)" /><rect y="430" width="1600" height="90" fill="var(--field-2)" />
+  <g stroke="#ffffff" stroke-opacity=".07" stroke-width="2">{Array.from({ length: 21 }, (_, i) => <path d={`M${i * 80} 0V430`} />)}{Array.from({ length: 6 }, (_, i) => <path d={`M0 ${i * 80 + 30}H1600`} />)}</g>
+  <path d="M1330 0v96" stroke="var(--field-2)" stroke-width="7" /><path d="M1240 142a90 46 0 0 1 180 0z" fill="#d9c3d3" /><path d="M1244 142L1010 372H1600V320L1416 142z" fill="#fff" opacity=".07" />
+  <g transform="translate(946 96) scale(.8)"><rect x="-20" y="368" width="780" height="16" fill="#b9a5b5" /><path d="M50 384v96M690 384v96" stroke="#8d7889" stroke-width="16" />
+    <path d="M20 368C10 330 30 292 66 286C92 282 104 292 116 306C150 306 176 282 236 280C300 276 330 300 392 304C470 306 540 312 600 316C626 292 650 284 662 300C672 318 676 346 690 368L700 412C660 420 640 402 600 412C540 424 500 404 440 414C380 424 330 404 270 414C200 424 150 404 90 414C60 418 30 414 14 408Z" fill="#efe4ec" />
+    <path d="M116 306C130 330 122 350 128 372M236 280C222 320 236 350 226 392M392 304C384 336 398 360 388 400M600 316C590 340 604 364 596 402M66 286C52 310 58 340 48 372M500 310C508 340 498 366 506 396" stroke="#cbb4c5" stroke-width="5" fill="none" stroke-linecap="round" />
+    <path d="M648 372l40 8" stroke="#caa28c" stroke-width="13" stroke-linecap="round" /><path d="M690 382l16 10" stroke="#fff" stroke-width="2" /><rect x="700" y="388" width="46" height="28" fill="var(--mark)" transform="rotate(12 700 388)" /></g>
+</svg>
+<style>
+  /* The tag is tied where the foot shows. On a phone the drawing sits below the tools. */
+  @media (max-width: 50rem) { .sheet { opacity: 0.8; } }
+</style>

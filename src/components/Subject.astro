@@ -1,0 +1,13 @@
+---
+/** One subject in its own look. Used on the home page, the notes page and the subject's own page. */
+import Wall from './Wall.astro'; import Hours from './Hours.astro'; import Blood from './Blood.astro'; import NoteRows from './NoteRows.astro';
+import { base } from '../lib/notes';
+import { worldOf } from '../lib/worlds';
+const { s, page = false, limit } = Astro.props;
+const world = worldOf(s.name), total = s.notes.reduce((n: number, x: any) => n + x.min, 0), H = page ? 'h1' : 'h2', notes = limit ? s.notes.slice(0, limit) : s.notes;
+---
+<section class={`world w-${world}`} data-w={world}>
+  <header><H id={page ? '_top' : undefined}>{page ? s.name : <a href={`${base}notes/${s.slug}/`}>{s.name}</a>}</H><p>{s.info.text}</p><p class="n">{s.notes.length} notes, about {total} minutes</p></header>
+  {world === 'cctv' ? <Wall notes={notes} first={page} /> : world === 'medicine' ? <Hours notes={s.notes} /> : world === 'biology' ? <Blood notes={s.notes} /> : <NoteRows notes={notes} />}
+  {limit && s.notes.length > limit && <a class="all" href={`${base}notes/${s.slug}/`}>All {s.notes.length} notes</a>}
+</section>

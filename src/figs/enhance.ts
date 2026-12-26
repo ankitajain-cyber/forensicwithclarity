@@ -1,0 +1,17 @@
+import { h, range, say } from '../lib/ui';
+import { plate } from '../lib/street';
+const W = 176, H = 56;
+export default function (el: HTMLElement) {
+  // A dark, blurred plate with fresh noise in each of 32 frames, as a small sensor would record it at night.
+  const src = document.createElement('canvas'); src.width = W; src.height = H; const x = src.getContext('2d', { willReadFrequently: true })!; x.fillStyle = '#555'; x.fillRect(0, 0, W, H); const mini = document.createElement('canvas'); mini.width = 84; mini.height = 27; const mc = mini.getContext('2d')!; mc.fillStyle = '#666'; mc.fillRect(0, 0, 84, 27); plate(mc, 6, 5, 72, 17); x.imageSmoothingQuality = 'high'; x.drawImage(mini, 0, 0, W, H);
+  const d = x.getImageData(0, 0, W, H).data, base = new Float32Array(W * H).map((_, i) => 24 + d[i * 4] * 0.16); let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647), gauss = () => Math.sqrt(-2 * Math.log(rnd() + 1e-9)) * Math.cos(6.283 * rnd()), sums: Float32Array[] = []; let acc = new Float32Array(W * H); for (let f = 0; f < 32; f++) { acc = acc.map((v, i) => v + Math.max(0, base[i] + gauss() * 17)); sums.push(acc); }
+  const cv = (t: string) => { const c = h('canvas', { width: W, height: H, role: 'img', 'aria-label': t, class: 'px' }); return c; }, a = cv('The original frame'), b = cv('The enhanced copy'), s = say();
+  const put = (c: HTMLCanvasElement, v: (i: number) => number) => { const g = c.getContext('2d')!, im = g.createImageData(W, H); for (let i = 0; i < W * H; i++) { const n = v(i); im.data[i * 4] = im.data[i * 4 + 1] = im.data[i * 4 + 2] = n; im.data[i * 4 + 3] = 255; } g.putImageData(im, 0, 0); };
+  const draw = () => {
+    const n = frames.v, m = sums[n - 1], src = new Float32Array(W * H).map((_, i) => m[i] / n), k = sharp.v / 10, val = new Float32Array(W * H);
+    for (let y = 0; y < H; y++) for (let q = 0; q < W; q++) { const i = y * W + q, at = (dx: number, dy: number) => src[Math.min(H - 1, Math.max(0, y + dy)) * W + Math.min(W - 1, Math.max(0, q + dx))]; const blur = (at(-1, 0) + at(1, 0) + at(0, -1) + at(0, 1) + at(-1, -1) + at(1, 1) + at(1, -1) + at(-1, 1) + src[i]) / 9; const v = src[i] + (src[i] - blur) * k * 3; val[i] = (v - 45) * (con.v / 10) + 45 + bri.v; } put(b, (i) => val[i]);
+    const over = bri.v > 130, noisy = sharp.v > 12 && n < 12; s.textContent = over ? 'The image is so bright that detail in the light areas has been lost.' : noisy ? 'Sharpening has emphasised the noise as well. Shapes that seem to appear here may not be real.' : n >= 16 && con.v > 30 ? 'Averaging many frames has reduced the random noise while the plate stayed constant. This detail was already in the recording.' : 'Average more frames first, then raise the contrast. Record every setting that is used.';
+  };
+  const frames = range('Frames averaged', 1, 32, 1, 1, (v) => `${v}`, () => draw()), con = range('Contrast', 10, 90, 1, 10, (v) => `× ${(v / 10).toFixed(1)}`, () => draw()), bri = range('Brightness', 0, 160, 1, 0, (v) => `+ ${v}`, () => draw()), sharp = range('Sharpening', 0, 30, 1, 0, (v) => (v / 10).toFixed(1), () => draw());
+  put(a, (i) => sums[0][i]); el.append(h('div', { class: 'pair' }, h('div', {}, h('strong', {}, 'Original, one frame'), a), h('div', {}, h('strong', {}, 'Working copy'), b)), h('div', { class: 'ctl' }, frames.el, con.el, bri.el, sharp.el), s, h('p', { class: 'note' }, 'The plate is invented. The vehicle is assumed to be stationary, so that frames line up when averaged.')); draw();
+}

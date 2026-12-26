@@ -1,0 +1,109 @@
+---
+/** The home page scene. A dark room is searched with a torch, side light and ultraviolet. */
+import { base } from '../lib/notes';
+const n = (s: string) => `${base}notes/${s}/`, l = (s: string) => `${base}lab/${s}/`;
+// x, y: centre in the drawing (1600 by 900). `light` is the only light that shows the item, or "torch" when any light does.
+const items = [
+  { id: 'body', x: 560, y: 610, r: 150, light: 'torch', name: 'A covered body', text: 'Body and room temperature are taken before anything is moved.', href: n('forensic-medicine/algor-mortis'), go: 'Algor mortis' },
+  { id: 'clock', x: 676, y: 176, r: 62, light: 'torch', name: 'A wall clock', text: 'It is twelve minutes behind the recorder. The difference has to be documented.', href: n('cctv-and-video-forensics/acquisition-and-custody'), go: 'Correct the clock' },
+  { id: 'camera', x: 1496, y: 84, r: 66, light: 'torch', name: 'A dome camera', text: 'Its cover hides where it points. The recording is probably somewhere else.', href: n('cctv-and-video-forensics/cctv-basics'), go: 'CCTV basics' },
+  { id: 'stain', x: 948, y: 360, r: 70, light: 'torch', name: 'Bloodstains on the wall', text: 'The shape of each stain gives the angle at which the drop landed.', href: l('blood-stain'), go: 'Bloodstain bench' },
+  { id: 'phone', x: 1226, y: 566, r: 56, light: 'torch', name: 'A phone, still on', text: 'Its contents can be altered by use, so handling is recorded from this moment.', href: l('digital-evidence'), go: 'Digital bench' },
+  { id: 'print', x: 1096, y: 532, r: 52, light: 'side', name: 'A fingermark on the glass', text: 'Light from the side catches ridges that ordinary light passes over.', href: l('fingerprint'), go: 'Fingerprint bench' },
+  { id: 'shoe', x: 900, y: 800, r: 82, light: 'side', name: 'A shoeprint in dust', text: 'It should be photographed from directly above, with and without a scale.', href: l('scene-mistakes'), go: 'Scene bench' },
+  { id: 'glow', x: 322, y: 560, r: 62, light: 'uv', name: 'A stain on the pillow', text: 'Some dried body fluids fluoresce under ultraviolet light. A laboratory must confirm what it is.', href: l('dna-match'), go: 'DNA bench' },
+];
+const tiles = Array.from({ length: 33 }, (_, i) => i - 8);
+---
+<section class="room" data-room data-items={JSON.stringify(items)}>
+  <div class="view" data-view tabindex="0" role="application" aria-label="A dark room. Move the light with the arrow keys and press Enter to mark what you find.">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" data-svg>
+      <defs>
+        <radialGradient id="beam"><stop offset="0" stop-color="#000" /><stop offset=".62" stop-color="#000" /><stop offset=".78" stop-color="#555" /><stop offset="1" stop-color="#fff" /></radialGradient>
+        <radialGradient id="uvb"><stop offset="0" stop-color="#5a3bff" stop-opacity=".82" /><stop offset=".7" stop-color="#3a1fd0" stop-opacity=".86" /><stop offset="1" stop-color="#14073f" stop-opacity="0" /></radialGradient>
+        <mask id="dark" maskUnits="userSpaceOnUse" x="-900" y="-200" width="3400" height="1300"><rect x="-900" y="-200" width="3400" height="1300" fill="#fff" /><circle data-hole r="250" fill="url(#beam)" /></mask>
+        <clipPath id="only"><circle data-hole r="236" /></clipPath>
+      </defs>
+      <!-- walls: two-tone distemper; floor: red oxide -->
+      <rect x="-900" width="3400" height="400" fill="#8fccc3" /><rect x="-900" y="400" width="3400" height="250" fill="#3f8d8a" /><rect x="-900" y="393" width="3400" height="10" fill="#f3e2b0" /><rect x="-900" y="640" width="3400" height="16" fill="#27494a" /><rect x="-900" y="656" width="3400" height="244" fill="#9b3a2b" />
+      <g stroke="#7f2c20" stroke-width="3">{tiles.map((i) => <path d={`M${800 + (i - 8) * 96} 656L${800 + (i - 8) * 210} 900`} />)}<path d="M-900 712H2500M-900 792H2500" /></g>
+      <path d="M-900 0H2500V46H-900z" fill="#e8f1ec" /><path d="M-900 46H2500v7H-900z" fill="#6fb0a8" />
+      <!-- window with grille, night outside -->
+      <g><rect x="196" y="110" width="300" height="250" fill="#7a4a25" /><rect x="214" y="128" width="264" height="214" fill="#0f2238" /><circle cx="416" cy="180" r="25" fill="#f3ecd2" /><circle cx="406" cy="173" r="22" fill="#0f2238" /><path d="M214 342v-60q30-34 58-10 22-44 62-12 34-30 60 6 40-22 84 10v66z" fill="#0a3030" />
+        <g stroke="#25160c" stroke-width="7" fill="none"><path d="M258 128v214M302 128v214M346 128v214M390 128v214M434 128v214M214 235h264" /><circle cx="346" cy="235" r="34" /><path d="M322 211l48 48M370 211l-48 48" /></g><path d="M180 360h332v16H180z" fill="#935c31" />
+        <path d="M150 96h62v276q-26 10-52-4-16-130-10-272zM480 96h62q6 142-10 272-26 14-52 4z" fill="#e0862c" /><path d="M166 96q10 140 4 270M190 96q-6 150 2 274M498 96q10 140 2 274M522 96q-8 140-2 272" stroke="#b5631a" stroke-width="5" fill="none" /><path d="M136 90h420" stroke="#4b2d17" stroke-width="10" stroke-linecap="round" /></g>
+      <!-- clock 10:40 -->
+      <g transform="translate(676 176)"><circle r="54" fill="#5c1f2b" /><circle r="44" fill="#fffdf4" /><g stroke="#20303a" stroke-width="4" stroke-linecap="round">{[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => <path d="M0-38v6" transform={`rotate(${i * 30})`} />)}</g><path d="M0 0v-21" transform="rotate(320)" stroke="#20303a" stroke-width="7" stroke-linecap="round" /><path d="M0 0v-31" transform="rotate(240)" stroke="#20303a" stroke-width="5" stroke-linecap="round" /><circle r="4" fill="#5c1f2b" /></g>
+      <!-- calendar -->
+      <g transform="rotate(-1.5 830 200)"><rect x="782" y="116" width="96" height="140" fill="#fffdf4" /><rect x="782" y="116" width="96" height="62" fill="#c8375c" /><circle cx="830" cy="148" r="20" fill="#ffcd1a" /><path d="M830 128l5 14 15 1-12 9 5 14-13-9-13 9 5-14-12-9 15-1z" fill="#c8375c" /><g fill="#20303a">{Array.from({ length: 28 }, (_, i) => <rect x={789 + (i % 7) * 12.2} y={188 + Math.floor(i / 7) * 15} width="7" height="8" />)}</g></g>
+      <!-- niche with steel vessels -->
+      <path d="M1030 330V204q0-60 90-60t90 60v126z" fill="#2f7472" /><path d="M1030 330h180v12h-180z" fill="#f3e2b0" /><g><path d="M1050 330q-8-46 6-58h36q14 12 6 58z" fill="#c9d3d6" /><path d="M1050 280h48" stroke="#8c9aa0" stroke-width="5" /><path d="M1112 330q-20-44 24-56v-18h22v18q44 12 24 56z" fill="#d79b3a" /><path d="M1118 306h58" stroke="#a87021" stroke-width="5" /><rect x="1062" y="258" width="24" height="16" fill="#aab7bc" /></g>
+      <!-- door -->
+      <g><rect x="1288" y="176" width="230" height="470" fill="#5a3318" /><rect x="1304" y="192" width="98" height="454" fill="#8b5429" /><rect x="1404" y="192" width="98" height="454" fill="#8b5429" /><g fill="#74431d"><rect x="1318" y="212" width="70" height="120" /><rect x="1318" y="352" width="70" height="120" /><rect x="1318" y="492" width="70" height="130" /><rect x="1418" y="212" width="70" height="120" /><rect x="1418" y="352" width="70" height="120" /><rect x="1418" y="492" width="70" height="130" /></g><path d="M1376 420h56" stroke="#cfd8da" stroke-width="10" /><circle cx="1432" cy="420" r="8" fill="#cfd8da" /><path d="M1302 170q28 30 52 2 26 30 52 0 26 30 52 0 24 28 46-2" fill="none" stroke="#2f7a34" stroke-width="7" />{[1328, 1354, 1380, 1406, 1432, 1458, 1484].map((x, i) => <circle cx={x} cy={i % 2 ? 176 : 186} r="10" fill="#f59a13" />)}</g>
+      <!-- switchboard, tube light, fan -->
+      <rect x="1238" y="404" width="34" height="50" fill="#fffdf4" /><g fill="#8b5429"><rect x="1244" y="410" width="9" height="16" /><rect x="1257" y="410" width="9" height="16" /></g><path d="M1255 404V60" stroke="#e8f1ec" stroke-width="6" /><rect x="700" y="72" width="230" height="15" fill="#e8f1ec" /><rect x="712" y="76" width="206" height="8" fill="#b9c7c8" />
+      <g><path d="M620 40v54" stroke="#4a5b60" stroke-width="8" transform="translate(-40 0)" /><g fill="#6b4a2c" transform="translate(580 104)"><path d="M-10-6L-214-18v20L-10 10zM10-6l204-6v20L10 10zM-6 6L-40 42h22L8 10z" /><circle r="22" fill="#4a5b60" /></g></g>
+      <!-- cot with a covered body -->
+      <g><path d="M214 640V840M906 640V800M250 640v90M868 640v80" stroke="#5a3318" stroke-width="24" stroke-linecap="round" /><path d="M196 646H930" stroke="#7a4a25" stroke-width="30" stroke-linecap="round" /><g stroke="#e6d3a0" stroke-width="6">{Array.from({ length: 22 }, (_, i) => <path d={`M${226 + i * 32} 662l-14 20`} />)}</g>
+        <path d="M232 632q-10-62 22-88 60-22 136 0 24 40 10 88z" fill="#f5efe0" /><path d="M252 556q62-20 130-2M244 600q74-14 150 0" stroke="#d8ccb0" stroke-width="5" fill="none" />
+        <path d="M300 640Q292 560 330 536Q372 518 402 548Q424 566 470 560Q560 540 620 566Q700 584 780 582Q822 556 850 566Q874 596 890 640L906 706Q860 726 820 702Q760 726 700 704Q640 730 580 706Q520 728 460 704Q400 726 350 702Q318 712 290 700Z" fill="#fbf7ec" /><path d="M402 548Q420 600 408 660M560 554Q540 610 556 680M700 580Q690 630 706 690M820 572Q808 640 822 690M470 562Q486 620 474 676" stroke="#d3c7ab" stroke-width="6" fill="none" stroke-linecap="round" /><path d="M620 640Q640 690 632 716L668 726Q680 680 660 634Z" fill="#c08a64" /><path d="M632 714q-8 26 6 34 26 4 32-22z" fill="#c08a64" /><path d="M622 636q20 8 42 0l2 26q-22 8-42 0z" fill="#fbf7ec" /></g>
+      <!-- table with glass, phone, notebook -->
+      <g><path d="M1040 606V800M1300 606V780" stroke="#4b2d17" stroke-width="20" /><rect x="1012" y="586" width="316" height="26" fill="#6d4020" /><rect x="1040" y="612" width="262" height="40" fill="#5a3318" />
+        <path d="M1068 490h56l-7 96h-42z" fill="#dff0ef" opacity=".82" /><path d="M1071 536h50l-4 48h-41z" fill="#d79b3a" opacity=".65" /><path d="M1068 490h56" stroke="#fff" stroke-width="4" />
+        <path d="M1192 574l20-26h62l-12 26z" fill="#101a22" /><path d="M1202 570l15-18h49l-8 18z" fill="#d9f3ff" /><path d="M1214 566l6-8h18l-3 8z" fill="#3c8f5f" /></g>
+      <!-- slippers, water pot -->
+      <g><path d="M1424 700q-60 10-52 92 6 58 76 60 72-2 78-60 8-80-52-92l4-24h-58z" fill="#b8683a" /><path d="M1410 670h78v14h-78z" fill="#9a5128" /><path d="M1380 762q70 26 140 0" stroke="#9a5128" stroke-width="6" fill="none" /></g>
+      <g fill="#223b52"><path d="M700 838q34-16 70 2 10 14-10 20-40 6-60-4-10-10 0-18z" /><path d="M640 858q34-16 70 2 10 14-10 20-40 6-60-4-10-10 0-18z" /></g><path d="M716 846q16-14 30 2M656 866q16-14 30 2" stroke="#ffcd1a" stroke-width="6" fill="none" />
+      <!-- camera -->
+      <g><rect x="1452" y="40" width="88" height="20" fill="#f1f4f3" /><path d="M1460 60h72q0 44-36 44t-36-44z" fill="#17232b" /><circle cx="1484" cy="82" r="9" fill="#3a4d58" /><circle cx="1514" cy="72" r="4" fill="#ff3b30" /></g>
+      <!-- blood on the wall -->
+      <g fill="#6d0c12"><g transform="translate(930 350) rotate(-28)"><ellipse rx="22" ry="10" /><path d="M14-6q14 4 26 6-12 2-26 6z" /></g><g transform="translate(968 332) rotate(-34)"><ellipse rx="16" ry="7" /><path d="M10-4q12 3 20 4-8 1-20 4z" /></g><g transform="translate(950 384) rotate(-20)"><ellipse rx="14" ry="8" /><path d="M9-4q9 3 16 4-7 1-16 4z" /></g><circle cx="1002" cy="318" r="4" /><circle cx="984" cy="366" r="5" /><circle cx="912" cy="378" r="4" /></g>
+      <!-- seen only from the side, or under ultraviolet -->
+      <g data-light="side" opacity="0"><g fill="none" stroke="#fff" stroke-width="2.6" transform="translate(1097 530)">{[3, 7, 11, 15, 19].map((r) => <path d={`M${-r * 0.8} ${r * 1.1 + 3}C${-r * 1.2} ${-r * 0.3} ${-r * 0.7} ${-r * 1.2} 0 ${-r * 1.2}S${r * 1.2} ${-r * 0.3} ${r * 0.8} ${r * 1.1 + 3}`} />)}</g>
+        <g transform="translate(900 796) rotate(64)" fill="#e7b9a4"><path d="M-22-64q22-22 44 0 10 34-4 66h-34q-14-34-6-66zM-16 18h34q8 34-16 42-24-6-18-42z" /><path d="M-18-48h38M-20-32h40M-18-16h36M-14 30h30M-12 42h26" stroke="#9b3a2b" stroke-width="7" /></g></g>
+      <g data-dark-layer><rect data-uvtint x="-900" y="-200" width="3400" height="1300" fill="none" /><circle data-hole data-uvbeam r="250" fill="url(#uvb)" opacity="0" />
+        <g data-light="uv" opacity="0"><path d="M296 566q-8-26 18-28 30-10 42 12 16 24-10 34-38 10-50-18z" fill="#c9ffe0" /><path d="M372 590q10-8 18 2 0 12-12 12-10-4-6-14z" fill="#c9ffe0" /><circle cx="344" cy="606" r="7" fill="#c9ffe0" /></g>
+        <rect data-night x="-900" y="-200" width="3400" height="1300" fill="#04101a" opacity=".95" mask="url(#dark)" /></g>
+      <g data-tents></g>
+      <circle data-ring r="34" fill="none" stroke="#ffcd1a" stroke-width="5" opacity="0" />
+    </svg>
+  </div>
+  <div class="head"><h1 id="_top">Something happened in this room</h1><p>It holds eight items of evidence. Three of them cannot be seen in ordinary light.</p></div>
+  <div class="deck">
+    <div class="lights" role="group" aria-label="Light source">{[['torch', 'Torch'], ['side', 'Side light'], ['uv', 'Ultraviolet'], ['room', 'Room light']].map(([v, t]) => <button type="button" data-set={v} aria-pressed={v === 'torch' ? 'true' : 'false'}>{t}</button>)}</div>
+    <div class="found" role="status" data-found><p><b data-n>0 of 8</b><span data-msg>Move the light and select anything that looks like evidence.</span></p></div>
+  </div>
+</section>
+<script>
+  import { keep, load } from '../lib/bench';
+  type Item = { id: string; x: number; y: number; r: number; light: string; name: string; text: string; href: string; go: string };
+  const root = document.querySelector<HTMLElement>('[data-room]')!, items: Item[] = JSON.parse(root.dataset.items!), $ = <T extends Element = HTMLElement>(s: string) => root.querySelector<T>(s)!;
+  const svg = $<SVGSVGElement>('[data-svg]'), view = $('[data-view]'), holes = root.querySelectorAll('[data-hole]'), night = $('[data-night]'), beam = $('[data-uvbeam]'), ring = $('[data-ring]'), tents = $('[data-tents]');
+  let light = 'torch', x = 950, y = 430, tx = x, ty = y, moving = false, touched = false; const found: string[] = load<string[]>('fwc-room', []).filter((i) => items.some((o) => o.id === i));
+  // On wide, low screens the wall is extended sideways, so that nothing on the ceiling or floor is cut off.
+  const frame = () => { const h = 835, w = (h * view.clientWidth) / view.clientHeight; svg.setAttribute('viewBox', w > 1600 && view.scrollWidth <= view.clientWidth + 1 ? `${800 - w / 2} 40 ${w} ${h}` : '0 0 1600 900'); }; frame(); addEventListener('resize', frame);
+  const at = (cx: number, cy: number) => { const p = new DOMPoint(cx, cy).matrixTransform(svg.getScreenCTM()!.inverse()); return [p.x, p.y]; };
+  const place = () => { holes.forEach((h) => { h.setAttribute('cx', String(x)); h.setAttribute('cy', String(y)); }); if (light === 'side') night.setAttribute('fill', '#04101a'); };
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const step = () => { x += (tx - x) * 0.22; y += (ty - y) * 0.22; place(); if (Math.hypot(tx - x, ty - y) > 0.5) requestAnimationFrame(step); else moving = false; };
+  const go = (a: number, b: number) => { tx = Math.max(0, Math.min(1600, a)); ty = Math.max(0, Math.min(900, b)); if (calm) { x = tx; y = ty; return place(); } if (!moving) { moving = true; requestAnimationFrame(step); } };
+  const set = (l: string) => { light = l; root.querySelectorAll('[data-set]').forEach((b) => b.setAttribute('aria-pressed', String((b as HTMLElement).dataset.set === l))); night.setAttribute('opacity', l === 'room' ? '0' : l === 'uv' ? '.97' : '.95'); beam.setAttribute('opacity', l === 'uv' ? '1' : '0'); root.querySelectorAll('[data-light]').forEach((g) => g.setAttribute('opacity', (g as SVGElement).dataset.light === l ? (l === 'side' ? '.92' : '1') : '0')); };
+  const tent = (i: Item, k: number) => { const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'); g.setAttribute('transform', `translate(${i.x + i.r * 0.5} ${i.y + i.r * 0.45})`); g.innerHTML = `<path d="M-30 34L-20-34H20L30 34Z" fill="#ffcd1a" stroke="#14110a" stroke-width="4"/><text y="20" text-anchor="middle" font-size="50" font-weight="800" fill="#14110a">${k}</text>`; tents.append(g); };
+  const count = () => ($('[data-n]').textContent = `${found.length} of ${items.length}`);
+  const say = (i: Item) => { const m = $('[data-msg]'), b = document.createElement('strong'), a = document.createElement('a'); b.textContent = `${i.name}. `; a.href = i.href; a.textContent = i.go; m.replaceChildren(b, i.text, ' ', a); };
+  const pick = (a: number, b: number) => {
+    const hit = items.filter((i) => Math.hypot(a - i.x, b - i.y) < i.r).sort((p, q) => Math.hypot(a - p.x, b - p.y) - Math.hypot(a - q.x, b - q.y)).find((i) => i.light === 'torch' || i.light === light || found.includes(i.id));
+    ring.setAttribute('cx', String(a)); ring.setAttribute('cy', String(b)); if (!calm) ring.animate([{ opacity: 1, r: 8 }, { opacity: 0, r: 70 }] as Keyframe[], { duration: 500, easing: 'ease-out' });
+    if (hit) { if (!found.includes(hit.id)) { found.push(hit.id); tent(hit, found.length); keep('fwc-room', found); } say(hit); count(); if (found.length === items.length) $('[data-n]').textContent = 'All eight'; }
+    else if (found.length < items.length) { const left = items.filter((i) => !found.includes(i.id)); $('[data-msg]').textContent = left.every((i) => i.light !== 'torch') ? 'The rest will not show in this light. Change the source.' : 'Nothing of evidential value here.'; }
+  };
+  view.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') { touched = true; const [a, b] = at(e.clientX, e.clientY); go(a, b); } });
+  view.addEventListener('click', (e) => { const [a, b] = at(e.clientX, e.clientY); touched = true; go(a, b); pick(a, b); });
+  view.addEventListener('scroll', () => { const r = view.getBoundingClientRect(), [a, b] = at(r.left + r.width / 2, r.top + r.height * 0.55); go(a, touched ? ty : b); }, { passive: true });
+  view.addEventListener('keydown', (e) => { const s = e.shiftKey ? 12 : 48, d = ({ ArrowLeft: [-s, 0], ArrowRight: [s, 0], ArrowUp: [0, -s], ArrowDown: [0, s] } as Record<string, number[]>)[e.key]; if (d) { go(tx + d[0], ty + d[1]); e.preventDefault(); } if (e.key === 'Enter' || e.key === ' ') { pick(tx, ty); e.preventDefault(); } });
+  root.querySelectorAll<HTMLElement>('[data-set]').forEach((b) => b.addEventListener('click', () => { set(b.dataset.set!); if (b.dataset.set === 'room' && found.length < items.length) $('[data-msg]').textContent = 'Everything is lit, yet some items still cannot be seen.'; }));
+  found.forEach((id, k) => tent(items.find((i) => i.id === id)!, k + 1)); count(); if (found.length === items.length) $('[data-n]').textContent = 'All eight';
+  set('torch'); place(); if (view.scrollWidth > view.clientWidth) { view.scrollLeft = (view.scrollWidth - view.clientWidth) * 0.42; }
+  // The torch wanders until the reader takes it.
+  if (!calm) { let k = 0; const idle = setInterval(() => { if (touched || view.scrollWidth > view.clientWidth) return clearInterval(idle); const p = [[1190, 520], [600, 640], [950, 400], [1420, 380], [1100, 280]][k++ % 5]; go(p[0], p[1]); }, 1900); }
+</script>
