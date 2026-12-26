@@ -38,3 +38,4 @@ h1, h2, h3, .site-title { font-family: 'Playfair Display Variable', Georgia, ser
   .fwc-exam dd { margin-bottom: 0.6rem; }
 }
 .fwc-exam a, .fwc-news a { color: var(--sl-color-text-accent); }
+.sl-markdown-content :is(th, td), .sl-markdown-content :is(th, td) * { overflow-wrap: normal; word-break: normal; }
