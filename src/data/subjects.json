@@ -53,5 +53,45 @@
     "name": "Glass",
     "text": "Glass as evidence: its types, how it breaks, which side was struck, and whether two fragments could share a source.",
     "art": "glass"
+  },
+  {
+    "name": "Crime Scene Investigation",
+    "text": "Securing, searching and recording a scene.",
+    "art": "print"
+  },
+  {
+    "name": "Forensic Chemistry",
+    "text": "Drugs, explosives, accelerants and unknown substances.",
+    "art": "print"
+  },
+  {
+    "name": "Forensic Physics",
+    "text": "Soil, paint, tool marks and vehicles.",
+    "art": "print"
+  },
+  {
+    "name": "Serology and DNA",
+    "text": "Body fluids and the identification of individuals.",
+    "art": "print"
+  },
+  {
+    "name": "Forensic Anthropology",
+    "text": "Identification from skeletal remains.",
+    "art": "print"
+  },
+  {
+    "name": "Forensic Odontology",
+    "text": "Identification from teeth and dental records.",
+    "art": "print"
+  },
+  {
+    "name": "Forensic Entomology",
+    "text": "Insects and the time since death.",
+    "art": "print"
+  },
+  {
+    "name": "Forensic Psychology",
+    "text": "Behaviour, mental state and the law.",
+    "art": "print"
   }
 ]

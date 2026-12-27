@@ -1,23 +1,22 @@
 ---
+import Hand from './Hand.astro';
 import Room from './Room.astro';
 import Lab from './Lab.astro';
 import Benches from './Benches.astro';
 import Daily from './Daily.astro';
 import CaseFolders from './CaseFolders.astro';
-import Subject from './Subject.astro';
 import { exams } from '../lib/exams';
 import { getNews } from '../lib/news';
 import { base, getSubjects } from '../lib/notes';
-import { worldOf } from '../lib/worlds';
 const fmt = (d: string) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
 const subjects = await getSubjects(), news = getNews(), items = news.slice(0, 5);
-const order = ['medicine', 'glass', 'lips', 'cctv', 'biology', 'room'], shown = [...subjects].sort((a, b) => order.indexOf(worldOf(a.name)) - order.indexOf(worldOf(b.name)));
 const pins = [...subjects.flatMap((s) => s.notes.filter((n) => n.pinned).map((n) => ({ title: n.title, url: `${base}${n.id}/`, small: s.name }))), ...news.filter((n) => n.pinned).map((n) => ({ title: n.title, url: n.url, small: n.source }))];
 ---
 <div class="home not-content">
-  <Room />
+  <Hand />
   {pins.length > 0 && <section class="band lists"><div><h2>Pinned</h2><ul>{pins.map((p) => <li><a href={p.url}>{p.title}</a><span>{p.small}</span></li>)}</ul></div></section>}
-  {shown.map((s) => <><Subject s={s} limit={worldOf(s.name) === 'cctv' ? 6 : undefined} />{worldOf(s.name) === 'medicine' && <section class="estimate" id="estimate"><header><h2>Estimate the time of death</h2><p>Move through three days and watch the body change. Then take the test and estimate the hour yourself.</p></header><Lab /></section>}</>)}
+  <Room />
+  <section class="estimate" id="estimate"><header><h2>Estimate the time of death</h2><p>Move through three days and watch the body change. Then take the test and estimate the hour yourself.</p></header><Lab /></section>
   <section class="band"><header><h2><a href={`${base}lab/`}>The lab</a></h2><p>Five benches where the examination is yours to carry out.</p></header><Benches /></section>
   <section class="band files"><header><h2><a href={`${base}cases/`}>Case files</a></h2><p>Fictional cases, decided on the evidence.</p></header><CaseFolders /></section>
   <section class="daily"><Daily /></section>

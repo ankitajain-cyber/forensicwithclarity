@@ -68,7 +68,7 @@ const tiles = Array.from({ length: 33 }, (_, i) => i - 8);
       <circle data-ring r="34" fill="none" stroke="#ffcd1a" stroke-width="5" opacity="0" />
     </svg>
   </div>
-  <div class="head"><h1 id="_top">Something happened in this room</h1><p>It holds eight items of evidence. Three of them cannot be seen in ordinary light.</p></div>
+  <div class="head"><h2>Something happened in this room</h2><p>It holds eight items of evidence. Three of them cannot be seen in ordinary light.</p></div>
   <div class="deck">
     <div class="lights" role="group" aria-label="Light source">{[['torch', 'Torch'], ['side', 'Side light'], ['uv', 'Ultraviolet'], ['room', 'Room light']].map(([v, t]) => <button type="button" data-set={v} aria-pressed={v === 'torch' ? 'true' : 'false'}>{t}</button>)}</div>
     <div class="found" role="status" data-found><p><b data-n>0 of 8</b><span data-msg>Move the light and select anything that looks like evidence.</span></p></div>

@@ -1,6 +1,8 @@
 ---
+import Hand from './Hand.astro';
 import Subject from './Subject.astro';
 import { getSubjects } from '../lib/notes';
 const subjects = await getSubjects();
 ---
+<Hand />
 {subjects.map((s) => <Subject s={s} />)}
