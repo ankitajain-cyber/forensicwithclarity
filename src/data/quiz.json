@@ -977,5 +977,65 @@
     "answer": 4,
     "why": "It is usually headed by a Deputy Inspector General.",
     "note": "indian-police/ranks-and-the-police-range"
+  },
+  {
+    "q": "Which kind of question gives the fullest account?",
+    "options": [
+      "Closed",
+      "Leading",
+      "Open",
+      "Forced choice"
+    ],
+    "answer": 3,
+    "why": "The witness chooses what to report.",
+    "note": "police-science/interview-of-witnesses"
+  },
+  {
+    "q": "Involuntary narco-analysis was held unconstitutional in",
+    "options": [
+      "Selvi v. State of Karnataka",
+      "D. K. Basu v. State of West Bengal",
+      "Prakash Singh v. Union of India",
+      "Nandini Satpathy v. P. L. Dani"
+    ],
+    "answer": 1,
+    "why": "The Supreme Court decided the case in 2010.",
+    "note": "police-science/false-confessions-and-deception"
+  },
+  {
+    "q": "The first stage of memory is",
+    "options": [
+      "Retention",
+      "Retrieval",
+      "Reconstruction",
+      "Acquisition"
+    ],
+    "answer": 4,
+    "why": "The event must first be seen or heard.",
+    "note": "police-science/witnesses-and-memory"
+  },
+  {
+    "q": "A confession to a police officer is",
+    "options": [
+      "Admissible if signed",
+      "Not provable against the accused",
+      "Admissible if recorded on video",
+      "Proof of guilt"
+    ],
+    "answer": 2,
+    "why": "Section 23(1) of the BSA forbids it.",
+    "note": "police-science/law-of-interview-and-interrogation"
+  },
+  {
+    "q": "Thinking back to the place and the weather is called",
+    "options": [
+      "Reinstating the context",
+      "Changing the order",
+      "Closure",
+      "Minimisation"
+    ],
+    "answer": 1,
+    "why": "It is one of the four techniques of the cognitive interview.",
+    "note": "police-science/the-cognitive-interview"
   }
 ]

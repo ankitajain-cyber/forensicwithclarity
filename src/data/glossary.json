@@ -45,6 +45,11 @@
     "note": "forensic-medicine/algor-mortis"
   },
   {
+    "term": "Alibi",
+    "text": "The claim that a person was elsewhere when the offence took place.",
+    "note": "police-science/interrogation-of-suspects"
+  },
+  {
     "term": "Annealing",
     "text": "Slow cooling that removes stress from glass.",
     "note": "glass/types-of-glass"
@@ -105,6 +110,11 @@
     "note": "indian-police/border-forces"
   },
   {
+    "term": "Case diary",
+    "text": "The daily record of an investigation kept under section 192 of the BNSS.",
+    "note": "police-science/guidelines-for-an-investigation"
+  },
+  {
     "term": "Casper's dictum",
     "text": "A rough rule: 1 week in air equals 2 weeks in water or 8 weeks in earth.",
     "note": "forensic-medicine/decomposition"
@@ -150,6 +160,11 @@
     "note": "indian-police/internal-security-forces"
   },
   {
+    "term": "Cognitive interview",
+    "text": "A method of questioning that uses the principles of memory to increase recall.",
+    "note": "police-science/the-cognitive-interview"
+  },
+  {
     "term": "Coma",
     "text": "A mode of death in which the brain fails first.",
     "note": "forensic-medicine/death"
@@ -158,6 +173,11 @@
     "term": "Commissionerate",
     "text": "A city police system in which the Commissioner also holds several magisterial powers.",
     "note": "indian-police/organisation-of-state-police"
+  },
+  {
+    "term": "Compliant confession",
+    "text": "A false confession made to escape pressure or to gain a benefit.",
+    "note": "police-science/false-confessions-and-deception"
   },
   {
     "term": "Concentric fracture",
@@ -173,6 +193,16 @@
     "term": "Conditional evidence",
     "text": "A state produced by an event or action, such as a light left on.",
     "note": "physical-evidence/types-of-physical-evidence"
+  },
+  {
+    "term": "Confession",
+    "text": "An admission of guilt by a person accused of an offence.",
+    "note": "police-science/law-of-interview-and-interrogation"
+  },
+  {
+    "term": "Confirmation bias",
+    "text": "The habit of looking for support for a belief and overlooking contradiction.",
+    "note": "police-science/qualities-of-an-investigator"
   },
   {
     "term": "Contact pallor",
@@ -228,6 +258,11 @@
     "term": "DFSS",
     "text": "Directorate of Forensic Science Services, under the Ministry of Home Affairs.",
     "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
+  },
+  {
+    "term": "Discovery rule",
+    "text": "The rule that allows proof of the part of a statement in custody that relates distinctly to a fact discovered.",
+    "note": "police-science/law-of-interview-and-interrogation"
   },
   {
     "term": "Dispersion",
@@ -370,6 +405,11 @@
     "note": "atomic-absorption-spectroscopy/radiation-sources"
   },
   {
+    "term": "Hostile witness",
+    "text": "A witness who does not support the side that called the witness.",
+    "note": "police-science/witnesses-and-memory"
+  },
+  {
     "term": "Hydride generation",
     "text": "Conversion of elements such as arsenic into a gas before measurement.",
     "note": "atomic-absorption-spectroscopy/graphite-furnace-hydride-and-cold-vapour"
@@ -388,6 +428,16 @@
     "term": "Inquest",
     "text": "A legal inquiry into a sudden, suspicious or unnatural death.",
     "note": "forensic-medicine/inquest-and-dying-declaration"
+  },
+  {
+    "term": "Internalised confession",
+    "text": "A false confession by a person who has come to believe in the guilt.",
+    "note": "police-science/false-confessions-and-deception"
+  },
+  {
+    "term": "Interrogation",
+    "text": "The systematic questioning of a suspect or of a person who withholds facts.",
+    "note": "police-science/interrogation-of-suspects"
   },
   {
     "term": "Ion suppression",
@@ -413,6 +463,11 @@
     "term": "Latent print",
     "text": "A print that cannot be seen until it has been developed.",
     "note": "lip-prints/lip-prints-at-the-scene"
+  },
+  {
+    "term": "Leading question",
+    "text": "A question that suggests its own answer.",
+    "note": "police-science/interview-of-witnesses"
   },
   {
     "term": "Limit of detection",
@@ -475,6 +530,16 @@
     "note": "forensic-medicine/death"
   },
   {
+    "term": "Minimisation",
+    "text": "Offering excuses that make an offence seem less serious, in order to obtain a confession.",
+    "note": "police-science/false-confessions-and-deception"
+  },
+  {
+    "term": "Misinformation effect",
+    "text": "The change of a memory by information received after the event.",
+    "note": "police-science/witnesses-and-memory"
+  },
+  {
     "term": "Molecular death",
     "text": "Death of individual cells, about 2 to 3 hours after somatic death.",
     "note": "forensic-medicine/death"
@@ -493,6 +558,11 @@
     "term": "Mummification",
     "text": "Drying and shrivelling of a body, which preserves its features.",
     "note": "forensic-medicine/late-changes"
+  },
+  {
+    "term": "Narco-analysis",
+    "text": "Questioning under the effect of a drug that lowers self-control.",
+    "note": "police-science/false-confessions-and-deception"
   },
   {
     "term": "Nebulisation",
@@ -518,6 +588,16 @@
     "term": "Oscillator strength",
     "text": "A measure of how strongly an atom absorbs at a given line.",
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
+  },
+  {
+    "term": "PEACE model",
+    "text": "A five-stage method of interviewing developed in England and Wales.",
+    "note": "police-science/interview-of-witnesses"
+  },
+  {
+    "term": "Penology",
+    "text": "The study of punishment and the management of prisons.",
+    "note": "police-science/what-is-police-science"
   },
   {
     "term": "Petechiae",
@@ -553,6 +633,11 @@
     "term": "Police range",
     "text": "A group of districts under one senior officer, usually a DIG.",
     "note": "indian-police/ranks-and-the-police-range"
+  },
+  {
+    "term": "Polygraph",
+    "text": "An instrument that records breathing, blood pressure, pulse and skin conductance during questions.",
+    "note": "police-science/false-confessions-and-deception"
   },
   {
     "term": "Postmortem caloricity",
@@ -593,6 +678,11 @@
     "term": "Radial fracture",
     "text": "A crack that runs outward from the point of impact.",
     "note": "glass/fractures"
+  },
+  {
+    "term": "Rapport",
+    "text": "A relation of trust between the interviewer and the person interviewed.",
+    "note": "police-science/interview-of-witnesses"
   },
   {
     "term": "Rayleigh limit",
@@ -755,9 +845,29 @@
     "note": "mass-spectrometry/reading-a-mass-spectrum"
   },
   {
+    "term": "Tunnel vision",
+    "text": "Fixing on one suspect or theory and giving little weight to other evidence.",
+    "note": "police-science/qualities-of-an-investigator"
+  },
+  {
+    "term": "Tutored witness",
+    "text": "A witness, often a child, who repeats what another person has taught.",
+    "note": "police-science/children-and-vulnerable-witnesses"
+  },
+  {
     "term": "Vermilion",
     "text": "The reddish part of the lip, which carries the grooves recorded in a lip print.",
     "note": "lip-prints/anatomy-of-the-lips"
+  },
+  {
+    "term": "Victimology",
+    "text": "The study of victims of crime and their needs.",
+    "note": "police-science/what-is-police-science"
+  },
+  {
+    "term": "Weapon focus",
+    "text": "The drawing of attention to a weapon and away from the face of the person who holds it.",
+    "note": "police-science/witnesses-and-memory"
   },
   {
     "term": "Zero FIR",

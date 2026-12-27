@@ -2,7 +2,7 @@ import { getSubjects } from './notes';
 /** The shelf: a few subjects, each holding one or more topics. A topic is a folder of notes. A folder that is not named here stands as its own subject. */
 type Shelf = { name: string; slug: string; art: string; text?: string; topics: [string, string][] };
 const SHELVES: Shelf[] = [
-  { name: 'Introduction to Forensic Science', slug: 'introduction-to-forensic-science', art: 'scope', topics: [['Introduction to Forensic Science', 'Foundations'], ['Indian Police', 'Indian Police']] },
+  { name: 'Introduction to Forensic Science', slug: 'introduction-to-forensic-science', art: 'scope', topics: [['Introduction to Forensic Science', 'Foundations'], ['Indian Police', 'Indian Police'], ['Police Science', 'Police Science']] },
   { name: 'Physical Evidence', slug: 'physical-evidence', art: 'field', topics: [['Physical Evidence', 'Principles and collection'], ['Glass', 'Glass'], ['Lip Prints', 'Lip Prints']] },
   { name: 'Instrumental Techniques', slug: 'instrumental-techniques', art: 'bench', text: 'The instruments of the forensic laboratory: how each one works, what it can measure, and how its result is read.', topics: [['Mass Spectrometry', 'Mass Spectrometry'], ['Atomic Absorption Spectroscopy', 'Atomic Absorption Spectroscopy']] },
   { name: 'Forensic Medicine', slug: 'forensic-medicine', art: 'medicine', topics: [['Forensic Medicine', 'Forensic Medicine']] },

@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -116,4 +116,15 @@ export const FIGS: Fig[] = [
   { id: 'fp-agency', note: `${pol}cbi-ib-and-raw`, after: 'the-three-compared', title: 'Which agency?', text: 'Decide who would deal with it.' },
   { id: 'fp-first', note: `${pol}bprd-ncrb-nicfs-and-npa`, after: 'the-four-compared', title: 'Which came first?', text: 'Compare the dates of two organisations.' },
   { id: 'fp-ut', note: `${pol}union-territory-police`, after: 'state-and-union-territory-compared', title: 'Who controls it?', text: 'Decide which government is responsible.' },
+  { id: 'ps-subject', note: `${sci}what-is-police-science`, after: 'related-subjects', title: 'Which subject?', text: 'Decide which subject would study each question.' },
+  { id: 'ps-theory', note: `${sci}qualities-of-an-investigator`, after: 'tunnel-vision', title: 'Test the theory', text: 'Take the facts one at a time, and exclude only what they exclude.' },
+  { id: 'ps-course', note: `${sci}guidelines-for-an-investigation`, after: 'the-course-of-a-case', title: 'Put the steps in order', text: 'Place each step where it belongs.' },
+  { id: 'ps-witness', note: `${sci}witnesses-and-memory`, after: 'the-three-stages-of-memory', title: 'Be the witness', text: 'Look at a street, then answer questions about it.' },
+  { id: 'ps-speed', note: `${sci}witnesses-and-memory`, after: 'the-effect-of-a-question', title: 'Change one word', text: 'Choose the word used in the question and read the average estimate.' },
+  { id: 'ps-question', note: `${sci}interview-of-witnesses`, after: 'kinds-of-question', title: 'What kind of question?', text: 'Name each question.' },
+  { id: 'ps-recall', note: `${sci}the-cognitive-interview`, after: 'the-four-techniques', title: 'Which technique?', text: 'Match each instruction to the technique.' },
+  { id: 'ps-attend', note: `${sci}children-and-vulnerable-witnesses`, after: 'protection-under-the-bnss', title: 'Where are they questioned?', text: 'Decide where each witness may be required to attend.' },
+  { id: 'ps-allowed', note: `${sci}interrogation-of-suspects`, after: 'what-is-not-allowed', title: 'Proper or improper?', text: 'Judge each act of the officer.' },
+  { id: 'ps-false', note: `${sci}false-confessions-and-deception`, after: 'three-types-of-false-confession', title: 'Which type?', text: 'Name the type of false confession.' },
+  { id: 'ps-proof', note: `${sci}law-of-interview-and-interrogation`, after: 'the-discovery-rule-an-example', title: 'What may be proved?', text: 'Mark the words that the court may hear.' },
 ];

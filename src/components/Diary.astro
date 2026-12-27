@@ -1,0 +1,13 @@
+---
+/** Police science: a witness is interviewed, and the notes follow as the lines of a ruled statement sheet. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props;
+---
+<div class="stmt not-content">
+  <div class="inq" data-inq></div>
+  <ol>{notes.map((n: any) => <li><a href={`${base}${n.id}/`} data-note={n.id}><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  import { mountInterview } from '../lib/interview';
+  document.querySelectorAll<HTMLElement>('[data-inq]').forEach(mountInterview);
+</script>

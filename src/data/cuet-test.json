@@ -2098,5 +2098,705 @@
   ],
   "answer": 2,
   "why": "DANIPS is a separate service that feeds into the IPS."
+ },
+ {
+  "unit": 4,
+  "topic": "Definition and scope",
+  "note": "police-science/what-is-police-science",
+  "q": "Police science is best described as",
+  "options": [
+   "A systematic study of the methods and organisation of policing",
+   "The chemical study of evidence",
+   "The study of prisons",
+   "The law of evidence"
+  ],
+  "answer": 1,
+  "why": "It is an applied subject."
+ },
+ {
+  "unit": 4,
+  "topic": "Definition and scope",
+  "note": "police-science/what-is-police-science",
+  "q": "Which question belongs to criminology?",
+  "options": [
+   "Did this tool make the mark?",
+   "Why does crime rise in some areas?",
+   "How should patrols be timed?",
+   "Which section applies?"
+  ],
+  "answer": 2,
+  "why": "Criminology studies the causes of crime."
+ },
+ {
+  "unit": 4,
+  "topic": "Definition and scope",
+  "note": "police-science/what-is-police-science",
+  "q": "The effect of imprisonment on later offending is studied in",
+  "options": [
+   "Ballistics",
+   "Criminalistics",
+   "Penology",
+   "Toxicology"
+  ],
+  "answer": 3,
+  "why": "Penology is the study of punishment and prisons."
+ },
+ {
+  "unit": 4,
+  "topic": "Definition and scope",
+  "note": "police-science/what-is-police-science",
+  "q": "Match the subject with its concern. (i) Criminalistics (ii) Penology (iii) Victimology. (P) Punishment (Q) Physical evidence (R) Persons who suffer from crime",
+  "options": [
+   "i-P, ii-Q, iii-R",
+   "i-R, ii-P, iii-Q",
+   "i-Q, ii-R, iii-P",
+   "i-Q, ii-P, iii-R"
+  ],
+  "answer": 4,
+  "why": "Each subject begins from a different question."
+ },
+ {
+  "unit": 4,
+  "topic": "Definition and scope",
+  "note": "police-science/what-is-police-science",
+  "q": "Hans Gross is known for",
+  "options": [
+   "A handbook for investigators",
+   "The polygraph",
+   "The Metropolitan Police",
+   "The exchange principle"
+  ],
+  "answer": 1,
+  "why": "It was published in 1893."
+ },
+ {
+  "unit": 4,
+  "topic": "Definition and scope",
+  "note": "police-science/what-is-police-science",
+  "q": "Which person promoted university education for police officers in the United States?",
+  "options": [
+   "Hans Gross",
+   "August Vollmer",
+   "Edmond Locard",
+   "Robert Peel"
+  ],
+  "answer": 2,
+  "why": "He was chief of police in Berkeley, California."
+ },
+ {
+  "unit": 4,
+  "topic": "Definition and scope",
+  "note": "police-science/what-is-police-science",
+  "q": "Which is outside the usual scope of police science?",
+  "options": [
+   "Patrol",
+   "Public order",
+   "Design of new medicines",
+   "Police administration"
+  ],
+  "answer": 3,
+  "why": "The subject is concerned with police work."
+ },
+ {
+  "unit": 4,
+  "topic": "Definition and scope",
+  "note": "police-science/what-is-police-science",
+  "q": "Recruitment, training and supervision fall under which area of police science?",
+  "options": [
+   "Prevention",
+   "Public order",
+   "Law",
+   "Administration"
+  ],
+  "answer": 4,
+  "why": "They concern the management of the organisation."
+ },
+ {
+  "unit": 4,
+  "topic": "Definition and scope",
+  "note": "police-science/what-is-police-science",
+  "q": "Assertion (A): Police science is an applied subject. Reason (R): It uses law, psychology, management and natural science in police work.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 1,
+  "why": "The use of other subjects in practice is what makes it applied."
+ },
+ {
+  "unit": 4,
+  "topic": "Definition and scope",
+  "note": "police-science/what-is-police-science",
+  "q": "Community policing belongs mainly to the area of",
+  "options": [
+   "Penology",
+   "Prevention",
+   "Interrogation",
+   "Serology"
+  ],
+  "answer": 2,
+  "why": "It aims to stop crime before it occurs."
+ },
+ {
+  "unit": 4,
+  "topic": "The investigator",
+  "note": "police-science/qualities-of-an-investigator",
+  "q": "An officer who records a fact that supports the alibi of the suspect shows",
+  "options": [
+   "Bias",
+   "Haste",
+   "Impartiality",
+   "Tunnel vision"
+  ],
+  "answer": 3,
+  "why": "Facts for and against are recorded with equal care."
+ },
+ {
+  "unit": 4,
+  "topic": "The investigator",
+  "note": "police-science/qualities-of-an-investigator",
+  "q": "Looking only for facts that support a belief is called",
+  "options": [
+   "Deduction",
+   "Rapport",
+   "Weapon focus",
+   "Confirmation bias"
+  ],
+  "answer": 4,
+  "why": "It is closely connected with tunnel vision."
+ },
+ {
+  "unit": 4,
+  "topic": "The investigator",
+  "note": "police-science/qualities-of-an-investigator",
+  "q": "Three burglaries began at a rear window, so the officer infers a common method. This reasoning is",
+  "options": [
+   "Inductive",
+   "Deductive",
+   "Legal",
+   "Circular"
+  ],
+  "answer": 1,
+  "why": "It moves from particular facts to a general idea."
+ },
+ {
+  "unit": 4,
+  "topic": "The investigator",
+  "note": "police-science/qualities-of-an-investigator",
+  "q": "Which step best reduces tunnel vision?",
+  "options": [
+   "A quick arrest",
+   "Review by an officer from outside the case",
+   "A press statement",
+   "Reliance on a confession"
+  ],
+  "answer": 2,
+  "why": "A fresh reader may notice what has been overlooked."
+ },
+ {
+  "unit": 4,
+  "topic": "The investigator",
+  "note": "police-science/qualities-of-an-investigator",
+  "q": "Assertion (A): A theory of the case must change when facts do not fit it. Reason (R): The purpose of an investigation is to support the first theory.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 3,
+  "why": "The purpose is to find the truth, not to support a theory."
+ },
+ {
+  "unit": 4,
+  "topic": "The investigator",
+  "note": "police-science/guidelines-for-an-investigation",
+  "q": "The case diary is kept under which section of the BNSS?",
+  "options": [
+   "Section 173",
+   "Section 180",
+   "Section 192",
+   "Section 193"
+  ],
+  "answer": 3,
+  "why": "It was section 172 of the CrPC."
+ },
+ {
+  "unit": 4,
+  "topic": "The investigator",
+  "note": "police-science/guidelines-for-an-investigation",
+  "q": "The police report is forwarded to the Magistrate under which section of the BNSS?",
+  "options": [
+   "Section 193",
+   "Section 192",
+   "Section 179",
+   "Section 35"
+  ],
+  "answer": 1,
+  "why": "It was section 173 of the CrPC."
+ },
+ {
+  "unit": 4,
+  "topic": "The investigator",
+  "note": "police-science/guidelines-for-an-investigation",
+  "q": "A court may use the case diary",
+  "options": [
+   "As proof of guilt",
+   "As a dying declaration",
+   "Only with the consent of the accused",
+   "To help it in the inquiry or trial"
+  ],
+  "answer": 4,
+  "why": "It is not evidence in the case."
+ },
+ {
+  "unit": 4,
+  "topic": "The investigator",
+  "note": "police-science/guidelines-for-an-investigation",
+  "q": "A forensic expert must visit the scene in offences punishable with",
+  "options": [
+   "Three years or more",
+   "Five years or more",
+   "Seven years or more",
+   "Death only"
+  ],
+  "answer": 3,
+  "why": "This is section 176(3) of the BNSS."
+ },
+ {
+  "unit": 4,
+  "topic": "The investigator",
+  "note": "police-science/guidelines-for-an-investigation",
+  "q": "Arrange in order: (i) Collection of evidence (ii) FIR (iii) Police report (iv) Survey of the scene",
+  "options": [
+   "iv, ii, i, iii",
+   "ii, i, iv, iii",
+   "i, ii, iv, iii",
+   "ii, iv, i, iii"
+  ],
+  "answer": 4,
+  "why": "The scene is surveyed before anything is collected."
+ },
+ {
+  "unit": 4,
+  "topic": "The investigator",
+  "note": "police-science/guidelines-for-an-investigation",
+  "q": "The victim must be told of the progress of the investigation within",
+  "options": [
+   "30 days",
+   "60 days",
+   "90 days",
+   "180 days"
+  ],
+  "answer": 3,
+  "why": "This is a requirement of section 193 of the BNSS."
+ },
+ {
+  "unit": 4,
+  "topic": "The investigator",
+  "note": "police-science/guidelines-for-an-investigation",
+  "q": "Witnesses should be kept apart before their statements are taken so that",
+  "options": [
+   "The work is quicker",
+   "One account does not influence another",
+   "They do not leave",
+   "The FIR can be delayed"
+  ],
+  "answer": 2,
+  "why": "A shared account hides the errors of each."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/witnesses-and-memory",
+  "q": "A witness who saw the event in poor light has a weakness in",
+  "options": [
+   "Retention",
+   "Acquisition",
+   "Retrieval",
+   "Closure"
+  ],
+  "answer": 2,
+  "why": "The event was not seen clearly in the first place."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/witnesses-and-memory",
+  "q": "In the experiment of Loftus and Palmer, the highest estimate of speed followed the word",
+  "options": [
+   "Contacted",
+   "Hit",
+   "Bumped",
+   "Smashed"
+  ],
+  "answer": 4,
+  "why": "The average was 40.8 miles per hour."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/witnesses-and-memory",
+  "q": "Weapon focus reduces the ability of a witness to",
+  "options": [
+   "Describe the face of the offender",
+   "Hear a sound",
+   "Remember the date",
+   "Speak in court"
+  ],
+  "answer": 1,
+  "why": "Attention goes to the weapon."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/witnesses-and-memory",
+  "q": "Assertion (A): A confident witness is always accurate. Reason (R): Confidence may increase with repetition.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 4,
+  "why": "Confidence may grow although the memory has not improved."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/witnesses-and-memory",
+  "q": "A witness who does not support the side that called the witness is called",
+  "options": [
+   "Expert",
+   "Hostile",
+   "Tutored",
+   "Competent"
+  ],
+  "answer": 2,
+  "why": "The court may permit that side to cross-examine the witness."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/interview-of-witnesses",
+  "q": "Arrange the stages of the PEACE model: (i) Closure (ii) Engage and explain (iii) Evaluation (iv) Account (v) Planning",
+  "options": [
+   "v, ii, iv, i, iii",
+   "ii, v, iv, i, iii",
+   "v, iv, ii, i, iii",
+   "v, ii, i, iv, iii"
+  ],
+  "answer": 1,
+  "why": "The first letters form the word."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/interview-of-witnesses",
+  "q": "Which is a leading question?",
+  "options": [
+   "The man was angry, wasn’t he?",
+   "What did you see?",
+   "Describe the vehicle.",
+   "Where were you standing?"
+  ],
+  "answer": 1,
+  "why": "It supplies the answer."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/interview-of-witnesses",
+  "q": "In the funnel method, closed questions are asked",
+  "options": [
+   "First",
+   "At the end",
+   "Throughout",
+   "Never"
+  ],
+  "answer": 2,
+  "why": "They settle single points after the full account."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/interview-of-witnesses",
+  "q": "Under which section of the BNSS do the police examine witnesses?",
+  "options": [
+   "Section 180",
+   "Section 183",
+   "Section 187",
+   "Section 193"
+  ],
+  "answer": 1,
+  "why": "It was section 161 of the CrPC."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/interview-of-witnesses",
+  "q": "The first aim of rapport is to",
+  "options": [
+   "Obtain a confession",
+   "Shorten the interview",
+   "Test the memory",
+   "Help the person to speak freely"
+  ],
+  "answer": 4,
+  "why": "People speak more openly when they are at ease."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/the-cognitive-interview",
+  "q": "Recalling an event from the end to the beginning mainly reduces the effect of",
+  "options": [
+   "Light",
+   "Hearing",
+   "Expectation",
+   "Fatigue"
+  ],
+  "answer": 3,
+  "why": "In reverse order, a witness cannot rely on what usually happens."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/the-cognitive-interview",
+  "q": "Which is not one of the four techniques of the cognitive interview?",
+  "options": [
+   "Report everything",
+   "Offer an excuse",
+   "Change the order",
+   "Reinstate the context"
+  ],
+  "answer": 2,
+  "why": "Offering excuses is minimisation, a tactic of interrogation."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/the-cognitive-interview",
+  "q": "The cognitive interview is most suitable for",
+  "options": [
+   "A suspect who denies the facts",
+   "A tutored child",
+   "A willing witness",
+   "An absent accused"
+  ],
+  "answer": 3,
+  "why": "It requires cooperation."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/children-and-vulnerable-witnesses",
+  "q": "The competence of a child witness depends on",
+  "options": [
+   "Age above twelve",
+   "Consent of the parents",
+   "School education",
+   "Ability to understand and to give rational answers"
+  ],
+  "answer": 4,
+  "why": "Section 124 of the BSA fixes no age."
+ },
+ {
+  "unit": 4,
+  "topic": "Interview of witnesses",
+  "note": "police-science/children-and-vulnerable-witnesses",
+  "q": "Under POCSO, the officer who records the statement of a child must not be",
+  "options": [
+   "In uniform",
+   "A woman",
+   "A Sub-Inspector",
+   "At the residence of the child"
+  ],
+  "answer": 1,
+  "why": "Uniform may frighten the child."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/interrogation-of-suspects",
+  "q": "The main purpose of interrogation is to",
+  "options": [
+   "Obtain a confession",
+   "Discover the truth",
+   "Punish the suspect",
+   "Complete the FIR"
+  ],
+  "answer": 2,
+  "why": "It may also clear an innocent person."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/interrogation-of-suspects",
+  "q": "An officer should not reveal to the suspect",
+  "options": [
+   "The reason for the questioning",
+   "The right to a lawyer",
+   "A detail known only to the offender",
+   "The name of the officer"
+  ],
+  "answer": 3,
+  "why": "If the suspect then states it, the account has great value."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/interrogation-of-suspects",
+  "q": "A sympathetic approach becomes improper when it includes",
+  "options": [
+   "A chair and water",
+   "A calm voice",
+   "A summary",
+   "A promise of release"
+  ],
+  "answer": 4,
+  "why": "A promise is an inducement."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/false-confessions-and-deception",
+  "q": "A person who comes to believe in a crime that he did not commit makes a confession that is",
+  "options": [
+   "Internalised",
+   "Voluntary",
+   "Compliant",
+   "Judicial"
+  ],
+  "answer": 1,
+  "why": "It follows long and suggestive questioning."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/false-confessions-and-deception",
+  "q": "The nine-step method of interrogation is linked with",
+  "options": [
+   "Fisher and Geiselman",
+   "Reid and Inbau",
+   "Loftus and Palmer",
+   "Kassin and Wrightsman"
+  ],
+  "answer": 2,
+  "why": "It was developed in the United States."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/false-confessions-and-deception",
+  "q": "In Selvi v. State of Karnataka, the forced use of narco-analysis was held to violate",
+  "options": [
+   "Article 14 only",
+   "Article 19(1)(a)",
+   "Article 20(3)",
+   "Article 32"
+  ],
+  "answer": 3,
+  "why": "It also violates personal liberty under Article 21."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/false-confessions-and-deception",
+  "q": "A polygraph directly records",
+  "options": [
+   "Lies",
+   "Brain images",
+   "Memory",
+   "Bodily responses"
+  ],
+  "answer": 4,
+  "why": "The responses must be interpreted."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/law-of-interview-and-interrogation",
+  "q": "Match the BNSS section with the subject. (i) 179 (ii) 181 (iii) 183. (P) Confession before a Magistrate (Q) Attendance of witnesses (R) Use of statements to the police",
+  "options": [
+   "i-Q, ii-R, iii-P",
+   "i-R, ii-Q, iii-P",
+   "i-Q, ii-P, iii-R",
+   "i-P, ii-R, iii-Q"
+  ],
+  "answer": 1,
+  "why": "They were sections 160, 162 and 164 of the CrPC."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/law-of-interview-and-interrogation",
+  "q": "A confession caused by a threat is irrelevant under which section of the BSA?",
+  "options": [
+   "Section 22",
+   "Section 26",
+   "Section 39",
+   "Section 63"
+  ],
+  "answer": 1,
+  "why": "It combines the earlier sections 24, 28 and 29 of the Evidence Act."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/law-of-interview-and-interrogation",
+  "q": "In custody a person says: I killed him and hid the axe in the well. The axe is found there. Which part may be proved?",
+  "options": [
+   "The whole statement",
+   "Only the killing",
+   "Only that the axe was hidden in the well",
+   "No part"
+  ],
+  "answer": 3,
+  "why": "Only the words that relate distinctly to the discovery are allowed."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/law-of-interview-and-interrogation",
+  "q": "The right to meet an advocate during interrogation is given in",
+  "options": [
+   "Section 22, BSA",
+   "Section 120, BNS",
+   "Section 192, BNSS",
+   "Section 38, BNSS"
+  ],
+  "answer": 4,
+  "why": "The right does not extend throughout the interrogation."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/law-of-interview-and-interrogation",
+  "q": "D. K. Basu v. State of West Bengal is important for",
+  "options": [
+   "Police reform",
+   "Safeguards in arrest and detention",
+   "DNA evidence",
+   "Forensic visits"
+  ],
+  "answer": 2,
+  "why": "It laid down eleven requirements."
+ },
+ {
+  "unit": 4,
+  "topic": "Interrogation of suspects",
+  "note": "police-science/law-of-interview-and-interrogation",
+  "q": "Hurt caused to extort a confession is punished under",
+  "options": [
+   "Section 103, BNS",
+   "Section 120, BNS",
+   "Section 173, BNSS",
+   "Section 23, BSA"
+  ],
+  "answer": 2,
+  "why": "It replaced sections 330 and 331 of the IPC."
  }
 ]

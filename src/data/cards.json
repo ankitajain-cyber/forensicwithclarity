@@ -2064,5 +2064,215 @@
         "a": "Eight."
       }
     ]
+  },
+  {
+    "note": "police-science/what-is-police-science",
+    "cards": [
+      {
+        "q": "What does police science study?",
+        "a": "The principles, methods and organisation of policing."
+      },
+      {
+        "q": "Who wrote the handbook for investigators of 1893?",
+        "a": "Hans Gross, an Austrian magistrate."
+      },
+      {
+        "q": "Which subject asks why crime occurs?",
+        "a": "Criminology."
+      },
+      {
+        "q": "What does penology study?",
+        "a": "Punishment, its effect, and the management of prisons."
+      }
+    ]
+  },
+  {
+    "note": "police-science/qualities-of-an-investigator",
+    "cards": [
+      {
+        "q": "What is tunnel vision?",
+        "a": "Fixing on one suspect or theory and giving little weight to other evidence."
+      },
+      {
+        "q": "What is confirmation bias?",
+        "a": "Looking for support for a belief and overlooking contradiction."
+      },
+      {
+        "q": "What is the difference between induction and deduction?",
+        "a": "Induction moves from facts to a theory. Deduction tests the theory by its results."
+      },
+      {
+        "q": "How does an investigator show impartiality?",
+        "a": "By recording facts in favour of the suspect with the same care as facts against."
+      }
+    ]
+  },
+  {
+    "note": "police-science/guidelines-for-an-investigation",
+    "cards": [
+      {
+        "q": "Which section of the BNSS requires a case diary?",
+        "a": "Section 192."
+      },
+      {
+        "q": "When must a forensic expert visit the scene?",
+        "a": "In offences punishable with seven years or more, under section 176(3)."
+      },
+      {
+        "q": "How may a court use the case diary?",
+        "a": "To help in the inquiry or trial, but not as evidence."
+      },
+      {
+        "q": "Under which section is the police report sent to the Magistrate?",
+        "a": "Section 193 of the BNSS."
+      }
+    ]
+  },
+  {
+    "note": "police-science/witnesses-and-memory",
+    "cards": [
+      {
+        "q": "Name the three stages of memory.",
+        "a": "Acquisition, retention and retrieval."
+      },
+      {
+        "q": "What is weapon focus?",
+        "a": "Attention goes to the weapon and away from the face."
+      },
+      {
+        "q": "What did Loftus and Palmer show in 1974?",
+        "a": "The verb in a question changed the estimate of speed."
+      },
+      {
+        "q": "What is the misinformation effect?",
+        "a": "Information received after an event alters the memory of it."
+      }
+    ]
+  },
+  {
+    "note": "police-science/interview-of-witnesses",
+    "cards": [
+      {
+        "q": "What does PEACE stand for?",
+        "a": "Planning and preparation, Engage and explain, Account, Closure, Evaluation."
+      },
+      {
+        "q": "What is the funnel?",
+        "a": "Open questions first, then probing, and closed questions at the end."
+      },
+      {
+        "q": "Why is a leading question harmful?",
+        "a": "It supplies the answer to the witness."
+      },
+      {
+        "q": "Is a statement to the police signed by the witness?",
+        "a": "No. Section 181 of the BNSS forbids it."
+      }
+    ]
+  },
+  {
+    "note": "police-science/the-cognitive-interview",
+    "cards": [
+      {
+        "q": "Who developed the cognitive interview?",
+        "a": "Ronald Fisher and Edward Geiselman, from 1984."
+      },
+      {
+        "q": "Name its four techniques.",
+        "a": "Reinstate the context, report everything, change the order, change the perspective."
+      },
+      {
+        "q": "Why is the order changed?",
+        "a": "To reduce the effect of expectation."
+      },
+      {
+        "q": "For whom is the method unsuitable?",
+        "a": "A person who is hiding facts."
+      }
+    ]
+  },
+  {
+    "note": "police-science/children-and-vulnerable-witnesses",
+    "cards": [
+      {
+        "q": "Is there a minimum age for a witness?",
+        "a": "No. Competence depends on understanding, under section 124 of the BSA."
+      },
+      {
+        "q": "Who records the statement of a child under POCSO?",
+        "a": "As far as practicable, a woman officer not below the rank of Sub-Inspector, not in uniform."
+      },
+      {
+        "q": "Which men need not attend a station as witnesses?",
+        "a": "Those under fifteen or above sixty, or with a disability or acute illness."
+      },
+      {
+        "q": "Why should a question not be repeated to a child?",
+        "a": "The child may think that the first answer was wrong."
+      }
+    ]
+  },
+  {
+    "note": "police-science/interrogation-of-suspects",
+    "cards": [
+      {
+        "q": "What is the purpose of interrogation?",
+        "a": "To find the truth, not to obtain a confession."
+      },
+      {
+        "q": "What should the officer hold back?",
+        "a": "A fact known only to the offender and the police."
+      },
+      {
+        "q": "When is the indirect approach suitable?",
+        "a": "When the evidence is weak."
+      },
+      {
+        "q": "Why is torture bad investigation?",
+        "a": "A person in pain says whatever will stop the pain."
+      }
+    ]
+  },
+  {
+    "note": "police-science/false-confessions-and-deception",
+    "cards": [
+      {
+        "q": "Name three types of false confession.",
+        "a": "Voluntary, compliant and internalised."
+      },
+      {
+        "q": "What is minimisation?",
+        "a": "Offering excuses that make the act seem less serious."
+      },
+      {
+        "q": "What did Selvi v. State of Karnataka decide?",
+        "a": "Narco-analysis, polygraph and brain mapping cannot be forced on any person."
+      },
+      {
+        "q": "What does a polygraph record?",
+        "a": "Breathing, blood pressure, pulse and skin conductance."
+      }
+    ]
+  },
+  {
+    "note": "police-science/law-of-interview-and-interrogation",
+    "cards": [
+      {
+        "q": "Can a confession to a police officer be proved?",
+        "a": "No. Section 23(1) of the BSA forbids it."
+      },
+      {
+        "q": "What may be proved after a discovery?",
+        "a": "Only the part that relates distinctly to the fact discovered."
+      },
+      {
+        "q": "Who records a confession under section 183 of the BNSS?",
+        "a": "A Magistrate."
+      },
+      {
+        "q": "How many requirements did D. K. Basu lay down?",
+        "a": "Eleven."
+      }
+    ]
   }
 ]

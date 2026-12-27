@@ -138,19 +138,33 @@
   "topics": [
    {
     "name": "Definition and scope",
-    "notes": []
+    "notes": [
+     "police-science/what-is-police-science"
+    ]
    },
    {
     "name": "The investigator: qualities and guidelines",
-    "notes": []
+    "notes": [
+     "police-science/qualities-of-an-investigator",
+     "police-science/guidelines-for-an-investigation"
+    ]
    },
    {
     "name": "Interview of witnesses",
-    "notes": []
+    "notes": [
+     "police-science/witnesses-and-memory",
+     "police-science/interview-of-witnesses",
+     "police-science/the-cognitive-interview",
+     "police-science/children-and-vulnerable-witnesses"
+    ]
    },
    {
     "name": "Interrogation of suspects",
-    "notes": []
+    "notes": [
+     "police-science/interrogation-of-suspects",
+     "police-science/false-confessions-and-deception",
+     "police-science/law-of-interview-and-interrogation"
+    ]
    }
   ]
  },

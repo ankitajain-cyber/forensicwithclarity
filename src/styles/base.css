@@ -142,3 +142,9 @@ html[data-theme='dark']:has([data-world='force']) { --field: #b9ab78; --field-in
 .bk { fill: #6d6237; stroke: #1a180c; stroke-width: 3; stroke-linejoin: round; } .bb, .bs { fill: #f4f1e2; } .bd { fill: #6d6237; } .bc { fill: none; stroke: #f4f1e2; stroke-width: 8; } .b1 { fill: #b3202c; } .b2 { fill: #12305f; } .strap { display: block; }
 .title-art.forceart { left: auto; right: 7%; top: 8%; bottom: auto; width: auto; height: 84%; } .title[data-world='force'] :is(h1, .lede, .meta) { max-width: 38rem; }
 @media (max-width: 50rem) { .title-art.forceart { top: 1rem; right: 1rem; height: 7rem; } .title[data-world='force'] .crumb { min-height: 5.4rem; padding-right: 5.5rem; } }
+/* Police science: the violet of a station stamp pad on ruled paper */
+html:has([data-world='diary']) { --field: #cbc2f2; --field-ink: #20124d; --field-2: #20124d; --bg: #faf9fe; --ink: #1c1433; --accent: #4a2bb0; --soft: #e7e2f8; --title-width: 100%; --title-weight: 680; }
+html[data-theme='dark']:has([data-world='diary']) { --field: #cbc2f2; --field-ink: #20124d; --field-2: #0e0823; --bg: #110d1c; --sheet: #1c172b; --ink: #ece8fa; --accent: #bdaef7; --soft: #2d2546; }
+.title-art.stampart { left: auto; right: 6%; top: 10%; bottom: auto; width: auto; height: 80%; rotate: -11deg; fill: none; stroke: #4a2bb0; stroke-width: 5; opacity: 0.85; } .stampart .thin { stroke-width: 2; } .stampart text { fill: #4a2bb0; stroke: none; font-weight: 760; } .stampart .rim { font-size: 23px; } .stampart .num { font-size: 76px; }
+.title[data-world='diary'] :is(h1, .lede, .meta) { max-width: 40rem; }
+@media (max-width: 50rem) { .title-art.stampart { top: 0.8rem; right: 0.8rem; height: 7rem; } .title[data-world='diary'] .crumb { min-height: 5.6rem; padding-right: 7.5rem; } }

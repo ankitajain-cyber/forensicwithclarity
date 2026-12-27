@@ -25,6 +25,11 @@
     "art": "force"
   },
   {
+    "name": "Police Science",
+    "text": "The work of the investigator: how a case is conducted, how witnesses are interviewed and suspects questioned, and what the law allows.",
+    "art": "diary"
+  },
+  {
     "name": "Toxicology",
     "text": "Poisons, drugs and how they are found.",
     "art": "print"
