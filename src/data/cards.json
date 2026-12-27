@@ -357,16 +357,37 @@
     ]
   },
   {
-    "note": "glass/types-of-glass",
+    "note": "glass/composition-of-glass",
     "cards": [
       {
         "q": "Why does glass have no sharp melting point?",
         "a": "It is amorphous, so it softens over a range of temperature."
       },
       {
+        "q": "What does soda do in soda-lime glass?",
+        "a": "It lowers the melting point."
+      },
+      {
+        "q": "What does lime do?",
+        "a": "It improves chemical durability."
+      },
+      {
         "q": "What causes the green tint of soda-lime glass?",
         "a": "Iron, an impurity in the sand."
       },
+      {
+        "q": "Name a former, a modifier and a stabiliser.",
+        "a": "For example silica, soda and lime."
+      },
+      {
+        "q": "Above what temperature does soda-lime glass begin to soften?",
+        "a": "About 650 °C."
+      }
+    ]
+  },
+  {
+    "note": "glass/types-of-glass",
+    "cards": [
       {
         "q": "Which oxide is added to make borosilicate glass?",
         "a": "Boron oxide, about 10 to 15%."
@@ -376,8 +397,20 @@
         "a": "Into small dice, not shards."
       },
       {
+        "q": "Which part of tempered glass is in compression?",
+        "a": "The surfaces and edges. The centre is in tension."
+      },
+      {
         "q": "Which plastic film is used in laminated glass?",
         "a": "Polyvinyl butyral."
+      },
+      {
+        "q": "On what is float glass formed?",
+        "a": "A bath of molten tin."
+      },
+      {
+        "q": "Which plastic is used in bullet-resistant glass?",
+        "a": "Polycarbonate."
       }
     ]
   },
@@ -385,19 +418,52 @@
     "note": "glass/collecting-glass",
     "cards": [
       {
+        "q": "What is backward fragmentation?",
+        "a": "The flight of fragments back towards the person who strikes the glass."
+      },
+      {
         "q": "How should clothing be packed when it may carry glass?",
         "a": "Whole, with each item wrapped separately in paper."
       },
       {
+        "q": "Why are the faces of a broken pane marked?",
+        "a": "So that the side of impact can be stated later."
+      },
+      {
+        "q": "Where should the known sample be taken from?",
+        "a": "The frame or structure, at several places around the break."
+      },
+      {
+        "q": "Which fragments are lost from clothing first?",
+        "a": "The larger ones."
+      }
+    ]
+  },
+  {
+    "note": "glass/examining-glass",
+    "cards": [
+      {
         "q": "Which examination alone can individualise glass?",
         "a": "A physical match of the broken edges."
+      },
+      {
+        "q": "How is glass distinguished from plastic with a needle?",
+        "a": "Plastic is dented; glass does not deform."
+      },
+      {
+        "q": "Why does glass stay dark between crossed polars?",
+        "a": "It is isotropic."
       },
       {
         "q": "Why is the Mohs scale of little use with glass?",
         "a": "Nearly all glass lies between 5 and 6."
       },
       {
-        "q": "Under which two lights is the colour of glass compared?",
+        "q": "Which face of float glass fluoresces at 254 nm?",
+        "a": "The face that touched the molten tin."
+      },
+      {
+        "q": "Under which two lamps is the colour of glass compared?",
         "a": "Incandescent and fluorescent."
       }
     ]
@@ -424,6 +490,10 @@
       {
         "q": "Name three exceptions to the 3R rule.",
         "a": "Any three of: tempered glass, laminated glass, small tightly held windows, and glass broken by heat or explosion."
+      },
+      {
+        "q": "What does a heat crack look like?",
+        "a": "Curved, with a smooth edge and no point of origin."
       }
     ]
   },
@@ -441,6 +511,14 @@
       {
         "q": "How is the point of impact found from hackle marks?",
         "a": "By following them backwards."
+      },
+      {
+        "q": "Name the three zones of a crack surface in order.",
+        "a": "Mirror, mist and hackle."
+      },
+      {
+        "q": "Which force gives several stress origins and no neat centre?",
+        "a": "A fall or broad pressure."
       }
     ]
   },
@@ -458,6 +536,14 @@
       {
         "q": "The cracks of hole B stop at the cracks of hole A. Which came first?",
         "a": "Hole A."
+      },
+      {
+        "q": "What does an elongated hole suggest?",
+        "a": "The bullet struck the glass at an angle."
+      },
+      {
+        "q": "Can the calibre be found from the size of the hole?",
+        "a": "Not reliably."
       }
     ]
   },
@@ -479,6 +565,14 @@
       {
         "q": "Two fragments agree in density. What may be concluded?",
         "a": "Only that a common source cannot be excluded."
+      },
+      {
+        "q": "Why is a gradient column left overnight?",
+        "a": "The layers diffuse and form a smooth gradient."
+      },
+      {
+        "q": "How is a gradient column calibrated?",
+        "a": "With glass floats of known density."
       }
     ]
   },
@@ -490,16 +584,70 @@
         "a": "A bright halo at the edge of a fragment placed in a liquid of different refractive index."
       },
       {
-        "q": "As focus is raised the line moves into the glass. What does this mean?",
-        "a": "The glass has the higher refractive index."
-      },
-      {
         "q": "Expand GRIM.",
         "a": "Glass Refractive Index Measurement."
       },
       {
         "q": "Which oxides raise the refractive index?",
         "a": "Heavy oxides, such as those of lead, barium, titanium and zinc."
+      },
+      {
+        "q": "As the objective is raised, the Becke line moves into the glass. What does this mean?",
+        "a": "The glass has the higher refractive index."
+      },
+      {
+        "q": "What happens to the RI of the oil when it is heated?",
+        "a": "It falls."
+      },
+      {
+        "q": "What does a large rise in RI after annealing indicate?",
+        "a": "Tempered glass."
+      }
+    ]
+  },
+  {
+    "note": "glass/elemental-analysis",
+    "cards": [
+      {
+        "q": "Why are trace elements useful in comparing glass?",
+        "a": "The maker does not usually control them, so they vary between sources."
+      },
+      {
+        "q": "Which two methods leave the fragment intact?",
+        "a": "SEM-EDS and XRF."
+      },
+      {
+        "q": "Which method can determine about 40 elements in 1 mg of glass?",
+        "a": "ICP-MS."
+      },
+      {
+        "q": "What does laser ablation avoid?",
+        "a": "Dissolving the fragment in acid."
+      },
+      {
+        "q": "When is elemental analysis carried out?",
+        "a": "After the non-destructive examinations have failed to separate the samples."
+      }
+    ]
+  },
+  {
+    "note": "glass/interpreting-glass-evidence",
+    "cards": [
+      {
+        "q": "Is refractive index a class or an individual characteristic?",
+        "a": "A class characteristic."
+      },
+      {
+        "q": "All properties agree, but the edges do not fit. What may be concluded?",
+        "a": "The fragment could have come from this source or another with the same properties."
+      },
+      {
+        "q": "One property clearly differs. What may be concluded?",
+        "a": "The fragment did not come from this source."
+      },
+      {
+        "q": "No glass is found on a suspect. Does this prove absence from the scene?",
+        "a": "No. Fragments may have been lost or never transferred."
       }
     ]
   }

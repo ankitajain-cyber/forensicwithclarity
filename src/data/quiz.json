@@ -461,5 +461,49 @@
     ],
     "answer": 4,
     "why": "The locked-in stress of tempered glass is released through the whole sheet at once."
+  },
+  {
+    "q": "Rib marks on a radial crack meet the outer face at a right angle. From where did the force come?",
+    "options": [
+      "Inside",
+      "Outside",
+      "Above",
+      "It cannot be known"
+    ],
+    "answer": 1,
+    "why": "The crack began on the outer face, and radial cracks begin opposite the force."
+  },
+  {
+    "q": "Which method can separate two glasses that agree in refractive index?",
+    "options": [
+      "Mohs hardness",
+      "Colour by eye",
+      "ICP-MS",
+      "Displacement in water"
+    ],
+    "answer": 3,
+    "why": "ICP-MS measures trace elements, which vary between sources of similar glass."
+  },
+  {
+    "q": "A fragment agrees with a window in colour, density and refractive index, but does not fit. What is the correct conclusion?",
+    "options": [
+      "It came from the window",
+      "It could have come from the window",
+      "It did not come from the window",
+      "It is not glass"
+    ],
+    "answer": 2,
+    "why": "These are class characteristics. Only a physical match gives a single source."
+  },
+  {
+    "q": "In a gradient column, where does the densest fragment settle?",
+    "options": [
+      "Near the top",
+      "In the middle",
+      "Near the bottom",
+      "It never settles"
+    ],
+    "answer": 3,
+    "why": "The liquid is densest at the bottom of the tube."
   }
 ]

@@ -20,6 +20,11 @@
     "note": "forensic-medicine/algor-mortis"
   },
   {
+    "term": "Annealing",
+    "text": "Slow cooling that removes stress from glass.",
+    "note": "glass/types-of-glass"
+  },
+  {
     "term": "Asphyxia",
     "text": "A mode of death in which the lungs or breathing fail first.",
     "note": "forensic-medicine/death"
@@ -28,6 +33,11 @@
     "term": "Autolysis",
     "text": "Breakdown of tissues by the body's own enzymes, without bacteria.",
     "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Backward fragmentation",
+    "text": "The flight of glass fragments back towards the person who strikes the pane.",
+    "note": "glass/collecting-glass"
   },
   {
     "term": "Becke line",
@@ -80,6 +90,11 @@
     "note": "glass/fractures"
   },
   {
+    "term": "Conchoidal",
+    "text": "Curved and ridged like a shell; the typical fracture of glass.",
+    "note": "glass/examining-glass"
+  },
+  {
     "term": "Contact pallor",
     "text": "Pale areas in staining where the body pressed against a surface.",
     "note": "forensic-medicine/livor-mortis"
@@ -100,6 +115,11 @@
     "note": "glass/density"
   },
   {
+    "term": "Dispersion",
+    "text": "The variation of refractive index with the wavelength of light.",
+    "note": "glass/refractive-index-and-elements"
+  },
+  {
     "term": "Dying declaration",
     "text": "A statement by a person about the cause of their own death.",
     "note": "forensic-medicine/inquest-and-dying-declaration"
@@ -108,6 +128,11 @@
     "term": "Fibrinogen",
     "text": "The plasma protein needed for blood to clot.",
     "note": "forensic-biology/blood-and-its-components"
+  },
+  {
+    "term": "Float glass",
+    "text": "Flat glass formed on a bath of molten tin.",
+    "note": "glass/types-of-glass"
   },
   {
     "term": "Forensic pathology",
@@ -150,6 +175,16 @@
     "note": "forensic-medicine/inquest-and-dying-declaration"
   },
   {
+    "term": "Isotropic",
+    "text": "Having the same optical properties in every direction.",
+    "note": "glass/examining-glass"
+  },
+  {
+    "term": "Laminated glass",
+    "text": "Two sheets of glass bonded to a plastic film.",
+    "note": "glass/types-of-glass"
+  },
+  {
     "term": "Latent print",
     "text": "A print that cannot be seen until it has been developed.",
     "note": "lip-prints/lip-prints-at-the-scene"
@@ -178,6 +213,11 @@
     "term": "Marbling",
     "text": "A branching pattern of stained surface veins during putrefaction.",
     "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Match point",
+    "text": "The temperature and wavelength at which glass and oil have the same refractive index.",
+    "note": "glass/refractive-index-and-elements"
   },
   {
     "term": "Mechanism of death",
@@ -240,6 +280,11 @@
     "note": "glass/fractures"
   },
   {
+    "term": "Ream marks",
+    "text": "Parallel lines left on sheet glass by rollers.",
+    "note": "glass/examining-glass"
+  },
+  {
     "term": "Refractive index",
     "text": "The ratio of the speed of light in a vacuum to its speed in a material.",
     "note": "glass/refractive-index-and-elements"
@@ -293,6 +338,11 @@
     "term": "Tempered glass",
     "text": "Safety glass with compressed surfaces, which breaks into dice.",
     "note": "glass/types-of-glass"
+  },
+  {
+    "term": "Trace elements",
+    "text": "Elements present in very small amounts, usually not controlled by the maker.",
+    "note": "glass/elemental-analysis"
   },
   {
     "term": "Vermilion",
