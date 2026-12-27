@@ -47,6 +47,11 @@ test('drops headlines that are not about forensics', () => {
   const at = { source: 's', date: '2026-01-01T00:00:00.000Z' };
   assert.equal(mergeItems([{ ...at, title: 'FSL share price today', url: 'https://a.test/1' }, { ...at, title: 'FSL report filed', url: 'https://a.test/2' }, { ...at, title: 'Two held for theft', url: 'https://a.test/3' }, { ...at, title: 'DNA test of minor girl', url: 'https://a.test/4' }]).length, 1);
 });
+test('every topic on the shelf has a folder, and no topic is placed twice', () => {
+  const src = readFileSync(new URL('../src/lib/shelves.ts', import.meta.url), 'utf8'), names = [...src.matchAll(/\['([^']+)', '[^']+'\]/g)].map((m) => m[1]);
+  assert.ok(names.length >= 10); assert.equal(new Set(names).size, names.length);
+  for (const n of names) assert.ok(existsSync(new URL(`../src/content/docs/notes/${encodeURIComponent(n)}/`, import.meta.url)), n);
+});
 test('topics, subjects and news picks are well formed', () => {
   const ids = load('topics.json').map((t) => t.id); assert.equal(new Set(ids).size, ids.length);
   for (const t of load('topics.json')) assert.ok(/^[a-z-]+$/.test(t.id) && t.name && t.words.length, t.id);
@@ -69,7 +74,7 @@ test('the CUET PG course names real notes and its questions are complete', () =>
   const units = load('cuet-units.json'), bank = load('cuet-test.json'); assert.equal(units.length, 13);
   for (const u of units) assert.ok(u.name && u.topics.length && u.topics.every((t) => t.name && Array.isArray(t.notes)), u.name);
   assert.equal(new Set(bank.map((q) => q.q)).size, bank.length);
-  for (const n of [1, 2]) assert.equal(bank.filter((q) => q.unit === n).length, 50, `unit ${n}`);
+  for (const n of [1, 2, 3]) assert.equal(bank.filter((q) => q.unit === n).length, 50, `unit ${n}`);
   for (const q of bank) assert.ok(new Set(q.options).size === 4 && q.options[q.answer - 1] && q.why && q.topic && q.note, q.q);
 });
 

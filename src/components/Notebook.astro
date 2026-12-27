@@ -1,8 +1,8 @@
 ---
 import Hand from './Hand.astro';
 import Subject from './Subject.astro';
-import { getSubjects } from '../lib/notes';
-const subjects = await getSubjects();
+import { getShelves } from '../lib/shelves';
+const topics = (await getShelves()).flatMap((s) => s.topics);
 ---
 <Hand />
-{subjects.map((s) => <Subject s={s} />)}
+{topics.map((s) => <Subject s={s} />)}

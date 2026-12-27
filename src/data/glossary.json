@@ -30,6 +30,11 @@
     "note": "forensic-medicine/late-changes"
   },
   {
+    "term": "AGMUT cadre",
+    "text": "The shared IPS cadre of Arunachal Pradesh, Goa, Mizoram and the Union Territories.",
+    "note": "indian-police/union-territory-police"
+  },
+  {
     "term": "Albumin",
     "text": "The most abundant protein in blood plasma, made in the liver.",
     "note": "forensic-biology/blood-and-its-components"
@@ -95,6 +100,11 @@
     "note": "forensic-medicine/rigor-mortis"
   },
   {
+    "term": "CAPF",
+    "text": "Central Armed Police Force, under the Ministry of Home Affairs.",
+    "note": "indian-police/border-forces"
+  },
+  {
     "term": "Casper's dictum",
     "text": "A rough rule: 1 week in air equals 2 weeks in water or 8 weeks in earth.",
     "note": "forensic-medicine/decomposition"
@@ -108,6 +118,11 @@
     "term": "Cause of death",
     "text": "The disease or injury that led to death.",
     "note": "forensic-medicine/death"
+  },
+  {
+    "term": "CCTNS",
+    "text": "Crime and Criminal Tracking Network and Systems, which links police stations.",
+    "note": "indian-police/bprd-ncrb-nicfs-and-npa"
   },
   {
     "term": "Chain of custody",
@@ -130,9 +145,19 @@
     "note": "physical-evidence/class-characteristics"
   },
   {
+    "term": "CoBRA",
+    "text": "Commando Battalion for Resolute Action, a unit of the CRPF.",
+    "note": "indian-police/internal-security-forces"
+  },
+  {
     "term": "Coma",
     "text": "A mode of death in which the brain fails first.",
     "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Commissionerate",
+    "text": "A city police system in which the Commissioner also holds several magisterial powers.",
+    "note": "indian-police/organisation-of-state-police"
   },
   {
     "term": "Concentric fracture",
@@ -180,6 +205,11 @@
     "note": "introduction-to-forensic-science/what-is-forensic-science"
   },
   {
+    "term": "Daroga",
+    "text": "The paid officer in charge of a thana under the regulation of 1792.",
+    "note": "indian-police/police-under-british-rule"
+  },
+  {
     "term": "Degloving",
     "text": "Skin peeling off the hand like a glove during decomposition.",
     "note": "forensic-medicine/decomposition"
@@ -215,6 +245,16 @@
     "note": "introduction-to-forensic-science/ethics-and-responsibilities"
   },
   {
+    "term": "DSPE Act",
+    "text": "The Act of 1946 from which the CBI takes its powers.",
+    "note": "indian-police/cbi-ib-and-raw"
+  },
+  {
+    "term": "Dual control",
+    "text": "Control of the District Superintendent by both the Inspector-General and the District Magistrate.",
+    "note": "indian-police/police-under-british-rule"
+  },
+  {
     "term": "Dying declaration",
     "text": "A statement by a person about the cause of their own death.",
     "note": "forensic-medicine/inquest-and-dying-declaration"
@@ -245,6 +285,11 @@
     "note": "introduction-to-forensic-science/ethics-and-responsibilities"
   },
   {
+    "term": "Faujdar",
+    "text": "The Mughal officer who kept order in a district.",
+    "note": "indian-police/police-in-early-india"
+  },
+  {
     "term": "Fibrinogen",
     "text": "The plasma protein needed for blood to clot.",
     "note": "forensic-biology/blood-and-its-components"
@@ -273,6 +318,11 @@
     "term": "Gastromalacia",
     "text": "Softening of the stomach wall by digestive juices after death.",
     "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "General diary",
+    "text": "The station record in which the events of the day are entered in order.",
+    "note": "indian-police/organisation-of-state-police"
   },
   {
     "term": "Graphite furnace",
@@ -348,6 +398,11 @@
     "term": "Isotropic",
     "text": "Having the same optical properties in every direction.",
     "note": "glass/examining-glass"
+  },
+  {
+    "term": "Kotwal",
+    "text": "The chief police officer of a town under the Sultanate and the Mughals.",
+    "note": "indian-police/police-in-early-india"
   },
   {
     "term": "Laminated glass",
@@ -495,6 +550,11 @@
     "note": "forensic-biology/blood-and-its-components"
   },
   {
+    "term": "Police range",
+    "text": "A group of districts under one senior officer, usually a DIG.",
+    "note": "indian-police/ranks-and-the-police-range"
+  },
+  {
     "term": "Postmortem caloricity",
     "text": "A rise in body temperature for a while after death.",
     "note": "forensic-medicine/algor-mortis"
@@ -600,6 +660,11 @@
     "note": "introduction-to-forensic-science/principles-individuality-exchange-change"
   },
   {
+    "term": "Seventh Schedule",
+    "text": "The part of the Constitution that divides subjects of legislation into three lists.",
+    "note": "indian-police/police-in-the-constitution"
+  },
+  {
     "term": "Skin slippage",
     "text": "Loosening and peeling of the outer skin during decomposition.",
     "note": "forensic-medicine/decomposition"
@@ -693,5 +758,10 @@
     "term": "Vermilion",
     "text": "The reddish part of the lip, which carries the grooves recorded in a lip print.",
     "note": "lip-prints/anatomy-of-the-lips"
+  },
+  {
+    "term": "Zero FIR",
+    "text": "An FIR registered irrespective of the area where the offence took place.",
+    "note": "indian-police/objectives-of-the-police"
   }
 ]

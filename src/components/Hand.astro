@@ -1,21 +1,24 @@
 ---
-/** Straight after the room: a hand of cards, one for each subject, and one for the divisions still to come. */
+import { badge } from '../lib/badges';
+/** Straight after the room: a hand of cards, one for each subject with its topics inside, and one for the divisions still to come. */
 import subjects from '../data/subjects.json';
-import { base, getSubjects } from '../lib/notes';
+import { base } from '../lib/notes';
+import { getShelves } from '../lib/shelves';
 import { worldOf } from '../lib/worlds';
 import { shatter } from '../lib/glass';
 import { groove, region, rng, type Type } from '../lib/lips';
 import { band } from '../lib/lines';
 import { stria } from '../lib/stria';
 const { page = true } = Astro.props, H = page ? 'h1' : 'h2', hid = page ? '_top' : 'subjects';
-const order = ['scope', 'field', 'medicine', 'biology', 'glass', 'mass', 'flame', 'lips', 'cctv', 'room'], at = (n: string) => order.indexOf(worldOf(n));
-const ready = (await getSubjects()).sort((a, b) => at(a.name) - at(b.name)), next = subjects.filter((s) => !ready.some((r) => r.name === s.name)), total = ready.reduce((n, s) => n + s.notes.length, 0);
+const shelves = await getShelves(), done = shelves.flatMap((s) => s.topics), next = subjects.filter((s) => !done.some((r) => r.name === s.name)), total = shelves.reduce((n, s) => n + s.count, 0);
 const g = shatter(12, 180, 170, 400, 400, 9), r = rng(4), ts: Type[] = ['I', 'II', 'III', "I'"];
 const lips = (['u', 'l'] as const).map((l) => region(l) + Array.from({ length: 34 }, (_, i) => groove(ts[i % 4], l, -0.9 + i * 0.0545, r)).join('')).join('');
 const cells = Array.from({ length: 26 }, (_, i) => [((i * 97) % 400) + r() * 30, ((i * 61) % 400) + r() * 30, 26 + r() * 22]);
 const art: Record<string, [string, string]> = {
+  force: ['0 0 400 400', `${[4, 8, 9].map((r, i) => `<g transform="translate(${30 + i * 120} 40) scale(1.05)">${badge(r)}</g>`).join('')}`],
   field: ['0 0 400 400', `<path class="ln" d="M20 40H380V110H20V180H380V250H20V320H380"/>${[[90, 110, 1], [290, 180, 2], [140, 250, 3], [320, 320, 4]].map(([x, y, n]) => `<g transform="translate(${x} ${y})"><path class="tg" d="M-38 34L-26-34H26L38 34Z"/><text y="20" text-anchor="middle">${n}</text></g>`).join('')}`],
   flame: ['0 0 1000 1000', `<g transform="rotate(90) translate(0 -1000) scale(1 10)">${band('h', [[120, 14], [300, 40], [560, 14], [640, 14], [860, 40]])}</g>`],
+  bench: ['0 0 400 400', `<path class="ax" d="M40 20V360H390"/><path class="pk" d="M40 350H84L98 210L112 350H168L186 60L204 350H262L276 250L290 350H318L332 150L346 350H390"/>`],
   mass: ['0 0 720 720', [[70, 90], [150, 210], [230, 60], [310, 640], [390, 130], [470, 330], [550, 50], [630, 460]].map(([x, y]) => `<path d="M${x} 720V${720 - y}"/>`).join('')],
   scope: ['0 0 720 720', stria(77, 0, 357) + `<g transform="translate(0 -150)">${stria(77, 363, 357)}</g>`],
   medicine: ['0 0 400 400', `<path d="M30 0V370H400" class="ln"/>${[80, 150, 220, 290].map((y) => `<path d="M30 ${y}H400" class="gd"/>`).join('')}<path d="M30 60C90 66 110 92 150 160S260 312 400 326" class="cv"/>`],
@@ -27,12 +30,18 @@ const art: Record<string, [string, string]> = {
 const nextArt = [[-14, 128], [-3, 150], [9, 172]].map(([a, x], i) => `<rect x="${x}" y="${96 + i * 26}" width="128" height="188" rx="14" transform="rotate(${a} ${x + 64} ${190 + i * 26})"/>`).join('');
 ---
 <section class="hand not-content" aria-labelledby={hid} id="notes">
-  <header><H id={hid}>Forensic science notes</H><p>{ready.length} subjects, {total} notes. Open a card to see its topics.</p></header>
+  <header><H id={hid}>Forensic science notes</H><p>{shelves.length} subjects, {done.length} topics, {total} notes. Open a card to see its topics.</p></header>
   <div class="cards" data-hand>
-    {ready.map((s) => { const w = worldOf(s.name), a = art[w]; return (
-      <details name="hand" class={`h-${w}`}>
-        <summary><strong>{s.name}</strong><span>{s.notes.length} notes</span>{a && <svg viewBox={a[0]} preserveAspectRatio="xMidYMid slice" aria-hidden="true" set:html={a[1]} />}</summary>
-        <div class="in"><ol>{s.notes.map((n) => <li><a href={`${base}${n.id}/`} data-note={n.id}>{n.title}</a></li>)}</ol><a class="go" href={`${base}notes/${s.slug}/`}>Open the subject</a></div>
+    {shelves.map((s) => { const a = art[s.art], one = s.topics.length === 1; return (
+      <details name="hand" class={`h-${s.art}`}>
+        <summary><strong>{s.name}</strong><span>{one ? '' : `${s.topics.length} topics, `}{s.count} notes</span>{a && <svg viewBox={a[0]} preserveAspectRatio="xMidYMid slice" aria-hidden="true" set:html={a[1]} />}</summary>
+        <div class="in">{one
+          ? <><ol>{s.topics[0].notes.map((n) => <li><a href={`${base}${n.id}/`} data-note={n.id}>{n.title}</a></li>)}</ol><a class="go" href={`${base}notes/${s.slug}/`}>Open the subject</a></>
+          : s.topics.map((t, i) => { const w = worldOf(t.name), a = art[w]; return (
+            <details name={`topic-${s.slug}`} class={`topic h-${w}`} open={i === 0}>
+              <summary><strong>{t.label}</strong><span>{t.notes.length} notes</span>{a && <svg viewBox={a[0]} preserveAspectRatio="xMidYMid slice" aria-hidden="true" set:html={a[1]} />}</summary>
+              <div class="list"><ol>{t.notes.map((n) => <li><a href={`${base}${n.id}/`} data-note={n.id}>{n.title}</a></li>)}</ol><a class="go" href={`${base}notes/${t.slug}/`}>{t.label === t.name ? `Open ${t.name}` : 'Open the topic'}</a></div>
+            </details>); })}</div>
       </details>); })}
     <details name="hand" class="h-next">
       <summary><strong>Coming next</strong><span>All other divisions will follow</span><svg viewBox="90 60 250 270" aria-hidden="true" set:html={nextArt} /></summary>
@@ -43,7 +52,7 @@ const nextArt = [[-14, 128], [-3, 150], [9, 172]].map(([a, x], i) => `<rect x="$
 <script>
   const wide = matchMedia('(min-width: 75rem)');
   document.querySelectorAll<HTMLElement>('[data-hand]').forEach((box) => {
-    const all = [...box.querySelectorAll('details')], fit = () => { if (wide.matches && !all.some((d) => d.open)) all[0].open = true; }; fit(); wide.addEventListener('change', fit);
-    all.forEach((d) => { d.querySelector('summary')!.addEventListener('click', (e) => { if (d.open && wide.matches) e.preventDefault(); }); d.addEventListener('toggle', () => { if (d.open) all.forEach((x) => { if (x !== d) x.open = false; }); if (d.open && !wide.matches && d.getBoundingClientRect().top < 70) d.scrollIntoView({ block: 'start' }); }); });
+    const all = [...box.querySelectorAll<HTMLDetailsElement>(':scope > details')], fit = () => { if (wide.matches && !all.some((d) => d.open)) all[0].open = true; }; fit(); wide.addEventListener('change', fit);
+    all.forEach((d) => { d.querySelector<HTMLElement>(':scope > summary')!.addEventListener('click', (e) => { if (d.open && wide.matches) e.preventDefault(); }); d.addEventListener('toggle', () => { if (d.open) all.forEach((x) => { if (x !== d) x.open = false; }); if (d.open && !wide.matches && d.getBoundingClientRect().top < 70) d.scrollIntoView({ block: 'start' }); }); });
   });
 </script>

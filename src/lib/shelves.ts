@@ -1,0 +1,18 @@
+import { getSubjects } from './notes';
+/** The shelf: a few subjects, each holding one or more topics. A topic is a folder of notes. A folder that is not named here stands as its own subject. */
+type Shelf = { name: string; slug: string; art: string; text?: string; topics: [string, string][] };
+const SHELVES: Shelf[] = [
+  { name: 'Introduction to Forensic Science', slug: 'introduction-to-forensic-science', art: 'scope', topics: [['Introduction to Forensic Science', 'Foundations'], ['Indian Police', 'Indian Police']] },
+  { name: 'Physical Evidence', slug: 'physical-evidence', art: 'field', topics: [['Physical Evidence', 'Principles and collection'], ['Glass', 'Glass'], ['Lip Prints', 'Lip Prints']] },
+  { name: 'Instrumental Techniques', slug: 'instrumental-techniques', art: 'bench', text: 'The instruments of the forensic laboratory: how each one works, what it can measure, and how its result is read.', topics: [['Mass Spectrometry', 'Mass Spectrometry'], ['Atomic Absorption Spectroscopy', 'Atomic Absorption Spectroscopy']] },
+  { name: 'Forensic Medicine', slug: 'forensic-medicine', art: 'medicine', topics: [['Forensic Medicine', 'Forensic Medicine']] },
+  { name: 'Forensic Biology', slug: 'forensic-biology', art: 'biology', topics: [['Forensic Biology', 'Forensic Biology']] },
+  { name: 'CCTV and Video Forensics', slug: 'cctv-and-video-forensics', art: 'cctv', topics: [['CCTV and Video Forensics', 'CCTV and Video Forensics']] },
+];
+export async function getShelves() {
+  const all = await getSubjects(), used = new Set<string>();
+  const list = SHELVES.map((s) => ({ ...s, topics: s.topics.flatMap(([name, label]) => { const t = all.find((x) => x.name === name); if (t) used.add(name); return t ? [{ ...t, label }] : []; }) })).filter((s) => s.topics.length);
+  return [...list, ...all.filter((t) => !used.has(t.name)).map((t) => ({ name: t.name, slug: t.slug, art: t.info.art, text: t.info.text, topics: [{ ...t, label: t.name }] }))].map((s) => ({ ...s, count: s.topics.reduce((n, t) => n + t.notes.length, 0) }));
+}
+/** The subject that a topic belongs to. */
+export const shelfOf = async (name: string) => (await getShelves()).find((s) => s.topics.some((t) => t.name === name))!;

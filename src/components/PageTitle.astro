@@ -1,4 +1,5 @@
 ---
+import { badge } from '../lib/badges';
 import NoteTools from './NoteTools.astro';
 import Sheet from './Sheet.astro';
 import { base, minutes, getSubjects } from '../lib/notes';
@@ -7,6 +8,7 @@ import { stria, P } from '../lib/stria';
 import { titleSticks } from '../lib/spectra';
 import { band } from '../lib/lines';
 import { worldAt } from '../lib/worlds';
+import { shelfOf } from '../lib/shelves';
 const { entry, lastUpdated } = Astro.locals.starlightRoute;
 const parts = Astro.url.pathname.slice(base.length).split('/').filter(Boolean);
 const own = parts.length === 0 || parts[0] === 'cuet-pg' || (parts[0] === 'notes' && parts.length <= 2); // these pages draw their own heading
@@ -15,6 +17,7 @@ const isCase = parts[0] === 'cases' && parts.length === 2;
 const when = lastUpdated?.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
 const isNote = parts[0] === 'notes' && parts.length === 3;
 const subject = isNote ? (await getSubjects()).find((s) => s.slug === parts[1]) : undefined;
+const shelf = subject && await shelfOf(subject.name);
 const at = subject ? subject.notes.findIndex((n) => n.id === entry.id) + 1 : 0;
 const world = await worldAt(Astro.url.pathname);
 const rows = () => Array.from({ length: 8 }, (_, i) => `${i ? 'L' : 'M'}${i % 2 ? 580 : 20} ${i * 50 + 25}L${i % 2 ? 20 : 580} ${i * 50 + 25}`).join('');
@@ -31,7 +34,8 @@ const broken = isNote && world === 'glass' ? shatter(30 + at * 7, 640, 300, 1000
     {isNote && world === 'mass' && <svg class="title-art massart" viewBox="0 0 1000 420" preserveAspectRatio="none" aria-hidden="true" set:html={titleSticks(at, subject!.notes.length)} />}
     {isNote && world === 'flame' && <svg class="title-art flameart" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true" set:html={band('t', Array.from({ length: subject!.notes.length }, (_, i) => [60 + i * 88, i === at - 1 ? 30 : 3]))} />}
     {isNote && world === 'field' && <svg class="title-art fieldart" viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d={rows()} /><g transform={`translate(${70 + (at - 1) * 46} 200)`}><path d="M-46 40L-32-40H32L46 40Z" /><text y="24" text-anchor="middle">{at}</text></g></svg>}
-    {subject && <p class="crumb"><a href={`${base}notes/${subject.slug}/`}>{subject.name}</a></p>}
+    {isNote && world === 'force' && <svg class="title-art forceart" viewBox="0 0 100 190" aria-hidden="true" set:html={badge(Math.min(at, 12) - 1)} />}
+    {subject && <p class="crumb">{shelf!.slug !== subject.slug && <><a href={`${base}notes/${shelf!.slug}/`}>{shelf!.name}</a> / </>}<a href={`${base}notes/${subject.slug}/`}>{subject.name}</a></p>}
     {isBench && <p class="crumb"><a href={`${base}lab/`}>Lab</a></p>}
     {isCase && <p class="crumb"><a href={`${base}cases/`}>Case files</a></p>}
     <h1 id="_top">{entry.data.title}</h1>

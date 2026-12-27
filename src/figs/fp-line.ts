@@ -1,0 +1,2 @@
+import { line } from '../lib/games';
+export default (el: HTMLElement) => line(el, [[1792, 'Cornwallis places each thana under a daroga'], [1829, 'The Metropolitan Police is founded in London'], [1843, 'Napier forms the police of Sind'], [1861, 'The Police Act is passed'], [1902, 'Curzon appoints the Fraser Commission'], [1948, 'The National Police Academy opens at Mount Abu'], [1977, 'The National Police Commission is appointed'], [2006, 'Prakash Singh is decided']]);

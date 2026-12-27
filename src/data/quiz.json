@@ -917,5 +917,65 @@
     "answer": 1,
     "why": "It is a state produced by an action.",
     "note": "physical-evidence/types-of-physical-evidence"
+  },
+  {
+    "q": "Police is a subject of the",
+    "options": [
+      "Union List",
+      "State List",
+      "Concurrent List",
+      "Eleventh Schedule"
+    ],
+    "answer": 2,
+    "why": "It is Entry 2 of the State List.",
+    "note": "indian-police/police-in-the-constitution"
+  },
+  {
+    "q": "The CBI takes its powers of investigation from an Act of",
+    "options": [
+      "1861",
+      "1946",
+      "1963",
+      "2008"
+    ],
+    "answer": 2,
+    "why": "The Delhi Special Police Establishment Act was passed in 1946.",
+    "note": "indian-police/cbi-ib-and-raw"
+  },
+  {
+    "q": "Which force is under the operational control of the Army?",
+    "options": [
+      "BSF",
+      "CISF",
+      "Assam Rifles",
+      "ITBP"
+    ],
+    "answer": 3,
+    "why": "Its administration is with the Ministry of Home Affairs.",
+    "note": "indian-police/border-forces"
+  },
+  {
+    "q": "Which body publishes Crime in India?",
+    "options": [
+      "NCRB",
+      "BPR&D",
+      "CBI",
+      "IB"
+    ],
+    "answer": 1,
+    "why": "The Bureau is the national repository of crime records.",
+    "note": "indian-police/bprd-ncrb-nicfs-and-npa"
+  },
+  {
+    "q": "A police range is a group of",
+    "options": [
+      "Police stations",
+      "Outposts",
+      "States",
+      "Districts"
+    ],
+    "answer": 4,
+    "why": "It is usually headed by a Deputy Inspector General.",
+    "note": "indian-police/ranks-and-the-police-range"
   }
 ]

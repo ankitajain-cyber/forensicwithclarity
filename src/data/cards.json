@@ -1812,5 +1812,257 @@
         "a": "48 hours of collection, under the Supreme Court directions of 2025."
       }
     ]
+  },
+  {
+    "note": "indian-police/police-in-early-india",
+    "cards": [
+      {
+        "q": "What does the word police come from?",
+        "a": "The Greek politeia, which refers to citizenship and the government of a city."
+      },
+      {
+        "q": "Who was the Nagaraka?",
+        "a": "The officer in charge of the city in the Arthashastra."
+      },
+      {
+        "q": "Who kept order in a Mughal district?",
+        "a": "The faujdar."
+      },
+      {
+        "q": "What was the duty of the kotwal?",
+        "a": "Watch, patrol, markets and arrest of offenders in a town."
+      }
+    ]
+  },
+  {
+    "note": "indian-police/police-under-british-rule",
+    "cards": [
+      {
+        "q": "Who introduced the daroga system, and when?",
+        "a": "Cornwallis, in 1792."
+      },
+      {
+        "q": "Which model did Napier follow in Sind?",
+        "a": "The Royal Irish Constabulary."
+      },
+      {
+        "q": "Who headed the Police Commission of 1860?",
+        "a": "H. M. Court."
+      },
+      {
+        "q": "What did the Fraser Commission lead to in 1905?",
+        "a": "A Criminal Investigation Department in each province."
+      }
+    ]
+  },
+  {
+    "note": "indian-police/police-reforms-since-independence",
+    "cards": [
+      {
+        "q": "Who chaired the National Police Commission?",
+        "a": "Dharma Vira."
+      },
+      {
+        "q": "How many reports did it produce?",
+        "a": "Eight, between 1979 and 1981."
+      },
+      {
+        "q": "When was Prakash Singh decided?",
+        "a": "22 September 2006."
+      },
+      {
+        "q": "What tenure must a DGP have under Prakash Singh?",
+        "a": "At least two years."
+      }
+    ]
+  },
+  {
+    "note": "indian-police/police-in-the-constitution",
+    "cards": [
+      {
+        "q": "Where is police placed in the Seventh Schedule?",
+        "a": "Entry 2 of the State List."
+      },
+      {
+        "q": "What does Entry 2A of the Union List cover?",
+        "a": "Deployment of the armed forces of the Union in a State in aid of the civil power."
+      },
+      {
+        "q": "Within what time must an arrested person be produced before a Magistrate?",
+        "a": "24 hours, excluding the time of the journey."
+      },
+      {
+        "q": "Which article provides for all-India services?",
+        "a": "Article 312."
+      }
+    ]
+  },
+  {
+    "note": "indian-police/objectives-of-the-police",
+    "cards": [
+      {
+        "q": "Which section of the Police Act, 1861 lists the duties of police officers?",
+        "a": "Section 23."
+      },
+      {
+        "q": "What is a zero FIR?",
+        "a": "An FIR registered irrespective of the area where the offence took place."
+      },
+      {
+        "q": "When was the Metropolitan Police of London founded?",
+        "a": "1829, under Sir Robert Peel."
+      },
+      {
+        "q": "Which section of the BNSS covers arrest without warrant?",
+        "a": "Section 35."
+      }
+    ]
+  },
+  {
+    "note": "indian-police/organisation-of-state-police",
+    "cards": [
+      {
+        "q": "Who heads the State police?",
+        "a": "The Director General of Police."
+      },
+      {
+        "q": "Is the Government Railway Police a State or a Union force?",
+        "a": "A State force. The RPF is the Union force."
+      },
+      {
+        "q": "What is the general diary?",
+        "a": "The station record of the events of the day in order."
+      },
+      {
+        "q": "Which rank in a commissionerate equals an SP?",
+        "a": "Deputy Commissioner of Police."
+      }
+    ]
+  },
+  {
+    "note": "indian-police/ranks-and-the-police-range",
+    "cards": [
+      {
+        "q": "What is a police range?",
+        "a": "A group of districts under one senior officer, usually a DIG."
+      },
+      {
+        "q": "Which badge does an Inspector wear?",
+        "a": "Three stars with a red and blue ribbon."
+      },
+      {
+        "q": "Who recruits Assistant Superintendents of the IPS?",
+        "a": "The Union Public Service Commission."
+      },
+      {
+        "q": "Who are the upper subordinates?",
+        "a": "The Inspector, Sub-Inspector and Assistant Sub-Inspector."
+      }
+    ]
+  },
+  {
+    "note": "indian-police/border-forces",
+    "cards": [
+      {
+        "q": "When was the BSF raised?",
+        "a": "1 December 1965."
+      },
+      {
+        "q": "Which force guards the border with Myanmar?",
+        "a": "The Assam Rifles."
+      },
+      {
+        "q": "What is unusual about the control of the Assam Rifles?",
+        "a": "Administration is with the Ministry of Home Affairs and operations are with the Army."
+      },
+      {
+        "q": "Which force was raised on 24 October 1962?",
+        "a": "The ITBP."
+      }
+    ]
+  },
+  {
+    "note": "indian-police/internal-security-forces",
+    "cards": [
+      {
+        "q": "What was the first name of the CRPF?",
+        "a": "The Crown Representative's Police."
+      },
+      {
+        "q": "When was the Rapid Action Force formed?",
+        "a": "October 1992."
+      },
+      {
+        "q": "When was the CISF raised?",
+        "a": "10 March 1969."
+      },
+      {
+        "q": "Where is the garrison of the NSG?",
+        "a": "Manesar, Haryana."
+      }
+    ]
+  },
+  {
+    "note": "indian-police/cbi-ib-and-raw",
+    "cards": [
+      {
+        "q": "From which law does the CBI take its powers?",
+        "a": "The Delhi Special Police Establishment Act, 1946."
+      },
+      {
+        "q": "Which section requires the consent of the State?",
+        "a": "Section 6 of the DSPE Act."
+      },
+      {
+        "q": "Who was the first chief of the RAW?",
+        "a": "R. N. Kao."
+      },
+      {
+        "q": "What is the origin of the Intelligence Bureau?",
+        "a": "The Central Special Branch of 1887."
+      }
+    ]
+  },
+  {
+    "note": "indian-police/bprd-ncrb-nicfs-and-npa",
+    "cards": [
+      {
+        "q": "When was the BPR&D established?",
+        "a": "28 August 1970."
+      },
+      {
+        "q": "Name the three main publications of the NCRB.",
+        "a": "Crime in India, Accidental Deaths and Suicides in India, and Prison Statistics India."
+      },
+      {
+        "q": "Where was the National Police Academy first located?",
+        "a": "Mount Abu, from 15 September 1948."
+      },
+      {
+        "q": "What is the NICFS now?",
+        "a": "The Delhi campus of the National Forensic Sciences University."
+      }
+    ]
+  },
+  {
+    "note": "indian-police/union-territory-police",
+    "cards": [
+      {
+        "q": "What does AGMUT stand for?",
+        "a": "Arunachal Pradesh, Goa, Mizoram and Union Territories."
+      },
+      {
+        "q": "When did the commissionerate system begin in Delhi?",
+        "a": "1 July 1978."
+      },
+      {
+        "q": "Which article keeps police outside the powers of the Delhi Assembly?",
+        "a": "Article 239AA."
+      },
+      {
+        "q": "How many Union Territories are there?",
+        "a": "Eight."
+      }
+    ]
   }
 ]

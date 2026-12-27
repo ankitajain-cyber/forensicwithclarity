@@ -91,27 +91,45 @@
   "topics": [
    {
     "name": "Historical development of the police in India",
-    "notes": []
+    "notes": [
+     "indian-police/police-in-early-india",
+     "indian-police/police-under-british-rule",
+     "indian-police/police-reforms-since-independence"
+    ]
    },
    {
     "name": "Police in the Indian Constitution",
-    "notes": []
+    "notes": [
+     "indian-police/police-in-the-constitution"
+    ]
    },
    {
     "name": "Objectives of the police",
-    "notes": []
+    "notes": [
+     "indian-police/objectives-of-the-police"
+    ]
    },
    {
     "name": "Organisation at State and range level",
-    "notes": []
+    "notes": [
+     "indian-police/organisation-of-state-police",
+     "indian-police/ranks-and-the-police-range"
+    ]
    },
    {
     "name": "BSF, Assam Rifles, CRPF, CISF, ITBP and NSG",
-    "notes": []
+    "notes": [
+     "indian-police/border-forces",
+     "indian-police/internal-security-forces"
+    ]
    },
    {
     "name": "BPR&D, CBI, IB, RAW, NCRB, NICFS, NPA and Union Territory police",
-    "notes": []
+    "notes": [
+     "indian-police/cbi-ib-and-raw",
+     "indian-police/bprd-ncrb-nicfs-and-npa",
+     "indian-police/union-territory-police"
+    ]
    }
   ]
  },

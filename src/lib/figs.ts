@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -104,4 +104,16 @@ export const FIGS: Fig[] = [
   { id: 'pe-pack', note: `${phy}collecting-and-packing`, after: 'containers', title: 'Pack it', text: 'Choose the right container.' },
   { id: 'pe-chain', note: `${phy}chain-of-custody`, after: 'how-a-chain-breaks', title: 'Find the break', text: 'Read each register and find the faulty entry, if there is one.' },
   { id: 'pe-law', note: `${phy}search-seizure-and-custody-in-law`, after: 'section-193-sequence-of-custody', title: 'Which section?', text: 'Match each event with the BNSS.' },
+  { id: 'fp-early', note: `${pol}police-in-early-india`, after: 'the-mughal-period', title: 'Officer and area', text: 'Join each officer to the area of work.' },
+  { id: 'fp-line', note: `${pol}police-under-british-rule`, after: 'the-fraser-commission-1902-to-1903', title: 'Place the events', text: 'Build the history of the police in order.' },
+  { id: 'fp-reform', note: `${pol}police-reforms-since-independence`, after: 'the-main-committees', title: 'Name and subject', text: 'Join each name to the subject.' },
+  { id: 'fp-list', note: `${pol}police-in-the-constitution`, after: 'the-concurrent-list', title: 'Which list?', text: 'Place each subject in the correct list.' },
+  { id: 'fp-duty', note: `${pol}objectives-of-the-police`, after: 'the-main-objectives', title: 'Which objective?', text: 'Decide what each task is for.' },
+  { id: 'fp-state', note: `${pol}organisation-of-state-police`, after: 'the-territorial-levels', title: 'Follow the chain of command', text: 'Select any place on the map, then a level.' },
+  { id: 'fp-rank', note: `${pol}ranks-and-the-police-range`, after: 'the-ladder-of-ranks', title: 'Who is senior?', text: 'Read the badges and put the officers in order.' },
+  { id: 'fp-border', note: `${pol}border-forces`, after: 'sashastra-seema-bal', title: 'Which force?', text: 'Name the border force.' },
+  { id: 'fp-force', note: `${pol}internal-security-forces`, after: 'the-three-compared', title: 'Which force is sent?', text: 'Match each situation with the force.' },
+  { id: 'fp-agency', note: `${pol}cbi-ib-and-raw`, after: 'the-three-compared', title: 'Which agency?', text: 'Decide who would deal with it.' },
+  { id: 'fp-first', note: `${pol}bprd-ncrb-nicfs-and-npa`, after: 'the-four-compared', title: 'Which came first?', text: 'Compare the dates of two organisations.' },
+  { id: 'fp-ut', note: `${pol}union-territory-police`, after: 'state-and-union-territory-compared', title: 'Who controls it?', text: 'Decide which government is responsible.' },
 ];

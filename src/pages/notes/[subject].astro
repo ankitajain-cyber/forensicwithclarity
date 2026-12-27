@@ -2,11 +2,14 @@
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import Subject from '../../components/Subject.astro';
 import { getSubjects } from '../../lib/notes';
+import { getShelves } from '../../lib/shelves';
+/** One page for each topic, and one for a subject that has no topic of the same name. */
 export async function getStaticPaths() {
-  return (await getSubjects()).map((s) => ({ params: { subject: s.slug }, props: { s } }));
+  const topics = await getSubjects(), groups = (await getShelves()).filter((g) => !topics.some((t) => t.slug === g.slug));
+  return [...topics.map((s) => ({ params: { subject: s.slug }, props: { s } })), ...groups.map((g) => ({ params: { subject: g.slug }, props: { g } }))];
 }
-const { s } = Astro.props;
+const { s, g } = Astro.props as any;
 ---
-<StarlightPage frontmatter={{ title: s.name, description: s.info.text, tableOfContents: false, editUrl: false, lastUpdated: false, prev: false, next: false }}>
-  <Subject s={s} page />
+<StarlightPage frontmatter={{ title: (s ?? g).name, description: s ? s.info.text : g.text, tableOfContents: false, editUrl: false, lastUpdated: false, prev: false, next: false }}>
+  {s ? <Subject s={s} page /> : <><header class="shelfhead not-content"><h1 id="_top">{g.name}</h1><p>{g.text}</p><p>{g.topics.length} topics, {g.count} notes</p></header>{g.topics.map((t: any) => <Subject s={t} />)}</>}
 </StarlightPage>

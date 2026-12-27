@@ -136,3 +136,9 @@ html:has([data-world='field']) { --field: #cfe04a; --field-ink: #171c05; --field
 html[data-theme='dark']:has([data-world='field']) { --field: #cfe04a; --field-ink: #171c05; --field-2: #0a0d03; --bg: #10130a; --sheet: #1b2010; --ink: #eef3d9; --accent: #cfe04a; --soft: #2a3118; }
 .title-art.fieldart { left: auto; width: 42%; height: 100%; } .fieldart > path { fill: none; stroke: #171c05; stroke-width: 5; stroke-dasharray: 16 12; } .fieldart g path { fill: #171c05; } .fieldart text { font-size: 66px; font-weight: 800; fill: #cfe04a; } .title[data-world='field'] :is(h1, .lede, .meta) { max-width: 33rem; }
 @media (max-width: 50rem) { .title-art.fieldart { top: auto; bottom: 0; width: 100%; height: 6.5rem; } .title[data-world='field'] { padding-bottom: 7.6rem; } }
+/* Indian police: khaki, with the red and blue of the ribbon */
+html:has([data-world='force']) { --field: #b9ab78; --field-ink: #1a180c; --field-2: #101c38; --bg: #f8f5ea; --ink: #1a180c; --accent: #12305f; --soft: #e9e3ca; --title-width: 100%; --title-weight: 720; }
+html[data-theme='dark']:has([data-world='force']) { --field: #b9ab78; --field-ink: #1a180c; --field-2: #080e1e; --bg: #12110b; --sheet: #1e1c13; --ink: #f0ead2; --accent: #a9c4f5; --soft: #322e1e; }
+.bk { fill: #6d6237; stroke: #1a180c; stroke-width: 3; stroke-linejoin: round; } .bb, .bs { fill: #f4f1e2; } .bd { fill: #6d6237; } .bc { fill: none; stroke: #f4f1e2; stroke-width: 8; } .b1 { fill: #b3202c; } .b2 { fill: #12305f; } .strap { display: block; }
+.title-art.forceart { left: auto; right: 7%; top: 8%; bottom: auto; width: auto; height: 84%; } .title[data-world='force'] :is(h1, .lede, .meta) { max-width: 38rem; }
+@media (max-width: 50rem) { .title-art.forceart { top: 1rem; right: 1rem; height: 7rem; } .title[data-world='force'] .crumb { min-height: 5.4rem; padding-right: 5.5rem; } }

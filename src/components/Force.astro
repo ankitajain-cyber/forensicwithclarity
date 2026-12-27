@@ -1,0 +1,13 @@
+---
+/** The Indian police: a State and its chain of command, then the notes as shoulder straps of rising rank. */
+import { base } from '../lib/notes'; import { strap } from '../lib/badges';
+const { notes } = Astro.props;
+---
+<div class="ranked not-content">
+  <div class="beat" data-beat></div>
+  <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><i set:html={strap(Math.min(i, 11))} /><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  import { mountState } from '../lib/state';
+  document.querySelectorAll<HTMLElement>('[data-beat]').forEach(mountState);
+</script>

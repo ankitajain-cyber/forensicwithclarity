@@ -1398,5 +1398,705 @@
   ],
   "answer": 2,
   "why": "The reasons for any delay are recorded."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-in-early-india",
+  "q": "The Arthashastra places the city under the",
+  "options": [
+   "Nagaraka",
+   "Sthanika",
+   "Faujdar",
+   "Kotwal"
+  ],
+  "answer": 1,
+  "why": "The Sthanika had one division, and the Gopa a group of households."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-in-early-india",
+  "q": "The Mughal officer responsible for order in the countryside of a district was the",
+  "options": [
+   "Kotwal",
+   "Faujdar",
+   "Muhtasib",
+   "Daroga"
+  ],
+  "answer": 2,
+  "why": "He kept armed men for the purpose."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-in-early-india",
+  "q": "Match the officer with the area. (i) Subahdar (ii) Kotwal (iii) Chowkidar. (P) Village (Q) Province (R) Town",
+  "options": [
+   "i-P, ii-R, iii-Q",
+   "i-R, ii-Q, iii-P",
+   "i-Q, ii-R, iii-P",
+   "i-Q, ii-P, iii-R"
+  ],
+  "answer": 3,
+  "why": "Each level of administration had its own officer."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-in-early-india",
+  "q": "Under Sher Shah Suri, a crime in a village was the responsibility of its",
+  "options": [
+   "Zamindar only",
+   "Kotwal",
+   "Muhtasib",
+   "Headmen"
+  ],
+  "answer": 4,
+  "why": "They had to produce the offender or make good the loss."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-under-british-rule",
+  "q": "The daroga system was introduced in 1792 by",
+  "options": [
+   "Cornwallis",
+   "Curzon",
+   "Canning",
+   "Bentinck"
+  ],
+  "answer": 1,
+  "why": "Each thana was placed under a paid officer."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-under-british-rule",
+  "q": "Charles Napier formed a separate civil police in",
+  "options": [
+   "Bengal",
+   "Sind",
+   "Punjab",
+   "Madras"
+  ],
+  "answer": 2,
+  "why": "He did so in 1843, on the Irish model."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-under-british-rule",
+  "q": "The Police Act of 1861 followed the recommendations of a commission headed by",
+  "options": [
+   "Andrew Fraser",
+   "W. H. Sleeman",
+   "H. M. Court",
+   "Robert Peel"
+  ],
+  "answer": 3,
+  "why": "The commission was appointed in August 1860."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-under-british-rule",
+  "q": "Under section 4 of the Police Act, 1861, the District Superintendent works under the general control and direction of the",
+  "options": [
+   "District Judge",
+   "Governor-General",
+   "Civil Surgeon",
+   "District Magistrate"
+  ],
+  "answer": 4,
+  "why": "This is one half of dual control."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-under-british-rule",
+  "q": "The creation of the CID in the provinces followed the recommendations of the",
+  "options": [
+   "Fraser Commission",
+   "Torture Commission",
+   "Gore Committee",
+   "Malimath Committee"
+  ],
+  "answer": 1,
+  "why": "The Commission was appointed in 1902."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-under-british-rule",
+  "q": "Arrange in order: (i) Police Act (ii) Napier in Sind (iii) Fraser Commission (iv) Daroga system",
+  "options": [
+   "ii, iv, i, iii",
+   "iv, ii, i, iii",
+   "iv, i, ii, iii",
+   "i, ii, iii, iv"
+  ],
+  "answer": 2,
+  "why": "The years are 1792, 1843, 1861 and 1902."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-reforms-since-independence",
+  "q": "The National Police Commission of 1977 was chaired by",
+  "options": [
+   "M. S. Gore",
+   "J. F. Ribeiro",
+   "Dharma Vira",
+   "Soli Sorabjee"
+  ],
+  "answer": 3,
+  "why": "It produced eight reports."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-reforms-since-independence",
+  "q": "Match the committee with the subject. (i) Gore (ii) Malimath (iii) Sorabjee. (P) Model Police Act (Q) Police training (R) Criminal justice system",
+  "options": [
+   "i-R, ii-Q, iii-P",
+   "i-P, ii-R, iii-Q",
+   "i-Q, ii-P, iii-R",
+   "i-Q, ii-R, iii-P"
+  ],
+  "answer": 4,
+  "why": "These three are often asked together."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-reforms-since-independence",
+  "q": "In Prakash Singh, the Supreme Court issued",
+  "options": [
+   "Five directions",
+   "Six directions",
+   "Seven directions",
+   "Ten directions"
+  ],
+  "answer": 3,
+  "why": "Six are for the States and one is for the Union."
+ },
+ {
+  "unit": 3,
+  "topic": "History and reform",
+  "note": "indian-police/police-reforms-since-independence",
+  "q": "Under Prakash Singh, transfers of officers up to Deputy Superintendent are to be decided by the",
+  "options": [
+   "State Security Commission",
+   "Police Establishment Board",
+   "Police Complaints Authority",
+   "National Security Commission"
+  ],
+  "answer": 2,
+  "why": "The Board consists of senior police officers."
+ },
+ {
+  "unit": 3,
+  "topic": "Constitution and objectives",
+  "note": "indian-police/police-in-the-constitution",
+  "q": "Railway and village police are included in",
+  "options": [
+   "Entry 2, State List",
+   "Entry 1, Union List",
+   "Entry 2, Concurrent List",
+   "Entry 65, Union List"
+  ],
+  "answer": 1,
+  "why": "The entry covers police generally, subject to Entry 2A of the Union List."
+ },
+ {
+  "unit": 3,
+  "topic": "Constitution and objectives",
+  "note": "indian-police/police-in-the-constitution",
+  "q": "The powers of the police of one State may be extended to another State only with",
+  "options": [
+   "The order of the DGP",
+   "The approval of the CBI",
+   "A direction of the Magistrate",
+   "The consent of that State"
+  ],
+  "answer": 4,
+  "why": "Entry 80 of the Union List contains this condition."
+ },
+ {
+  "unit": 3,
+  "topic": "Constitution and objectives",
+  "note": "indian-police/police-in-the-constitution",
+  "q": "Criminal law and criminal procedure are in the",
+  "options": [
+   "Concurrent List",
+   "State List",
+   "Union List",
+   "Twelfth Schedule"
+  ],
+  "answer": 1,
+  "why": "Parliament can therefore make laws for the whole country."
+ },
+ {
+  "unit": 3,
+  "topic": "Constitution and objectives",
+  "note": "indian-police/police-in-the-constitution",
+  "q": "Protection of the States against internal disturbance is a duty of the Union under",
+  "options": [
+   "Article 311",
+   "Article 312",
+   "Article 355",
+   "Article 239AA"
+  ],
+  "answer": 3,
+  "why": "The article also covers external aggression."
+ },
+ {
+  "unit": 3,
+  "topic": "Constitution and objectives",
+  "note": "indian-police/police-in-the-constitution",
+  "q": "Assertion (A): The BNSS applies throughout India. Reason (R): Police is a subject of the Union List.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 3,
+  "why": "Police is in the State List. Criminal procedure is in the Concurrent List."
+ },
+ {
+  "unit": 3,
+  "topic": "Constitution and objectives",
+  "note": "indian-police/objectives-of-the-police",
+  "q": "The duties of police officers are set out in which section of the Police Act, 1861?",
+  "options": [
+   "Section 4",
+   "Section 22",
+   "Section 23",
+   "Section 34"
+  ],
+  "answer": 3,
+  "why": "It includes prevention, detection and the execution of lawful orders."
+ },
+ {
+  "unit": 3,
+  "topic": "Constitution and objectives",
+  "note": "indian-police/objectives-of-the-police",
+  "q": "An FIR registered irrespective of the area of the offence is called a",
+  "options": [
+   "Cross FIR",
+   "General diary entry",
+   "Charge sheet",
+   "Zero FIR"
+  ],
+  "answer": 4,
+  "why": "It is then sent to the station concerned."
+ },
+ {
+  "unit": 3,
+  "topic": "Constitution and objectives",
+  "note": "indian-police/objectives-of-the-police",
+  "q": "According to the principles linked with Robert Peel, the basic purpose of the police is to",
+  "options": [
+   "Punish offenders",
+   "Prevent crime",
+   "Collect revenue",
+   "Assist the Army"
+  ],
+  "answer": 2,
+  "why": "The absence of crime is the test of efficiency."
+ },
+ {
+  "unit": 3,
+  "topic": "Constitution and objectives",
+  "note": "indian-police/objectives-of-the-police",
+  "q": "The power to disperse an unlawful assembly is given in which section of the BNSS?",
+  "options": [
+   "Section 35",
+   "Section 148",
+   "Section 173",
+   "Section 193"
+  ],
+  "answer": 2,
+  "why": "It corresponds to section 129 of the CrPC."
+ },
+ {
+  "unit": 3,
+  "topic": "State police and ranks",
+  "note": "indian-police/organisation-of-state-police",
+  "q": "Arrange from the largest area to the smallest: (i) District (ii) Range (iii) Police station (iv) Zone",
+  "options": [
+   "ii, iv, i, iii",
+   "iv, i, ii, iii",
+   "i, ii, iv, iii",
+   "iv, ii, i, iii"
+  ],
+  "answer": 4,
+  "why": "A zone contains ranges, and a range contains districts."
+ },
+ {
+  "unit": 3,
+  "topic": "State police and ranks",
+  "note": "indian-police/organisation-of-state-police",
+  "q": "A police sub-division is usually under a",
+  "options": [
+   "Deputy Superintendent",
+   "Superintendent",
+   "Sub-Inspector",
+   "Deputy Inspector General"
+  ],
+  "answer": 1,
+  "why": "An Assistant Superintendent may also hold the charge."
+ },
+ {
+  "unit": 3,
+  "topic": "State police and ranks",
+  "note": "indian-police/organisation-of-state-police",
+  "q": "The Government Railway Police is a force of the",
+  "options": [
+   "Ministry of Railways",
+   "State",
+   "CISF",
+   "Ministry of Defence"
+  ],
+  "answer": 2,
+  "why": "The RPF is the force under the Ministry of Railways."
+ },
+ {
+  "unit": 3,
+  "topic": "State police and ranks",
+  "note": "indian-police/organisation-of-state-police",
+  "q": "The main feature of the commissionerate system is that the Commissioner",
+  "options": [
+   "Holds several magisterial powers",
+   "Is elected by the city",
+   "Works under the SP",
+   "Has no power of arrest"
+  ],
+  "answer": 1,
+  "why": "This gives a single line of command."
+ },
+ {
+  "unit": 3,
+  "topic": "State police and ranks",
+  "note": "indian-police/organisation-of-state-police",
+  "q": "The events of a police station are entered in order of time in the",
+  "options": [
+   "Malkhana register",
+   "Charge sheet",
+   "Gazette",
+   "General diary"
+  ],
+  "answer": 4,
+  "why": "It is also called the station diary."
+ },
+ {
+  "unit": 3,
+  "topic": "State police and ranks",
+  "note": "indian-police/ranks-and-the-police-range",
+  "q": "A police range is usually headed by a",
+  "options": [
+   "Deputy Inspector General",
+   "Superintendent",
+   "Director General",
+   "Circle Inspector"
+  ],
+  "answer": 1,
+  "why": "An Inspector General may head an important range."
+ },
+ {
+  "unit": 3,
+  "topic": "State police and ranks",
+  "note": "indian-police/ranks-and-the-police-range",
+  "q": "Three stars with a red and blue ribbon show the rank of",
+  "options": [
+   "Deputy Superintendent",
+   "Inspector",
+   "Sub-Inspector",
+   "Superintendent"
+  ],
+  "answer": 2,
+  "why": "A Deputy Superintendent has three stars without the ribbon."
+ },
+ {
+  "unit": 3,
+  "topic": "State police and ranks",
+  "note": "indian-police/ranks-and-the-police-range",
+  "q": "In a commissionerate, the rank equal to Superintendent of Police is",
+  "options": [
+   "Assistant Commissioner",
+   "Joint Commissioner",
+   "Deputy Commissioner",
+   "Inspector"
+  ],
+  "answer": 3,
+  "why": "An Assistant Commissioner is equal to a DySP."
+ },
+ {
+  "unit": 3,
+  "topic": "State police and ranks",
+  "note": "indian-police/ranks-and-the-police-range",
+  "q": "Which is not a function of the range officer?",
+  "options": [
+   "Inspection of districts",
+   "Coordination between districts",
+   "Review of important cases",
+   "Daily command of one police station"
+  ],
+  "answer": 4,
+  "why": "That is the duty of the Station House Officer."
+ },
+ {
+  "unit": 3,
+  "topic": "Central armed forces",
+  "note": "indian-police/border-forces",
+  "q": "The BSF was raised on",
+  "options": [
+   "27 July 1939",
+   "24 October 1962",
+   "1 December 1965",
+   "10 March 1969"
+  ],
+  "answer": 3,
+  "why": "State armed police had guarded the border before."
+ },
+ {
+  "unit": 3,
+  "topic": "Central armed forces",
+  "note": "indian-police/border-forces",
+  "q": "The Assam Rifles traces its origin to the",
+  "options": [
+   "Special Service Bureau",
+   "Cachar Levy",
+   "Crown Representative's Police",
+   "Special Police Establishment"
+  ],
+  "answer": 2,
+  "why": "The Levy was raised in 1835."
+ },
+ {
+  "unit": 3,
+  "topic": "Central armed forces",
+  "note": "indian-police/border-forces",
+  "q": "Match the force with the border. (i) ITBP (ii) SSB (iii) Assam Rifles. (P) Myanmar (Q) China (R) Nepal and Bhutan",
+  "options": [
+   "i-Q, ii-R, iii-P",
+   "i-R, ii-Q, iii-P",
+   "i-Q, ii-P, iii-R",
+   "i-P, ii-R, iii-Q"
+  ],
+  "answer": 1,
+  "why": "Each land border has one main guarding force."
+ },
+ {
+  "unit": 3,
+  "topic": "Central armed forces",
+  "note": "indian-police/border-forces",
+  "q": "The headquarters of the Assam Rifles is at",
+  "options": [
+   "Guwahati",
+   "Imphal",
+   "New Delhi",
+   "Shillong"
+  ],
+  "answer": 4,
+  "why": "It is often called the Sentinels of the North East."
+ },
+ {
+  "unit": 3,
+  "topic": "Central armed forces",
+  "note": "indian-police/internal-security-forces",
+  "q": "The CRPF was first raised at",
+  "options": [
+   "Neemuch",
+   "Mount Abu",
+   "Manesar",
+   "Hyderabad"
+  ],
+  "answer": 1,
+  "why": "It was called the Crown Representative's Police."
+ },
+ {
+  "unit": 3,
+  "topic": "Central armed forces",
+  "note": "indian-police/internal-security-forces",
+  "q": "Which unit of the CRPF is trained for jungle operations?",
+  "options": [
+   "RAF",
+   "CoBRA",
+   "SAG",
+   "GRP"
+  ],
+  "answer": 2,
+  "why": "The name stands for Commando Battalion for Resolute Action."
+ },
+ {
+  "unit": 3,
+  "topic": "Central armed forces",
+  "note": "indian-police/internal-security-forces",
+  "q": "The CISF was declared an armed force of the Union in",
+  "options": [
+   "1968",
+   "1969",
+   "1983",
+   "2009"
+  ],
+  "answer": 3,
+  "why": "The force itself was raised in 1969."
+ },
+ {
+  "unit": 3,
+  "topic": "Central armed forces",
+  "note": "indian-police/internal-security-forces",
+  "q": "The Special Action Group of the NSG is drawn from the",
+  "options": [
+   "CRPF",
+   "State police",
+   "CISF",
+   "Army"
+  ],
+  "answer": 4,
+  "why": "The Special Ranger Group is drawn from the police forces."
+ },
+ {
+  "unit": 3,
+  "topic": "Central armed forces",
+  "note": "indian-police/internal-security-forces",
+  "q": "Arrange by year of raising: (i) CISF (ii) NSG (iii) CRPF (iv) BSF",
+  "options": [
+   "iii, iv, i, ii",
+   "iv, iii, i, ii",
+   "iii, i, iv, ii",
+   "i, iii, iv, ii"
+  ],
+  "answer": 1,
+  "why": "The years are 1939, 1965, 1969 and 1984."
+ },
+ {
+  "unit": 3,
+  "topic": "Central bodies and Union Territories",
+  "note": "indian-police/cbi-ib-and-raw",
+  "q": "The CBI was formed on 1 April 1963 by",
+  "options": [
+   "An Act of Parliament",
+   "A resolution of the government",
+   "A constitutional amendment",
+   "An order of the Supreme Court"
+  ],
+  "answer": 2,
+  "why": "Its powers come from the DSPE Act, 1946."
+ },
+ {
+  "unit": 3,
+  "topic": "Central bodies and Union Territories",
+  "note": "indian-police/cbi-ib-and-raw",
+  "q": "Assertion (A): The CBI generally needs the consent of a State to investigate there. Reason (R): Section 6 of the DSPE Act, 1946 requires it.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 1,
+  "why": "The superior courts may direct an investigation without consent."
+ },
+ {
+  "unit": 3,
+  "topic": "Central bodies and Union Territories",
+  "note": "indian-police/cbi-ib-and-raw",
+  "q": "The RAW was formed in 1968 to deal with",
+  "options": [
+   "Corruption",
+   "Crime records",
+   "Airport security",
+   "External intelligence"
+  ],
+  "answer": 4,
+  "why": "The work was separated from the Intelligence Bureau."
+ },
+ {
+  "unit": 3,
+  "topic": "Central bodies and Union Territories",
+  "note": "indian-police/cbi-ib-and-raw",
+  "q": "Match the body with its parent. (i) CBI (ii) IB (iii) RAW. (P) Home Affairs (Q) Cabinet Secretariat (R) Personnel",
+  "options": [
+   "i-P, ii-R, iii-Q",
+   "i-Q, ii-P, iii-R",
+   "i-R, ii-P, iii-Q",
+   "i-R, ii-Q, iii-P"
+  ],
+  "answer": 3,
+  "why": "The Department of Personnel and Training is under the Prime Minister."
+ },
+ {
+  "unit": 3,
+  "topic": "Central bodies and Union Territories",
+  "note": "indian-police/bprd-ncrb-nicfs-and-npa",
+  "q": "The body set up in 1970 for the modernisation of the police is the",
+  "options": [
+   "NCRB",
+   "BPR&D",
+   "NPA",
+   "NICFS"
+  ],
+  "answer": 2,
+  "why": "It was established on 28 August 1970."
+ },
+ {
+  "unit": 3,
+  "topic": "Central bodies and Union Territories",
+  "note": "indian-police/bprd-ncrb-nicfs-and-npa",
+  "q": "The yearly publication Crime in India is brought out by the",
+  "options": [
+   "CBI",
+   "BPR&D",
+   "NCRB",
+   "IB"
+  ],
+  "answer": 3,
+  "why": "It counts crimes that are registered with the police."
+ },
+ {
+  "unit": 3,
+  "topic": "Central bodies and Union Territories",
+  "note": "indian-police/bprd-ncrb-nicfs-and-npa",
+  "q": "The National Police Academy moved in 1975 from Mount Abu to",
+  "options": [
+   "New Delhi",
+   "Dehradun",
+   "Neemuch",
+   "Hyderabad"
+  ],
+  "answer": 4,
+  "why": "It is named after Sardar Vallabhbhai Patel."
+ },
+ {
+  "unit": 3,
+  "topic": "Central bodies and Union Territories",
+  "note": "indian-police/bprd-ncrb-nicfs-and-npa",
+  "q": "Since 2020, the NICFS has been a campus of the",
+  "options": [
+   "National Forensic Sciences University",
+   "University of Delhi",
+   "National Police Academy",
+   "Rashtriya Raksha University"
+  ],
+  "answer": 1,
+  "why": "It is the Delhi campus."
+ },
+ {
+  "unit": 3,
+  "topic": "Central bodies and Union Territories",
+  "note": "indian-police/union-territory-police",
+  "q": "The IPS cadre that serves the Union Territories is called",
+  "options": [
+   "DANIPS",
+   "AGMUT",
+   "CAPF",
+   "CCTNS"
+  ],
+  "answer": 2,
+  "why": "DANIPS is a separate service that feeds into the IPS."
  }
 ]

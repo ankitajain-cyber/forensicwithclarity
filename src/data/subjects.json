@@ -20,6 +20,11 @@
     "art": "field"
   },
   {
+    "name": "Indian Police",
+    "text": "How the police in India developed, what the Constitution provides, and the work of each State and Central organisation.",
+    "art": "force"
+  },
+  {
     "name": "Toxicology",
     "text": "Poisons, drugs and how they are found.",
     "art": "print"
