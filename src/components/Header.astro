@@ -12,7 +12,7 @@ const here = Astro.url.pathname.slice(base.length).split('/')[0];
 const world = await worldAt(Astro.url.pathname), subjects = await getSubjects();
 ---
 <div class="bar" data-world={world}>
-  <a class="brand" href={base}><img src={`${base}logo.webp`} alt="" width="84" height="84" />Forensic with Clarity</a>
+  <a class="brand" href={base}><img src={`${base}mark.svg`} alt="" width="84" height="84" />Forensic with Clarity</a>
   <nav aria-label="Main">{links.map(([slug, n]) => <a href={`${base}${slug}/`} aria-current={here === slug ? 'true' : undefined}>{n}</a>)}</nav>
   <div class="find"><Search /></div>
   <button class="open" type="button" popovertarget="index">Index</button>

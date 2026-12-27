@@ -11,7 +11,7 @@ const links = [['notes', 'Notes'], ['lab', 'Lab'], ['cases', 'Case files'], ['da
 {!own && <div class:list={[!isNote && "plain"]}><Default /></div>}
 {isNote && <Reader />}
 <div class="ground not-content print:hidden">
-  <img src={`${base}logo.webp`} alt="Forensic with Clarity logo" width="84" height="84" loading="lazy" />
+  <img src={`${base}mark.svg`} alt="Forensic with Clarity logo" width="84" height="84" loading="lazy" />
   <nav aria-label="More pages">{links.map(([s, n]) => <a href={`${base}${s}/`}>{n}</a>)}</nav>
   <p>Forensic with Clarity is written and maintained by Ankita Jain, MSc Cyber Forensics student. It is study material and does not constitute legal advice.</p>
 </div>

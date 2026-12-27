@@ -17,7 +17,7 @@ export default defineConfig({
       description: 'Free, open-source forensic science notes, exam information, news and practice.',
       favicon: '/favicon.svg',
       customCss: ['@fontsource-variable/anek-latin/standard.css', './src/styles/base.css', './src/styles/note.css', './src/styles/parts.css', './src/styles/figs.css', './src/styles/print.css'],
-      logo: { src: './src/assets/logo.webp', alt: '' },
+      logo: { src: './src/assets/mark.svg', alt: '' },
       components: { Header: './src/components/Header.astro', PageTitle: './src/components/PageTitle.astro', Footer: './src/components/Footer.astro', MarkdownContent: './src/components/MarkdownContent.astro' },
       routeMiddleware: './src/route.ts',
       social: [
