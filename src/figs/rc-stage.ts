@@ -1,0 +1,12 @@
+import { btn, h, say } from '../lib/ui';
+/** Three accounts of one night. Findings arrive one at a time, and the reader strikes out what each contradicts. */
+const A = ['A burglar broke in through the window and stabbed the owner.', 'The owner was stabbed by a guest who was let in at the door.', 'The owner fell on the knife alone, and nobody else was present.'];
+const T: [string, number, string][] = [['The glass of the window lies outside, on the grass.', 0, 'A pane that is broken from outside falls mainly inwards. The dust on the sill is also unbroken.'], ['Two cups on the table are still warm.', -1, 'It suggests company, but the owner may have used both. No account is contradicted yet.'], ['A shoe print in wet blood does not match any shoe in the house.', 2, 'Another person walked there after the bleeding began.'], ['The door has no sign of force and was closed from outside.', -1, 'It agrees with the account that remains. Agreement alone does not prove it.']];
+export default (el: HTMLElement) => {
+  let k = 0, out = new Set<number>(), miss = 0, open = true; const n = h('span', { class: 'left' }), q = h('p', { class: 'big' }), s = say(), none = h('button', { type: 'button', class: 'none6', onclick: () => tap(-1) }, 'It contradicts none of them'), next = btn('Next finding', () => { if (k === T.length - 1) { k = 0; out = new Set(); miss = 0; } else k++; ask(); });
+  const cards = A.map((t, i) => h('button', { type: 'button', onclick: () => tap(i) }, h('b', {}, `Account ${i + 1}`), h('span', {}, t)));
+  const tap = (i: number) => { if (!open) return; open = false; const w = T[k][1], ok = i === w; if (!ok) miss++; if (w >= 0) out.add(w); paint(); const end = k === T.length - 1; s.replaceChildren(h('strong', {}, ok ? 'Correct. ' : w < 0 ? 'None of them. ' : `Account ${w + 1}. `), T[k][2], end ? ` Account 2 survives, with ${miss} ${miss === 1 ? 'error' : 'errors'}.` : ''); next.textContent = end ? 'Start again' : 'Next finding'; next.hidden = false; };
+  const paint = () => { cards.forEach((c, i) => { c.classList.toggle('struck', out.has(i)); c.disabled = !open || out.has(i); }); none.disabled = !open; };
+  const ask = () => { open = true; n.textContent = `Finding ${k + 1} of ${T.length}`; q.textContent = T[k][0]; s.textContent = 'Which account does this contradict?'; next.hidden = true; paint(); el.dataset.w = String(T[k][1]); };
+  el.append(h('div', { class: 'stage6' }, h('div', { class: 'side' }, n, q, s, next), h('div', { class: 'acc6' }, cards, none))); ask();
+};

@@ -214,7 +214,9 @@
   "topics": [
    {
     "name": "Information, technology, manpower and logistic management",
-    "notes": []
+    "notes": [
+     "crime-scene-reconstruction/managing-a-crime-scene"
+    ]
    },
    {
     "name": "Nature of reconstruction",
@@ -224,21 +226,28 @@
    },
    {
     "name": "Types of reconstruction",
-    "notes": []
+    "notes": [
+     "crime-scene-reconstruction/types-of-reconstruction"
+    ]
    },
    {
     "name": "Recognition, identification and individualisation",
     "notes": [
-     "introduction-to-forensic-science/what-is-forensic-science"
+     "crime-scene-reconstruction/recognition-identification-individualisation"
     ]
    },
    {
     "name": "Stages in reconstruction",
-    "notes": []
+    "notes": [
+     "crime-scene-reconstruction/stages-of-reconstruction"
+    ]
    },
    {
     "name": "Bloodstain patterns",
-    "notes": []
+    "notes": [
+     "crime-scene-reconstruction/bloodstain-patterns",
+     "crime-scene-reconstruction/angle-and-area-of-origin"
+    ]
    },
    {
     "name": "Glass fracture patterns",
@@ -250,19 +259,29 @@
    },
    {
     "name": "Fire burn patterns",
-    "notes": []
+    "notes": [
+     "crime-scene-reconstruction/fire-burn-patterns",
+     "crime-scene-reconstruction/origin-and-cause-of-a-fire"
+    ]
    },
    {
     "name": "Tyre and skid mark patterns",
-    "notes": []
+    "notes": [
+     "crime-scene-reconstruction/tyre-marks",
+     "crime-scene-reconstruction/skid-marks-and-speed"
+    ]
    },
    {
     "name": "Writing a reconstruction report",
-    "notes": []
+    "notes": [
+     "crime-scene-reconstruction/writing-the-report"
+    ]
    },
    {
     "name": "IPC 1860, CrPC 1973 and IEA 1872",
-    "notes": []
+    "notes": [
+     "crime-scene-reconstruction/old-and-new-criminal-laws"
+    ]
    }
   ]
  },

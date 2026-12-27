@@ -1,0 +1,13 @@
+---
+/** Reconstruction: a crossing whose evidence is read backwards, and the notes as kilometre stones beside the road. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props;
+---
+<div class="stones not-content">
+  <div class="rewind" data-rewind></div>
+  <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><b aria-hidden="true">{i + 1}</b><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  import { mountRewind } from '../lib/road';
+  document.querySelectorAll<HTMLElement>('[data-rewind]').forEach(mountRewind);
+</script>

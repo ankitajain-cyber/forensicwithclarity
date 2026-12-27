@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -139,4 +139,17 @@ export const FIGS: Fig[] = [
   { id: 'cs-light', note: `${csi}camera-settings-and-lighting`, after: 'a-shoe-print-in-soil', title: 'Light the shoe print', text: 'Lower the light until the pattern appears.' },
   { id: 'cs-video', note: `${csi}videography-of-the-scene`, after: 'good-practice', title: 'Keep or correct?', text: 'Judge each part of the recording.' },
   { id: 'cs-court', note: `${csi}scene-records-in-court`, after: 'digital-photographs-and-video', title: 'Will it stand in court?', text: 'Decide which records are open to objection.' },
+  { id: 'rc-manage', note: `${rec}managing-a-crime-scene`, after: 'logistics-management', title: 'Which part has failed?', text: 'Assign each fault to one of the four parts.' },
+  { id: 'rc-type', note: `${rec}types-of-reconstruction`, after: 'what-reconstruction-is-not', title: 'Reconstruction or something else?', text: 'Name the work that is described.' },
+  { id: 'rc-three', note: `${rec}recognition-identification-individualisation`, after: 'individualisation', title: 'Which tyre made the mark?', text: 'Read one feature at a time and see how many tyres remain.' },
+  { id: 'rc-stage', note: `${rec}stages-of-reconstruction`, after: 'testing', title: 'Test three accounts', text: 'Strike out the account that each finding contradicts.' },
+  { id: 'rc-read', note: `${rec}bloodstain-patterns`, after: 'patterns-to-know', title: 'Name the pattern', text: 'Look at the stains and choose the pattern.' },
+  { id: 'rc-tilt', note: `${rec}angle-and-area-of-origin`, after: 'angle-of-impact', title: 'Tilt the board', text: 'Change the angle and compare the width with the length.' },
+  { id: 'rc-string', note: `${rec}angle-and-area-of-origin`, after: 'a-worked-example-of-height', title: 'Find the height', text: 'Raise the source until it meets the paths of the stains.' },
+  { id: 'rc-burn', note: `${rec}fire-burn-patterns`, after: 'shapes-on-walls', title: 'Watch the wall burn', text: 'Move the time, then look at the wall that is left.' },
+  { id: 'rc-cause', note: `${rec}origin-and-cause-of-a-fire`, after: 'old-beliefs-that-have-been-tested-and-rejected', title: 'Does it point to arson?', text: 'Judge each finding by itself.' },
+  { id: 'rc-mark', note: `${rec}skid-marks-and-speed`, after: 'kinds-of-friction-mark', title: 'Name the tyre mark', text: 'Look at the shape, the edges and the fine lines.' },
+  { id: 'rc-skid', note: `${rec}skid-marks-and-speed`, after: 'slope-of-the-road', title: 'How long is the skid?', text: 'Set the speed, the road and the slope.' },
+  { id: 'rc-report', note: `${rec}writing-the-report`, after: 'facts-first', title: 'Where does it belong?', text: 'Sort each sentence of a draft report.' },
+  { id: 'rc-codes', note: `${rec}old-and-new-criminal-laws`, after: 'evidence', title: 'Old section, new section', text: 'Eight sections, chosen at random each time.' },
 ];

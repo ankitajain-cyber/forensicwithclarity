@@ -85,6 +85,11 @@
     "art": "plan"
   },
   {
+    "name": "Crime Scene Reconstruction",
+    "text": "How a scene is managed, and how blood, fire and tyre marks are read backwards to the events that made them.",
+    "art": "road"
+  },
+  {
     "name": "Forensic Chemistry",
     "text": "Drugs, explosives, accelerants and unknown substances.",
     "art": "print"

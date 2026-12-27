@@ -1097,5 +1097,65 @@
     "answer": 1,
     "why": "Low light throws shadows into the pattern.",
     "note": "crime-scene-investigation/camera-settings-and-lighting"
+  },
+  {
+    "q": "A bloodstain is 4 mm wide and 8 mm long. The angle of impact is",
+    "options": [
+      "60°",
+      "30°",
+      "45°",
+      "15°"
+    ],
+    "answer": 2,
+    "why": "sin θ = 4 ÷ 8 = 0.5.",
+    "note": "crime-scene-reconstruction/angle-and-area-of-origin"
+  },
+  {
+    "q": "Curved tyre marks with fine lines across them are",
+    "options": [
+      "Skid marks",
+      "Gap skids",
+      "Yaw marks",
+      "Prints"
+    ],
+    "answer": 3,
+    "why": "The wheels turned while the vehicle slid sideways.",
+    "note": "crime-scene-reconstruction/skid-marks-and-speed"
+  },
+  {
+    "q": "A clean area inside a bloodstain pattern is a",
+    "options": [
+      "Void",
+      "Spine",
+      "Satellite",
+      "Swipe"
+    ],
+    "answer": 1,
+    "why": "Something stood between the source and the surface.",
+    "note": "crime-scene-reconstruction/bloodstain-patterns"
+  },
+  {
+    "q": "Section 302 of the IPC has been replaced by which section of the BNS?",
+    "options": [
+      "302",
+      "101",
+      "306",
+      "103"
+    ],
+    "answer": 4,
+    "why": "Section 101 defines murder and section 103 punishes it.",
+    "note": "crime-scene-reconstruction/old-and-new-criminal-laws"
+  },
+  {
+    "q": "Crazed glass at a fire scene is caused by",
+    "options": [
+      "Petrol",
+      "Sudden cooling",
+      "Old age",
+      "Slow heating"
+    ],
+    "answer": 2,
+    "why": "Water on hot glass is the usual reason.",
+    "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire"
   }
 ]

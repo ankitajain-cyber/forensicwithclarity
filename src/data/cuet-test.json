@@ -3498,5 +3498,705 @@
   ],
   "answer": 2,
   "why": "Admissibility is decided by law."
+ },
+ {
+  "unit": 6,
+  "topic": "Scene management",
+  "note": "crime-scene-reconstruction/managing-a-crime-scene",
+  "q": "Which is not one of the four parts of crime scene management?",
+  "options": [
+   "Sentencing management",
+   "Information management",
+   "Logistics management",
+   "Manpower management"
+  ],
+  "answer": 1,
+  "why": "The fourth is technology management."
+ },
+ {
+  "unit": 6,
+  "topic": "Scene management",
+  "note": "crime-scene-reconstruction/managing-a-crime-scene",
+  "q": "A scene team has no light at night because the batteries are flat. This is a failure of",
+  "options": [
+   "Information",
+   "Logistics",
+   "Manpower",
+   "Technology"
+  ],
+  "answer": 2,
+  "why": "Supplies are part of logistics."
+ },
+ {
+  "unit": 6,
+  "topic": "Scene management",
+  "note": "crime-scene-reconstruction/managing-a-crime-scene",
+  "q": "Two officers each believed that the other was keeping the entry log. This is a failure of",
+  "options": [
+   "Logistics",
+   "Technology",
+   "Manpower",
+   "Transport"
+  ],
+  "answer": 3,
+  "why": "Each duty needs one named person."
+ },
+ {
+  "unit": 6,
+  "topic": "Scene management",
+  "note": "crime-scene-reconstruction/managing-a-crime-scene",
+  "q": "Holding back a detail that only the offender could know belongs to",
+  "options": [
+   "Technology management",
+   "Manpower management",
+   "Logistics management",
+   "Information management"
+  ],
+  "answer": 4,
+  "why": "The release of facts is controlled."
+ },
+ {
+  "unit": 6,
+  "topic": "Scene management",
+  "note": "crime-scene-reconstruction/managing-a-crime-scene",
+  "q": "The officer who packs, labels and lists the evidence is the",
+  "options": [
+   "Exhibit officer",
+   "Security officer",
+   "Recorder",
+   "Medical officer"
+  ],
+  "answer": 1,
+  "why": "One person keeps the exhibits and the list."
+ },
+ {
+  "unit": 6,
+  "topic": "Scene management",
+  "note": "crime-scene-reconstruction/managing-a-crime-scene",
+  "q": "At a scene, which method is used first?",
+  "options": [
+   "One that uses up the sample",
+   "One that does not alter the evidence",
+   "One that is most costly",
+   "A presumptive test"
+  ],
+  "answer": 2,
+  "why": "Photography and light come before chemical tests."
+ },
+ {
+  "unit": 6,
+  "topic": "Reconstruction",
+  "note": "crime-scene-reconstruction/types-of-reconstruction",
+  "q": "Restoring a room to its earlier state with the help of photographs is",
+  "options": [
+   "Re-enactment",
+   "Profiling",
+   "Re-creation",
+   "Theory formation"
+  ],
+  "answer": 3,
+  "why": "A place is put back as it was."
+ },
+ {
+  "unit": 6,
+  "topic": "Reconstruction",
+  "note": "crime-scene-reconstruction/types-of-reconstruction",
+  "q": "The reconstruction of a single major event in a case, such as the shooting, is called",
+  "options": [
+   "Total",
+   "Partial",
+   "Special",
+   "Limited"
+  ],
+  "answer": 4,
+  "why": "Partial means one pattern or item."
+ },
+ {
+  "unit": 6,
+  "topic": "Reconstruction",
+  "note": "crime-scene-reconstruction/types-of-reconstruction",
+  "q": "A shoe print lying over a bloodstain is mainly",
+  "options": [
+   "Sequential evidence",
+   "Ownership evidence",
+   "Limiting evidence",
+   "Temporal evidence"
+  ],
+  "answer": 1,
+  "why": "It shows which came first."
+ },
+ {
+  "unit": 6,
+  "topic": "Reconstruction",
+  "note": "crime-scene-reconstruction/recognition-identification-individualisation",
+  "q": "Arrange in order: (i) Individualisation (ii) Recognition (iii) Reconstruction (iv) Identification",
+  "options": [
+   "iv, ii, i, iii",
+   "ii, iv, i, iii",
+   "ii, i, iv, iii",
+   "i, ii, iii, iv"
+  ],
+  "answer": 2,
+  "why": "An item is noticed, named, traced to its source, and then used."
+ },
+ {
+  "unit": 6,
+  "topic": "Reconstruction",
+  "note": "crime-scene-reconstruction/recognition-identification-individualisation",
+  "q": "Which of these can be individualised?",
+  "options": [
+   "A cotton fibre",
+   "A soil sample",
+   "A tyre mark that shows an accidental cut",
+   "Blood group O"
+  ],
+  "answer": 3,
+  "why": "Accidental damage belongs to one tyre."
+ },
+ {
+  "unit": 6,
+  "topic": "Reconstruction",
+  "note": "crime-scene-reconstruction/recognition-identification-individualisation",
+  "q": "Assertion (A): Recognition is the most critical step at the scene. Reason (R): An item that is not recognised is not collected.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 1,
+  "why": "The loss cannot be repaired later."
+ },
+ {
+  "unit": 6,
+  "topic": "Reconstruction",
+  "note": "crime-scene-reconstruction/recognition-identification-individualisation",
+  "q": "Placing a powder in the class of heroin by chemical tests is",
+  "options": [
+   "Individualisation",
+   "Recognition",
+   "Reconstruction",
+   "Identification"
+  ],
+  "answer": 4,
+  "why": "It names what the item is."
+ },
+ {
+  "unit": 6,
+  "topic": "Reconstruction",
+  "note": "crime-scene-reconstruction/stages-of-reconstruction",
+  "q": "The second stage of reconstruction, in which possible explanations are considered, is",
+  "options": [
+   "Testing",
+   "Conjecture",
+   "Theory formation",
+   "Data collection"
+  ],
+  "answer": 2,
+  "why": "It follows the collection of data."
+ },
+ {
+  "unit": 6,
+  "topic": "Reconstruction",
+  "note": "crime-scene-reconstruction/stages-of-reconstruction",
+  "q": "A hypothesis is rejected when",
+  "options": [
+   "The accused denies it",
+   "It is not popular",
+   "A reliable finding contradicts it",
+   "It explains only four facts"
+  ],
+  "answer": 3,
+  "why": "One true contradiction is enough."
+ },
+ {
+  "unit": 6,
+  "topic": "Reconstruction",
+  "note": "crime-scene-reconstruction/stages-of-reconstruction",
+  "q": "Reasoning from particular facts to a probable general explanation is",
+  "options": [
+   "Deductive",
+   "Circular",
+   "Statutory",
+   "Inductive"
+  ],
+  "answer": 4,
+  "why": "Deduction moves the other way and provides the test."
+ },
+ {
+  "unit": 6,
+  "topic": "Reconstruction",
+  "note": "crime-scene-reconstruction/stages-of-reconstruction",
+  "q": "Assertion (A): A controlled experiment is part of testing. Reason (R): A finding that agrees with a hypothesis always proves it.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 3,
+  "why": "Agreement alone does not prove it, since other hypotheses may also agree."
+ },
+ {
+  "unit": 6,
+  "topic": "Bloodstain patterns",
+  "note": "crime-scene-reconstruction/bloodstain-patterns",
+  "q": "Which pattern forms when an object that carries wet blood is swung?",
+  "options": [
+   "Expiration",
+   "Cast-off",
+   "Pool",
+   "Wipe"
+  ],
+  "answer": 2,
+  "why": "Drops leave the moving object in a line."
+ },
+ {
+  "unit": 6,
+  "topic": "Bloodstain patterns",
+  "note": "crime-scene-reconstruction/bloodstain-patterns",
+  "q": "Bubble rings within fine stains suggest",
+  "options": [
+   "Expired blood",
+   "Cast-off",
+   "Arterial blood",
+   "Diluted blood"
+  ],
+  "answer": 1,
+  "why": "Air from the mouth or nose was mixed with the blood."
+ },
+ {
+  "unit": 6,
+  "topic": "Bloodstain patterns",
+  "note": "crime-scene-reconstruction/bloodstain-patterns",
+  "q": "Large stains in waves with downward flow suggest",
+  "options": [
+   "Cast-off",
+   "Transfer",
+   "A drip trail",
+   "Arterial bleeding"
+  ],
+  "answer": 4,
+  "why": "The waves follow the beat of the heart."
+ },
+ {
+  "unit": 6,
+  "topic": "Bloodstain patterns",
+  "note": "crime-scene-reconstruction/bloodstain-patterns",
+  "q": "Blood that travels back towards the weapon from an entry wound is",
+  "options": [
+   "Back spatter",
+   "Forward spatter",
+   "Cast-off",
+   "A swipe"
+  ],
+  "answer": 1,
+  "why": "It may reach the hand of the shooter."
+ },
+ {
+  "unit": 6,
+  "topic": "Bloodstain patterns",
+  "note": "crime-scene-reconstruction/bloodstain-patterns",
+  "q": "Spines and satellite stains are most marked on",
+  "options": [
+   "Glass",
+   "Rough surfaces",
+   "Glazed tile",
+   "Polished metal"
+  ],
+  "answer": 2,
+  "why": "A rough surface breaks the edge of the drop."
+ },
+ {
+  "unit": 6,
+  "topic": "Bloodstain patterns",
+  "note": "crime-scene-reconstruction/bloodstain-patterns",
+  "q": "Match the pattern with its cause: Pool, Impact, Diluted. The correct order of groups is",
+  "options": [
+   "Spatter, passive, altered",
+   "Passive, spatter, altered",
+   "Altered, passive, spatter",
+   "Passive, altered, spatter"
+  ],
+  "answer": 2,
+  "why": "Gravity, applied force, and a later change."
+ },
+ {
+  "unit": 6,
+  "topic": "Bloodstain patterns",
+  "note": "crime-scene-reconstruction/angle-and-area-of-origin",
+  "q": "The angle of impact is calculated from",
+  "options": [
+   "cos θ = width ÷ length",
+   "tan θ = length ÷ width",
+   "sin θ = length ÷ width",
+   "sin θ = width ÷ length"
+  ],
+  "answer": 4,
+  "why": "The width is never more than the length."
+ },
+ {
+  "unit": 6,
+  "topic": "Bloodstain patterns",
+  "note": "crime-scene-reconstruction/angle-and-area-of-origin",
+  "q": "A stain is 8.7 mm wide and 10 mm long. The angle of impact is about",
+  "options": [
+   "30°",
+   "45°",
+   "75°",
+   "60°"
+  ],
+  "answer": 4,
+  "why": "The sine of 60° is 0.87."
+ },
+ {
+  "unit": 6,
+  "topic": "Bloodstain patterns",
+  "note": "crime-scene-reconstruction/angle-and-area-of-origin",
+  "q": "A floor stain lies 2 m from the area of convergence, and its angle is 45°. The height of origin is about",
+  "options": [
+   "2 m",
+   "1 m",
+   "1.4 m",
+   "4 m"
+  ],
+  "answer": 1,
+  "why": "tan 45° is 1, so the height equals the distance."
+ },
+ {
+  "unit": 6,
+  "topic": "Bloodstain patterns",
+  "note": "crime-scene-reconstruction/angle-and-area-of-origin",
+  "q": "Assertion (A): Stringing usually gives a height greater than the true one. Reason (R): Drops of blood travel in a curve.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 1,
+  "why": "The string assumes a straight path."
+ },
+ {
+  "unit": 6,
+  "topic": "Fire patterns",
+  "note": "crime-scene-reconstruction/fire-burn-patterns",
+  "q": "Which is not part of the fire tetrahedron?",
+  "options": [
+   "Oxygen",
+   "Heat",
+   "Nitrogen",
+   "Chain reaction"
+  ],
+  "answer": 3,
+  "why": "The fourth part is fuel."
+ },
+ {
+  "unit": 6,
+  "topic": "Fire patterns",
+  "note": "crime-scene-reconstruction/fire-burn-patterns",
+  "q": "A V pattern on a wall is formed by",
+  "options": [
+   "A bullet",
+   "Water from a hose",
+   "A widening plume of hot gas and flame",
+   "Falling plaster"
+  ],
+  "answer": 3,
+  "why": "The plume widens as it rises."
+ },
+ {
+  "unit": 6,
+  "topic": "Fire patterns",
+  "note": "crime-scene-reconstruction/fire-burn-patterns",
+  "q": "The stage at which nearly all surfaces in a room ignite is",
+  "options": [
+   "Decay",
+   "Flashover",
+   "Ignition",
+   "Smouldering"
+  ],
+  "answer": 2,
+  "why": "It is caused by radiation from the hot upper layer."
+ },
+ {
+  "unit": 6,
+  "topic": "Fire patterns",
+  "note": "crime-scene-reconstruction/fire-burn-patterns",
+  "q": "A clean burn on a wall means that",
+  "options": [
+   "The wall was washed",
+   "No fire took place there",
+   "Soot was burnt off by strong local heat",
+   "Petrol was poured there"
+  ],
+  "answer": 3,
+  "why": "The pale patch lies within a sooty area."
+ },
+ {
+  "unit": 6,
+  "topic": "Fire patterns",
+  "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire",
+  "q": "A line of fuel that leads fire from one place to another is a",
+  "options": [
+   "Plume",
+   "Void",
+   "Vent",
+   "Trailer"
+  ],
+  "answer": 4,
+  "why": "It is one of the signs of a set fire."
+ },
+ {
+  "unit": 6,
+  "topic": "Fire patterns",
+  "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire",
+  "q": "If the evidence does not decide the cause of a fire, it is reported as",
+  "options": [
+   "Undetermined",
+   "Incendiary",
+   "Accidental",
+   "Natural"
+  ],
+  "answer": 1,
+  "why": "Failure to find an accident does not prove arson."
+ },
+ {
+  "unit": 6,
+  "topic": "Fire patterns",
+  "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire",
+  "q": "Residues of petrol in fire debris are usually identified by",
+  "options": [
+   "Thin layer chromatography",
+   "Gas chromatography and mass spectrometry",
+   "Atomic absorption",
+   "Ultraviolet light alone"
+  ],
+  "answer": 2,
+  "why": "The vapour above the debris is examined."
+ },
+ {
+  "unit": 6,
+  "topic": "Fire patterns",
+  "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire",
+  "q": "Soot in the airways and raised carboxyhaemoglobin suggest that the person",
+  "options": [
+   "Died before the fire",
+   "Was poisoned earlier",
+   "Was breathing during the fire",
+   "Was never at the scene"
+  ],
+  "answer": 3,
+  "why": "Both are taken in by breathing."
+ },
+ {
+  "unit": 6,
+  "topic": "Tyre and skid marks",
+  "note": "crime-scene-reconstruction/tyre-marks",
+  "q": "A tyre is marked 185/65 R15. The number 65 is",
+  "options": [
+   "The width in millimetres",
+   "The rim diameter",
+   "The speed limit",
+   "The side wall height as a percentage of the width"
+  ],
+  "answer": 4,
+  "why": "It is called the aspect ratio."
+ },
+ {
+  "unit": 6,
+  "topic": "Tyre and skid marks",
+  "note": "crime-scene-reconstruction/tyre-marks",
+  "q": "An impression of a tyre in soil is best preserved by",
+  "options": [
+   "Casting with dental stone",
+   "Lifting tape",
+   "Tracing on paper",
+   "Powder"
+  ],
+  "answer": 1,
+  "why": "It has three dimensions."
+ },
+ {
+  "unit": 6,
+  "topic": "Tyre and skid marks",
+  "note": "crime-scene-reconstruction/tyre-marks",
+  "q": "In a turn, the rear wheels of a car",
+  "options": [
+   "Run outside the front wheels",
+   "Run inside the path of the front wheels",
+   "Follow exactly the same path",
+   "Leave no mark"
+  ],
+  "answer": 2,
+  "why": "This helps to separate front and rear tracks."
+ },
+ {
+  "unit": 6,
+  "topic": "Tyre and skid marks",
+  "note": "crime-scene-reconstruction/skid-marks-and-speed",
+  "q": "Fine lines along a straight dark mark indicate a",
+  "options": [
+   "Yaw",
+   "Print",
+   "Skid",
+   "Flat tyre"
+  ],
+  "answer": 3,
+  "why": "The locked wheel slid straight ahead."
+ },
+ {
+  "unit": 6,
+  "topic": "Tyre and skid marks",
+  "note": "crime-scene-reconstruction/skid-marks-and-speed",
+  "q": "A car skids 36 m on a road with μ = 0.7. Its speed was about",
+  "options": [
+   "60 km/h",
+   "80 km/h",
+   "100 km/h",
+   "120 km/h"
+  ],
+  "answer": 2,
+  "why": "√(254 × 0.7 × 36) is 80."
+ },
+ {
+  "unit": 6,
+  "topic": "Tyre and skid marks",
+  "note": "crime-scene-reconstruction/skid-marks-and-speed",
+  "q": "If speed is doubled, the length of the skid becomes",
+  "options": [
+   "Twice as long",
+   "Three times as long",
+   "The same",
+   "Four times as long"
+  ],
+  "answer": 4,
+  "why": "The distance depends on the square of the speed."
+ },
+ {
+  "unit": 6,
+  "topic": "Tyre and skid marks",
+  "note": "crime-scene-reconstruction/skid-marks-and-speed",
+  "q": "Assertion (A): A loaded car and an empty car on the same tyres need nearly the same distance to stop. Reason (R): Mass cancels out in the equation.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 1,
+  "why": "Both the energy and the friction rise with mass."
+ },
+ {
+  "unit": 6,
+  "topic": "Tyre and skid marks",
+  "note": "crime-scene-reconstruction/skid-marks-and-speed",
+  "q": "When a vehicle skids uphill, the gradient is",
+  "options": [
+   "Ignored",
+   "Multiplied by μ",
+   "Added to μ",
+   "Subtracted from μ"
+  ],
+  "answer": 3,
+  "why": "The slope helps the brakes."
+ },
+ {
+  "unit": 6,
+  "topic": "Tyre and skid marks",
+  "note": "crime-scene-reconstruction/skid-marks-and-speed",
+  "q": "No skid mark is found on the road. This shows that",
+  "options": [
+   "The driver did not brake",
+   "The road was wet",
+   "The car was not there",
+   "Braking cannot be ruled out, since ABS may leave little or no mark"
+  ],
+  "answer": 4,
+  "why": "An anti-lock system prevents the wheels from locking."
+ },
+ {
+  "unit": 6,
+  "topic": "Reports",
+  "note": "crime-scene-reconstruction/writing-the-report",
+  "q": "In which part of the report is an unsupported question dealt with?",
+  "options": [
+   "Limits",
+   "Title",
+   "Observations",
+   "Annexures"
+  ],
+  "answer": 1,
+  "why": "It states what could not be decided, and why."
+ },
+ {
+  "unit": 6,
+  "topic": "Reports",
+  "note": "crime-scene-reconstruction/writing-the-report",
+  "q": "Which phrase is the weakest positive opinion?",
+  "options": [
+   "Establishes",
+   "Is consistent with",
+   "Excludes",
+   "Shows"
+  ],
+  "answer": 2,
+  "why": "Other explanations remain possible."
+ },
+ {
+  "unit": 6,
+  "topic": "Criminal laws",
+  "note": "crime-scene-reconstruction/old-and-new-criminal-laws",
+  "q": "Which pair is correctly matched?",
+  "options": [
+   "IPC 302 and BNS 302",
+   "CrPC 154 and BNSS 154",
+   "CrPC 174 and BNSS 194",
+   "Evidence Act 45 and BSA 45"
+  ],
+  "answer": 3,
+  "why": "The others are BNS 103, BNSS 173 and BSA 39."
+ },
+ {
+  "unit": 6,
+  "topic": "Criminal laws",
+  "note": "crime-scene-reconstruction/old-and-new-criminal-laws",
+  "q": "The three new criminal laws came into force on",
+  "options": [
+   "25 December 2023",
+   "1 January 2024",
+   "26 January 2024",
+   "1 July 2024"
+  ],
+  "answer": 4,
+  "why": "They are the BNS, the BNSS and the BSA."
+ },
+ {
+  "unit": 6,
+  "topic": "Criminal laws",
+  "note": "crime-scene-reconstruction/old-and-new-criminal-laws",
+  "q": "A murder was committed in May 2024 and reported in September 2024. The penal law that applies is the",
+  "options": [
+   "IPC",
+   "BNS",
+   "BSA",
+   "CrPC"
+  ],
+  "answer": 1,
+  "why": "A later penal law is not applied to an earlier act."
+ },
+ {
+  "unit": 6,
+  "topic": "Criminal laws",
+  "note": "crime-scene-reconstruction/old-and-new-criminal-laws",
+  "q": "Reports of certain Government scientific experts, once under section 293 of the CrPC, now fall under",
+  "options": [
+   "Section 293 of the BNSS",
+   "Section 329 of the BNSS",
+   "Section 39 of the BNS",
+   "Section 63 of the BSA"
+  ],
+  "answer": 2,
+  "why": "The court may still summon the expert."
  }
 ]

@@ -2489,5 +2489,229 @@
         "a": "Usually the photographer, who says that it is fair and accurate."
       }
     ]
+  },
+  {
+    "note": "crime-scene-reconstruction/managing-a-crime-scene",
+    "cards": [
+      {
+        "q": "Name the four parts of crime scene management.",
+        "a": "Information, manpower, technology and logistics."
+      },
+      {
+        "q": "Which part covers packing material and transport?",
+        "a": "Logistics."
+      },
+      {
+        "q": "Where is the command post placed?",
+        "a": "Outside the inner boundary, away from the route of entry."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-reconstruction/types-of-reconstruction",
+    "cards": [
+      {
+        "q": "How does a re-enactment differ from a reconstruction?",
+        "a": "A re-enactment acts out an account. A reconstruction establishes events from evidence."
+      },
+      {
+        "q": "What is a partial reconstruction?",
+        "a": "The explanation of one pattern or item."
+      },
+      {
+        "q": "What does limiting evidence show?",
+        "a": "The boundary of the events, such as a wall with no spatter."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-reconstruction/recognition-identification-individualisation",
+    "cards": [
+      {
+        "q": "Which step cannot be repeated after the scene is released?",
+        "a": "Recognition."
+      },
+      {
+        "q": "What question does identification answer?",
+        "a": "What is it?"
+      },
+      {
+        "q": "Can class characteristics individualise?",
+        "a": "No. They only reduce the number of possible sources."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-reconstruction/stages-of-reconstruction",
+    "cards": [
+      {
+        "q": "Name the five stages of reconstruction.",
+        "a": "Data collection, conjecture, hypothesis formulation, testing and theory formation."
+      },
+      {
+        "q": "What makes a hypothesis useful?",
+        "a": "It is specific and can be proved wrong."
+      },
+      {
+        "q": "What is confirmation bias?",
+        "a": "Looking only for evidence that supports one view."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-reconstruction/bloodstain-patterns",
+    "cards": [
+      {
+        "q": "What is a void?",
+        "a": "A clean area in a pattern, where something blocked the blood."
+      },
+      {
+        "q": "What is the difference between a swipe and a wipe?",
+        "a": "In a swipe the object brings the blood. In a wipe the blood was already there."
+      },
+      {
+        "q": "What shape is a drop of blood in flight?",
+        "a": "A sphere."
+      },
+      {
+        "q": "How does cast-off appear?",
+        "a": "As stains in a line or curve."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-reconstruction/angle-and-area-of-origin",
+    "cards": [
+      {
+        "q": "How is the angle of impact found?",
+        "a": "sin θ = width ÷ length of the stain, without the tail."
+      },
+      {
+        "q": "What is the area of convergence?",
+        "a": "The area in two dimensions where lines through the stains meet."
+      },
+      {
+        "q": "Why is the calculated height too high?",
+        "a": "The method assumes a straight path, but drops fall in a curve."
+      },
+      {
+        "q": "Where does the tail of a stain point?",
+        "a": "In the direction of travel."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-reconstruction/fire-burn-patterns",
+    "cards": [
+      {
+        "q": "What is flashover?",
+        "a": "The stage at which nearly everything in the room ignites within seconds."
+      },
+      {
+        "q": "Where is burning strongest after flashover?",
+        "a": "Where air enters."
+      },
+      {
+        "q": "Does a puddle-shaped burn prove petrol?",
+        "a": "No. A laboratory result is needed."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire",
+    "cards": [
+      {
+        "q": "Which question comes first, origin or cause?",
+        "a": "Origin."
+      },
+      {
+        "q": "Name the four classes of cause.",
+        "a": "Natural, accidental, incendiary and undetermined."
+      },
+      {
+        "q": "Why does glass craze at a fire?",
+        "a": "It cools suddenly, as when water strikes it."
+      },
+      {
+        "q": "How is fire debris packed?",
+        "a": "In an airtight metal can or a sealed glass jar, with space for vapour."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-reconstruction/tyre-marks",
+    "cards": [
+      {
+        "q": "What is wheelbase?",
+        "a": "The distance between the centres of the front and rear axles."
+      },
+      {
+        "q": "What is track width?",
+        "a": "The distance between the centres of the left and right tyres on one axle."
+      },
+      {
+        "q": "Why are tread blocks made in different lengths?",
+        "a": "To reduce noise. The arrangement also shows which part touched the ground."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-reconstruction/skid-marks-and-speed",
+    "cards": [
+      {
+        "q": "Give the formula for speed from a skid.",
+        "a": "v = √(2μgd), or v = √(254μd) in km/h."
+      },
+      {
+        "q": "How is a yaw mark recognised?",
+        "a": "It is curved, with fine lines across it."
+      },
+      {
+        "q": "Why is the calculated speed a minimum if there was a collision?",
+        "a": "The vehicle still had speed at the moment of impact."
+      },
+      {
+        "q": "Two speeds of 60 and 40 km/h are combined. What is the result?",
+        "a": "About 72 km/h, the square root of the sum of their squares."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-reconstruction/writing-the-report",
+    "cards": [
+      {
+        "q": "What goes under observations?",
+        "a": "Facts only."
+      },
+      {
+        "q": "What does \"consistent with\" mean?",
+        "a": "Possible, while other explanations remain."
+      },
+      {
+        "q": "Why does the report not discuss intention?",
+        "a": "A pattern shows an action, and not a state of mind."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-reconstruction/old-and-new-criminal-laws",
+    "cards": [
+      {
+        "q": "What replaced section 302 of the IPC?",
+        "a": "Section 103 of the BNS."
+      },
+      {
+        "q": "What replaced section 154 of the CrPC?",
+        "a": "Section 173 of the BNSS."
+      },
+      {
+        "q": "What replaced section 45 of the Evidence Act?",
+        "a": "Section 39 of the BSA."
+      },
+      {
+        "q": "Which penal law applies to an offence committed before 1 July 2024?",
+        "a": "The IPC."
+      }
+    ]
   }
 ]

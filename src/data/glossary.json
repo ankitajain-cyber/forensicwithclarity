@@ -55,6 +55,11 @@
     "note": "police-science/interrogation-of-suspects"
   },
   {
+    "term": "Angle of impact",
+    "text": "The acute angle between the path of a drop of blood and the surface it strikes.",
+    "note": "crime-scene-reconstruction/angle-and-area-of-origin"
+  },
+  {
     "term": "Annealing",
     "text": "Slow cooling that removes stress from glass.",
     "note": "glass/types-of-glass"
@@ -63,6 +68,16 @@
     "term": "Anthropometry",
     "text": "Identification by measurements of the body. Developed by Bertillon in 1879.",
     "note": "introduction-to-forensic-science/branches-of-forensic-science"
+  },
+  {
+    "term": "Area of convergence",
+    "text": "The area in two dimensions where lines through the long axes of bloodstains meet.",
+    "note": "crime-scene-reconstruction/angle-and-area-of-origin"
+  },
+  {
+    "term": "Area of origin",
+    "text": "The place in three dimensions from which drops of blood began.",
+    "note": "crime-scene-reconstruction/angle-and-area-of-origin"
   },
   {
     "term": "Asphyxia",
@@ -130,6 +145,11 @@
     "note": "forensic-medicine/decomposition"
   },
   {
+    "term": "Cast-off pattern",
+    "text": "Bloodstains released from an object by its movement.",
+    "note": "crime-scene-reconstruction/bloodstain-patterns"
+  },
+  {
     "term": "Cattle trucking",
     "text": "Blood in the retinal vessels breaking into segments after death. Also called the Kevorkian sign.",
     "note": "forensic-medicine/signs-of-death"
@@ -165,9 +185,19 @@
     "note": "physical-evidence/class-characteristics"
   },
   {
+    "term": "Clean burn",
+    "text": "An area where strong heat has burnt the soot off a surface.",
+    "note": "crime-scene-reconstruction/fire-burn-patterns"
+  },
+  {
     "term": "CoBRA",
     "text": "Commando Battalion for Resolute Action, a unit of the CRPF.",
     "note": "indian-police/internal-security-forces"
+  },
+  {
+    "term": "Coefficient of friction",
+    "text": "A number that shows the grip between two surfaces, such as a tyre and a road.",
+    "note": "crime-scene-reconstruction/skid-marks-and-speed"
   },
   {
     "term": "Cognitive interview",
@@ -385,6 +415,11 @@
     "note": "atomic-absorption-spectroscopy/burners"
   },
   {
+    "term": "Flashover",
+    "text": "The stage of a room fire at which nearly all surfaces ignite within seconds.",
+    "note": "crime-scene-reconstruction/fire-burn-patterns"
+  },
+  {
     "term": "Float glass",
     "text": "Flat glass formed on a bath of molten tin.",
     "note": "glass/types-of-glass"
@@ -463,6 +498,11 @@
     "term": "Hydride generation",
     "text": "Conversion of elements such as arsenic into a gas before measurement.",
     "note": "atomic-absorption-spectroscopy/graphite-furnace-hydride-and-cold-vapour"
+  },
+  {
+    "term": "Incendiary fire",
+    "text": "A fire set on purpose where it should not be.",
+    "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire"
   },
   {
     "term": "Individual characteristics",
@@ -750,6 +790,11 @@
     "note": "mass-spectrometry/electrospray-ionisation"
   },
   {
+    "term": "Re-enactment",
+    "text": "The acting out of events as told by a witness or a suspect.",
+    "note": "crime-scene-reconstruction/types-of-reconstruction"
+  },
+  {
     "term": "Reagent blank",
     "text": "A test run with all the reagents and no sample, to detect contamination.",
     "note": "introduction-to-forensic-science/reconstruction-and-caution"
@@ -763,6 +808,11 @@
     "term": "Ream marks",
     "text": "Parallel lines left on sheet glass by rollers.",
     "note": "glass/examining-glass"
+  },
+  {
+    "term": "Recognition",
+    "text": "Separating items that may be connected with an offence from the ordinary contents of a scene.",
+    "note": "crime-scene-reconstruction/recognition-identification-individualisation"
   },
   {
     "term": "Reconstruction",
@@ -825,6 +875,11 @@
     "note": "indian-police/police-in-the-constitution"
   },
   {
+    "term": "Skid mark",
+    "text": "The mark of a locked wheel sliding along the road.",
+    "note": "crime-scene-reconstruction/skid-marks-and-speed"
+  },
+  {
     "term": "Skin slippage",
     "text": "Loosening and peeling of the outer skin during decomposition.",
     "note": "forensic-medicine/decomposition"
@@ -838,6 +893,11 @@
     "term": "Somatic death",
     "text": "Death of the person as a whole, when brain, heart and lungs stop for good.",
     "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Spalling",
+    "text": "The chipping or pitting of concrete by heat, moisture or rapid cooling.",
+    "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire"
   },
   {
     "term": "Sputtering",
@@ -910,6 +970,11 @@
     "note": "glass/elemental-analysis"
   },
   {
+    "term": "Track width",
+    "text": "The distance between the centres of the left and right tyres on one axle.",
+    "note": "crime-scene-reconstruction/tyre-marks"
+  },
+  {
     "term": "Transient evidence",
     "text": "Evidence that is temporary and easily changed or lost, such as an odour.",
     "note": "physical-evidence/types-of-physical-evidence"
@@ -945,9 +1010,24 @@
     "note": "police-science/what-is-police-science"
   },
   {
+    "term": "Void",
+    "text": "A clean area within a bloodstain pattern, where something blocked the blood.",
+    "note": "crime-scene-reconstruction/bloodstain-patterns"
+  },
+  {
     "term": "Weapon focus",
     "text": "The drawing of attention to a weapon and away from the face of the person who holds it.",
     "note": "police-science/witnesses-and-memory"
+  },
+  {
+    "term": "Wheelbase",
+    "text": "The distance between the centres of the front and rear axles.",
+    "note": "crime-scene-reconstruction/tyre-marks"
+  },
+  {
+    "term": "Yaw mark",
+    "text": "A curved tyre mark, with lines across it, left by a wheel that turns while the vehicle slides sideways.",
+    "note": "crime-scene-reconstruction/skid-marks-and-speed"
   },
   {
     "term": "Zero FIR",

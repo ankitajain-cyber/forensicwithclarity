@@ -15,7 +15,7 @@ const pins = [...subjects.flatMap((s) => s.notes.filter((n) => n.pinned).map((n)
 <div class="home not-content">
   <Room />
   <Hand page={false} />
-  <a class="toCourse" href={`${base}cuet-pg/`}><strong>CUET PG Forensic Science</strong><span>The syllabus in 13 units. Units 1 to 5 are complete, with timed tests</span></a>
+  <a class="toCourse" href={`${base}cuet-pg/`}><strong>CUET PG Forensic Science</strong><span>The syllabus in 13 units. Units 1 to 6 are complete, with timed tests</span></a>
   {pins.length > 0 && <section class="band lists"><div><h2>Pinned</h2><ul>{pins.map((p) => <li><a href={p.url}>{p.title}</a><span>{p.small}</span></li>)}</ul></div></section>}
   <section class="estimate" id="estimate"><header><h2>Estimate the time of death</h2><p>Move through three days and watch the body change. Then take the test and estimate the hour yourself.</p></header><Lab /></section>
   <section class="band"><header><h2><a href={`${base}lab/`}>The lab</a></h2><p>Five benches where the examination is yours to carry out.</p></header><Benches /></section>
