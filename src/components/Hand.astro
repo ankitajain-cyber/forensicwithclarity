@@ -1,5 +1,5 @@
 ---
-/** The first thing on the site: a hand of cards, one for each subject, and one for the divisions still to come. */
+/** Straight after the room: a hand of cards, one for each subject, and one for the divisions still to come. */
 import subjects from '../data/subjects.json';
 import { base, getSubjects } from '../lib/notes';
 import { worldOf } from '../lib/worlds';
@@ -7,6 +7,7 @@ import { shatter } from '../lib/glass';
 import { groove, region, rng, type Type } from '../lib/lips';
 import { band } from '../lib/lines';
 import { stria } from '../lib/stria';
+const { page = true } = Astro.props, H = page ? 'h1' : 'h2', hid = page ? '_top' : 'subjects';
 const order = ['scope', 'medicine', 'biology', 'glass', 'mass', 'flame', 'lips', 'cctv', 'room'], at = (n: string) => order.indexOf(worldOf(n));
 const ready = (await getSubjects()).sort((a, b) => at(a.name) - at(b.name)), next = subjects.filter((s) => !ready.some((r) => r.name === s.name)), total = ready.reduce((n, s) => n + s.notes.length, 0);
 const g = shatter(12, 180, 170, 400, 400, 9), r = rng(4), ts: Type[] = ['I', 'II', 'III', "I'"];
@@ -24,8 +25,8 @@ const art: Record<string, [string, string]> = {
 };
 const nextArt = [[-14, 128], [-3, 150], [9, 172]].map(([a, x], i) => `<rect x="${x}" y="${96 + i * 26}" width="128" height="188" rx="14" transform="rotate(${a} ${x + 64} ${190 + i * 26})"/>`).join('');
 ---
-<section class="hand not-content" aria-labelledby="_top">
-  <header><h1 id="_top">Forensic science notes</h1><p>{ready.length} subjects, {total} notes. Open a card to see its topics.</p></header>
+<section class="hand not-content" aria-labelledby={hid} id="notes">
+  <header><H id={hid}>Forensic science notes</H><p>{ready.length} subjects, {total} notes. Open a card to see its topics.</p></header>
   <div class="cards" data-hand>
     {ready.map((s) => { const w = worldOf(s.name), a = art[w]; return (
       <details name="hand" class={`h-${w}`}>

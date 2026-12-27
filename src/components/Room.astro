@@ -68,10 +68,10 @@ const tiles = Array.from({ length: 33 }, (_, i) => i - 8);
       <circle data-ring r="34" fill="none" stroke="#ffcd1a" stroke-width="5" opacity="0" />
     </svg>
   </div>
-  <div class="head"><h2>Something happened in this room</h2><p>It holds eight items of evidence. Three of them cannot be seen in ordinary light.</p></div>
+  <div class="head"><h1 id="_top">Something happened in this room</h1><p>Find the eight items of evidence. Three of them cannot be seen in ordinary light.</p></div>
   <div class="deck">
     <div class="lights" role="group" aria-label="Light source">{[['torch', 'Torch'], ['side', 'Side light'], ['uv', 'Ultraviolet'], ['room', 'Room light']].map(([v, t]) => <button type="button" data-set={v} aria-pressed={v === 'torch' ? 'true' : 'false'}>{t}</button>)}</div>
-    <div class="found" role="status" data-found><p><b data-n>0 of 8</b><span data-msg>Move the light and select anything that looks like evidence.</span></p></div>
+    <div class="found" role="status" data-found><p><b data-n>0 of 8</b><span data-msg>Move the light and select anything that looks like evidence.</span></p><button type="button" data-again hidden>Search again</button></div>
   </div>
 </section>
 <script>
@@ -89,12 +89,13 @@ const tiles = Array.from({ length: 33 }, (_, i) => i - 8);
   const go = (a: number, b: number) => { tx = Math.max(0, Math.min(1600, a)); ty = Math.max(0, Math.min(900, b)); if (calm) { x = tx; y = ty; return place(); } if (!moving) { moving = true; requestAnimationFrame(step); } };
   const set = (l: string) => { light = l; root.querySelectorAll('[data-set]').forEach((b) => b.setAttribute('aria-pressed', String((b as HTMLElement).dataset.set === l))); night.setAttribute('opacity', l === 'room' ? '0' : l === 'uv' ? '.97' : '.95'); beam.setAttribute('opacity', l === 'uv' ? '1' : '0'); root.querySelectorAll('[data-light]').forEach((g) => g.setAttribute('opacity', (g as SVGElement).dataset.light === l ? (l === 'side' ? '.92' : '1') : '0')); };
   const tent = (i: Item, k: number) => { const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'); g.setAttribute('transform', `translate(${i.x + i.r * 0.5} ${i.y + i.r * 0.45})`); g.innerHTML = `<path d="M-30 34L-20-34H20L30 34Z" fill="#ffcd1a" stroke="#14110a" stroke-width="4"/><text y="20" text-anchor="middle" font-size="50" font-weight="800" fill="#14110a">${k}</text>`; tents.append(g); };
-  const count = () => ($('[data-n]').textContent = `${found.length} of ${items.length}`);
+  const again = $<HTMLButtonElement>('[data-again]'), count = () => { const all = found.length === items.length; $('[data-n]').textContent = all ? 'All eight' : `${found.length} of ${items.length}`; again.hidden = !all; };
+  again.addEventListener('click', () => { found.length = 0; keep('fwc-room', found); tents.replaceChildren(); set('torch'); count(); $('[data-msg]').textContent = 'Move the light and select anything that looks like evidence.'; view.focus({ preventScroll: true }); });
   const say = (i: Item) => { const m = $('[data-msg]'), b = document.createElement('strong'), a = document.createElement('a'); b.textContent = `${i.name}. `; a.href = i.href; a.textContent = i.go; m.replaceChildren(b, i.text, ' ', a); };
   const pick = (a: number, b: number) => {
     const hit = items.filter((i) => Math.hypot(a - i.x, b - i.y) < i.r).sort((p, q) => Math.hypot(a - p.x, b - p.y) - Math.hypot(a - q.x, b - q.y)).find((i) => i.light === 'torch' || i.light === light || found.includes(i.id));
     ring.setAttribute('cx', String(a)); ring.setAttribute('cy', String(b)); if (!calm) ring.animate([{ opacity: 1, r: 8 }, { opacity: 0, r: 70 }] as Keyframe[], { duration: 500, easing: 'ease-out' });
-    if (hit) { if (!found.includes(hit.id)) { found.push(hit.id); tent(hit, found.length); keep('fwc-room', found); } say(hit); count(); if (found.length === items.length) $('[data-n]').textContent = 'All eight'; }
+    if (hit) { if (!found.includes(hit.id)) { found.push(hit.id); tent(hit, found.length); keep('fwc-room', found); } say(hit); count(); }
     else if (found.length < items.length) { const left = items.filter((i) => !found.includes(i.id)); $('[data-msg]').textContent = left.every((i) => i.light !== 'torch') ? 'The rest will not show in this light. Change the source.' : 'Nothing of evidential value here.'; }
   };
   view.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') { touched = true; const [a, b] = at(e.clientX, e.clientY); go(a, b); } });
@@ -102,7 +103,7 @@ const tiles = Array.from({ length: 33 }, (_, i) => i - 8);
   view.addEventListener('scroll', () => { const r = view.getBoundingClientRect(), [a, b] = at(r.left + r.width / 2, r.top + r.height * 0.55); go(a, touched ? ty : b); }, { passive: true });
   view.addEventListener('keydown', (e) => { const s = e.shiftKey ? 12 : 48, d = ({ ArrowLeft: [-s, 0], ArrowRight: [s, 0], ArrowUp: [0, -s], ArrowDown: [0, s] } as Record<string, number[]>)[e.key]; if (d) { go(tx + d[0], ty + d[1]); e.preventDefault(); } if (e.key === 'Enter' || e.key === ' ') { pick(tx, ty); e.preventDefault(); } });
   root.querySelectorAll<HTMLElement>('[data-set]').forEach((b) => b.addEventListener('click', () => { set(b.dataset.set!); if (b.dataset.set === 'room' && found.length < items.length) $('[data-msg]').textContent = 'Everything is lit, yet some items still cannot be seen.'; }));
-  found.forEach((id, k) => tent(items.find((i) => i.id === id)!, k + 1)); count(); if (found.length === items.length) $('[data-n]').textContent = 'All eight';
+  found.forEach((id, k) => tent(items.find((i) => i.id === id)!, k + 1)); count(); if (found.length === items.length) $('[data-msg]').textContent = 'You have found everything in this room. Select any item to read about it.';
   set('torch'); place(); if (view.scrollWidth > view.clientWidth) { view.scrollLeft = (view.scrollWidth - view.clientWidth) * 0.42; }
   // The torch wanders until the reader takes it.
   if (!calm) { let k = 0; const idle = setInterval(() => { if (touched || view.scrollWidth > view.clientWidth) return clearInterval(idle); const p = [[1190, 520], [600, 640], [950, 400], [1420, 380], [1100, 280]][k++ % 5]; go(p[0], p[1]); }, 1900); }

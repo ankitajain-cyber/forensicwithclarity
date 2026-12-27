@@ -6,12 +6,16 @@ import starlight from '@astrojs/starlight';
 const repo = process.env.GITHUB_REPOSITORY || 'ankitajain-cyber/forensicwithclarity';
 const repoUrl = `https://github.com/${repo}`;
 
+// The posting panel is for the owner. It opens only on their own computer, with `npm run dev`, and is never part of the published site.
+const ownerPanel = { name: 'owner-panel', hooks: { 'astro:config:setup': ({ command, injectRoute }) => { if (command === 'dev') injectRoute({ pattern: '/admin', entrypoint: './src/admin/admin.astro' }); } } };
+
 export default defineConfig({
   site: process.env.SITE_URL || 'http://localhost:4321',
   base: process.env.BASE_PATH || '/',
   trailingSlash: 'always',
   vite: { define: { 'import.meta.env.PUBLIC_REPO_URL': JSON.stringify(repoUrl) } },
   integrations: [
+    ownerPanel,
     starlight({
       title: 'Forensic with Clarity',
       description: 'Free, open-source forensic science notes, exam information, news and practice.',
@@ -22,9 +26,7 @@ export default defineConfig({
       routeMiddleware: './src/route.ts',
       social: [
         { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/forensicwithclarity/' },
-        { icon: 'github', label: 'GitHub', href: repoUrl },
       ],
-      editLink: { baseUrl: `${repoUrl}/edit/main/` },
       lastUpdated: true,
       sidebar: [
         // New notes and subject folders appear here by themselves.

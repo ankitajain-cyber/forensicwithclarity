@@ -10,9 +10,9 @@ Free, open-source forensic science notes, exam information, news and practice.
 
 After that, every change to `main` is published automatically, and news is refreshed daily.
 
-## Post from your browser
+## Post from your own computer
 
-Open `/admin/` on the live site. You can add notes with photos, schedule or pin them, and edit news posts, exams, jobs, facts, cards, the quiz, cases, subjects and topics.
+The posting panel is not part of the published site. Start the site on your computer (see below) and open `http://localhost:4321/admin/`. You can add notes with photos, schedule or pin them, and edit news posts, exams, jobs, facts, cards, the quiz, cases, subjects and topics.
 
 **First time only:** the panel needs a GitHub access token.
 

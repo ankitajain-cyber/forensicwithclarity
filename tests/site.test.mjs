@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import { mergeItems, parseFeed } from '../scripts/news-lib.mjs';
 
@@ -70,4 +70,10 @@ test('the CUET PG course names real notes and its questions are complete', () =>
   for (const u of units) assert.ok(u.name && u.topics.length && u.topics.every((t) => t.name && Array.isArray(t.notes)), u.name);
   assert.equal(new Set(bank.map((q) => q.q)).size, bank.length);
   for (const q of bank) assert.ok(new Set(q.options).size === 4 && q.options[q.answer - 1] && q.why && q.topic && q.note, q.q);
+});
+
+test('visitors get no way to edit the site', () => {
+  const config = readFileSync(new URL('../astro.config.mjs', import.meta.url), 'utf8');
+  assert.ok(!config.includes('editLink'), 'no edit links on pages');
+  assert.ok(!existsSync(new URL('../src/pages/admin.astro', import.meta.url)), 'the posting panel is not a public page');
 });
