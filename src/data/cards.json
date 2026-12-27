@@ -841,12 +841,12 @@
         "a": "2002, from the BPR&D."
       },
       {
-        "q": "Which CFSL is under the CBI?",
-        "a": "CFSL New Delhi."
+        "q": "Which CFSL was under the CBI until 2022?",
+        "a": "CFSL Delhi. It is now under the DFSS."
       },
       {
-        "q": "Name the six laboratories under the DFSS.",
-        "a": "Kolkata, Hyderabad, Chandigarh, Pune, Bhopal and Guwahati."
+        "q": "Name the seven laboratories under the DFSS.",
+        "a": "Kolkata, Hyderabad, Chandigarh, Pune, Bhopal, Guwahati and Delhi."
       },
       {
         "q": "What is proficiency testing?",
@@ -1512,6 +1512,73 @@
       {
         "q": "Can AAS detect every pesticide?",
         "a": "No. Only those that contain a metal or an element such as arsenic."
+      }
+    ]
+  },
+  {
+    "note": "introduction-to-forensic-science/role-in-the-justice-system",
+    "cards": [
+      {
+        "q": "What is meant by corpus delicti?",
+        "a": "The body of the crime: the facts that show a crime took place."
+      },
+      {
+        "q": "Is an expert opinion binding on the court?",
+        "a": "No. It is relevant, but the court decides its weight."
+      },
+      {
+        "q": "Which section covers expert opinion in the BSA, 2023?",
+        "a": "Section 39."
+      },
+      {
+        "q": "When did the new criminal laws come into force?",
+        "a": "1 July 2024."
+      },
+      {
+        "q": "What replaced the CrPC, 1973?",
+        "a": "The Bharatiya Nagarik Suraksha Sanhita, 2023."
+      }
+    ]
+  },
+  {
+    "note": "introduction-to-forensic-science/reconstruction-and-caution",
+    "cards": [
+      {
+        "q": "What is reconstruction?",
+        "a": "Working out what happened, where and in what order from the evidence."
+      },
+      {
+        "q": "Name three controls.",
+        "a": "Positive control, negative control and reagent blank."
+      },
+      {
+        "q": "What if a control fails?",
+        "a": "The result cannot be relied on, and the test is repeated."
+      },
+      {
+        "q": "What three parts of a statement are kept separate?",
+        "a": "Observation, interpretation and limit."
+      }
+    ]
+  },
+  {
+    "note": "introduction-to-forensic-science/how-a-case-moves-through-the-laboratory",
+    "cards": [
+      {
+        "q": "What does a forwarding letter contain?",
+        "a": "A list of the exhibits and the questions for the laboratory."
+      },
+      {
+        "q": "Define chain of custody.",
+        "a": "The unbroken, dated record of every person who has held an exhibit."
+      },
+      {
+        "q": "Which standard is used to accredit testing laboratories?",
+        "a": "ISO/IEC 17025. In India the accrediting body is NABL."
+      },
+      {
+        "q": "Which tests are done first?",
+        "a": "Those that do not damage the exhibit."
       }
     ]
   }

@@ -145,6 +145,11 @@
     "note": "forensic-medicine/inquest-and-dying-declaration"
   },
   {
+    "term": "Corpus delicti",
+    "text": "The body of the crime: the facts showing that a crime took place.",
+    "note": "introduction-to-forensic-science/role-in-the-justice-system"
+  },
+  {
     "term": "Coulomb fission",
     "text": "The division of a droplet that has passed the Rayleigh limit.",
     "note": "mass-spectrometry/electrospray-ionisation"
@@ -238,6 +243,11 @@
     "term": "Forensic pathology",
     "text": "The branch that interprets autopsy findings in medico-legal deaths.",
     "note": "forensic-medicine/introduction"
+  },
+  {
+    "term": "Forwarding letter",
+    "text": "The letter that lists the exhibits and the questions for the laboratory.",
+    "note": "introduction-to-forensic-science/how-a-case-moves-through-the-laboratory"
   },
   {
     "term": "Gastromalacia",
@@ -480,6 +490,11 @@
     "note": "mass-spectrometry/electrospray-ionisation"
   },
   {
+    "term": "Reagent blank",
+    "text": "A test run with all the reagents and no sample, to detect contamination.",
+    "note": "introduction-to-forensic-science/reconstruction-and-caution"
+  },
+  {
     "term": "Reagent gas",
     "text": "The gas that is ionised first in chemical ionisation and then ionises the sample.",
     "note": "mass-spectrometry/chemical-and-field-ionisation"
@@ -488,6 +503,11 @@
     "term": "Ream marks",
     "text": "Parallel lines left on sheet glass by rollers.",
     "note": "glass/examining-glass"
+  },
+  {
+    "term": "Reconstruction",
+    "text": "Working out what happened, and in what order, from the evidence.",
+    "note": "introduction-to-forensic-science/reconstruction-and-caution"
   },
   {
     "term": "Reflectron",

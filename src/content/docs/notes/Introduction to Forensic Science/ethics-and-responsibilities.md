@@ -2,7 +2,7 @@
 title: "Ethics and responsibilities"
 description: "What the forensic scientist owes to the evidence, the court and the public."
 sidebar:
-  order: 8
+  order: 11
 ---
 
 **Ethics** is the branch of philosophy concerned with human character and conduct. It is the study of morals.
@@ -79,6 +79,12 @@ An **expert witness** gives an opinion on matters that need special knowledge. A
 ## Bias
 
 **Contextual bias** arises when information that is not needed for the examination influences the result. An examiner who has been told that the suspect has confessed may see agreement in a doubtful print.
+
+| Kind of bias | Meaning |
+| --- | --- |
+| **Contextual** | Case information influences the result |
+| **Confirmation** | The examiner looks only for what supports an existing belief |
+| **Anchoring** | The examiner holds to a first impression |
 
 **Ways to reduce it**
 

@@ -1,0 +1,58 @@
+---
+/** A timed test in the form of the computer-based examination: one question at a time, a palette, and the same marking. */
+import bank from '../data/cuet-test.json';
+import { base } from '../lib/notes';
+---
+<div class="cbt not-content" data-cbt={JSON.stringify(bank)} data-base={base}>
+  <section data-start>
+    <h1 id="_top">Unit 1 test</h1>
+    <p>Introduction to forensic science. The time and marks for each question are the same as in the examination: 72 seconds, 4 marks for a correct answer, and 1 mark lost for a wrong one.</p>
+    <div class="go"><button type="button" data-n="25"><strong>25 questions</strong><span>30 minutes, drawn afresh each time</span></button><button type="button" data-n="50"><strong>All 50 questions</strong><span>60 minutes</span></button></div>
+    <p data-best hidden></p>
+    <p><a href={`${base}cuet-pg/`}>Back to the course</a></p>
+  </section>
+  <section data-run hidden>
+    <div class="top"><h2 tabindex="-1" data-at></h2><p><span>Time left</span> <b data-clock></b></p></div>
+    <div class="sheet"><p class="q" data-q></p><div class="opts" role="radiogroup" aria-label="Options" data-o></div>
+      <div class="nav"><button type="button" data-prev>Previous</button><button type="button" data-clear>Clear answer</button><button type="button" data-mark aria-pressed="false">Mark for review</button><button type="button" class="next" data-next>Next</button></div></div>
+    <aside><div class="pal" data-pal></div><ul class="key"><li class="ans">Answered</li><li class="seen">Not answered</li><li class="mark">Marked for review</li><li>Not seen</li></ul><button type="button" class="fwc-btn" data-end>Submit test</button><p data-sure role="status"></p></aside>
+  </section>
+  <section data-done hidden><h2 tabindex="-1" data-score></h2><p data-sum></p><div class="by" data-by></div><p class="act"><button type="button" class="fwc-btn" data-again>Take another test</button><a href={`${base}cuet-pg/`}>Back to the course</a></p><h3>Review</h3><div class="pick" role="group" aria-label="Show"><button type="button" data-show="wrong" aria-pressed="true">Wrong and not answered</button><button type="button" data-show="all" aria-pressed="false">All</button></div><ol data-review></ol></section>
+</div>
+<noscript>This test needs JavaScript.</noscript>
+<script>
+  import { mix, load, keep } from '../lib/bench'; import { h } from '../lib/ui';
+  type Q = { topic: string; note: string; q: string; options: string[]; answer: number; why: string };
+  const root = document.querySelector<HTMLElement>('[data-cbt]');
+  if (root) {
+    const bank: Q[] = JSON.parse(root.dataset.cbt!), $ = <T extends HTMLElement = HTMLElement>(k: string) => root.querySelector<T>(`[data-${k}]`)!, stages = ['start', 'run', 'done'];
+    let set: Q[] = [], ans: (number | null)[] = [], seen: boolean[] = [], mark: boolean[] = [], at = 0, end = 0, tick = 0, sure = false;
+    const stage = (s: string) => stages.forEach((x) => ($(x).hidden = x !== s));
+    const unsure = () => { sure = false; $('sure').textContent = ''; $('end').textContent = 'Submit test'; };
+    const best = () => { const b = load<{ s: number; of: number } | null>('fwc-cuet', null); $('best').hidden = !b; if (b) $('best').textContent = `Your best result: ${b.s} of ${b.of} marks.`; };
+    const pal = () => $('pal').replaceChildren(...set.map((_, i) => { const st = mark[i] ? 'mark' : ans[i] !== null ? 'ans' : seen[i] ? 'seen' : ''; return h('button', { type: 'button', class: st, 'aria-current': i === at ? 'true' : undefined, 'aria-label': `Question ${i + 1}, ${mark[i] ? `marked for review${ans[i] !== null ? ', answered' : ''}` : ans[i] !== null ? 'answered' : seen[i] ? 'not answered' : 'not seen'}`, onclick: () => go(i) }, String(i + 1)); }));
+    const draw = () => {
+      const q = set[at]; $('at').textContent = `Question ${at + 1} of ${set.length}`; $('q').textContent = q.q;
+      $('o').replaceChildren(...q.options.map((o, i) => { const r = h('input', { type: 'radio', name: 'cbt', value: i, onchange: () => { ans[at] = i; unsure(); pal(); } }); r.checked = ans[at] === i; return h('label', {}, r, h('span', {}, o)); }));
+      $<HTMLButtonElement>('prev').disabled = at === 0; $<HTMLButtonElement>('next').disabled = at === set.length - 1; $('mark').setAttribute('aria-pressed', String(mark[at])); pal();
+    };
+    const go = (i: number) => { at = i; seen[i] = true; unsure(); draw(); $('at').focus({ preventScroll: true }); if ($('at').getBoundingClientRect().top < 60) $('run').scrollIntoView({ block: 'start' }); };
+    const clock = () => { const s = Math.max(0, Math.round((end - Date.now()) / 1000)); $('clock').textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; $('clock').classList.toggle('low', s <= 120); if (s === 0) finish(true); };
+    const review = (all: boolean) => $('review').replaceChildren(...set.map((q, i) => ({ q, i, ok: ans[i] === q.answer - 1 })).filter((x) => all || !x.ok).map(({ q, i, ok }) => h('li', { value: i + 1 }, h('p', { class: 'q' }, q.q), h('p', { class: ok ? 'ok' : 'no' }, ans[i] === null ? 'Not answered.' : `Your answer: ${q.options[ans[i]!]}.`), !ok && h('p', {}, 'Correct answer: ', h('strong', {}, q.options[q.answer - 1])), h('p', {}, q.why, ' ', h('a', { href: `${root.dataset.base}notes/${q.note}/` }, 'Read the note')))));
+    const finish = (late = false) => {
+      clearInterval(tick); tick = 0; const right = set.filter((q, i) => ans[i] === q.answer - 1).length, left = ans.filter((a) => a === null).length, wrong = set.length - right - left, score = right * 4 - wrong, of = set.length * 4;
+      $('score').textContent = `${score} of ${of} marks`; $('sum').textContent = `${late ? 'The time ended and the test was submitted. ' : ''}${right} correct (+${right * 4}), ${wrong} wrong (−${wrong}), ${left} not answered.`;
+      const by = new Map<string, number[]>(); set.forEach((q, i) => { const b = by.get(q.topic) ?? [0, 0]; b[1]++; if (ans[i] === q.answer - 1) b[0]++; by.set(q.topic, b); });
+      $('by').replaceChildren(...[...by].map(([t, [a, b]]) => h('div', {}, h('span', {}, t), h('meter', { min: 0, max: b, value: a, 'aria-label': `${t}: ${a} of ${b} correct` }), h('b', {}, `${a}/${b}`))));
+      const old = load<{ s: number; of: number } | null>('fwc-cuet', null); if (!old || score / of > old.s / old.of) keep('fwc-cuet', { s: score, of });
+      const none = right === set.length; root.querySelectorAll('[data-show]').forEach((b) => b.setAttribute('aria-pressed', String((b as HTMLElement).dataset.show === (none ? 'all' : 'wrong')))); review(none); stage('done'); $('score').focus({ preventScroll: true }); scrollTo(0, 0);
+    };
+    root.querySelectorAll<HTMLElement>('[data-n]').forEach((b) => b.addEventListener('click', () => { const n = +b.dataset.n!; set = mix(bank).slice(0, n); ans = set.map(() => null); seen = set.map(() => false); mark = set.map(() => false); end = Date.now() + n * 72000; stage('run'); go(0); scrollTo(0, 0); clock(); tick = window.setInterval(clock, 500); }));
+    $('prev').addEventListener('click', () => go(at - 1)); $('next').addEventListener('click', () => go(at + 1));
+    $('clear').addEventListener('click', () => { ans[at] = null; unsure(); draw(); }); $('mark').addEventListener('click', () => { mark[at] = !mark[at]; draw(); });
+    $('end').addEventListener('click', () => { const left = ans.filter((a) => a === null).length; if (!sure) { sure = true; $('sure').textContent = left ? `${left} not answered. Press again to submit.` : 'Press again to submit.'; $('end').textContent = 'Submit now'; } else finish(); });
+    $('again').addEventListener('click', () => { best(); stage('start'); scrollTo(0, 0); });
+    root.querySelectorAll<HTMLElement>('[data-show]').forEach((b) => b.addEventListener('click', () => { root.querySelectorAll('[data-show]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); review(b.dataset.show === 'all'); }));
+    addEventListener('beforeunload', (e) => { if (tick) e.preventDefault(); }); best();
+  }
+</script>

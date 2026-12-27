@@ -2,7 +2,7 @@
 title: "History of forensic science"
 description: "From the first recorded post-mortem opinion to the DNA profile, in order of date."
 sidebar:
-  order: 3
+  order: 4
 ---
 
 The subject grew slowly. Medical opinion came first, then the detection of poisons, then the identification of individuals, and finally the laboratory.
@@ -66,6 +66,7 @@ The same reasoning is used today, when **soot in the airway** is taken as a sign
 | 1879 | **Wilhelm Wundt** opens the first psychology laboratory, in Leipzig |
 | 1880 | **Henry Faulds** proposes the use of fingerprints to identify offenders |
 | **1892** | **Francis Galton** publishes *Finger Prints* |
+| **1892** | **Juan Vucetich**, Argentina, uses a bloody fingerprint to identify the offender in a murder case |
 | 1896 to 1897 | **Edward Henry's** classification is developed in Bengal with Azizul Haque and Hem Chandra Bose |
 | **1898** | **Oscar Amoedo** publishes the first full text on forensic odontology |
 
@@ -76,8 +77,12 @@ The same reasoning is used today, when **soot in the airway** is taken as a sign
 | 1901 | **Karl Landsteiner** discovers the ABO blood groups |
 | **1910** | **Edmond Locard** establishes a police laboratory in Lyon, France |
 | 1910 | **Albert S. Osborn** publishes *Questioned Documents* |
+| 1925 | The **Bureau of Forensic Ballistics** is formed in New York. **Calvin Goddard** becomes its best-known member |
 | 1930 | Landsteiner receives the **Nobel Prize** for the discovery of human blood groups |
+| 1932 | The **FBI** laboratory opens in the United States |
+| 1953 | **Watson and Crick** describe the double helix of DNA |
 | 1976 | **Donn Parker** publishes *Crime by Computer* |
+| 1983 | **Kary Mullis** conceives the **polymerase chain reaction** (PCR). He shares the Nobel Prize in Chemistry in 1993 |
 | **1984** | **Alec Jeffreys** develops DNA fingerprinting |
 | 1984 | The FBI begins a programme for computer evidence, which later becomes its Computer Analysis and Response Team (CART) |
 

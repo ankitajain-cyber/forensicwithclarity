@@ -1,5 +1,36 @@
 [
   {
+    "id": "cuet-pg",
+    "name": "CUET PG Forensic Science (SCQP13)",
+    "status": "Registration for 2027 is open. It was reported to close on 11 January 2027.",
+    "purpose": "Admission to postgraduate programmes in forensic science at participating universities.",
+    "eligibility": "A bachelor's degree, or the final year of one. Each university sets its own subjects and marks, so check the programme you want.",
+    "lastCycle": "The 2027 exam was reported for dates between 2 and 31 March 2027. The date for each subject is announced later.",
+    "officialUrl": "https://exams.nta.nic.in/cuet-pg/",
+    "lastChecked": "2026-12-27",
+    "checkNote": "The 2027 dates came from education sites that reported the NTA notice. Confirm them on the official site.",
+    "dates": [
+      {
+        "label": "CUET PG 2027: registration reported to close",
+        "date": "2027-01-11"
+      },
+      {
+        "label": "CUET PG 2027: exam dates begin",
+        "date": "2027-03-02"
+      }
+    ],
+    "links": [
+      {
+        "name": "Syllabus, SCQP13 (PDF)",
+        "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2025/12/202512131539404856.pdf"
+      },
+      {
+        "name": "All science syllabi",
+        "url": "https://exams.nta.nic.in/cuet-pg/syllabus/science/"
+      }
+    ]
+  },
+  {
     "id": "ugc-net",
     "name": "UGC NET Forensic Science (subject code 82)",
     "status": "June 2027 dates are not announced yet.",

@@ -2,7 +2,7 @@
 title: "Organisation of forensic laboratories"
 description: "The DFSS and the central laboratories, their divisions, staff and duties."
 sidebar:
-  order: 7
+  order: 9
 ---
 
 India has laboratories at the **central, state and regional** levels. Several districts also have mobile forensic units that visit scenes.
@@ -25,9 +25,22 @@ India has laboratories at the **central, state and regional** levels. Several di
 | CFSL Pune | DFSS |
 | CFSL Bhopal | DFSS |
 | CFSL Guwahati | DFSS |
-| **CFSL New Delhi** | **CBI** |
+| **CFSL Delhi** | DFSS, since **November 2022** |
 
-Six laboratories are under the DFSS. The one in New Delhi is under the Central Bureau of Investigation. More laboratories are being set up.
+**Seven** laboratories are under the DFSS. The one in Delhi was set up in 1968 under the Central Bureau of Investigation (CBI). The Ministry of Home Affairs transferred it to the DFSS in 2022, and it became the seventh. Older books still list six laboratories, with Delhi under the CBI.
+
+The DFSS is headed by a **Director-cum-Chief Forensic Scientist**.
+
+## Other central bodies
+
+| Body | Work |
+| --- | --- |
+| **NCRB**, 1986 | Crime statistics and records. The **Central Finger Print Bureau** works under it |
+| **GEQD** | Examination of questioned documents |
+| **CDFD**, Hyderabad | DNA fingerprinting and research |
+| **NFSU**, 2020 | Teaching, research and training |
+
+## State level
 
 **State laboratories** (SFSL) work under the State Governments, usually under the Home Department. **Regional laboratories** (RFSL) reduce the load on them.
 
@@ -124,10 +137,11 @@ Titles vary. Some State laboratories also have a post of **Scientific Officer**,
 3. How many central laboratories in the table above are under the DFSS? (a) Five (b) Six (c) Seven (d) Eight
 4. Viscera in a case of suspected poisoning are sent to the division of: (a) Physics (b) Toxicology (c) Ballistics (d) Documents
 
-**Answers.** 1 (b), 2 (c), 3 (b), 4 (b).
+**Answers.** 1 (b), 2 (c), 3 (c), 4 (b).
 
 ## References
 
+- [Merger of CFSL (CBI) with the DFSS](http://dfs.nic.in/pdfs/mergercfslcbi.pdf), order of the Ministry of Home Affairs, 2022
 - [Directorate of Forensic Science Services](https://en.wikipedia.org/wiki/Directorate_of_Forensic_Science_Services), Wikipedia
 - [Central Forensic Science Laboratory](https://en.wikipedia.org/wiki/Central_Forensic_Science_Laboratory), Wikipedia
 - Selvi v. State of Karnataka, (2010) 7 SCC 263

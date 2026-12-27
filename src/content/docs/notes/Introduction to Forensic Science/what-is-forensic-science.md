@@ -37,6 +37,23 @@ The two terms are often used as synonyms, but they differ in scope.
 
 **Criminalistics** is concerned with the **recognition, identification, individualisation and evaluation** of physical evidence using the methods of the natural sciences. It includes the examination of trace evidence and the **reconstruction** of events.
 
+## Related fields
+
+| Field | What it studies |
+| --- | --- |
+| **Criminology** | Crime, offenders, causes and prevention. It is a **social** science |
+| **Forensic medicine** | Medical questions for the law, such as death, injury and age |
+| **Medical jurisprudence** | The law that a doctor must know, such as consent and negligence |
+| **Police science** | Investigation, interviewing, records and the organisation of police work |
+
+## Nature of the subject
+
+- It is **applied** and **interdisciplinary**. One case may need a doctor, a chemist and a document examiner.
+- It follows the **scientific method**: observe, form a hypothesis, test it with controls, interpret, and state the limits.
+- It compares **questioned** items with **known** ones.
+- It is often **probabilistic**, and not a matter of absolute certainty.
+- It covers **civil** matters as well as crime, such as forged wills, disputed parentage, accidents and pollution.
+
 ## The four steps of criminalistics
 
 | Step | Question answered | Example |

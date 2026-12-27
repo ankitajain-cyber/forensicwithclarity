@@ -2,7 +2,7 @@
 title: "Individuality, exchange and change"
 description: "The first three principles: every object is unique, every contact leaves a trace, and everything changes."
 sidebar:
-  order: 5
+  order: 6
 ---
 
 Seven principles are commonly taught. They explain why evidence exists, how it can be compared, and what limits the conclusion.

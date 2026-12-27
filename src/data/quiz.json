@@ -540,7 +540,7 @@
     "why": "It was established in Calcutta in 1897."
   },
   {
-    "q": "Which central laboratory works under the CBI?",
+    "q": "Which central laboratory was under the CBI until 2022?",
     "options": [
       "Hyderabad",
       "Chandigarh",
@@ -548,7 +548,7 @@
       "New Delhi"
     ],
     "answer": 4,
-    "why": "The other six in the notes are under the DFSS."
+    "why": "CFSL Delhi was transferred to the DFSS in November 2022 and became its seventh laboratory."
   },
   {
     "q": "\"Only likes can be compared\" states which principle?",

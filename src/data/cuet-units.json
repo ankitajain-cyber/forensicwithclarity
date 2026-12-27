@@ -1,0 +1,502 @@
+[
+ {
+  "name": "Introduction to forensic science",
+  "topics": [
+   {
+    "name": "Definition and scope",
+    "notes": [
+     "introduction-to-forensic-science/what-is-forensic-science",
+     "introduction-to-forensic-science/branches-of-forensic-science",
+     "introduction-to-forensic-science/role-in-the-justice-system"
+    ]
+   },
+   {
+    "name": "History and development",
+    "notes": [
+     "introduction-to-forensic-science/history-of-forensic-science"
+    ]
+   },
+   {
+    "name": "Development and scope in India",
+    "notes": [
+     "introduction-to-forensic-science/forensic-science-in-india"
+    ]
+   },
+   {
+    "name": "Basic principles and their significance",
+    "notes": [
+     "introduction-to-forensic-science/principles-individuality-exchange-change",
+     "introduction-to-forensic-science/principles-comparison-analysis-probability",
+     "introduction-to-forensic-science/reconstruction-and-caution"
+    ]
+   },
+   {
+    "name": "State and Central Forensic Science Laboratories",
+    "notes": [
+     "introduction-to-forensic-science/organisation-of-forensic-laboratories",
+     "introduction-to-forensic-science/how-a-case-moves-through-the-laboratory"
+    ]
+   },
+   {
+    "name": "Ethics in forensic science",
+    "notes": [
+     "introduction-to-forensic-science/ethics-and-responsibilities"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Physical evidence",
+  "topics": [
+   {
+    "name": "Definition and types",
+    "notes": []
+   },
+   {
+    "name": "Class and individual characteristics",
+    "notes": [
+     "introduction-to-forensic-science/principles-comparison-analysis-probability"
+    ]
+   },
+   {
+    "name": "Searching methods at the scene of crime",
+    "notes": []
+   },
+   {
+    "name": "Chain of custody",
+    "notes": [
+     "introduction-to-forensic-science/how-a-case-moves-through-the-laboratory"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Fundamentals of police",
+  "topics": [
+   {
+    "name": "Historical development of the police in India",
+    "notes": []
+   },
+   {
+    "name": "Police in the Indian Constitution",
+    "notes": []
+   },
+   {
+    "name": "Objectives of the police",
+    "notes": []
+   },
+   {
+    "name": "Organisation at State and range level",
+    "notes": []
+   },
+   {
+    "name": "BSF, Assam Rifles, CRPF, CISF, ITBP and NSG",
+    "notes": []
+   },
+   {
+    "name": "BPR&D, CBI, IB, RAW, NCRB, NICFS, NPA and Union Territory police",
+    "notes": []
+   }
+  ]
+ },
+ {
+  "name": "Police science",
+  "topics": [
+   {
+    "name": "Definition and scope",
+    "notes": []
+   },
+   {
+    "name": "The investigator: qualities and guidelines",
+    "notes": []
+   },
+   {
+    "name": "Interview of witnesses",
+    "notes": []
+   },
+   {
+    "name": "Interrogation of suspects",
+    "notes": []
+   }
+  ]
+ },
+ {
+  "name": "Scene of crime",
+  "topics": [
+   {
+    "name": "Meaning and types",
+    "notes": []
+   },
+   {
+    "name": "Protection of the scene",
+    "notes": []
+   },
+   {
+    "name": "Note taking and sketching",
+    "notes": []
+   },
+   {
+    "name": "Photography and videography",
+    "notes": []
+   },
+   {
+    "name": "Admissibility in court",
+    "notes": []
+   }
+  ]
+ },
+ {
+  "name": "Crime scene management and reconstruction",
+  "topics": [
+   {
+    "name": "Information, technology, manpower and logistic management",
+    "notes": []
+   },
+   {
+    "name": "Nature of reconstruction",
+    "notes": [
+     "introduction-to-forensic-science/reconstruction-and-caution"
+    ]
+   },
+   {
+    "name": "Types of reconstruction",
+    "notes": []
+   },
+   {
+    "name": "Recognition, identification and individualisation",
+    "notes": [
+     "introduction-to-forensic-science/what-is-forensic-science"
+    ]
+   },
+   {
+    "name": "Stages in reconstruction",
+    "notes": []
+   },
+   {
+    "name": "Bloodstain patterns",
+    "notes": []
+   },
+   {
+    "name": "Glass fracture patterns",
+    "notes": [
+     "glass/fractures",
+     "glass/rib-and-hackle-marks",
+     "glass/bullet-holes"
+    ]
+   },
+   {
+    "name": "Fire burn patterns",
+    "notes": []
+   },
+   {
+    "name": "Tyre and skid mark patterns",
+    "notes": []
+   },
+   {
+    "name": "Writing a reconstruction report",
+    "notes": []
+   },
+   {
+    "name": "IPC 1860, CrPC 1973 and IEA 1872",
+    "notes": []
+   }
+  ]
+ },
+ {
+  "name": "Fingerprints, documents and other impressions",
+  "topics": [
+   {
+    "name": "Fingerprints: history, types and patterns",
+    "notes": []
+   },
+   {
+    "name": "Classification systems",
+    "notes": []
+   },
+   {
+    "name": "Location, development, preservation and matching",
+    "notes": []
+   },
+   {
+    "name": "Questioned documents, paper and writing instruments",
+    "notes": []
+   },
+   {
+    "name": "Tools for document examination",
+    "notes": []
+   },
+   {
+    "name": "Handwriting: characteristics and comparison",
+    "notes": []
+   },
+   {
+    "name": "Disguised and indented writing, alterations",
+    "notes": []
+   },
+   {
+    "name": "Typed and computer-generated documents",
+    "notes": []
+   },
+   {
+    "name": "Foot and shoe prints, tyre and track marks",
+    "notes": []
+   }
+  ]
+ },
+ {
+  "name": "Forensic biology and serology",
+  "topics": [
+   {
+    "name": "Human body systems",
+    "notes": []
+   },
+   {
+    "name": "Blood: structure and composition",
+    "notes": [
+     "forensic-biology/blood-and-its-components",
+     "forensic-biology/haemoglobin"
+    ]
+   },
+   {
+    "name": "Examination of blood and bloodstains",
+    "notes": []
+   },
+   {
+    "name": "Semen, saliva, urine, pus and faeces",
+    "notes": []
+   },
+   {
+    "name": "Hair and fibre",
+    "notes": []
+   },
+   {
+    "name": "Forensic botany: wood, diatoms and pollen",
+    "notes": []
+   },
+   {
+    "name": "DNA: structure and polymorphism",
+    "notes": []
+   },
+   {
+    "name": "RFLP, PCR and advanced methods",
+    "notes": []
+   }
+  ]
+ },
+ {
+  "name": "Chemical separation and instrumental techniques",
+  "topics": [
+   {
+    "name": "Distillation, sublimation, crystallisation and solvent extraction",
+    "notes": []
+   },
+   {
+    "name": "Chromatography",
+    "notes": []
+   },
+   {
+    "name": "Hyphenated techniques: LC-MS and GC-MS",
+    "notes": []
+   },
+   {
+    "name": "Electromagnetic spectrum and emission spectroscopy",
+    "notes": []
+   },
+   {
+    "name": "Atomic absorption spectroscopy",
+    "notes": [
+     "atomic-absorption-spectroscopy/what-is-aas",
+     "atomic-absorption-spectroscopy/principle-of-aas",
+     "atomic-absorption-spectroscopy/instrument-and-chopper",
+     "atomic-absorption-spectroscopy/interferences"
+    ]
+   },
+   {
+    "name": "UV, IR, FTIR, Raman and electron spectroscopy",
+    "notes": []
+   },
+   {
+    "name": "Neutron activation analysis",
+    "notes": []
+   },
+   {
+    "name": "Mass spectrometry",
+    "notes": [
+     "mass-spectrometry/what-is-mass-spectrometry",
+     "mass-spectrometry/reading-a-mass-spectrum",
+     "mass-spectrometry/electron-ionisation",
+     "mass-spectrometry/choosing-an-ionisation-method"
+    ]
+   },
+   {
+    "name": "Electrophoresis",
+    "notes": []
+   }
+  ]
+ },
+ {
+  "name": "Forensic medicine",
+  "topics": [
+   {
+    "name": "Meaning and scope",
+    "notes": [
+     "forensic-medicine/introduction"
+    ]
+   },
+   {
+    "name": "Identification of a person",
+    "notes": []
+   },
+   {
+    "name": "Post-mortem examination",
+    "notes": []
+   },
+   {
+    "name": "Meaning and modes of death",
+    "notes": [
+     "forensic-medicine/death"
+    ]
+   },
+   {
+    "name": "Signs of death and post-mortem changes",
+    "notes": [
+     "forensic-medicine/signs-of-death",
+     "forensic-medicine/algor-mortis",
+     "forensic-medicine/livor-mortis",
+     "forensic-medicine/rigor-mortis",
+     "forensic-medicine/decomposition",
+     "forensic-medicine/late-changes"
+    ]
+   },
+   {
+    "name": "Wounds and their characteristics",
+    "notes": []
+   },
+   {
+    "name": "Heat, lightning, electricity and radiation",
+    "notes": []
+   },
+   {
+    "name": "Firearm injuries",
+    "notes": []
+   },
+   {
+    "name": "Ante-mortem and post-mortem wounds",
+    "notes": []
+   }
+  ]
+ },
+ {
+  "name": "Forensic toxicology and drug analysis",
+  "topics": [
+   {
+    "name": "Poisons, poisoning and their action",
+    "notes": []
+   },
+   {
+    "name": "Extraction, isolation and clean-up",
+    "notes": []
+   },
+   {
+    "name": "Opium and semi-synthetic opiates",
+    "notes": []
+   },
+   {
+    "name": "Cannabis products",
+    "notes": []
+   },
+   {
+    "name": "LSD and amphetamine",
+    "notes": []
+   },
+   {
+    "name": "Benzodiazepines, phenothiazines and barbiturates",
+    "notes": []
+   },
+   {
+    "name": "Animal poisons",
+    "notes": []
+   }
+  ]
+ },
+ {
+  "name": "General chemistry",
+  "topics": [
+   {
+    "name": "Photochemistry and its laws",
+    "notes": []
+   },
+   {
+    "name": "Jablonski diagram, fluorescence and phosphorescence",
+    "notes": []
+   },
+   {
+    "name": "Structure and bonding",
+    "notes": []
+   },
+   {
+    "name": "Classes of organic compounds",
+    "notes": []
+   },
+   {
+    "name": "Trends in the periodic table",
+    "notes": []
+   },
+   {
+    "name": "Acids and bases",
+    "notes": []
+   },
+   {
+    "name": "Essential and trace elements",
+    "notes": []
+   },
+   {
+    "name": "Metalloporphyrins and haemoglobin",
+    "notes": [
+     "forensic-biology/haemoglobin"
+    ]
+   },
+   {
+    "name": "Magnetic behaviour and L-S coupling",
+    "notes": []
+   }
+  ]
+ },
+ {
+  "name": "Basic physics",
+  "topics": [
+   {
+    "name": "Density",
+    "notes": [
+     "glass/density"
+    ]
+   },
+   {
+    "name": "Refractive index",
+    "notes": [
+     "glass/refractive-index-and-elements"
+    ]
+   },
+   {
+    "name": "Temperature, weight and mass, diffraction, polarisation",
+    "notes": []
+   },
+   {
+    "name": "Laws of motion",
+    "notes": []
+   },
+   {
+    "name": "Basic optics and interference",
+    "notes": []
+   },
+   {
+    "name": "Microscopy: numerical aperture and resolving power",
+    "notes": []
+   },
+   {
+    "name": "Types of microscope",
+    "notes": []
+   }
+  ]
+ }
+]

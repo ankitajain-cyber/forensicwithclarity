@@ -1,0 +1,42 @@
+---
+/** The CUET PG paper as a sheet drawn from its envelope: thirteen units, and every topic the syllabus names. */
+import units from '../data/cuet-units.json'; import bank from '../data/cuet-test.json';
+import { exams } from '../lib/exams'; import { base, getSubjects } from '../lib/notes';
+const titles = new Map((await getSubjects()).flatMap((s) => s.notes.map((n) => [n.id, n.title] as const)));
+const list = units.map((u, i) => ({ ...u, n: i + 1, done: u.topics.filter((t) => t.notes.length).length, ids: [...new Set(u.topics.flatMap((t) => t.notes))] }));
+for (const u of list) for (const id of u.ids) if (!titles.has(`notes/${id}`)) throw new Error(`CUET unit ${u.n}: no note called ${id}`);
+const exam = exams.find((e) => e.id === 'cuet-pg')!, day = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const all = list.flatMap((u) => u.topics), has = all.filter((t) => t.notes.length).length;
+---
+<div class="course not-content" data-course>
+  <header>
+    <h1 id="_top">CUET PG Forensic Science</h1>
+    <p>Paper SCQP13. 75 compulsory questions in 90 minutes, in English and Hindi. Each correct answer earns 4 marks and each wrong answer loses 1.</p>
+    <p class="act"><a class="fwc-btn" href={`${base}cuet-pg/test/`}>Take the Unit 1 test</a><span data-count data-day={exam.dates[1]?.date}>{exam.dates[1] && `Exam dates begin ${day(exam.dates[1].date)}`}</span></p>
+  </header>
+  <ol class="units">
+    {list.map((u, i) => <li>
+      <button type="button" data-u={u.n} aria-expanded={String(i === 0)} aria-controls={`unit-${u.n}`}><b>{u.n}</b><strong>{u.name}</strong><span>{u.done === u.topics.length ? 'Complete' : u.done ? `${u.done} of ${u.topics.length} topics` : 'To follow'}</span></button>
+      <section id={`unit-${u.n}`} hidden={i > 0} aria-label={`Unit ${u.n}`}>
+        <h2>{u.name}</h2>
+        <p class="had">{u.done === 0 ? 'The notes for this unit will follow. These are the topics to be covered.' : <><span data-read={JSON.stringify(u.ids.map((x) => `notes/${x}`))}>{u.ids.length} notes</span>{u.done < u.topics.length && '. The remaining topics will follow.'}</>}</p>
+        <ul>{u.topics.map((t) => <li class={t.notes.length ? 'on' : undefined}><h3>{t.name}</h3>{t.notes.map((id) => <a href={`${base}notes/${id}/`} data-note={`notes/${id}`}>{titles.get(`notes/${id}`)}</a>)}</li>)}</ul>
+        {i === 0 && <p class="act"><a class="fwc-btn" href={`${base}cuet-pg/test/`}>Test this unit: {bank.length} questions</a><a href={`${base}revise/`}>Revision cards</a></p>}
+      </section>
+    </li>)}
+  </ol>
+  <footer><p>{has} of {all.length} topics have notes so far. All other units will follow.</p><p>Units and topics are taken from the <a href={exam.links[0].url} rel="noopener">NTA syllabus</a> issued in December 2025. Compare it with the current one on the <a href={exam.officialUrl} rel="noopener">official site</a>. <a href={`${base}exams/#cuet-pg`}>Dates and registration</a></p></footer>
+</div>
+<noscript><style>.course .units section[hidden] { display: block !important; grid-row: auto !important; }</style></noscript>
+<script>
+  import { load } from '../lib/bench';
+  const root = document.querySelector<HTMLElement>('[data-course]');
+  if (root) {
+    const bs = [...root.querySelectorAll<HTMLButtonElement>('[data-u]')], wide = matchMedia('(min-width: 62rem)');
+    const open = (n: string, tap = false) => bs.forEach((b) => { const me = b.dataset.u === n, sec = document.getElementById(b.getAttribute('aria-controls')!)!; const on = me && !(tap && !wide.matches && !sec.hidden); b.setAttribute('aria-expanded', String(on)); sec.hidden = !on; });
+    bs.forEach((b) => b.addEventListener('click', () => { open(b.dataset.u!, true); if (!wide.matches && b.getAttribute('aria-expanded') === 'true') b.scrollIntoView({ block: 'start' }); history.replaceState(null, '', `#unit-${b.dataset.u}`); }));
+    const at = location.hash.match(/^#unit-(\d+)$/); if (at) open(at[1]);
+    const learnt = load<Record<string, unknown>>('fwc-learnt', {}); root.querySelectorAll<HTMLElement>('[data-read]').forEach((e) => { const ids: string[] = JSON.parse(e.dataset.read!), n = ids.filter((x) => learnt[x]).length; if (n) e.textContent = `${n} of ${ids.length} notes learnt`; });
+    const c = root.querySelector<HTMLElement>('[data-count]')!, d = Math.ceil((Date.parse(`${c.dataset.day}T00:00:00`) - Date.now()) / 864e5); if (d > 0) c.textContent += `. ${d} days to go`; else c.hidden = true;
+  }
+</script>

@@ -45,6 +45,14 @@ Odontologists have also compared bite marks. A review by the US National Institu
 
 **Digital forensics** recovers and examines data from computers, phones, networks and cameras.
 
+## Other branches
+
+| Branch | Deals with | Typical evidence |
+| --- | --- | --- |
+| **Forensic botany** | Wood, pollen, leaves and diatoms | Pollen on clothing, diatoms in bone marrow |
+| **Forensic engineering** | Failure of structures, machines and vehicles | Broken parts, damage to a vehicle |
+| **Forensic accounting** | Money, fraud and financial records | Ledgers, invoices, bank statements |
+
 ## Founders of the branches
 
 | Branch | Regarded as its father | Known for |

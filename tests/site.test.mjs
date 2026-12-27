@@ -65,3 +65,9 @@ test('every interactive figure has a note, a heading and a module', () => {
   const figs = [...src.matchAll(/id: '([^']+)'/g)].map((m) => m[1]); assert.ok(figs.length > 20); assert.equal(new Set(figs).size, figs.length);
   const files = readdirSync(new URL('figs/', root)).map((f) => f.replace(/\.ts$/, '')).sort(); assert.deepEqual(files, [...figs].sort());
 });
+test('the CUET PG course names real notes and its questions are complete', () => {
+  const units = load('cuet-units.json'), bank = load('cuet-test.json'); assert.equal(units.length, 13);
+  for (const u of units) assert.ok(u.name && u.topics.length && u.topics.every((t) => t.name && Array.isArray(t.notes)), u.name);
+  assert.equal(new Set(bank.map((q) => q.q)).size, bank.length);
+  for (const q of bank) assert.ok(new Set(q.options).size === 4 && q.options[q.answer - 1] && q.why && q.topic && q.note, q.q);
+});

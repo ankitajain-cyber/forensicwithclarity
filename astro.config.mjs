@@ -29,6 +29,8 @@ export default defineConfig({
       sidebar: [
         // New notes and subject folders appear here by themselves.
         { label: 'Notes', items: [{ autogenerate: { directory: 'notes' } }] },
+        { label: 'CUET PG course', slug: 'cuet-pg', attrs: { class: 'fwc-page' } },
+        { label: 'CUET PG test', slug: 'cuet-pg/test', attrs: { class: 'fwc-page' } },
         { label: 'Case files', slug: 'cases', attrs: { class: 'fwc-page' } },
         { label: 'Lab', slug: 'lab', attrs: { class: 'fwc-page' } },
         { label: 'News', slug: 'news', attrs: { class: 'fwc-page' } },

@@ -2,7 +2,7 @@
 title: "Forensic science in India"
 description: "Laboratories, bureaux and institutions, from the chemical examiners to the NFSU."
 sidebar:
-  order: 4
+  order: 5
 ---
 
 Forensic science in India began with the detection of **poisoning**. Fingerprints and documents followed, and a network of laboratories was built after Independence.
@@ -51,10 +51,13 @@ A handwriting expert had been appointed in Bengal in **1904**. The office moved 
 | **1952** | First **State** Forensic Science Laboratory, Calcutta |
 | **1957** | First **Central** Forensic Science Laboratory (CFSL), Calcutta |
 | 1958 | State laboratory, Mumbai |
-| 1967 | CFSL Hyderabad |
-| **1968** | CFSL New Delhi, under the **CBI** |
-| 1978 | CFSL Chandigarh |
+| 1968 | CFSL Hyderabad |
+| **1968** | CFSL New Delhi, then under the **CBI** |
+| 1972 | CFSL Chandigarh |
 | 2011 | CFSLs at Pune, Bhopal and Guwahati |
+| **2022** | CFSL Delhi is transferred from the CBI to the **DFSS** |
+
+The years for Hyderabad and Chandigarh are those given by the DFSS. Some books give 1965 or 1967 for Hyderabad. The laboratory at Chandigarh began at Lahore in 1933, and by its own account became a CFSL in **1978**.
 
 A CFSL at **Samba, Jammu**, is planned. Its foundation stone was laid in June 2023.
 
@@ -70,6 +73,8 @@ A CFSL at **Samba, Jammu**, is planned. Its foundation stone was laid in June 20
 | **2020** | **National Forensic Sciences University** (NFSU), Gandhinagar |
 
 The NFSU was created by an Act of Parliament and began on **1 October 2020**. It brought together the Gujarat Forensic Sciences University and the institute in New Delhi.
+
+**DNA work.** The Centre for DNA Fingerprinting and Diagnostics (**CDFD**), Hyderabad, dates from the 1990s and grew out of research at the Centre for Cellular and Molecular Biology (CCMB).
 
 ## Detective training schools
 
@@ -109,7 +114,7 @@ The permanent campus at Ghaziabad was inaugurated in **2016**, which is why some
 ## Practice questions
 
 1. The first chemical examiner's laboratory in India was set up at: (a) Calcutta (b) Agra (c) Madras (d) Bombay
-2. Which CFSL works under the CBI? (a) Hyderabad (b) New Delhi (c) Chandigarh (d) Pune
+2. Which CFSL was under the CBI until 2022? (a) Hyderabad (b) New Delhi (c) Chandigarh (d) Pune
 3. The first fingerprint bureau was established in: (a) 1892 (b) 1897 (c) 1905 (d) 1955
 4. Arrange in order: (i) BPR&D (ii) CFSL Calcutta (iii) DFSS (iv) NCRB. (a) ii, i, iv, iii (b) i, ii, iii, iv (c) ii, iv, i, iii (d) i, ii, iv, iii
 
@@ -120,4 +125,6 @@ The permanent campus at Ghaziabad was inaugurated in **2016**, which is why some
 - [History and development of forensic science in India](https://www.legalserviceindia.com/legal/article-2975-history-and-development-of-forensic-science-in-india.html), Legal Service India
 - [Mandate of the BPR&D](https://bprd.nic.in/page/mandate), Bureau of Police Research and Development
 - [The National Forensic Sciences University Act, 2020](https://www.indiacode.nic.in/handle/123456789/15623), India Code
+- [Brochure of the DFSS, January 2023](http://www.dfs.nic.in/pdfs/Final%20brochure%2024%20Jan%202023.pdf), Directorate of Forensic Science Services
+- [History of CFSL Chandigarh](https://cfslchandigarh.gov.in/History.aspx)
 - [Directorate of Forensic Science Services](https://en.wikipedia.org/wiki/Directorate_of_Forensic_Science_Services), Wikipedia

@@ -9,7 +9,7 @@ import { band } from '../lib/lines';
 import { worldAt } from '../lib/worlds';
 const { entry, lastUpdated } = Astro.locals.starlightRoute;
 const parts = Astro.url.pathname.slice(base.length).split('/').filter(Boolean);
-const own = parts.length === 0 || (parts[0] === 'notes' && parts.length <= 2); // these pages draw their own heading
+const own = parts.length === 0 || parts[0] === 'cuet-pg' || (parts[0] === 'notes' && parts.length <= 2); // these pages draw their own heading
 const isBench = parts[0] === 'lab' && parts.length === 2;
 const isCase = parts[0] === 'cases' && parts.length === 2;
 const when = lastUpdated?.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });

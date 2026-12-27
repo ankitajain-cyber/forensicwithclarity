@@ -1,0 +1,702 @@
+[
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/what-is-forensic-science",
+  "q": "The word \"forensic\" is derived from the Latin word forensis, which means",
+  "options": [
+   "Of the crime",
+   "Of the laboratory",
+   "Of the forum",
+   "Of the body"
+  ],
+  "answer": 3,
+  "why": "Cases in ancient Rome were argued publicly in the forum."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/what-is-forensic-science",
+  "q": "Which is the correct sequence of steps in criminalistics?",
+  "options": [
+   "Recognition, identification, individualisation, evaluation",
+   "Evaluation, recognition, identification, individualisation",
+   "Identification, recognition, evaluation, individualisation",
+   "Recognition, individualisation, identification, evaluation"
+  ],
+  "answer": 1,
+  "why": "An item is noticed, named, traced to a source where possible, and then interpreted."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/what-is-forensic-science",
+  "q": "The study of the causes of crime and of offenders is",
+  "options": [
+   "Criminalistics",
+   "Criminology",
+   "Ballistics",
+   "Odontology"
+  ],
+  "answer": 2,
+  "why": "Criminology is a social science. Criminalistics deals with physical evidence."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/what-is-forensic-science",
+  "q": "\"The paint is of this make and colour\" is a statement of",
+  "options": [
+   "Evaluation of guilt",
+   "Individualisation",
+   "Reconstruction",
+   "Class identification"
+  ],
+  "answer": 4,
+  "why": "Many objects share the make and colour, so only the class is established."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/what-is-forensic-science",
+  "q": "Which field deals with the laws that a doctor must know, such as consent and negligence?",
+  "options": [
+   "Forensic pathology",
+   "Forensic anthropology",
+   "Medical jurisprudence",
+   "Criminology"
+  ],
+  "answer": 3,
+  "why": "Forensic medicine answers medical questions for the law. Medical jurisprudence concerns the law that governs the doctor."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/branches-of-forensic-science",
+  "q": "The author of L'Art dentaire en médecine légale, regarded as the father of forensic odontology, was",
+  "options": [
+   "Albert S. Osborn",
+   "Rudolf Virchow",
+   "Thomas Dwight",
+   "Oscar Amoedo"
+  ],
+  "answer": 4,
+  "why": "His book appeared in 1898."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/branches-of-forensic-science",
+  "q": "Diatoms in the bone marrow of a drowned person are studied in forensic",
+  "options": [
+   "Odontology",
+   "Entomology",
+   "Engineering",
+   "Botany"
+  ],
+  "answer": 4,
+  "why": "Diatoms are microscopic algae."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/branches-of-forensic-science",
+  "q": "Match the branches with their founders. (i) Toxicology (ii) Questioned documents (iii) Anthropometry. (P) Bertillon (Q) Orfila (R) Osborn",
+  "options": [
+   "i-Q, ii-P, iii-R",
+   "i-P, ii-Q, iii-R",
+   "i-Q, ii-R, iii-P",
+   "i-R, ii-P, iii-Q"
+  ],
+  "answer": 3,
+  "why": "Orfila: toxicology. Osborn: documents. Bertillon: anthropometry."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/branches-of-forensic-science",
+  "q": "Insects on a dead body are examined chiefly to estimate",
+  "options": [
+   "The time since death",
+   "The blood group",
+   "The ancestry",
+   "The stature"
+  ],
+  "answer": 1,
+  "why": "The age of larvae indicates the least time for which the body has been exposed to them."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/role-in-the-justice-system",
+  "q": "The expression corpus delicti refers to",
+  "options": [
+   "The weapon of offence",
+   "The confession of the accused",
+   "The dead body only",
+   "The facts that show a crime has taken place"
+  ],
+  "answer": 4,
+  "why": "It means \"the body of the crime\". It is not limited to a dead body."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/role-in-the-justice-system",
+  "q": "Under the Bharatiya Sakshya Adhiniyam, 2023, the opinion of experts is dealt with in Section",
+  "options": [
+   "63",
+   "45",
+   "39",
+   "176"
+  ],
+  "answer": 3,
+  "why": "Section 45 was the provision in the Indian Evidence Act, 1872."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/role-in-the-justice-system",
+  "q": "The opinion of an expert in an Indian court is",
+  "options": [
+   "Conclusive proof",
+   "Relevant but not binding",
+   "Inadmissible without a confession",
+   "Binding on the court"
+  ],
+  "answer": 2,
+  "why": "The court decides the weight of the opinion with the rest of the evidence."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/role-in-the-justice-system",
+  "q": "Match the earlier law with the present law. (i) IPC (ii) CrPC (iii) Indian Evidence Act. (P) BSA (Q) BNS (R) BNSS",
+  "options": [
+   "i-Q, ii-R, iii-P",
+   "i-Q, ii-P, iii-R",
+   "i-P, ii-R, iii-Q",
+   "i-R, ii-Q, iii-P"
+  ],
+  "answer": 1,
+  "why": "BNS: offences. BNSS: procedure. BSA: evidence."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/role-in-the-justice-system",
+  "q": "Which expression is the weakest in support of a common source?",
+  "options": [
+   "Physical fit",
+   "Cannot be excluded",
+   "Match in all features compared",
+   "Individualised"
+  ],
+  "answer": 2,
+  "why": "It states only that the source remains possible."
+ },
+ {
+  "unit": 1,
+  "topic": "Definition and scope",
+  "note": "introduction-to-forensic-science/what-is-forensic-science",
+  "q": "Section 176(3) of the BNSS provides for a visit to the scene by a forensic expert in offences punishable with at least",
+  "options": [
+   "Two years",
+   "Three years",
+   "Ten years",
+   "Seven years"
+  ],
+  "answer": 4,
+  "why": "It applies to offences punishable with seven years or more."
+ },
+ {
+  "unit": 1,
+  "topic": "History",
+  "note": "introduction-to-forensic-science/history-of-forensic-science",
+  "q": "Which work was written by Song Ci in 1247?",
+  "options": [
+   "Finger Prints",
+   "Traité des poisons",
+   "The Washing Away of Wrongs",
+   "Questioned Documents"
+  ],
+  "answer": 3,
+  "why": "Its Chinese title is Xi Yuan Lu."
+ },
+ {
+  "unit": 1,
+  "topic": "History",
+  "note": "introduction-to-forensic-science/history-of-forensic-science",
+  "q": "Who examined the body of Julius Caesar and reported that only one wound was fatal?",
+  "options": [
+   "Quintilian",
+   "Imhotep",
+   "Zacchia",
+   "Antistius"
+  ],
+  "answer": 4,
+  "why": "He found 23 wounds and considered one, in the chest, to be fatal."
+ },
+ {
+  "unit": 1,
+  "topic": "History",
+  "note": "introduction-to-forensic-science/history-of-forensic-science",
+  "q": "Traité des poisons, published in 1814, was the work of",
+  "options": [
+   "Mathieu Orfila",
+   "Paolo Zacchia",
+   "James Marsh",
+   "Carl Scheele"
+  ],
+  "answer": 1,
+  "why": "Orfila is regarded as the father of forensic toxicology."
+ },
+ {
+  "unit": 1,
+  "topic": "History",
+  "note": "introduction-to-forensic-science/history-of-forensic-science",
+  "q": "The Marsh test, published in 1836, detects",
+  "options": [
+   "Cyanide",
+   "Alcohol",
+   "Mercury vapour",
+   "Arsenic"
+  ],
+  "answer": 4,
+  "why": "It is far more sensitive than the earlier test of Scheele."
+ },
+ {
+  "unit": 1,
+  "topic": "History",
+  "note": "introduction-to-forensic-science/history-of-forensic-science",
+  "q": "Arrange in order: (i) Bertillon's anthropometry (ii) Locard's laboratory (iii) Galton's Finger Prints (iv) Marsh test",
+  "options": [
+   "iii, iv, ii, i",
+   "iv, i, iii, ii",
+   "i, iv, iii, ii",
+   "iv, iii, i, ii"
+  ],
+  "answer": 2,
+  "why": "Marsh 1836, Bertillon 1879, Galton 1892, Locard 1910."
+ },
+ {
+  "unit": 1,
+  "topic": "History",
+  "note": "introduction-to-forensic-science/history-of-forensic-science",
+  "q": "The first use of a fingerprint to identify the offender in a murder case, in 1892, is credited to",
+  "options": [
+   "Edward Henry",
+   "Juan Vucetich",
+   "William Herschel",
+   "Henry Faulds"
+  ],
+  "answer": 2,
+  "why": "It took place in Argentina."
+ },
+ {
+  "unit": 1,
+  "topic": "History",
+  "note": "introduction-to-forensic-science/history-of-forensic-science",
+  "q": "Edmond Locard set up his police laboratory in 1910 at",
+  "options": [
+   "Lyon",
+   "London",
+   "Vienna",
+   "Paris"
+  ],
+  "answer": 1,
+  "why": "Lyon is in France."
+ },
+ {
+  "unit": 1,
+  "topic": "History",
+  "note": "introduction-to-forensic-science/history-of-forensic-science",
+  "q": "The ABO blood groups were discovered in 1901 by",
+  "options": [
+   "Karl Landsteiner",
+   "Kary Mullis",
+   "Marcello Malpighi",
+   "Alec Jeffreys"
+  ],
+  "answer": 1,
+  "why": "He received the Nobel Prize in 1930."
+ },
+ {
+  "unit": 1,
+  "topic": "History",
+  "note": "introduction-to-forensic-science/history-of-forensic-science",
+  "q": "Match the scientist with the contribution. (i) Mullis (ii) Jeffreys (iii) Watson and Crick. (P) DNA fingerprinting (Q) PCR (R) Double helix",
+  "options": [
+   "i-P, ii-Q, iii-R",
+   "i-Q, ii-R, iii-P",
+   "i-Q, ii-P, iii-R",
+   "i-R, ii-P, iii-Q"
+  ],
+  "answer": 3,
+  "why": "Double helix 1953, PCR 1983, DNA fingerprinting 1984."
+ },
+ {
+  "unit": 1,
+  "topic": "Forensic science in India",
+  "note": "introduction-to-forensic-science/forensic-science-in-india",
+  "q": "The first chemical examiner's laboratory in India was established in 1849 at",
+  "options": [
+   "Agra",
+   "Madras",
+   "Bombay",
+   "Calcutta"
+  ],
+  "answer": 2,
+  "why": "Calcutta followed in 1853, Agra in 1864 and Bombay in 1870."
+ },
+ {
+  "unit": 1,
+  "topic": "Forensic science in India",
+  "note": "introduction-to-forensic-science/forensic-science-in-india",
+  "q": "The Fingerprint Bureau at Calcutta was established in",
+  "options": [
+   "1897",
+   "1910",
+   "1892",
+   "1904"
+  ],
+  "answer": 1,
+  "why": "The Anthropometric Bureau at Calcutta dates from 1892."
+ },
+ {
+  "unit": 1,
+  "topic": "Forensic science in India",
+  "note": "introduction-to-forensic-science/forensic-science-in-india",
+  "q": "Which two Indian officers worked on the Henry system of classification?",
+  "options": [
+   "Azizul Haque and Hem Chandra Bose",
+   "B. R. Sharma and H. C. Bose",
+   "C. V. Raman and S. N. Bose",
+   "Lalji Singh and Azizul Haque"
+  ],
+  "answer": 1,
+  "why": "Much of the working classification was theirs."
+ },
+ {
+  "unit": 1,
+  "topic": "Forensic science in India",
+  "note": "introduction-to-forensic-science/forensic-science-in-india",
+  "q": "The first State Forensic Science Laboratory in India was set up in 1952 at",
+  "options": [
+   "Madras",
+   "Hyderabad",
+   "Mumbai",
+   "Calcutta"
+  ],
+  "answer": 4,
+  "why": "The first central laboratory followed in the same city in 1957."
+ },
+ {
+  "unit": 1,
+  "topic": "Forensic science in India",
+  "note": "introduction-to-forensic-science/forensic-science-in-india",
+  "q": "Arrange in order: (i) NCRB (ii) First CFSL (iii) BPR&D (iv) NFSU",
+  "options": [
+   "ii, iii, i, iv",
+   "i, ii, iii, iv",
+   "ii, i, iii, iv",
+   "iii, ii, i, iv"
+  ],
+  "answer": 1,
+  "why": "First CFSL 1957, BPR&D 1970, NCRB 1986, NFSU 2020."
+ },
+ {
+  "unit": 1,
+  "topic": "Forensic science in India",
+  "note": "introduction-to-forensic-science/forensic-science-in-india",
+  "q": "The Central Finger Print Bureau functions under the",
+  "options": [
+   "NFSU",
+   "CBI",
+   "NCRB",
+   "NIA"
+  ],
+  "answer": 3,
+  "why": "It was placed under the National Crime Records Bureau in 1986."
+ },
+ {
+  "unit": 1,
+  "topic": "Forensic science in India",
+  "note": "introduction-to-forensic-science/forensic-science-in-india",
+  "q": "The National Forensic Sciences University was created by an Act of Parliament in",
+  "options": [
+   "2020",
+   "2022",
+   "2010",
+   "2002"
+  ],
+  "answer": 1,
+  "why": "It began on 1 October 2020, with its headquarters at Gandhinagar."
+ },
+ {
+  "unit": 1,
+  "topic": "Principles",
+  "note": "introduction-to-forensic-science/principles-individuality-exchange-change",
+  "q": "\"Every contact leaves a trace\" is a short form of the principle of",
+  "options": [
+   "Individuality",
+   "Exchange",
+   "Comparison",
+   "Probability"
+  ],
+  "answer": 2,
+  "why": "The principle is associated with Edmond Locard."
+ },
+ {
+  "unit": 1,
+  "topic": "Principles",
+  "note": "introduction-to-forensic-science/principles-individuality-exchange-change",
+  "q": "Prompt action at a scene of crime follows chiefly from the law of",
+  "options": [
+   "Probability",
+   "Comparison",
+   "Progressive change",
+   "Individuality"
+  ],
+  "answer": 3,
+  "why": "Everything changes with time, so delay destroys evidence."
+ },
+ {
+  "unit": 1,
+  "topic": "Principles",
+  "note": "introduction-to-forensic-science/principles-individuality-exchange-change",
+  "q": "Which method can ordinarily distinguish between identical twins?",
+  "options": [
+   "Determination of sex from bones",
+   "Fingerprint examination",
+   "Standard STR profiling",
+   "ABO blood grouping"
+  ],
+  "answer": 2,
+  "why": "Ridge detail is affected by conditions in the womb, so it differs even in identical twins."
+ },
+ {
+  "unit": 1,
+  "topic": "Principles",
+  "note": "introduction-to-forensic-science/principles-individuality-exchange-change",
+  "q": "Assertion (A): The absence of glass on a suspect proves that the suspect did not break the window. Reason (R): Traces may be lost before collection.",
+  "options": [
+   "A is true but R is false",
+   "A is false but R is true",
+   "A and R are true, and R explains A",
+   "Both A and R are false"
+  ],
+  "answer": 2,
+  "why": "Because traces are easily lost, their absence proves little."
+ },
+ {
+  "unit": 1,
+  "topic": "Principles",
+  "note": "introduction-to-forensic-science/principles-comparison-analysis-probability",
+  "q": "\"The analysis can be no better than the sample analysed\" stresses the importance of",
+  "options": [
+   "Eyewitnesses",
+   "A quick report",
+   "Costly instruments",
+   "Correct sampling and packing"
+  ],
+  "answer": 4,
+  "why": "No instrument can repair a contaminated or unrepresentative sample."
+ },
+ {
+  "unit": 1,
+  "topic": "Principles",
+  "note": "introduction-to-forensic-science/principles-comparison-analysis-probability",
+  "q": "Three independent features occur in 1 in 5, 1 in 10 and 1 in 20 people. All three together are expected in",
+  "options": [
+   "1 in 200",
+   "1 in 100",
+   "1 in 1,000",
+   "1 in 35"
+  ],
+  "answer": 3,
+  "why": "Independent probabilities are multiplied: 5 × 10 × 20 = 1,000."
+ },
+ {
+  "unit": 1,
+  "topic": "Principles",
+  "note": "introduction-to-forensic-science/principles-comparison-analysis-probability",
+  "q": "A feature occurs in 1 in 10,000 people. To say that the chance of the suspect's innocence is 1 in 10,000 is",
+  "options": [
+   "Dry-labbing",
+   "The law of probability",
+   "The prosecutor's fallacy",
+   "The principle of comparison"
+  ],
+  "answer": 3,
+  "why": "The figure is the chance that a random person has the feature. It is not the chance of innocence."
+ },
+ {
+  "unit": 1,
+  "topic": "Principles",
+  "note": "introduction-to-forensic-science/principles-comparison-analysis-probability",
+  "q": "A signature in Hindi is in question. The best standard for comparison is",
+  "options": [
+   "English signatures of the same person",
+   "A typed name",
+   "Genuine Hindi signatures of the same period",
+   "Handwriting of a relative"
+  ],
+  "answer": 3,
+  "why": "Only likes can be compared."
+ },
+ {
+  "unit": 1,
+  "topic": "Principles",
+  "note": "introduction-to-forensic-science/principles-comparison-analysis-probability",
+  "q": "\"Facts do not lie, people can\" expresses the principle of",
+  "options": [
+   "Exchange",
+   "Individuality",
+   "Analysis",
+   "Circumstantial facts"
+  ],
+  "answer": 4,
+  "why": "Physical evidence is free from failing memory and bias, though it can be misinterpreted."
+ },
+ {
+  "unit": 1,
+  "topic": "Principles",
+  "note": "introduction-to-forensic-science/reconstruction-and-caution",
+  "q": "A sample known to contain the substance being tested for is a",
+  "options": [
+   "Reagent blank",
+   "Questioned sample",
+   "Positive control",
+   "Negative control"
+  ],
+  "answer": 3,
+  "why": "It shows that the test can detect the substance."
+ },
+ {
+  "unit": 1,
+  "topic": "Principles",
+  "note": "introduction-to-forensic-science/reconstruction-and-caution",
+  "q": "A reagent blank gives a positive result. This most probably indicates",
+  "options": [
+   "That the exhibit is negative",
+   "Contamination of the reagents or equipment",
+   "That the method is very sensitive",
+   "That the exhibit is positive"
+  ],
+  "answer": 2,
+  "why": "The blank has no sample, so the result must come from elsewhere."
+ },
+ {
+  "unit": 1,
+  "topic": "Laboratories",
+  "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories",
+  "q": "The Directorate of Forensic Science Services functions under the Ministry of",
+  "options": [
+   "Science and Technology",
+   "Law and Justice",
+   "Defence",
+   "Home Affairs"
+  ],
+  "answer": 4,
+  "why": "It was formed in 2002, by separation from the BPR&D."
+ },
+ {
+  "unit": 1,
+  "topic": "Laboratories",
+  "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories",
+  "q": "CFSL Delhi was transferred to the DFSS in 2022 from the",
+  "options": [
+   "CBI",
+   "Delhi Police",
+   "NCRB",
+   "NIA"
+  ],
+  "answer": 1,
+  "why": "It became the seventh central laboratory under the DFSS."
+ },
+ {
+  "unit": 1,
+  "topic": "Laboratories",
+  "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories",
+  "q": "In India, accreditation of forensic laboratories under ISO/IEC 17025 is given by",
+  "options": [
+   "NCRB",
+   "NABL",
+   "UGC",
+   "BPR&D"
+  ],
+  "answer": 2,
+  "why": "NABL is the National Accreditation Board for Testing and Calibration Laboratories."
+ },
+ {
+  "unit": 1,
+  "topic": "Laboratories",
+  "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories",
+  "q": "Selvi v. State of Karnataka (2010) concerns",
+  "options": [
+   "Consent for narco-analysis, polygraph and brain mapping",
+   "The powers of the CBI",
+   "Fingerprint classification",
+   "Admissibility of CCTV footage"
+  ],
+  "answer": 1,
+  "why": "These tests cannot be conducted without the consent of the person."
+ },
+ {
+  "unit": 1,
+  "topic": "Laboratories",
+  "note": "introduction-to-forensic-science/how-a-case-moves-through-the-laboratory",
+  "q": "The questions that a laboratory has to answer are stated in the",
+  "options": [
+   "Inquest report",
+   "Forwarding letter",
+   "Quality manual",
+   "Calibration record"
+  ],
+  "answer": 2,
+  "why": "The letter also lists the exhibits."
+ },
+ {
+  "unit": 1,
+  "topic": "Laboratories",
+  "note": "introduction-to-forensic-science/how-a-case-moves-through-the-laboratory",
+  "q": "A complete chain of custody shows",
+  "options": [
+   "The motive for the crime",
+   "Who held the exhibit, when, where and why",
+   "Only the name of the analyst",
+   "The opinion of the expert"
+  ],
+  "answer": 2,
+  "why": "A gap allows the identity or condition of the exhibit to be questioned."
+ },
+ {
+  "unit": 1,
+  "topic": "Ethics",
+  "note": "introduction-to-forensic-science/ethics-and-responsibilities",
+  "q": "Reporting a result for a test that was never carried out is called",
+  "options": [
+   "Peer review",
+   "Proficiency testing",
+   "Blind testing",
+   "Dry-labbing"
+  ],
+  "answer": 4,
+  "why": "It is one of the most serious breaches of ethics."
+ },
+ {
+  "unit": 1,
+  "topic": "Ethics",
+  "note": "introduction-to-forensic-science/ethics-and-responsibilities",
+  "q": "An examiner is told that the suspect has confessed, and then sees agreement in a doubtful print. This is an example of",
+  "options": [
+   "Contextual bias",
+   "Progressive change",
+   "Proficiency testing",
+   "Secondary transfer"
+  ],
+  "answer": 1,
+  "why": "Information that the examination did not need has influenced the result."
+ }
+]

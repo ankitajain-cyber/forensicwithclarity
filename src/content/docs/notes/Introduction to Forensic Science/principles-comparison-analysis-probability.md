@@ -2,7 +2,7 @@
 title: "Comparison, analysis and probability"
 description: "The remaining principles: how evidence is compared, sampled, weighed and set against testimony."
 sidebar:
-  order: 6
+  order: 7
 ---
 
 The first three principles explain why evidence exists. These four explain how it is **examined and interpreted**.
