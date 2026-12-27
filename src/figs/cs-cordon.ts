@@ -1,0 +1,10 @@
+import { h, range, say, svg } from '../lib/ui';
+/** A body in a yard, with traces farther and farther away. The boundary decides which of them are saved. */
+const T: [string, number, number][] = [['cartridge case', 1.6, 200], ['blood drops', 3.2, 335], ['shoe print', 6.1, 20], ['cigarette end', 9.4, 150], ['tyre mark', 13.2, 338]];
+const S = 18, CX = 380, CY = 330, at = (d: number, a: number) => [CX + d * S * Math.cos((a * Math.PI) / 180), CY + d * S * Math.sin((a * Math.PI) / 180)];
+export default (el: HTMLElement) => {
+  const d = svg('0 0 760 660', 'A yard seen from above, with a body and five traces inside or outside a boundary', `<rect class="yd" width="760" height="660"/><path class="hs" d="M0 0H250V150H0Z"/><path class="rd" d="M560 0H760V660H560Z"/><circle class="tp"/><g class="bd" transform="translate(${CX} ${CY}) rotate(-24)"><circle cx="-30" r="9"/><path d="M-20 -9H8L38 -13V-4L12 0L38 4V13L8 9H-20Z"/></g>${T.map(([, r, a], i) => { const [x, y] = at(r, a); return `<g class="tr" data-t="${i}" transform="translate(${x} ${y})"><circle r="17"/><text y="8" text-anchor="middle">${i + 1}</text></g>`; }).join('')}`, 'yard5'), tp = d.querySelector('.tp')!, s = say();
+  const r = range('Distance from the body', 1, 17, 0.5, 4, (v) => `${v} m`, () => draw());
+  const draw = () => { tp.setAttribute('cx', String(CX)); tp.setAttribute('cy', String(CY)); tp.setAttribute('r', String(r.v * S)); const out = T.filter(([, x]) => x > r.v); d.querySelectorAll('.tr').forEach((g, i) => g.classList.toggle('lost', T[i][1] > r.v)); const far = T[T.length - 1][1]; s.replaceChildren(h('strong', {}, `${T.length - out.length} of ${T.length} traces are inside, with ${Math.round(2 * Math.PI * r.v)} m of tape. `), out.length ? `Open to the crowd: ${out.map((x) => x[0]).join(', ')}.` : r.v < far + 1.5 ? 'All are inside, but the last one is at the tape. Move the boundary beyond it.' : 'All are inside, with a margin. The boundary can be reduced later.'); };
+  el.append(h('div', { class: 'cordon' }, d, h('div', { class: 'side' }, r.el, s, h('ol', { class: 'key5' }, T.map(([t, x]) => h('li', {}, `${t[0].toUpperCase()}${t.slice(1)}, ${x} m`)))))); draw();
+};

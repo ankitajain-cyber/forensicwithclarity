@@ -1,0 +1,13 @@
+---
+/** Crime scene investigation: a plan to be measured, and the notes as the numbered key of that plan. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props;
+---
+<div class="draft not-content">
+  <div class="measure" data-measure></div>
+  <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><b aria-hidden="true">{i + 1}</b><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  import { mountPlan } from '../lib/plan';
+  document.querySelectorAll<HTMLElement>('[data-measure]').forEach(mountPlan);
+</script>

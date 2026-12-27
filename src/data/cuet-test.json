@@ -2798,5 +2798,705 @@
   ],
   "answer": 2,
   "why": "It replaced sections 330 and 331 of the IPC."
+ },
+ {
+  "unit": 5,
+  "topic": "Meaning and types",
+  "note": "crime-scene-investigation/what-is-a-scene-of-crime",
+  "q": "A scene of crime is best defined as",
+  "options": [
+   "Any place where the offence took place or its evidence may be found",
+   "The place where the body is found",
+   "The house of the victim",
+   "The area shown in the FIR only"
+  ],
+  "answer": 1,
+  "why": "The path, the vehicle and the hiding place are also included."
+ },
+ {
+  "unit": 5,
+  "topic": "Meaning and types",
+  "note": "crime-scene-investigation/what-is-a-scene-of-crime",
+  "q": "Arrange the stages of scene work: (i) Record (ii) Protect (iii) Collect (iv) Search",
+  "options": [
+   "i, ii, iv, iii",
+   "ii, i, iv, iii",
+   "ii, iv, i, iii",
+   "iv, ii, iii, i"
+  ],
+  "answer": 2,
+  "why": "Each stage protects the next."
+ },
+ {
+  "unit": 5,
+  "topic": "Meaning and types",
+  "note": "crime-scene-investigation/what-is-a-scene-of-crime",
+  "q": "The facts that show that an offence has been committed are called",
+  "options": [
+   "Modus operandi",
+   "Alibi",
+   "Corpus delicti",
+   "Res gestae"
+  ],
+  "answer": 3,
+  "why": "The words mean the body of the crime."
+ },
+ {
+  "unit": 5,
+  "topic": "Meaning and types",
+  "note": "crime-scene-investigation/what-is-a-scene-of-crime",
+  "q": "Assertion (A): A scene of crime cannot be brought back once it is released. Reason (R): It changes with weather, people and time.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 1,
+  "why": "This is why it is recorded before anything is moved."
+ },
+ {
+  "unit": 5,
+  "topic": "Meaning and types",
+  "note": "crime-scene-investigation/types-of-crime-scenes",
+  "q": "A person is killed in a farmhouse and the body is left on a railway line. The railway line is the",
+  "options": [
+   "Primary scene",
+   "Staged scene only",
+   "Macroscopic scene only",
+   "Secondary scene"
+  ],
+  "answer": 4,
+  "why": "The offence was committed in the farmhouse."
+ },
+ {
+  "unit": 5,
+  "topic": "Meaning and types",
+  "note": "crime-scene-investigation/types-of-crime-scenes",
+  "q": "Traces of gunpowder on the cuff of a shirt form a",
+  "options": [
+   "Conveyance scene",
+   "Microscopic scene",
+   "Primary scene",
+   "Digital scene"
+  ],
+  "answer": 2,
+  "why": "The scene is a small surface."
+ },
+ {
+  "unit": 5,
+  "topic": "Meaning and types",
+  "note": "crime-scene-investigation/types-of-crime-scenes",
+  "q": "Match the scene with the example. (i) Conveyance (ii) Outdoor (iii) Digital. (P) Email account (Q) Truck (R) Forest",
+  "options": [
+   "i-R, ii-Q, iii-P",
+   "i-P, ii-R, iii-Q",
+   "i-Q, ii-R, iii-P",
+   "i-Q, ii-P, iii-R"
+  ],
+  "answer": 3,
+  "why": "The classification is by place."
+ },
+ {
+  "unit": 5,
+  "topic": "Meaning and types",
+  "note": "crime-scene-investigation/types-of-crime-scenes",
+  "q": "A weapon picked up at the place and left there is more typical of",
+  "options": [
+   "An organised scene",
+   "A digital scene",
+   "An underwater scene",
+   "A disorganised scene"
+  ],
+  "answer": 4,
+  "why": "The act was probably not planned."
+ },
+ {
+  "unit": 5,
+  "topic": "Meaning and types",
+  "note": "crime-scene-investigation/types-of-crime-scenes",
+  "q": "In a reported burglary, the glass of the broken window lies outside the house. This suggests",
+  "options": [
+   "A staged scene",
+   "A microscopic scene",
+   "An outdoor scene",
+   "A normal entry"
+  ],
+  "answer": 1,
+  "why": "The window may have been broken from the inside. It must be tested against other evidence."
+ },
+ {
+  "unit": 5,
+  "topic": "Meaning and types",
+  "note": "crime-scene-investigation/types-of-crime-scenes",
+  "q": "Which scene should normally be worked first when rain is expected?",
+  "options": [
+   "The locked bedroom",
+   "The open field",
+   "The office",
+   "The bank vault"
+  ],
+  "answer": 2,
+  "why": "Its evidence will be lost first."
+ },
+ {
+  "unit": 5,
+  "topic": "Protection",
+  "note": "crime-scene-investigation/first-officer-at-the-scene",
+  "q": "The first officer at a scene finds the victim breathing. The officer should first",
+  "options": [
+   "Take photographs",
+   "Draw a sketch",
+   "Arrange medical help",
+   "Search for the weapon"
+  ],
+  "answer": 3,
+  "why": "Life has priority over evidence."
+ },
+ {
+  "unit": 5,
+  "topic": "Protection",
+  "note": "crime-scene-investigation/first-officer-at-the-scene",
+  "q": "Which of these is a transient condition?",
+  "options": [
+   "The colour of a wall",
+   "A bullet hole",
+   "A broken lock",
+   "The smell of gas"
+  ],
+  "answer": 4,
+  "why": "It may vanish within minutes."
+ },
+ {
+  "unit": 5,
+  "topic": "Protection",
+  "note": "crime-scene-investigation/first-officer-at-the-scene",
+  "q": "An ambulance team must enter the scene. The first officer should",
+  "options": [
+   "Show one path in and out",
+   "Refuse entry",
+   "Let them choose any way",
+   "Wait for the laboratory"
+  ],
+  "answer": 1,
+  "why": "This limits the disturbance."
+ },
+ {
+  "unit": 5,
+  "topic": "Protection",
+  "note": "crime-scene-investigation/first-officer-at-the-scene",
+  "q": "The first officer finds a lamp switched on. The proper step is to",
+  "options": [
+   "Switch it off to save power",
+   "Record its condition",
+   "Remove the bulb",
+   "Move it aside"
+  ],
+  "answer": 2,
+  "why": "If a condition must be changed, its first state is written down."
+ },
+ {
+  "unit": 5,
+  "topic": "Protection",
+  "note": "crime-scene-investigation/protecting-the-scene",
+  "q": "The main purpose of the outer level of protection is to",
+  "options": [
+   "Hold the exhibits",
+   "House the laboratory",
+   "Keep back the public and the press",
+   "Allow relatives to enter"
+  ],
+  "answer": 3,
+  "why": "The inner level is only for the scene team."
+ },
+ {
+  "unit": 5,
+  "topic": "Protection",
+  "note": "crime-scene-investigation/protecting-the-scene",
+  "q": "Assertion (A): The first boundary should be larger than seems necessary. Reason (R): A boundary can be reduced later, but ground already trampled cannot be recovered.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 1,
+  "why": "The reason states why a large boundary is safer."
+ },
+ {
+  "unit": 5,
+  "topic": "Protection",
+  "note": "crime-scene-investigation/protecting-the-scene",
+  "q": "The entry log of a scene is important because it shows",
+  "options": [
+   "The value of the property",
+   "The cause of death",
+   "The hash value",
+   "Who could have left a trace after the offence"
+  ],
+  "answer": 4,
+  "why": "It records each person, with time and purpose."
+ },
+ {
+  "unit": 5,
+  "topic": "Protection",
+  "note": "crime-scene-investigation/protecting-the-scene",
+  "q": "Raised plates placed on the floor of a scene are used to",
+  "options": [
+   "Mark exhibits",
+   "Keep feet off the floor",
+   "Measure height",
+   "Support the camera"
+  ],
+  "answer": 2,
+  "why": "They protect prints and stains."
+ },
+ {
+  "unit": 5,
+  "topic": "Protection",
+  "note": "crime-scene-investigation/protecting-the-scene",
+  "q": "Fingerprints taken from the family of the victim, who live in the house, are",
+  "options": [
+   "Latent prints",
+   "Suspect prints",
+   "Elimination prints",
+   "Plastic prints"
+  ],
+  "answer": 3,
+  "why": "They help to set aside prints left lawfully."
+ },
+ {
+  "unit": 5,
+  "topic": "Protection",
+  "note": "crime-scene-investigation/protecting-the-scene",
+  "q": "Contamination of a scene means",
+  "options": [
+   "Loss of evidence through heat only",
+   "Collection of a control sample",
+   "Publication of photographs",
+   "Addition of material after the offence"
+  ],
+  "answer": 4,
+  "why": "It may come from police, public or equipment."
+ },
+ {
+  "unit": 5,
+  "topic": "Protection",
+  "note": "crime-scene-investigation/protecting-the-scene",
+  "q": "Causing evidence of an offence to disappear, in order to screen the offender, is punished under",
+  "options": [
+   "Section 238, BNS",
+   "Section 173, BNSS",
+   "Section 63, BSA",
+   "Section 105, BNSS"
+  ],
+  "answer": 1,
+  "why": "It was section 201 of the IPC."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/notes-at-the-scene",
+  "q": "Which description belongs in scene notes?",
+  "options": [
+   "Blood of the victim on the door",
+   "Reddish brown stain on the door, 90 cm from the floor",
+   "Stain left by the murderer",
+   "Stain caused by a knife"
+  ],
+  "answer": 2,
+  "why": "It records what was seen, with the place."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/notes-at-the-scene",
+  "q": "Scene notes should be made",
+  "options": [
+   "After the trial begins",
+   "From the photographs",
+   "At the time of the observation",
+   "By the senior officer only"
+  ],
+  "answer": 3,
+  "why": "Each person writes what that person saw and did."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/notes-at-the-scene",
+  "q": "A wrong word in the notes should be",
+  "options": [
+   "Erased completely",
+   "Covered with paper",
+   "Left without remark",
+   "Struck out with one line and signed"
+  ],
+  "answer": 4,
+  "why": "The first word must remain readable."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/notes-at-the-scene",
+  "q": "A witness may refresh the memory from notes made at the time under",
+  "options": [
+   "Section 162, BSA",
+   "Section 63, BSA",
+   "Section 193, BNSS",
+   "Section 238, BNS"
+  ],
+  "answer": 1,
+  "why": "The other side may see the writing and ask questions on it."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/sketching-the-scene",
+  "q": "Bloodstains on a wall are best shown by",
+  "options": [
+   "A floor plan",
+   "An elevation",
+   "A polar plot",
+   "A street map"
+  ],
+  "answer": 2,
+  "why": "It shows a vertical surface from the front."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/sketching-the-scene",
+  "q": "Which statement on the rough sketch is correct?",
+  "options": [
+   "It is drawn in the office",
+   "It is destroyed after the final sketch",
+   "It is made at the scene and contains all measurements",
+   "It must be to scale"
+  ],
+  "answer": 3,
+  "why": "It is the basic record and is kept."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/sketching-the-scene",
+  "q": "On a scale of 1 : 100, a corridor of 12 metres is drawn as",
+  "options": [
+   "1.2 cm",
+   "6 cm",
+   "12 cm",
+   "24 cm"
+  ],
+  "answer": 3,
+  "why": "1200 centimetres divided by 100 is 12 centimetres."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/sketching-the-scene",
+  "q": "Which item is not normally needed on a crime scene sketch?",
+  "options": [
+   "North arrow",
+   "Date and case number",
+   "Key of symbols",
+   "Name of the suspect"
+  ],
+  "answer": 4,
+  "why": "A sketch records the place, and not a conclusion."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/sketching-the-scene",
+  "q": "Match the view with its feature. (i) Floor plan (ii) Cross projection (iii) Perspective. (P) Walls laid flat (Q) Three-dimensional view (R) View from above",
+  "options": [
+   "i-P, ii-R, iii-Q",
+   "i-R, ii-P, iii-Q",
+   "i-R, ii-Q, iii-P",
+   "i-Q, ii-P, iii-R"
+  ],
+  "answer": 2,
+  "why": "The fourth view is the elevation."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/measuring-the-scene",
+  "q": "Two measurements at right angles from two walls are used in the",
+  "options": [
+   "Rectangular coordinate method",
+   "Polar method",
+   "Triangulation method",
+   "Spiral method"
+  ],
+  "answer": 1,
+  "why": "It suits rooms."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/measuring-the-scene",
+  "q": "A trail of objects along a highway is best fixed by the",
+  "options": [
+   "Rectangular method",
+   "Elevation method",
+   "Zone method",
+   "Baseline method"
+  ],
+  "answer": 4,
+  "why": "All objects are measured from one long line."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/measuring-the-scene",
+  "q": "An object is 5 metres and 12 metres from two walls that meet at a right angle. Its distance from the corner is",
+  "options": [
+   "7 m",
+   "13 m",
+   "15 m",
+   "17 m"
+  ],
+  "answer": 2,
+  "why": "The square root of 25 + 144 is 13."
+ },
+ {
+  "unit": 5,
+  "topic": "Notes and sketches",
+  "note": "crime-scene-investigation/measuring-the-scene",
+  "q": "Which is a proper fixed point?",
+  "options": [
+   "The corner of a building",
+   "A chair",
+   "A parked scooter",
+   "A dustbin"
+  ],
+  "answer": 1,
+  "why": "It will be in the same place years later."
+ },
+ {
+  "unit": 5,
+  "topic": "Photography and video",
+  "note": "crime-scene-investigation/photographing-the-scene",
+  "q": "The correct order of photographs is",
+  "options": [
+   "Close-up, overall, mid-range",
+   "Mid-range, close-up, overall",
+   "Overall, mid-range, close-up",
+   "Close-up, mid-range, overall"
+  ],
+  "answer": 3,
+  "why": "It moves from the general to the particular."
+ },
+ {
+  "unit": 5,
+  "topic": "Photography and video",
+  "note": "crime-scene-investigation/photographing-the-scene",
+  "q": "A close-up is taken without a scale first in order to",
+  "options": [
+   "Save time",
+   "Reduce the light",
+   "Avoid the use of a tripod",
+   "Show that the scale hides nothing"
+  ],
+  "answer": 4,
+  "why": "The second photograph includes the scale."
+ },
+ {
+  "unit": 5,
+  "topic": "Photography and video",
+  "note": "crime-scene-investigation/photographing-the-scene",
+  "q": "A close-up of a wound is taken from one side at a slant. The main fault is that",
+  "options": [
+   "The shape and size are distorted",
+   "The colour is lost",
+   "The file is too large",
+   "The ISO is wrong"
+  ],
+  "answer": 1,
+  "why": "The camera should be at a right angle."
+ },
+ {
+  "unit": 5,
+  "topic": "Photography and video",
+  "note": "crime-scene-investigation/photographing-the-scene",
+  "q": "A blurred image taken at the scene should be",
+  "options": [
+   "Deleted at once",
+   "Kept, and recorded in the log",
+   "Edited until sharp",
+   "Given to the press"
+  ],
+  "answer": 2,
+  "why": "A missing number raises doubt."
+ },
+ {
+  "unit": 5,
+  "topic": "Photography and video",
+  "note": "crime-scene-investigation/camera-settings-and-lighting",
+  "q": "Which setting gives the deepest field of sharpness?",
+  "options": [
+   "f/2.8",
+   "f/4",
+   "f/8",
+   "f/16"
+  ],
+  "answer": 4,
+  "why": "A larger f-number means a smaller opening."
+ },
+ {
+  "unit": 5,
+  "topic": "Photography and video",
+  "note": "crime-scene-investigation/camera-settings-and-lighting",
+  "q": "The aperture is closed by one stop. To keep the same exposure, the shutter time must be",
+  "options": [
+   "Halved",
+   "Unchanged",
+   "Doubled",
+   "Made four times"
+  ],
+  "answer": 3,
+  "why": "One stop halves the light, so the time is doubled."
+ },
+ {
+  "unit": 5,
+  "topic": "Photography and video",
+  "note": "crime-scene-investigation/camera-settings-and-lighting",
+  "q": "A high ISO setting mainly increases",
+  "options": [
+   "Noise in the image",
+   "Depth of field",
+   "Sharpness",
+   "The size of the opening"
+  ],
+  "answer": 1,
+  "why": "The signal and its noise are amplified."
+ },
+ {
+  "unit": 5,
+  "topic": "Photography and video",
+  "note": "crime-scene-investigation/camera-settings-and-lighting",
+  "q": "Oblique light is chosen for indented writing because it",
+  "options": [
+   "Makes the ink glow",
+   "Throws shadows in the grooves",
+   "Passes through the paper",
+   "Removes the colour"
+  ],
+  "answer": 2,
+  "why": "The light comes from a low angle."
+ },
+ {
+  "unit": 5,
+  "topic": "Photography and video",
+  "note": "crime-scene-investigation/camera-settings-and-lighting",
+  "q": "The scale for a photograph of a shoe print in deep soil should be placed",
+  "options": [
+   "On the surface above the print",
+   "Inside the print",
+   "At the level of the bottom of the print",
+   "One metre away"
+  ],
+  "answer": 3,
+  "why": "Otherwise the measured size will be wrong."
+ },
+ {
+  "unit": 5,
+  "topic": "Photography and video",
+  "note": "crime-scene-investigation/videography-of-the-scene",
+  "q": "Videography of a scene should proceed from",
+  "options": [
+   "The body to the gate",
+   "The roof to the floor only",
+   "Any place, with frequent zoom",
+   "The outside to the inside"
+  ],
+  "answer": 4,
+  "why": "It follows the path of a person who enters."
+ },
+ {
+  "unit": 5,
+  "topic": "Photography and video",
+  "note": "crime-scene-investigation/videography-of-the-scene",
+  "q": "Assertion (A): Videography has made still photographs unnecessary. Reason (R): Video shows how the rooms are connected.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 4,
+  "why": "One frame of video has less detail, so photographs are still needed."
+ },
+ {
+  "unit": 5,
+  "topic": "Photography and video",
+  "note": "crime-scene-investigation/videography-of-the-scene",
+  "q": "Videography of the collection of evidence, with the visit of a forensic expert, is required by",
+  "options": [
+   "Section 162, BSA",
+   "Section 176(3), BNSS",
+   "Section 120, BNS",
+   "Section 35, BNSS"
+  ],
+  "answer": 2,
+  "why": "It applies to offences punishable with seven years or more."
+ },
+ {
+  "unit": 5,
+  "topic": "Admissibility",
+  "note": "crime-scene-investigation/scene-records-in-court",
+  "q": "In Tori Singh v. State of Uttar Pradesh, the Supreme Court dealt with",
+  "options": [
+   "The hash value of a video",
+   "The search of a vehicle",
+   "A mark on a police sketch map based on what witnesses said",
+   "A dying declaration"
+  ],
+  "answer": 3,
+  "why": "The mark amounted to a statement to the police."
+ },
+ {
+  "unit": 5,
+  "topic": "Admissibility",
+  "note": "crime-scene-investigation/scene-records-in-court",
+  "q": "A certified copy of a digital photograph is admitted under which section of the BSA?",
+  "options": [
+   "Section 22",
+   "Section 39",
+   "Section 63",
+   "Section 124"
+  ],
+  "answer": 3,
+  "why": "The certificate states the hash value."
+ },
+ {
+  "unit": 5,
+  "topic": "Admissibility",
+  "note": "crime-scene-investigation/scene-records-in-court",
+  "q": "In Arjun Panditrao Khotkar (2020), the Supreme Court held that the certificate for a copy of an electronic record is",
+  "options": [
+   "Mandatory",
+   "Optional",
+   "Needed only for video",
+   "Needed only in civil cases"
+  ],
+  "answer": 1,
+  "why": "It overruled the contrary view in Shafhi Mohammad."
+ },
+ {
+  "unit": 5,
+  "topic": "Admissibility",
+  "note": "crime-scene-investigation/scene-records-in-court",
+  "q": "How far a court believes a photograph that has been admitted is a question of",
+  "options": [
+   "Admissibility",
+   "Weight",
+   "Jurisdiction",
+   "Limitation"
+  ],
+  "answer": 2,
+  "why": "Admissibility is decided by law."
  }
 ]

@@ -173,23 +173,39 @@
   "topics": [
    {
     "name": "Meaning and types",
-    "notes": []
+    "notes": [
+     "crime-scene-investigation/what-is-a-scene-of-crime",
+     "crime-scene-investigation/types-of-crime-scenes"
+    ]
    },
    {
     "name": "Protection of the scene",
-    "notes": []
+    "notes": [
+     "crime-scene-investigation/first-officer-at-the-scene",
+     "crime-scene-investigation/protecting-the-scene"
+    ]
    },
    {
     "name": "Note taking and sketching",
-    "notes": []
+    "notes": [
+     "crime-scene-investigation/notes-at-the-scene",
+     "crime-scene-investigation/sketching-the-scene",
+     "crime-scene-investigation/measuring-the-scene"
+    ]
    },
    {
     "name": "Photography and videography",
-    "notes": []
+    "notes": [
+     "crime-scene-investigation/photographing-the-scene",
+     "crime-scene-investigation/camera-settings-and-lighting",
+     "crime-scene-investigation/videography-of-the-scene"
+    ]
    },
    {
     "name": "Admissibility in court",
-    "notes": []
+    "notes": [
+     "crime-scene-investigation/scene-records-in-court"
+    ]
    }
   ]
  },

@@ -30,6 +30,11 @@
     "note": "forensic-medicine/late-changes"
   },
   {
+    "term": "Admissibility",
+    "text": "Whether the law allows a piece of evidence to be placed before the court.",
+    "note": "crime-scene-investigation/scene-records-in-court"
+  },
+  {
     "term": "AGMUT cadre",
     "text": "The shared IPS cadre of Arunachal Pradesh, Goa, Mizoram and the Union Territories.",
     "note": "indian-police/union-territory-police"
@@ -88,6 +93,11 @@
     "term": "Base peak",
     "text": "The tallest peak in a mass spectrum, given the value 100%.",
     "note": "mass-spectrometry/reading-a-mass-spectrum"
+  },
+  {
+    "term": "Baseline",
+    "text": "A straight line between two fixed points, from which objects are measured.",
+    "note": "crime-scene-investigation/measuring-the-scene"
   },
   {
     "term": "Becke line",
@@ -175,6 +185,11 @@
     "note": "indian-police/organisation-of-state-police"
   },
   {
+    "term": "Common approach path",
+    "text": "The one marked route used by all who enter a scene.",
+    "note": "crime-scene-investigation/protecting-the-scene"
+  },
+  {
     "term": "Compliant confession",
     "text": "A false confession made to escape pressure or to gain a benefit.",
     "note": "police-science/false-confessions-and-deception"
@@ -210,6 +225,11 @@
     "note": "forensic-medicine/livor-mortis"
   },
   {
+    "term": "Contamination",
+    "text": "The addition of any material to a scene or an exhibit after the offence.",
+    "note": "crime-scene-investigation/protecting-the-scene"
+  },
+  {
     "term": "Contextual bias",
     "text": "Influence on an examination by information that is not needed for it.",
     "note": "introduction-to-forensic-science/ethics-and-responsibilities"
@@ -235,6 +255,11 @@
     "note": "introduction-to-forensic-science/what-is-forensic-science"
   },
   {
+    "term": "Cross projection",
+    "text": "A floor plan with the walls laid flat around it. Also called the exploded view.",
+    "note": "crime-scene-investigation/sketching-the-scene"
+  },
+  {
     "term": "Daroga",
     "text": "The paid officer in charge of a thana under the regulation of 1792.",
     "note": "indian-police/police-under-british-rule"
@@ -248,6 +273,11 @@
     "term": "Density gradient column",
     "text": "A tube of liquid whose density increases from top to bottom, used to compare small fragments.",
     "note": "glass/density"
+  },
+  {
+    "term": "Depth of field",
+    "text": "The distance in front of and behind the point of focus that appears sharp.",
+    "note": "crime-scene-investigation/camera-settings-and-lighting"
   },
   {
     "term": "Desolvation",
@@ -310,6 +340,21 @@
     "note": "mass-spectrometry/electron-ionisation"
   },
   {
+    "term": "Elevation",
+    "text": "A drawing of one vertical surface, seen from the front.",
+    "note": "crime-scene-investigation/sketching-the-scene"
+  },
+  {
+    "term": "Elimination sample",
+    "text": "A sample from a person who had lawful access, taken so that their traces can be set aside.",
+    "note": "crime-scene-investigation/protecting-the-scene"
+  },
+  {
+    "term": "Entry log",
+    "text": "The list of every person who enters and leaves a protected scene.",
+    "note": "crime-scene-investigation/protecting-the-scene"
+  },
+  {
     "term": "Exchange principle",
     "text": "Whenever two objects come into contact, traces pass between them. Associated with Locard.",
     "note": "introduction-to-forensic-science/principles-individuality-exchange-change"
@@ -318,6 +363,11 @@
     "term": "Expert witness",
     "text": "A person with special knowledge who may give an opinion in court.",
     "note": "introduction-to-forensic-science/ethics-and-responsibilities"
+  },
+  {
+    "term": "f-number",
+    "text": "The focal length of a lens divided by the diameter of its opening.",
+    "note": "crime-scene-investigation/camera-settings-and-lighting"
   },
   {
     "term": "Faujdar",
@@ -630,6 +680,11 @@
     "note": "forensic-biology/blood-and-its-components"
   },
   {
+    "term": "Polar coordinates",
+    "text": "A distance and an angle from one fixed point.",
+    "note": "crime-scene-investigation/measuring-the-scene"
+  },
+  {
     "term": "Police range",
     "text": "A group of districts under one senior officer, usually a DIG.",
     "note": "indian-police/ranks-and-the-police-range"
@@ -648,6 +703,11 @@
     "term": "Presumptive test",
     "text": "A quick test that shows a substance may be present and needs confirmation.",
     "note": "physical-evidence/searching-people-vehicles-and-hidden-traces"
+  },
+  {
+    "term": "Primary scene",
+    "text": "The place where the offence itself was committed.",
+    "note": "crime-scene-investigation/types-of-crime-scenes"
   },
   {
     "term": "Proficiency testing",
@@ -745,6 +805,16 @@
     "note": "forensic-medicine/rigor-mortis"
   },
   {
+    "term": "Rough sketch",
+    "text": "The measured drawing made by hand at the scene.",
+    "note": "crime-scene-investigation/sketching-the-scene"
+  },
+  {
+    "term": "Secondary scene",
+    "text": "A place other than the primary scene where evidence of the offence is found.",
+    "note": "crime-scene-investigation/types-of-crime-scenes"
+  },
+  {
     "term": "Secondary transfer",
     "text": "Transfer of a trace through an intermediate person or object.",
     "note": "introduction-to-forensic-science/principles-individuality-exchange-change"
@@ -773,6 +843,11 @@
     "term": "Sputtering",
     "text": "Removal of material from a surface struck by fast particles.",
     "note": "mass-spectrometry/fast-atom-bombardment"
+  },
+  {
+    "term": "Staged scene",
+    "text": "A scene that has been changed on purpose to mislead the investigation.",
+    "note": "crime-scene-investigation/types-of-crime-scenes"
   },
   {
     "term": "Standard addition",
@@ -838,6 +913,11 @@
     "term": "Transient evidence",
     "text": "Evidence that is temporary and easily changed or lost, such as an odour.",
     "note": "physical-evidence/types-of-physical-evidence"
+  },
+  {
+    "term": "Triangulation",
+    "text": "Fixing an object by its distances from two fixed points.",
+    "note": "crime-scene-investigation/measuring-the-scene"
   },
   {
     "term": "Tropylium ion",

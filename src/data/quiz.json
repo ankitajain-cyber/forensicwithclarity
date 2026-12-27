@@ -1037,5 +1037,65 @@
     "answer": 1,
     "why": "It is one of the four techniques of the cognitive interview.",
     "note": "police-science/the-cognitive-interview"
+  },
+  {
+    "q": "A crime scene sketch in which the walls are laid flat around the floor is called",
+    "options": [
+      "An elevation",
+      "A cross projection",
+      "A perspective",
+      "A baseline"
+    ],
+    "answer": 2,
+    "why": "The floor and the walls are seen on one sheet.",
+    "note": "crime-scene-investigation/sketching-the-scene"
+  },
+  {
+    "q": "Which photograph shows the position of an item in relation to a fixed object?",
+    "options": [
+      "Close-up",
+      "Overall",
+      "Mid-range",
+      "Macro"
+    ],
+    "answer": 3,
+    "why": "It includes a landmark near the item.",
+    "note": "crime-scene-investigation/photographing-the-scene"
+  },
+  {
+    "q": "The place where a body is left after a killing elsewhere is a",
+    "options": [
+      "Secondary scene",
+      "Primary scene",
+      "Microscopic scene",
+      "Digital scene"
+    ],
+    "answer": 1,
+    "why": "The act itself took place in another place.",
+    "note": "crime-scene-investigation/types-of-crime-scenes"
+  },
+  {
+    "q": "Fixing an object by its distance from two fixed points is called",
+    "options": [
+      "Polar measurement",
+      "Rectangular measurement",
+      "Pacing",
+      "Triangulation"
+    ],
+    "answer": 4,
+    "why": "The three points form a triangle.",
+    "note": "crime-scene-investigation/measuring-the-scene"
+  },
+  {
+    "q": "A shoe print in soil is best photographed with",
+    "options": [
+      "Oblique light",
+      "Transmitted light",
+      "Flash from the camera",
+      "No scale"
+    ],
+    "answer": 1,
+    "why": "Low light throws shadows into the pattern.",
+    "note": "crime-scene-investigation/camera-settings-and-lighting"
   }
 ]

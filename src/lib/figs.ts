@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -127,4 +127,16 @@ export const FIGS: Fig[] = [
   { id: 'ps-allowed', note: `${sci}interrogation-of-suspects`, after: 'what-is-not-allowed', title: 'Proper or improper?', text: 'Judge each act of the officer.' },
   { id: 'ps-false', note: `${sci}false-confessions-and-deception`, after: 'three-types-of-false-confession', title: 'Which type?', text: 'Name the type of false confession.' },
   { id: 'ps-proof', note: `${sci}law-of-interview-and-interrogation`, after: 'the-discovery-rule-an-example', title: 'What may be proved?', text: 'Mark the words that the court may hear.' },
+  { id: 'cs-tells', note: `${csi}what-is-a-scene-of-crime`, after: 'why-the-scene-is-important', title: 'What does it show?', text: 'Join each finding to what it may show.' },
+  { id: 'cs-type', note: `${csi}types-of-crime-scenes`, after: 'primary-and-secondary-scenes', title: 'Primary or secondary?', text: 'Classify each place.' },
+  { id: 'cs-first', note: `${csi}first-officer-at-the-scene`, after: 'duties-in-order', title: 'Put the duties in order', text: 'Place each duty where it belongs.' },
+  { id: 'cs-cordon', note: `${csi}protecting-the-scene`, after: 'fixing-the-boundary', title: 'Set the boundary', text: 'Move the tape and see which traces are saved.' },
+  { id: 'cs-note', note: `${csi}notes-at-the-scene`, after: 'observation-and-opinion', title: 'Observation or conclusion?', text: 'Judge each line of the notes.' },
+  { id: 'cs-fold', note: `${csi}sketching-the-scene`, after: 'the-four-views', title: 'Fold out a room', text: 'Turn a perspective view into a cross projection.' },
+  { id: 'cs-fix', note: `${csi}measuring-the-scene`, after: 'the-methods-compared', title: 'Find the object', text: 'Read the measurements and tap the place on the plan.' },
+  { id: 'cs-range', note: `${csi}photographing-the-scene`, after: 'the-three-ranges', title: 'Photograph the knife', text: 'Choose the range, then tilt the camera.' },
+  { id: 'cs-expose', note: `${csi}camera-settings-and-lighting`, after: 'aperture-and-depth-of-field', title: 'Set the camera', text: 'Get one photograph that is correctly lit and sharp throughout.' },
+  { id: 'cs-light', note: `${csi}camera-settings-and-lighting`, after: 'a-shoe-print-in-soil', title: 'Light the shoe print', text: 'Lower the light until the pattern appears.' },
+  { id: 'cs-video', note: `${csi}videography-of-the-scene`, after: 'good-practice', title: 'Keep or correct?', text: 'Judge each part of the recording.' },
+  { id: 'cs-court', note: `${csi}scene-records-in-court`, after: 'digital-photographs-and-video', title: 'Will it stand in court?', text: 'Decide which records are open to objection.' },
 ];

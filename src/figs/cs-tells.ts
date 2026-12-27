@@ -1,0 +1,2 @@
+import { pairs } from '../lib/games';
+export default (el: HTMLElement) => pairs(el, [['Five days of newspapers at the door', 'Time'], ['Two parallel drag marks', 'Movement of a body'], ['Marks of a lever on the frame', 'Method of entry'], ['A shoe print over a dry stain', 'Order of events'], ['A bus ticket under the bed', 'Presence of a person'], ['Unbroken dust on the window sill', 'A false statement of entry']], 'Select a finding, then what it may show.');

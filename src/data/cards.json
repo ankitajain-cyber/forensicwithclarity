@@ -2274,5 +2274,220 @@
         "a": "Eleven."
       }
     ]
+  },
+  {
+    "note": "crime-scene-investigation/what-is-a-scene-of-crime",
+    "cards": [
+      {
+        "q": "What is a scene of crime?",
+        "a": "Any place where an offence was committed, or where evidence connected with it may be found."
+      },
+      {
+        "q": "Name the six stages of scene work in order.",
+        "a": "Protect, survey, record, search, collect and pack, review and release."
+      },
+      {
+        "q": "What does corpus delicti mean?",
+        "a": "The facts that show that an offence was committed."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-investigation/types-of-crime-scenes",
+    "cards": [
+      {
+        "q": "What is a secondary scene?",
+        "a": "Any other place connected with the offence, where evidence is found."
+      },
+      {
+        "q": "What is a microscopic scene?",
+        "a": "The traces on a small surface, such as residue on a sleeve."
+      },
+      {
+        "q": "What is a staged scene?",
+        "a": "One that somebody has changed on purpose to mislead the investigation."
+      },
+      {
+        "q": "Which scene is worked first, indoor or outdoor?",
+        "a": "Outdoor, since weather and people can destroy its evidence."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-investigation/first-officer-at-the-scene",
+    "cards": [
+      {
+        "q": "What is the first duty of the first officer?",
+        "a": "To make the place safe and save life."
+      },
+      {
+        "q": "How is clothing with a stab hole cut?",
+        "a": "Around the hole, and not through it."
+      },
+      {
+        "q": "Name four transient conditions.",
+        "a": "Smell, temperature, wet marks, and the state of doors, lights and fans."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-investigation/protecting-the-scene",
+    "cards": [
+      {
+        "q": "Where is the boundary placed?",
+        "a": "Well beyond the farthest visible item of evidence."
+      },
+      {
+        "q": "What is a common approach path?",
+        "a": "One marked route for all who enter the scene."
+      },
+      {
+        "q": "What is the purpose of an entry log?",
+        "a": "To show who could have left or changed a trace."
+      },
+      {
+        "q": "What are elimination samples?",
+        "a": "Samples from persons with lawful access, so that their traces can be set aside."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-investigation/notes-at-the-scene",
+    "cards": [
+      {
+        "q": "What can notes record that a photograph cannot?",
+        "a": "Smell, sound, temperature, time and reasons."
+      },
+      {
+        "q": "How is an error in the notes corrected?",
+        "a": "It is struck out with one line, so that it can be read, and signed."
+      },
+      {
+        "q": "How should a red stain be described?",
+        "a": "As a reddish brown stain, and not as blood."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-investigation/sketching-the-scene",
+    "cards": [
+      {
+        "q": "Name the four views in sketching.",
+        "a": "Floor plan, elevation, cross projection and perspective."
+      },
+      {
+        "q": "What is a cross projection?",
+        "a": "The floor plan with the walls laid flat around it."
+      },
+      {
+        "q": "At 1 : 50, how long is a wall of 4 metres?",
+        "a": "8 centimetres."
+      },
+      {
+        "q": "Why is the rough sketch kept?",
+        "a": "It is the record made at the scene."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-investigation/measuring-the-scene",
+    "cards": [
+      {
+        "q": "What is triangulation?",
+        "a": "Fixing an object by its distance from two fixed points."
+      },
+      {
+        "q": "Where is the baseline method used?",
+        "a": "On roads, fields and long scenes."
+      },
+      {
+        "q": "Which method uses a distance and an angle?",
+        "a": "Polar coordinates."
+      },
+      {
+        "q": "Why is furniture not a fixed point?",
+        "a": "It can be moved."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-investigation/photographing-the-scene",
+    "cards": [
+      {
+        "q": "Name the three ranges.",
+        "a": "Overall, mid-range and close-up."
+      },
+      {
+        "q": "What is the purpose of a mid-range photograph?",
+        "a": "To show the position of the item near a fixed object."
+      },
+      {
+        "q": "At what angle is a close-up taken?",
+        "a": "At a right angle to the surface."
+      },
+      {
+        "q": "Why is no image deleted?",
+        "a": "A gap in the numbers would be questioned."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-investigation/camera-settings-and-lighting",
+    "cards": [
+      {
+        "q": "What does a larger f-number mean?",
+        "a": "A smaller opening and a deeper field."
+      },
+      {
+        "q": "Which light suits a shoe print in soil?",
+        "a": "Oblique light, from at least three sides."
+      },
+      {
+        "q": "What does one stop mean?",
+        "a": "A doubling or halving of the light."
+      },
+      {
+        "q": "What does luminol need from the camera?",
+        "a": "Darkness, a tripod and a long exposure."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-investigation/videography-of-the-scene",
+    "cards": [
+      {
+        "q": "When is video of the scene made?",
+        "a": "At the beginning, before markers and before the search."
+      },
+      {
+        "q": "Which section requires recording of search and seizure?",
+        "a": "Section 105 of the BNSS."
+      },
+      {
+        "q": "What must be stated when a recording stops?",
+        "a": "The reason and the time."
+      }
+    ]
+  },
+  {
+    "note": "crime-scene-investigation/scene-records-in-court",
+    "cards": [
+      {
+        "q": "What did Tori Singh decide?",
+        "a": "A mark on a police sketch based on what witnesses said is not admissible."
+      },
+      {
+        "q": "What is the difference between admissibility and weight?",
+        "a": "Admissibility is a question of law. Weight is how far the court believes the evidence."
+      },
+      {
+        "q": "What did Arjun Panditrao decide?",
+        "a": "The certificate is mandatory for a copy of an electronic record."
+      },
+      {
+        "q": "Who proves a photograph?",
+        "a": "Usually the photographer, who says that it is fair and accurate."
+      }
+    ]
   }
 ]
