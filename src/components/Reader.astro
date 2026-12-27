@@ -1,5 +1,5 @@
 ---
-/** The bar at the foot of a note: sections, position and hands-free scrolling. */
+/** The bar at the foot of a note. It moves through the cards, or through the full page with hands-free scrolling. */
 import { minutes } from '../lib/notes';
 import { worldAt } from '../lib/worlds';
 import glossary from '../data/glossary.json';
@@ -11,28 +11,32 @@ const terms = glossary.map((g) => [g.term, g.text, g.note && `notes/${g.note}` !
 ---
 <div data-world={world} class="print:hidden not-content" data-pagefind-ignore>
   <nav class="reader" aria-label="Sections of this note" data-min={minutes(entry.body)}>
-    <button type="button" data-play aria-label="Scroll at reading speed">Play</button><span class="now" data-now>0:00</span><span class="where" data-where></span>
+    <button type="button" class="deal" data-back>Back</button><button type="button" data-play aria-label="Scroll at reading speed">Play</button><span class="now" data-now>0:00</span><span class="where" data-where></span>
     <div class="track"><div class="base"></div><div class="fill"><i></i></div><div class="head"></div><ol>{h2.map((h) => <li><a href={`#${h.slug}`}><span>{h.text}</span></a></li>)}</ol></div>
+    <button type="button" class="deal" data-next>Next</button>
   </nav>
 </div>
 <div id="term" popover data-terms={JSON.stringify(terms)} data-base={base}></div>
 <script>
+  import { isDeck, mountDeck } from '../lib/deck';
   const bar = document.querySelector<HTMLElement>('.reader')!, body = document.querySelector<HTMLElement>('.sl-markdown-content')!;
   const $ = (s: string) => bar.querySelector<HTMLElement>(s)!, total = Number(bar.dataset.min) * 60, links = [...bar.querySelectorAll<HTMLAnchorElement>('li a')];
   const heads = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))!), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let top = 0, span = 1, playing = 0, last = 0, y = 0;
   const measure = () => {
+    if (isDeck()) return;
     const r = body.getBoundingClientRect(); top = r.top + scrollY - 90; span = Math.max(1, r.height - innerHeight + 160);
     links.forEach((a, i) => { const p = Math.min(1, Math.max(0, (heads[i].getBoundingClientRect().top + scrollY - top - 90) / span)); a.style.left = `${p * 100}%`; a.parentElement!.className = p > 0.7 ? 'end' : p < 0.2 ? 'start' : ''; }); draw();
   };
   const draw = () => {
+    if (isDeck()) return;
     const p = Math.min(1, Math.max(0, (scrollY - top) / span)); bar.style.setProperty('--p', String(p));
     const s = Math.round(p * total), t = (n: number) => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`; $('[data-now]').textContent = `${t(s)} / ${t(total)}`;
     let at = -1; heads.forEach((h, i) => { if (h.getBoundingClientRect().top < innerHeight * 0.4) at = i; });
     links.forEach((a, i) => (i === at ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'))); $('[data-where]').textContent = at < 0 ? '' : links[at].textContent;
   };
   addEventListener('scroll', draw, { passive: true }); addEventListener('resize', measure); new ResizeObserver(measure).observe(body); measure();
-  $('.track').addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) return; const r = $('.track').getBoundingClientRect(); scrollTo({ top: top + ((e.clientX - r.left) / r.width) * span, behavior: calm ? 'auto' : 'smooth' }); });
+  $('.track').addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) return; const r = $('.track').getBoundingClientRect(); if (isDeck()) return deck.to((e.clientX - r.left) / r.width); scrollTo({ top: top + ((e.clientX - r.left) / r.width) * span, behavior: calm ? 'auto' : 'smooth' }); });
   const play = $('[data-play]'), stop = () => { playing = 0; play.textContent = 'Play'; document.documentElement.style.scrollBehavior = ''; };
   const tick = (t: number) => { if (!playing) return; if (last) y += ((t - last) / 1000) * (span / total); last = t; scrollTo(0, y); if (y >= top + span) return stop(); playing = requestAnimationFrame(tick); };
   play.addEventListener('click', () => { if (playing) return stop(); document.documentElement.style.scrollBehavior = 'auto'; y = scrollY; last = 0; play.textContent = 'Pause'; playing = requestAnimationFrame(tick); });
@@ -62,4 +66,14 @@ const terms = glossary.map((g) => [g.term, g.text, g.note && `notes/${g.note}` !
     const t = texts[i], m = re.exec(t.data)!, rest = t.splitText(m.index), b = document.createElement('button'); const after = rest.splitText(m[0].length); b.type = 'button'; b.className = 'term'; b.textContent = m[0]; rest.replaceWith(b); texts.splice(i, 1, t, after);
     b.addEventListener('click', () => { const s = document.createElement('strong'); s.textContent = name; pop.replaceChildren(s, text); if (note) { const a = document.createElement('a'); a.href = `${pop.dataset.base}notes/${note}/`; a.textContent = 'Read the note'; pop.append(' ', a); } pop.showPopover(); const r = b.getBoundingClientRect(); pop.style.left = `${Math.max(16, Math.min(r.left, innerWidth - pop.offsetWidth - 16)) + scrollX}px`; pop.style.top = `${r.bottom + 8 + scrollY}px`; });
   }
+
+  const back = $('[data-back]') as HTMLButtonElement, next = $('[data-next]') as HTMLButtonElement, onward = document.querySelector<HTMLAnchorElement>('a[rel="next"]');
+  const deck = mountDeck(body, (p, now, title, sec) => {
+    bar.classList.toggle('cards', p >= 0); if (p < 0) { stop(); return measure(); } stop();
+    bar.style.setProperty('--p', String(p)); $('[data-now]').textContent = now; $('[data-where]').textContent = title;
+    queueMicrotask(() => { back.disabled = deck.first(); next.textContent = deck.last() ? (onward ? 'Next note' : 'Start again') : 'Next';
+      links.forEach((a, i) => { const q = deck.pos(heads[i].id); a.style.left = `${q * 100}%`; a.parentElement!.className = q > 0.7 ? 'end' : q < 0.2 ? 'start' : ''; if (links[i].textContent === sec) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); }); });
+  });
+  back.addEventListener('click', () => deck.step(-1)); next.addEventListener('click', () => { if (!deck.last()) deck.step(1); else if (onward) location.href = onward.href; else deck.to(0); });
+  links.forEach((a, i) => a.addEventListener('click', (e) => { if (isDeck()) { e.preventDefault(); deck.goTo(heads[i].id); } }));
 </script>

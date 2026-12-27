@@ -1,0 +1,15 @@
+import { btn, clamp, h, say, svg } from '../lib/ui';
+import { shatter } from '../lib/glass';
+export default function (el: HTMLElement) {
+  let x = 0, y = 0, done = false;
+  const d = svg('0 0 700 460', 'A pane whose centre has fallen out. Hackle marks remain on the outer cracks.', '<defs><mask id="gone" maskUnits="userSpaceOnUse" x="0" y="0" width="700" height="460"><rect width="700" height="460" fill="#fff"/><path data-m fill="#000"/></mask></defs><rect class="void" width="700" height="460"/><g mask="url(#gone)"><rect class="gl" width="700" height="460"/><path class="crack" data-r/></g><g data-h class="hack"></g><path data-back class="trace"/><g data-p></g>', 'pane hot'), v = d.querySelector('svg')!, $ = (k: string) => v.querySelector(`[data-${k}]`)!, big = h('p', { class: 'big', role: 'status' }), s = say(), next = btn('Another pane', () => ask());
+  const ask = () => {
+    done = false; x = 210 + Math.random() * 280; y = 150 + Math.random() * 160; const b = shatter(Math.floor(Math.random() * 1e8), x, y, 700, 460, 8, 0.012); $('r').setAttribute('d', b.radial);
+    const c = [350 + (x - 350) * 0.35, 230 + (y - 230) * 0.35], n = 11; $('m').setAttribute('d', Array.from({ length: n }, (_, i) => { const a = (i / n) * 6.283, r = 158 + ((i * 37) % 5) * 13; return `${i ? 'L' : 'M'}${c[0] + Math.cos(a) * r * 1.28} ${c[1] + Math.sin(a) * r}`; }).join('') + 'Z');
+    $('h').innerHTML = b.rays.map((r) => { const e = r[4], a = Math.atan2(e[1] - y, e[0] - x), L = Math.hypot(e[0] - x, e[1] - y), far = L - 34; if (Math.hypot((x + Math.cos(a) * far - c[0]) / 1.28, y + Math.sin(a) * far - c[1]) < 190) return ''; const deg = (a * 180) / Math.PI; return `<g transform="translate(${x + Math.cos(a) * far} ${y + Math.sin(a) * far}) rotate(${deg})"><path d="M-20-7h30M-24 0h40M-20 7h30M8-9l12 9-12 9"/></g>`; }).join('');
+    $('back').setAttribute('d', ''); $('p').innerHTML = ''; big.textContent = 'Where was it struck?'; s.textContent = 'The marks run along each crack and point away from its origin. Follow them backwards.'; next.hidden = true; d.dataset.x = String(Math.round(x)); d.dataset.y = String(Math.round(y));
+    $('back').setAttribute('data-d', b.rays.map((r) => `M${r[4]}L${x} ${y}`).join(''));
+  };
+  v.addEventListener('click', (e) => { if (done) return; done = true; const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(v.getScreenCTM()!.inverse()), px = clamp(p.x, 0, 700), py = clamp(p.y, 0, 460), off = Math.hypot(px - x, py - y); $('back').setAttribute('d', $('back').getAttribute('data-d')!); $('p').innerHTML = `<path class="aimx" d="M${px - 16} ${py}h32M${px} ${py - 16}v32"/><circle class="true" cx="${x}" cy="${y}" r="13"/>`; big.textContent = off < 30 ? 'Exactly there' : off < 75 ? 'Close' : 'Some way off'; s.textContent = off < 30 ? 'All the cracks lead back to the point you chose.' : 'The cracks lead back to the yellow point. Extend two of them and note where they cross.'; next.hidden = false; });
+  el.append(h('div', { class: 'two' }, d, h('div', { class: 'side' }, big, s, next))); ask();
+}

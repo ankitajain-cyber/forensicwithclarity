@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -42,4 +42,13 @@ export const FIGS: Fig[] = [
   { id: 'lip-develop', note: `${lip}developing-lip-prints`, after: 'choosing-a-method', title: 'Develop the print', text: 'A latent print lies on this surface. Choose a method, then brush over it.' },
   { id: 'lip-features', note: `${lip}comparison-and-court`, after: 'individual-features', title: 'Find the feature', text: 'Select the symbol that matches the name.' },
   { id: 'lip-overlay', note: `${lip}comparison-and-court`, after: 'comparing-two-prints', title: 'Whose lips touched the glass?', text: 'Align each reference print with the questioned print before you decide.' },
+  { id: 'glass-mix', note: `${gla}types-of-glass`, after: 'colouring-agents', title: 'Add it to the melt', text: 'Choose an additive and hold the bottle to the light.' },
+  { id: 'glass-which', note: `${gla}types-of-glass`, after: 'bullet-resistant-glass', title: 'Which glass is it?', text: 'Name the glass from what is seen at the scene.' },
+  { id: 'glass-pack', note: `${gla}collecting-glass`, after: 'collection', title: 'Is this done correctly?', text: 'Judge each step taken with the glass.' },
+  { id: 'glass-break', note: `${gla}fractures`, after: 'the-two-compared', title: 'Break the window', text: 'Tap the pane to choose the point of impact, then raise the force.' },
+  { id: 'glass-side', note: `${gla}fractures`, after: 'the-3r-rule', title: 'Which side was struck?', text: 'Read the rib marks on the broken edge.' },
+  { id: 'glass-hackle', note: `${gla}rib-and-hackle-marks`, after: 'hackle-marks', title: 'Trace the cracks back', text: 'The centre of the pane is missing. Tap where the blow fell.' },
+  { id: 'glass-order', note: `${gla}bullet-holes`, after: 'order-of-impacts', title: 'Which shot came first?', text: 'Look at where each crack ends, then select the holes in order.' },
+  { id: 'glass-float', note: `${gla}density`, after: 'flotation-method', title: 'Match the density', text: 'Adjust the liquid until the control fragment C stays suspended.' },
+  { id: 'glass-becke', note: `${gla}refractive-index-and-elements`, after: 'grim', title: 'Make the glass disappear', text: 'Heat the oil until the Becke line vanishes.' },
 ];

@@ -355,5 +355,152 @@
         "a": "Pressure and the position of the mouth change the pattern."
       }
     ]
+  },
+  {
+    "note": "glass/types-of-glass",
+    "cards": [
+      {
+        "q": "Why does glass have no sharp melting point?",
+        "a": "It is amorphous, so it softens over a range of temperature."
+      },
+      {
+        "q": "What causes the green tint of soda-lime glass?",
+        "a": "Iron, an impurity in the sand."
+      },
+      {
+        "q": "Which oxide is added to make borosilicate glass?",
+        "a": "Boron oxide, about 10 to 15%."
+      },
+      {
+        "q": "How does tempered glass break?",
+        "a": "Into small dice, not shards."
+      },
+      {
+        "q": "Which plastic film is used in laminated glass?",
+        "a": "Polyvinyl butyral."
+      }
+    ]
+  },
+  {
+    "note": "glass/collecting-glass",
+    "cards": [
+      {
+        "q": "How should clothing be packed when it may carry glass?",
+        "a": "Whole, with each item wrapped separately in paper."
+      },
+      {
+        "q": "Which examination alone can individualise glass?",
+        "a": "A physical match of the broken edges."
+      },
+      {
+        "q": "Why is the Mohs scale of little use with glass?",
+        "a": "Nearly all glass lies between 5 and 6."
+      },
+      {
+        "q": "Under which two lights is the colour of glass compared?",
+        "a": "Incandescent and fluorescent."
+      }
+    ]
+  },
+  {
+    "note": "glass/fractures",
+    "cards": [
+      {
+        "q": "Which fractures form first?",
+        "a": "Radial fractures."
+      },
+      {
+        "q": "On which side do radial cracks begin?",
+        "a": "The side opposite the force."
+      },
+      {
+        "q": "On which side do concentric cracks begin?",
+        "a": "The same side as the force."
+      },
+      {
+        "q": "State the 3R rule.",
+        "a": "Radial cracks give rib marks that make right angles on the reverse side from the impact."
+      },
+      {
+        "q": "Name three exceptions to the 3R rule.",
+        "a": "Any three of: tempered glass, laminated glass, small tightly held windows, and glass broken by heat or explosion."
+      }
+    ]
+  },
+  {
+    "note": "glass/rib-and-hackle-marks",
+    "cards": [
+      {
+        "q": "By what other name are rib marks taught?",
+        "a": "Wallner lines, or conchoidal lines."
+      },
+      {
+        "q": "How do hackle marks lie in relation to the crack?",
+        "a": "Parallel to the direction in which it travelled."
+      },
+      {
+        "q": "How is the point of impact found from hackle marks?",
+        "a": "By following them backwards."
+      }
+    ]
+  },
+  {
+    "note": "glass/bullet-holes",
+    "cards": [
+      {
+        "q": "Which side of a bullet hole in glass is wider?",
+        "a": "The exit side."
+      },
+      {
+        "q": "What happens to the hole as the velocity of the bullet rises?",
+        "a": "It becomes smaller and more regular."
+      },
+      {
+        "q": "The cracks of hole B stop at the cracks of hole A. Which came first?",
+        "a": "Hole A."
+      }
+    ]
+  },
+  {
+    "note": "glass/density",
+    "cards": [
+      {
+        "q": "What does a fragment do when its density equals that of the liquid?",
+        "a": "It stays suspended."
+      },
+      {
+        "q": "Why is density called an intensive property?",
+        "a": "It does not depend on the size of the fragment."
+      },
+      {
+        "q": "Name a pair of liquids used in glass density work.",
+        "a": "Bromoform and bromobenzene."
+      },
+      {
+        "q": "Two fragments agree in density. What may be concluded?",
+        "a": "Only that a common source cannot be excluded."
+      }
+    ]
+  },
+  {
+    "note": "glass/refractive-index-and-elements",
+    "cards": [
+      {
+        "q": "What is the Becke line?",
+        "a": "A bright halo at the edge of a fragment placed in a liquid of different refractive index."
+      },
+      {
+        "q": "As focus is raised the line moves into the glass. What does this mean?",
+        "a": "The glass has the higher refractive index."
+      },
+      {
+        "q": "Expand GRIM.",
+        "a": "Glass Refractive Index Measurement."
+      },
+      {
+        "q": "Which oxides raise the refractive index?",
+        "a": "Heavy oxides, such as those of lead, barium, titanium and zinc."
+      }
+    ]
   }
 ]

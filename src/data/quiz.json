@@ -417,5 +417,49 @@
     ],
     "answer": 2,
     "why": "Fischer described the furrows in 1902. Locard recommended their use in 1932."
+  },
+  {
+    "q": "Radial cracks in a window begin on which surface?",
+    "options": [
+      "The surface that was struck",
+      "The surface opposite the force",
+      "Both surfaces at once",
+      "The edge of the pane"
+    ],
+    "answer": 2,
+    "why": "The far surface is stretched by the blow, and glass is weakest in tension."
+  },
+  {
+    "q": "The cracks from bullet hole B end at the cracks from bullet hole A. What follows?",
+    "options": [
+      "B was fired first",
+      "A was fired first",
+      "They were fired together",
+      "The order cannot be known"
+    ],
+    "answer": 2,
+    "why": "A crack stops when it reaches an existing crack, so A was already there."
+  },
+  {
+    "q": "A glass fragment stays suspended in a liquid. What does this show?",
+    "options": [
+      "The refractive indices are equal",
+      "The glass is tempered",
+      "The densities are equal",
+      "The fragment is contaminated"
+    ],
+    "answer": 3,
+    "why": "A fragment neither sinks nor floats when its density equals that of the liquid."
+  },
+  {
+    "q": "Which glass breaks into small dice?",
+    "options": [
+      "Float glass",
+      "Lead glass",
+      "Laminated glass",
+      "Tempered glass"
+    ],
+    "answer": 4,
+    "why": "The locked-in stress of tempered glass is released through the whole sheet at once."
   }
 ]

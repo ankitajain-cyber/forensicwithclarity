@@ -1,0 +1,29 @@
+---
+/** The glass subject: a pane that breaks where it is struck, with a note for every piece. */
+import { base } from '../lib/notes';
+import { shatter } from '../lib/glass';
+const { notes } = Astro.props;
+const b = shatter(12, 430, 300, 1000, 640, notes.length);
+---
+<div class="glass not-content" data-glass={notes.length}>
+  <div class="pane">
+    <svg viewBox="0 0 1000 640" role="img" aria-label="A window pane, broken into one piece for each note"><g data-shards>{b.shards.map((d, i) => <path d={d} data-i={i} />)}</g><path class="ring" data-rings d={b.rings} /><path class="crack" data-radial d={b.radial} /><g data-nums aria-hidden="true">{b.mids.map(([x, y], i) => <text x={x} y={y + 26}>{i + 1}</text>)}</g></svg>
+    <p>Strike the glass anywhere.</p>
+  </div>
+  <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id} data-i={i}><b aria-hidden="true">{i + 1}</b><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  import { shatter } from '../lib/glass';
+  document.querySelectorAll<HTMLElement>('[data-glass]').forEach((box) => {
+    const svg = box.querySelector('svg')!, $ = (s: string) => svg.querySelector<SVGElement>(`[data-${s}]`)!, n = Number(box.dataset.glass), calm = matchMedia('(prefers-reduced-motion: reduce)').matches; let seed = 12;
+    const light = (i?: string) => box.querySelectorAll<HTMLElement>('[data-i]').forEach((e) => e.classList.toggle('on', e.dataset.i === i));
+    box.addEventListener('pointerover', (e) => light((e.target as HTMLElement).closest<HTMLElement>('[data-i]')?.dataset.i)); box.addEventListener('pointerleave', () => light());
+    box.querySelectorAll<HTMLElement>('a').forEach((a) => { a.addEventListener('focus', () => light(a.dataset.i)); a.addEventListener('blur', () => light()); });
+    svg.addEventListener('click', (e) => {
+      const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM()!.inverse()), b = shatter(++seed, Math.max(90, Math.min(910, p.x)), Math.max(80, Math.min(560, p.y)), 1000, 640, n);
+      $('shards').querySelectorAll('path').forEach((s, i) => s.setAttribute('d', b.shards[i])); $('radial').setAttribute('d', b.radial); $('rings').setAttribute('d', b.rings);
+      $('nums').querySelectorAll('text').forEach((t, i) => { t.setAttribute('x', String(b.mids[i][0])); t.setAttribute('y', String(b.mids[i][1] + 26)); });
+      if (calm) return; const r = $('radial') as SVGPathElement, L = 4200; r.animate([{ strokeDasharray: `0 ${L}` }, { strokeDasharray: `${L} 0` }], { duration: 260, easing: 'ease-out' }); $('rings').animate([{ opacity: 0 }, { opacity: 0, offset: 0.5 }, { opacity: 1 }], { duration: 420 }); svg.animate([{ transform: 'translate(3px,-2px)' }, { transform: 'translate(-3px,2px)' }, { transform: 'none' }], { duration: 120 });
+    });
+  });
+</script>

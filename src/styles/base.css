@@ -106,3 +106,8 @@ main, .main-pane main { padding-bottom: 0 !important; } body:has(.bare) .ground 
 .title-art.lipart { inset: auto 0 0 auto; width: min(48%, 48rem); height: auto; aspect-ratio: 1000 / 560; top: 50%; translate: -2% -50%; rotate: -5deg; } .title[data-world='lips'] :is(.lede, .meta) { max-width: 31rem; } .title[data-world='lips'] h1 { max-width: 12ch; font-size: clamp(2.3rem, 5.6vw, 4.4rem); }
 @media (min-width: 50.01rem) and (max-width: 74rem) { .title-art.lipart { opacity: 0.3; } }
 @media (max-width: 50rem) { .title-art.lipart { top: auto; bottom: 0.4rem; width: 19rem; height: auto; translate: 0.6rem 0; } }
+html:has([data-world='glass']) { --field: #1b3fd1; --field-ink: #ffffff; --field-2: #0a1c66; --bg: #eef3ff; --ink: #0a1440; --accent: #1b3fd1; --soft: #d8e3ff; --title-width: 88%; --title-weight: 820; }
+html[data-theme='dark']:has([data-world='glass']) { --field: #16318f; --field-ink: #eef3ff; --field-2: #060f3a; --bg: #070c22; --sheet: #101838; --ink: #e6ecff; --accent: #9db8ff; --soft: #1b2757; }
+.glassart path, .glass .pane path { fill: #fff; } .glassart .s0 { fill-opacity: 0.05; } .glassart .s1 { fill-opacity: 0.17; } .glassart .s2 { fill-opacity: 0.1; } .glassart .s3 { fill-opacity: 0.24; } .glassart :is(.crack, .ring) { fill: none; stroke: #fff; stroke-width: 3; } .glassart .ring { stroke-width: 2; opacity: 0.8; }
+.title-art.glassart { left: auto; width: 52%; -webkit-mask: linear-gradient(90deg, transparent, #000 45%); mask: linear-gradient(90deg, transparent, #000 45%); } .title[data-world='glass'] :is(h1, .lede, .meta) { max-width: 34rem; }
+@media (max-width: 50rem) { .title-art.glassart { width: 100%; -webkit-mask: linear-gradient(transparent, #000 35%); mask: linear-gradient(transparent, #000 35%); } }

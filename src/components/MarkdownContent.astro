@@ -2,6 +2,7 @@
 import '@astrojs/starlight/style/markdown.css';
 import { FIGS } from '../lib/figs';
 const id = Astro.locals.starlightRoute.entry.id.replace(/^notes\//, '');
+const isNote = /^notes\/[^/]+\/[^/]+$/.test(Astro.locals.starlightRoute.entry.id);
 const figs = FIGS.filter((f) => f.note === id);
 let html = await Astro.slots.render('default');
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -16,6 +17,7 @@ for (const f of figs) {
   if (f.instead) html = html.replace(new RegExp(`<img(?=[^>]*(?:${f.instead}))`), '<img data-print');
 }
 ---
+{isNote && <script is:inline>try { document.documentElement.dataset.view = JSON.parse(localStorage.getItem('fwc-view') || '"cards"') === 'page' ? 'page' : 'cards'; } catch { document.documentElement.dataset.view = 'cards'; }</script>}
 <div class="sl-markdown-content" set:html={html} />
 {figs.length > 0 && <script>
   const all = import.meta.glob<{ default: (el: HTMLElement) => void }>('../figs/*.ts');

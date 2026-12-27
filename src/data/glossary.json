@@ -30,6 +30,11 @@
     "note": "forensic-medicine/decomposition"
   },
   {
+    "term": "Becke line",
+    "text": "A bright halo at the edge of a fragment in a liquid of different refractive index.",
+    "note": "glass/refractive-index-and-elements"
+  },
+  {
     "term": "Blanching",
     "text": "Fading of staining when pressed, seen before livor is fixed.",
     "note": "forensic-medicine/livor-mortis"
@@ -70,6 +75,11 @@
     "note": "forensic-medicine/death"
   },
   {
+    "term": "Concentric fracture",
+    "text": "A crack that forms a rough circle around the point of impact.",
+    "note": "glass/fractures"
+  },
+  {
     "term": "Contact pallor",
     "text": "Pale areas in staining where the body pressed against a surface.",
     "note": "forensic-medicine/livor-mortis"
@@ -83,6 +93,11 @@
     "term": "Degloving",
     "text": "Skin peeling off the hand like a glove during decomposition.",
     "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Density gradient column",
+    "text": "A tube of liquid whose density increases from top to bottom, used to compare small fragments.",
+    "note": "glass/density"
   },
   {
     "term": "Dying declaration",
@@ -103,6 +118,11 @@
     "term": "Gastromalacia",
     "text": "Softening of the stomach wall by digestive juices after death.",
     "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Hackle marks",
+    "text": "Lines on a broken edge, parallel to the direction in which the crack travelled.",
+    "note": "glass/rib-and-hackle-marks"
   },
   {
     "term": "Haemoglobin",
@@ -215,6 +235,21 @@
     "note": "forensic-medicine/decomposition"
   },
   {
+    "term": "Radial fracture",
+    "text": "A crack that runs outward from the point of impact.",
+    "note": "glass/fractures"
+  },
+  {
+    "term": "Refractive index",
+    "text": "The ratio of the speed of light in a vacuum to its speed in a material.",
+    "note": "glass/refractive-index-and-elements"
+  },
+  {
+    "term": "Rib marks",
+    "text": "Curved ridges on a broken glass edge, which meet one face at a right angle.",
+    "note": "glass/rib-and-hackle-marks"
+  },
+  {
     "term": "Rigor mortis",
     "text": "Stiffening of the muscles after death.",
     "note": "forensic-medicine/rigor-mortis"
@@ -253,6 +288,11 @@
     "term": "Tache noire",
     "text": "Dark patches on the white of the eye when the eyes stay open after death.",
     "note": "forensic-medicine/signs-of-death"
+  },
+  {
+    "term": "Tempered glass",
+    "text": "Safety glass with compressed surfaces, which breaks into dice.",
+    "note": "glass/types-of-glass"
   },
   {
     "term": "Vermilion",

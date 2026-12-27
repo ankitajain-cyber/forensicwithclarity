@@ -48,5 +48,10 @@
     "name": "Lip Prints",
     "text": "Cheiloscopy: the grooves of the lips, their classification and development, and their value as evidence.",
     "art": "lips"
+  },
+  {
+    "name": "Glass",
+    "text": "Glass as evidence: its types, how it breaks, which side was struck, and whether two fragments could share a source.",
+    "art": "glass"
   }
 ]
