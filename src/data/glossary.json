@@ -10,6 +10,11 @@
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
   },
   {
+    "term": "Accelerant",
+    "text": "A substance, often a petroleum product, used to start or spread a fire.",
+    "note": "physical-evidence/common-physical-evidence"
+  },
+  {
     "term": "Accreditation",
     "text": "Recognition by an independent body that a laboratory is competent. In India, NABL.",
     "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
@@ -48,6 +53,11 @@
     "term": "Asphyxia",
     "text": "A mode of death in which the lungs or breathing fail first.",
     "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Associative evidence",
+    "text": "An item that links a person with a scene or with another person.",
+    "note": "physical-evidence/types-of-physical-evidence"
   },
   {
     "term": "Atomiser",
@@ -102,7 +112,7 @@
   {
     "term": "Chain of custody",
     "text": "The record of everyone who handled an item of evidence, and when.",
-    "note": "forensic-medicine/introduction"
+    "note": "physical-evidence/chain-of-custody"
   },
   {
     "term": "Cheiloscopy",
@@ -113,6 +123,11 @@
     "term": "Chopper",
     "text": "A rotating shutter that breaks the light of the lamp into pulses.",
     "note": "atomic-absorption-spectroscopy/instrument-and-chopper"
+  },
+  {
+    "term": "Class characteristics",
+    "text": "Features shared by a group of objects, produced by design, manufacture or type.",
+    "note": "physical-evidence/class-characteristics"
   },
   {
     "term": "Coma",
@@ -128,6 +143,11 @@
     "term": "Conchoidal",
     "text": "Curved and ridged like a shell; the typical fracture of glass.",
     "note": "glass/examining-glass"
+  },
+  {
+    "term": "Conditional evidence",
+    "text": "A state produced by an event or action, such as a light left on.",
+    "note": "physical-evidence/types-of-physical-evidence"
   },
   {
     "term": "Contact pallor",
@@ -260,6 +280,11 @@
     "note": "atomic-absorption-spectroscopy/graphite-furnace-hydride-and-cold-vapour"
   },
   {
+    "term": "Grid search",
+    "text": "A line search carried out twice, the second time at a right angle to the first.",
+    "note": "physical-evidence/search-methods"
+  },
+  {
     "term": "Ground state",
     "text": "The lowest energy state of an atom.",
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
@@ -298,6 +323,11 @@
     "term": "Hydride generation",
     "text": "Conversion of elements such as arsenic into a gas before measurement.",
     "note": "atomic-absorption-spectroscopy/graphite-furnace-hydride-and-cold-vapour"
+  },
+  {
+    "term": "Individual characteristics",
+    "text": "Features arising by chance that point to a single source.",
+    "note": "physical-evidence/individual-characteristics"
   },
   {
     "term": "Individualisation",
@@ -353,6 +383,11 @@
     "term": "MALDI",
     "text": "Matrix-assisted laser desorption ionisation.",
     "note": "mass-spectrometry/maldi"
+  },
+  {
+    "term": "Malkhana",
+    "text": "The store of a police station, where seized property is kept.",
+    "note": "physical-evidence/chain-of-custody"
   },
   {
     "term": "Manner of death",
@@ -420,6 +455,11 @@
     "note": "forensic-medicine/rigor-mortis"
   },
   {
+    "term": "Oblique light",
+    "text": "Light held low from the side, which brings out relief by shadow.",
+    "note": "physical-evidence/searching-people-vehicles-and-hidden-traces"
+  },
+  {
     "term": "Oscillator strength",
     "text": "A measure of how strongly an atom absorbs at a given line.",
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
@@ -440,6 +480,11 @@
     "note": "atomic-absorption-spectroscopy/monochromator-and-detector"
   },
   {
+    "term": "Physical match",
+    "text": "A fit between broken or torn pieces that shows they were once one object.",
+    "note": "physical-evidence/individual-characteristics"
+  },
+  {
     "term": "Plasma",
     "text": "The straw-coloured liquid part of blood.",
     "note": "forensic-biology/blood-and-its-components"
@@ -453,6 +498,11 @@
     "term": "Postmortem caloricity",
     "text": "A rise in body temperature for a while after death.",
     "note": "forensic-medicine/algor-mortis"
+  },
+  {
+    "term": "Presumptive test",
+    "text": "A quick test that shows a substance may be present and needs confirmation.",
+    "note": "physical-evidence/searching-people-vehicles-and-hidden-traces"
   },
   {
     "term": "Proficiency testing",
@@ -575,6 +625,16 @@
     "note": "atomic-absorption-spectroscopy/measurement-and-calibration"
   },
   {
+    "term": "Subclass characteristics",
+    "text": "Features shared by a few objects made in succession by the same tool.",
+    "note": "physical-evidence/class-characteristics"
+  },
+  {
+    "term": "Substrate control",
+    "text": "A sample of the unstained surface close to a stain or deposit.",
+    "note": "physical-evidence/collecting-and-packing"
+  },
+  {
     "term": "Sulphhaemoglobin",
     "text": "The green pigment formed from hydrogen sulphide and haemoglobin.",
     "note": "forensic-medicine/decomposition"
@@ -618,6 +678,11 @@
     "term": "Trace elements",
     "text": "Elements present in very small amounts, usually not controlled by the maker.",
     "note": "glass/elemental-analysis"
+  },
+  {
+    "term": "Transient evidence",
+    "text": "Evidence that is temporary and easily changed or lost, such as an odour.",
+    "note": "physical-evidence/types-of-physical-evidence"
   },
   {
     "term": "Tropylium ion",

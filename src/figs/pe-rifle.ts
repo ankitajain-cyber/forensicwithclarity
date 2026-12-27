@@ -1,0 +1,9 @@
+import { btn, h, say } from '../lib/ui';
+const Q = ['9 mm', '6', 'Right'], G: [string, string, string, string][] = [['A', '9 mm', '6', 'Right'], ['B', '7.65 mm', '6', 'Right'], ['C', '9 mm', '6', 'Left'], ['D', '9 mm', '4', 'Right'], ['E', '9 mm', '6', 'Right']], F = ['Calibre', 'Grooves', 'Twist'];
+export default function (el: HTMLElement) {
+  const s = say(), list = h('div', { class: 'guns' }), check = btn('Check', () => done()), again = btn('Start again', () => draw());
+  const card = (t: string, v: string[]) => [h('strong', {}, t), ...v.map((x, i) => h('span', {}, h('small', {}, F[i]), x))];
+  const draw = () => { list.replaceChildren(...G.map(([n, ...v]) => h('button', { type: 'button', 'data-g': n, 'aria-pressed': 'false', onclick: (e: Event) => { const b = e.currentTarget as HTMLElement; b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); } }, card(`Weapon ${n}`, v)))); s.textContent = 'Select every weapon that can be excluded.'; check.hidden = false; again.hidden = true; };
+  const done = () => { let bad = 0; const why: string[] = []; list.querySelectorAll('button').forEach((b, k) => { const v = G[k].slice(1), i = v.findIndex((x, j) => x !== Q[j]), off = i >= 0, said = b.getAttribute('aria-pressed') === 'true'; b.disabled = true; b.classList.add(off ? 'out' : 'in'); if (off !== said) bad++; if (off) why.push(`${G[k][0]} differs in ${F[i].toLowerCase()}`); }); s.replaceChildren(h('strong', {}, bad ? `${bad} placed wrongly. ` : 'Correct. '), `${why.join(', ')}. A and E remain possible. Class characteristics cannot separate them, so both are test-fired and the striations are compared.`); check.hidden = true; again.hidden = false; again.focus({ preventScroll: true }); };
+  el.append(h('div', { class: 'guns q' }, h('div', {}, card('Bullet from the wall', Q))), list, s, check, again); draw();
+}

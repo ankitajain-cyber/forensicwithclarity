@@ -698,5 +698,705 @@
   ],
   "answer": 1,
   "why": "Information that the examination did not need has influenced the result."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/what-is-physical-evidence",
+  "q": "Which of the following is physical evidence?",
+  "options": [
+   "A tyre impression in mud",
+   "A confession made to a Magistrate",
+   "The statement of an eyewitness",
+   "The opinion of an expert"
+  ],
+  "answer": 1,
+  "why": "An impression can be recorded, cast and examined."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/what-is-physical-evidence",
+  "q": "Section 2(1)(e) of the BSA, 2023 describes evidence as",
+  "options": [
+   "Real and hearsay",
+   "Oral and documentary",
+   "Class and individual",
+   "Direct and circumstantial"
+  ],
+  "answer": 2,
+  "why": "It covers statements of witnesses and documents, including electronic records."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/what-is-physical-evidence",
+  "q": "The court may require a material thing to be produced for inspection under the second proviso to which section of the BSA?",
+  "options": [
+   "Section 39",
+   "Section 63",
+   "Section 55",
+   "Section 26"
+  ],
+  "answer": 3,
+  "why": "The proviso applies when oral evidence refers to the existence or condition of a material thing."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/what-is-physical-evidence",
+  "q": "Physical evidence is often called a silent witness because it",
+  "options": [
+   "Cannot be shown in court",
+   "Needs no interpretation",
+   "Is never contaminated",
+   "Records a fact without memory or motive"
+  ],
+  "answer": 4,
+  "why": "It still has to be interpreted by an examiner."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/types-of-physical-evidence",
+  "q": "The smell of kerosene at a scene is",
+  "options": [
+   "Transient evidence",
+   "Transfer evidence",
+   "Pattern evidence",
+   "Associative evidence"
+  ],
+  "answer": 1,
+  "why": "It fades quickly and must be noted at once."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/types-of-physical-evidence",
+  "q": "Headlights found switched on after a collision are",
+  "options": [
+   "Transient evidence",
+   "Conditional evidence",
+   "Associative evidence",
+   "Demonstrative evidence"
+  ],
+  "answer": 2,
+  "why": "The condition of an object was produced by an action."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/types-of-physical-evidence",
+  "q": "Match the type with the example. (i) Pattern (ii) Transfer (iii) Associative. (P) Fibres on a coat (Q) Wallet at the scene (R) Skid marks",
+  "options": [
+   "i-R, ii-P, iii-Q",
+   "i-P, ii-Q, iii-R",
+   "i-Q, ii-R, iii-P",
+   "i-R, ii-Q, iii-P"
+  ],
+  "answer": 1,
+  "why": "Skid marks form a pattern, fibres are transferred, and a wallet links a person with a place."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/types-of-physical-evidence",
+  "q": "A scaled model of a house shown to the court is",
+  "options": [
+   "Real evidence",
+   "Trace evidence",
+   "Transient evidence",
+   "Demonstrative evidence"
+  ],
+  "answer": 4,
+  "why": "It is prepared to explain the facts."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/types-of-physical-evidence",
+  "q": "The suspect's fingerprint on a weapon is usually",
+  "options": [
+   "Direct evidence",
+   "Hearsay evidence",
+   "Circumstantial evidence",
+   "Oral evidence"
+  ],
+  "answer": 3,
+  "why": "The use of the weapon by the suspect has to be inferred."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/types-of-physical-evidence",
+  "q": "Which one can be collected and packed in a container?",
+  "options": [
+   "The temperature of a room",
+   "A cartridge case",
+   "An odour in the air as first noticed",
+   "The position of a gear lever"
+  ],
+  "answer": 2,
+  "why": "The others are conditions, which are recorded and not packed."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/common-physical-evidence",
+  "q": "Nuclear DNA is best obtained from a hair that has",
+  "options": [
+   "Been cut",
+   "A coloured shaft",
+   "Its root",
+   "A thick cuticle"
+  ],
+  "answer": 3,
+  "why": "The cells of the root contain nuclei."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/common-physical-evidence",
+  "q": "Gunshot residue on the hands of a person shows that the person",
+  "options": [
+   "Fired the weapon",
+   "Owns a firearm",
+   "Was the victim",
+   "Was present near a discharge or touched a contaminated surface"
+  ],
+  "answer": 4,
+  "why": "Residue may reach the hands in more than one way."
+ },
+ {
+  "unit": 2,
+  "topic": "Definition and types",
+  "note": "physical-evidence/common-physical-evidence",
+  "q": "Which set is looked for first in a hit and run case?",
+  "options": [
+   "Paint, glass and tyre marks",
+   "Viscera and vomit",
+   "Ink and paper",
+   "Seat of fire and debris"
+  ],
+  "answer": 1,
+  "why": "These pass between the vehicle, the road and the victim."
+ },
+ {
+  "unit": 2,
+  "topic": "Class and individual",
+  "note": "physical-evidence/class-characteristics",
+  "q": "Class characteristics show",
+  "options": [
+   "A single source",
+   "A restricted group source",
+   "The time of the offence",
+   "The motive"
+  ],
+  "answer": 2,
+  "why": "They are shared by every member of a group."
+ },
+ {
+  "unit": 2,
+  "topic": "Class and individual",
+  "note": "physical-evidence/class-characteristics",
+  "q": "Which is a class characteristic of a fired bullet?",
+  "options": [
+   "Fine striations",
+   "An accidental scratch from one barrel",
+   "Number of grooves",
+   "A nick left by dirt"
+  ],
+  "answer": 3,
+  "why": "It is part of the design of the barrel."
+ },
+ {
+  "unit": 2,
+  "topic": "Class and individual",
+  "note": "physical-evidence/class-characteristics",
+  "q": "A questioned print is of size 9 and the shoe of the suspect is of size 6. The correct conclusion is",
+  "options": [
+   "Identification",
+   "Inconclusive in every case",
+   "Possible common source",
+   "Exclusion of the shoe"
+  ],
+  "answer": 4,
+  "why": "A true class difference excludes the source."
+ },
+ {
+  "unit": 2,
+  "topic": "Class and individual",
+  "note": "physical-evidence/class-characteristics",
+  "q": "All class characteristics agree and no individual feature is visible. The examiner may state that the item",
+  "options": [
+   "Could have come from the suspected source",
+   "Came from the suspected source",
+   "Did not come from the source",
+   "Has no value"
+  ],
+  "answer": 1,
+  "why": "Other members of the group remain possible."
+ },
+ {
+  "unit": 2,
+  "topic": "Class and individual",
+  "note": "physical-evidence/class-characteristics",
+  "q": "Features shared by tools finished one after another on the same machine are",
+  "options": [
+   "Individual",
+   "Subclass",
+   "Accidental",
+   "Transient"
+  ],
+  "answer": 2,
+  "why": "They may be mistaken for individual features."
+ },
+ {
+  "unit": 2,
+  "topic": "Class and individual",
+  "note": "physical-evidence/class-characteristics",
+  "q": "The value of class evidence is increased most by",
+  "options": [
+   "Repeating the same test",
+   "A larger photograph",
+   "Agreement of several independent types of evidence",
+   "Using a common fibre"
+  ],
+  "answer": 3,
+  "why": "A chance agreement of all of them becomes less likely."
+ },
+ {
+  "unit": 2,
+  "topic": "Class and individual",
+  "note": "physical-evidence/class-characteristics",
+  "q": "The general pattern of a fingerprint, such as a loop, is",
+  "options": [
+   "An individual characteristic",
+   "A subclass characteristic",
+   "An accidental characteristic",
+   "A class characteristic"
+  ],
+  "answer": 4,
+  "why": "Many people have loops. The ridge details are used for identification."
+ },
+ {
+  "unit": 2,
+  "topic": "Class and individual",
+  "note": "physical-evidence/individual-characteristics",
+  "q": "Which is an individual characteristic of a shoe?",
+  "options": [
+   "A random cut across the sole",
+   "Size",
+   "Brand",
+   "Pattern of the sole"
+  ],
+  "answer": 1,
+  "why": "It was produced by chance."
+ },
+ {
+  "unit": 2,
+  "topic": "Class and individual",
+  "note": "physical-evidence/individual-characteristics",
+  "q": "Two torn pieces of tape fit along the whole edge, and the print on them continues across the join. This is a",
+  "options": [
+   "Class association",
+   "Physical match",
+   "Presumptive result",
+   "Chemical match"
+  ],
+  "answer": 2,
+  "why": "It shows that they were once a single piece."
+ },
+ {
+  "unit": 2,
+  "topic": "Class and individual",
+  "note": "physical-evidence/individual-characteristics",
+  "q": "In a comparison, the features examined first are",
+  "options": [
+   "Individual",
+   "Accidental",
+   "Class",
+   "Those pointed out by the investigator"
+  ],
+  "answer": 3,
+  "why": "If they differ, the examination may end in exclusion."
+ },
+ {
+  "unit": 2,
+  "topic": "Class and individual",
+  "note": "physical-evidence/individual-characteristics",
+  "q": "Assertion (A): Individual characteristics arise mainly by chance. Reason (R): They result from wear, damage and irregularities.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 1,
+  "why": "Chance processes are not expected to repeat."
+ },
+ {
+  "unit": 2,
+  "topic": "Class and individual",
+  "note": "physical-evidence/individual-characteristics",
+  "q": "In 1973 the International Association for Identification resolved that",
+  "options": [
+   "Twelve points are always required",
+   "Eight points are always required",
+   "Fingerprints cannot identify a person",
+   "No valid basis exists for a fixed minimum number of points"
+  ],
+  "answer": 4,
+  "why": "The quality and rarity of the features have to be weighed."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/before-the-search",
+  "q": "The first step after reaching a scene is to",
+  "options": [
+   "Collect evidence",
+   "Protect the scene",
+   "Cast impressions",
+   "Pack the exhibits"
+  ],
+  "answer": 2,
+  "why": "Unprotected evidence may be lost or altered."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/before-the-search",
+  "q": "The boundary of a scene should at first be",
+  "options": [
+   "As small as possible",
+   "Limited to the body",
+   "Larger than the visible scene",
+   "Drawn after the search"
+  ],
+  "answer": 3,
+  "why": "It can be reduced later, but trampled ground cannot be restored."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/before-the-search",
+  "q": "A searcher finds a cartridge case. The first action is to",
+  "options": [
+   "Pick it up with the fingers",
+   "Insert a pen and lift it",
+   "Wash off the soil",
+   "Mark its place and have it recorded"
+  ],
+  "answer": 4,
+  "why": "Its position must be recorded before it is moved."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/before-the-search",
+  "q": "Arrange in order: (i) Recording (ii) Protection (iii) Packing (iv) Collection",
+  "options": [
+   "ii, i, iv, iii",
+   "i, ii, iii, iv",
+   "ii, iv, i, iii",
+   "iv, i, ii, iii"
+  ],
+  "answer": 1,
+  "why": "The scene is protected, items are recorded in place, collected and packed."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/search-methods",
+  "q": "The grid method is also known as the",
+  "options": [
+   "Pie method",
+   "Double strip method",
+   "Point method",
+   "Ray method"
+  ],
+  "answer": 2,
+  "why": "The second set of strips runs at a right angle to the first."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/search-methods",
+  "q": "Which method is most suitable for searching the rooms of a house?",
+  "options": [
+   "Wheel",
+   "Outward spiral",
+   "Zone",
+   "Line"
+  ],
+  "answer": 3,
+  "why": "Each room or part of a room is covered by one responsible searcher."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/search-methods",
+  "q": "In the wheel method, evidence is most likely to be missed",
+  "options": [
+   "At the centre",
+   "At the point of entry",
+   "In no part",
+   "Near the outer edge"
+  ],
+  "answer": 4,
+  "why": "The gaps between the rays widen away from the centre."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/search-methods",
+  "q": "Match the method with its main weakness. (i) Line (ii) Spiral (iii) Link. (P) Corners are missed (Q) Seen from one direction (R) Depends on theory",
+  "options": [
+   "i-Q, ii-P, iii-R",
+   "i-P, ii-Q, iii-R",
+   "i-R, ii-P, iii-Q",
+   "i-Q, ii-R, iii-P"
+  ],
+  "answer": 1,
+  "why": "Each weakness follows from the path of the searcher."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/search-methods",
+  "q": "A single officer has to search a small area without obstacles. The usual choice is the",
+  "options": [
+   "Grid method with a team",
+   "Spiral method",
+   "Zone method with six teams",
+   "Link method only"
+  ],
+  "answer": 2,
+  "why": "One person can follow the path alone."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/search-methods",
+  "q": "Compared with a line search of the same ground, a grid search",
+  "options": [
+   "Covers half the ground",
+   "Needs no recording",
+   "Takes about twice the time and views each point from two directions",
+   "Is used only indoors"
+  ],
+  "answer": 3,
+  "why": "The ground is crossed again at a right angle."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/searching-people-vehicles-and-hidden-traces",
+  "q": "Shoeprints in dust are best seen under",
+  "options": [
+   "Light from directly above",
+   "Infrared only",
+   "Total darkness",
+   "Oblique light"
+  ],
+  "answer": 4,
+  "why": "Low light from the side produces shadows."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/searching-people-vehicles-and-hidden-traces",
+  "q": "A pink colour in the Kastle-Meyer test indicates",
+  "options": [
+   "The possible presence of blood",
+   "Human blood with certainty",
+   "Semen",
+   "Saliva"
+  ],
+  "answer": 1,
+  "why": "It is a presumptive test and needs confirmation."
+ },
+ {
+  "unit": 2,
+  "topic": "Search methods",
+  "note": "physical-evidence/searching-people-vehicles-and-hidden-traces",
+  "q": "Luminol may give a false positive with",
+  "options": [
+   "Distilled water",
+   "Bleach",
+   "Clean glass",
+   "Paper"
+  ],
+  "answer": 2,
+  "why": "Oxidising agents can also produce the glow."
+ },
+ {
+  "unit": 2,
+  "topic": "Collection and packing",
+  "note": "physical-evidence/collecting-and-packing",
+  "q": "A wet bloodstained shirt should be",
+  "options": [
+   "Sealed in polythene for storage",
+   "Washed and dried",
+   "Air-dried and packed in paper",
+   "Packed with the clothing of the victim"
+  ],
+  "answer": 3,
+  "why": "Trapped moisture allows mould and bacteria to destroy DNA."
+ },
+ {
+  "unit": 2,
+  "topic": "Collection and packing",
+  "note": "physical-evidence/collecting-and-packing",
+  "q": "Fire debris is packed in",
+  "options": [
+   "A paper bag",
+   "A cloth bag",
+   "An envelope",
+   "An airtight non-porous container"
+  ],
+  "answer": 4,
+  "why": "It prevents the loss of volatile accelerants."
+ },
+ {
+  "unit": 2,
+  "topic": "Collection and packing",
+  "note": "physical-evidence/collecting-and-packing",
+  "q": "Unstained carpet collected from beside a stain is",
+  "options": [
+   "A substrate control",
+   "A questioned sample",
+   "A blind sample",
+   "An elimination print"
+  ],
+  "answer": 1,
+  "why": "It shows whether the surface itself affects the test."
+ },
+ {
+  "unit": 2,
+  "topic": "Collection and packing",
+  "note": "physical-evidence/collecting-and-packing",
+  "q": "Match the exhibit with its packing. (i) Fired bullet (ii) Loose fibres (iii) Petrol-soaked cloth. (P) Folded paper in an envelope (Q) Airtight can (R) Soft wrap in a rigid box",
+  "options": [
+   "i-R, ii-P, iii-Q",
+   "i-P, ii-R, iii-Q",
+   "i-Q, ii-P, iii-R",
+   "i-R, ii-Q, iii-P"
+  ],
+  "answer": 1,
+  "why": "Each container prevents the loss to which that exhibit is exposed."
+ },
+ {
+  "unit": 2,
+  "topic": "Collection and packing",
+  "note": "physical-evidence/collecting-and-packing",
+  "q": "The signature is written across the edge of the seal so that",
+  "options": [
+   "It is easily read",
+   "The ink dries faster",
+   "Any opening can be detected",
+   "No label is needed"
+  ],
+  "answer": 3,
+  "why": "The packet cannot be opened without disturbing the signature."
+ },
+ {
+  "unit": 2,
+  "topic": "Chain of custody and law",
+  "note": "physical-evidence/chain-of-custody",
+  "q": "Continuity in the chain of custody means that",
+  "options": [
+   "The same officer keeps the exhibit always",
+   "The exhibit is never opened",
+   "The trial is continuous",
+   "Every period from collection is accounted for"
+  ],
+  "answer": 4,
+  "why": "Custody may change, but each change is recorded."
+ },
+ {
+  "unit": 2,
+  "topic": "Chain of custody and law",
+  "note": "physical-evidence/chain-of-custody",
+  "q": "A break in the chain of custody is most damaging for",
+  "options": [
+   "A numbered vehicle",
+   "A white powder",
+   "An engraved ring",
+   "A signed letter"
+  ],
+  "answer": 2,
+  "why": "It cannot be distinguished from other powders by appearance."
+ },
+ {
+  "unit": 2,
+  "topic": "Chain of custody and law",
+  "note": "physical-evidence/chain-of-custody",
+  "q": "Assertion (A): A gap in the chain of custody always makes the evidence inadmissible. Reason (R): A gap leaves the custody of the exhibit unexplained for a time.",
+  "options": [
+   "Both are true and R explains A",
+   "Both are true but R does not explain A",
+   "A is true and R is false",
+   "A is false and R is true"
+  ],
+  "answer": 4,
+  "why": "The court considers how serious the gap is. It may reduce the weight of the evidence."
+ },
+ {
+  "unit": 2,
+  "topic": "Chain of custody and law",
+  "note": "physical-evidence/search-seizure-and-custody-in-law",
+  "q": "Audio-video recording of search and seizure is provided for in",
+  "options": [
+   "Section 103, BNSS",
+   "Section 39, BSA",
+   "Section 105, BNSS",
+   "Section 329, BNSS"
+  ],
+  "answer": 3,
+  "why": "The recording is forwarded to a Magistrate without delay."
+ },
+ {
+  "unit": 2,
+  "topic": "Chain of custody and law",
+  "note": "physical-evidence/search-seizure-and-custody-in-law",
+  "q": "Match the earlier provision with the present one. (i) Section 100, CrPC (ii) Section 102, CrPC (iii) Section 165, CrPC. (P) Section 185 (Q) Section 103 (R) Section 106, BNSS",
+  "options": [
+   "i-Q, ii-R, iii-P",
+   "i-P, ii-Q, iii-R",
+   "i-R, ii-Q, iii-P",
+   "i-Q, ii-P, iii-R"
+  ],
+  "answer": 1,
+  "why": "They deal with search of closed places, seizure of property, and search without a warrant."
+ },
+ {
+  "unit": 2,
+  "topic": "Chain of custody and law",
+  "note": "physical-evidence/search-seizure-and-custody-in-law",
+  "q": "The police report must state the sequence of custody in the case of",
+  "options": [
+   "Every witness",
+   "An electronic device",
+   "Every document",
+   "A vehicle only"
+  ],
+  "answer": 2,
+  "why": "This is provided for in section 193 of the BNSS."
+ },
+ {
+  "unit": 2,
+  "topic": "Chain of custody and law",
+  "note": "physical-evidence/search-seizure-and-custody-in-law",
+  "q": "Under the Supreme Court directions of 2025, a DNA sample should ordinarily reach the laboratory within",
+  "options": [
+   "12 hours",
+   "48 hours",
+   "7 days",
+   "30 days"
+  ],
+  "answer": 2,
+  "why": "The reasons for any delay are recorded."
  }
 ]

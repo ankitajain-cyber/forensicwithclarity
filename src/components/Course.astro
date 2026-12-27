@@ -6,13 +6,14 @@ const titles = new Map((await getSubjects()).flatMap((s) => s.notes.map((n) => [
 const list = units.map((u, i) => ({ ...u, n: i + 1, done: u.topics.filter((t) => t.notes.length).length, ids: [...new Set(u.topics.flatMap((t) => t.notes))] }));
 for (const u of list) for (const id of u.ids) if (!titles.has(`notes/${id}`)) throw new Error(`CUET unit ${u.n}: no note called ${id}`);
 const exam = exams.find((e) => e.id === 'cuet-pg')!, day = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const asks = (n: number) => bank.filter((q) => q.unit === n).length;
 const all = list.flatMap((u) => u.topics), has = all.filter((t) => t.notes.length).length;
 ---
 <div class="course not-content" data-course>
   <header>
     <h1 id="_top">CUET PG Forensic Science</h1>
     <p>Paper SCQP13. 75 compulsory questions in 90 minutes, in English and Hindi. Each correct answer earns 4 marks and each wrong answer loses 1.</p>
-    <p class="act"><a class="fwc-btn" href={`${base}cuet-pg/test/`}>Take the Unit 1 test</a><span data-count data-day={exam.dates[1]?.date}>{exam.dates[1] && `Exam dates begin ${day(exam.dates[1].date)}`}</span></p>
+    <p class="act"><a class="fwc-btn" href={`${base}cuet-pg/test/`}>Take a timed test</a><span data-count data-day={exam.dates[1]?.date}>{exam.dates[1] && `Exam dates begin ${day(exam.dates[1].date)}`}</span></p>
   </header>
   <ol class="units">
     {list.map((u, i) => <li>
@@ -21,7 +22,7 @@ const all = list.flatMap((u) => u.topics), has = all.filter((t) => t.notes.lengt
         <h2>{u.name}</h2>
         <p class="had">{u.done === 0 ? 'The notes for this unit will follow. These are the topics to be covered.' : <><span data-read={JSON.stringify(u.ids.map((x) => `notes/${x}`))}>{u.ids.length} notes</span>{u.done < u.topics.length && '. The remaining topics will follow.'}</>}</p>
         <ul>{u.topics.map((t) => <li class={t.notes.length ? 'on' : undefined}><h3>{t.name}</h3>{t.notes.map((id) => <a href={`${base}notes/${id}/`} data-note={`notes/${id}`}>{titles.get(`notes/${id}`)}</a>)}</li>)}</ul>
-        {i === 0 && <p class="act"><a class="fwc-btn" href={`${base}cuet-pg/test/`}>Test this unit: {bank.length} questions</a><a href={`${base}revise/`}>Revision cards</a></p>}
+        {asks(u.n) > 0 && <p class="act"><a class="fwc-btn" href={`${base}cuet-pg/test/#unit-${u.n}`}>Test this unit: {asks(u.n)} questions</a><a href={`${base}revise/`}>Revision cards</a></p>}
       </section>
     </li>)}
   </ol>

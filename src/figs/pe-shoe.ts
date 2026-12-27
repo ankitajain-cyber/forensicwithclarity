@@ -1,0 +1,17 @@
+import { btn, h, say, svg } from '../lib/ui';
+type Shoe = { bars: boolean; size: number; marks: string; k: string; why: string };
+const OUT = 'M60 8C98 6 112 44 106 92C102 124 92 138 94 168C98 200 100 236 60 240C22 238 24 202 28 168C30 138 18 122 14 92C8 44 24 8 60 8Z', CUT = '<path class="cutm" d="M34 62L78 84"/><path class="cutm" d="M44 196l22 14"/><circle class="cutm f" cx="82" cy="116" r="7"/>';
+const S: Shoe[] = [
+  { bars: true, size: 1, marks: CUT, k: 's', why: 'Pattern and size agree. Two cuts and a hole agree in shape, position and direction. No difference is left unexplained.' },
+  { bars: false, size: 1, marks: '', k: 'x', why: 'The sole has waves and the print has bars. A true difference in a class characteristic excludes the shoe.' },
+  { bars: true, size: 0.82, marks: CUT.replace('M34 62', 'M30 66'), k: 'x', why: 'The sole is too small. Size is a class characteristic, so the shoe is excluded before its marks are considered.' },
+  { bars: true, size: 1, marks: '', k: 'c', why: 'Pattern and size agree, but the sole is new and shows no individual marks. It could have made a print of this type, and so could every shoe of the same model and size.' },
+];
+let id = 0;
+const sole = (o: Shoe) => { const c = `sole${id++}`; return `<g transform="translate(${60 - 60 * o.size} ${124 - 124 * o.size}) scale(${o.size})"><clipPath id="${c}"><path d="${OUT}"/></clipPath><path class="solebg" d="${OUT}"/><g clip-path="url(#${c})">${Array.from({ length: 13 }, (_, i) => o.bars ? `<path class="trd" d="M0 ${18 + i * 18}H120"/>` : `<path class="trd" d="M-4 ${18 + i * 18}q16-14 32 0t32 0 32 0 32 0"/>`).join('')}${o.marks}</g></g>`; };
+export default function (el: HTMLElement) {
+  let n = 0, right = 0, order = [...S]; const q = svg('-6 0 132 248', 'Shoeprint from the scene: bars, two cuts and a small hole', sole(S[0]), 'soles'), k = h('div', { class: 'soles draw' }), s = say(), head = h('p', { class: 'left' }), row = h('div', { class: 'bins' }), next = btn('Next', () => { n = (n + 1) % S.length; if (!n) { right = 0; order.sort(() => Math.random() - 0.5); } draw(); });
+  const draw = () => { const o = order[n]; head.textContent = `Shoe ${n + 1} of ${S.length}`; k.innerHTML = `<svg viewBox="-6 0 132 248" role="img" aria-label="Test print of the shoe: ${o.bars ? 'bars' : 'waves'}, ${o.size < 1 ? 'smaller' : 'same size'}, ${o.marks ? 'two cuts and a small hole' : 'no marks'}">${sole(o)}</svg>`; s.textContent = 'Compare the class characteristics first.'; next.hidden = true;
+    row.replaceChildren(...[['x', 'Excluded'], ['c', 'Class agrees only'], ['s', 'Same source supported']].map(([v, t]) => h('button', { type: 'button', 'data-k': v, onclick: (e: Event) => { const ok = v === o.k; if (ok) right++; row.querySelectorAll('button').forEach((b) => { b.disabled = true; if (b.dataset.k === o.k) b.classList.add('yes'); }); if (!ok) (e.currentTarget as HTMLElement).classList.add('no'); s.replaceChildren(h('strong', {}, ok ? 'Correct. ' : 'Incorrect. '), o.why, n === S.length - 1 ? ` You judged ${right} of ${S.length} correctly.` : ''); next.textContent = n === S.length - 1 ? 'Start again' : 'Next'; next.hidden = false; next.focus({ preventScroll: true }); } }, t))); };
+  order = [S[1], S[3], S[0], S[2]]; el.append(h('div', { class: 'pair' }, h('div', {}, q, h('p', { class: 'cap' }, 'Print from the scene')), h('div', {}, k, h('p', { class: 'cap' }, 'Test print'))), h('div', { class: 'sorter' }, head, row, s, next)); draw();
+}

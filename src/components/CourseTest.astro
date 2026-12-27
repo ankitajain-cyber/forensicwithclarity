@@ -1,13 +1,15 @@
 ---
 /** A timed test in the form of the computer-based examination: one question at a time, a palette, and the same marking. */
 import bank from '../data/cuet-test.json';
-import { base } from '../lib/notes';
+import units from '../data/cuet-units.json'; import { base } from '../lib/notes';
+const ready = units.map((u, i) => ({ n: i + 1, name: u.name, count: bank.filter((q) => q.unit === i + 1).length })).filter((u) => u.count);
 ---
 <div class="cbt not-content" data-cbt={JSON.stringify(bank)} data-base={base}>
   <section data-start>
-    <h1 id="_top">Unit 1 test</h1>
-    <p>Introduction to forensic science. The time and marks for each question are the same as in the examination: 72 seconds, 4 marks for a correct answer, and 1 mark lost for a wrong one.</p>
-    <div class="go"><button type="button" data-n="25"><strong>25 questions</strong><span>30 minutes, drawn afresh each time</span></button><button type="button" data-n="50"><strong>All 50 questions</strong><span>60 minutes</span></button></div>
+    <h1 id="_top">Timed test</h1>
+    <p>The time and marks for each question are the same as in the examination: 72 seconds, 4 marks for a correct answer, and 1 mark lost for a wrong one.</p>
+    <div class="which" role="group" aria-label="Unit">{ready.map((u, i) => <button type="button" data-unit={u.n} data-count={u.count} aria-pressed={String(i === 0)}><b>Unit {u.n}</b><span>{u.name}</span></button>)}{ready.length > 1 && <button type="button" data-unit="0" data-count={bank.length} aria-pressed="false"><b>Units {ready[0].n} to {ready.at(-1)!.n}</b><span>Mixed, as in the examination</span></button>}</div>
+    <div class="go"><button type="button" data-n="25"><strong>25 questions</strong><span>30 minutes, drawn afresh each time</span></button><button type="button" data-n="50" data-full><strong>All 50 questions</strong><span>60 minutes</span></button></div>
     <p data-best hidden></p>
     <p><a href={`${base}cuet-pg/`}>Back to the course</a></p>
   </section>
@@ -22,14 +24,17 @@ import { base } from '../lib/notes';
 <noscript>This test needs JavaScript.</noscript>
 <script>
   import { mix, load, keep } from '../lib/bench'; import { h } from '../lib/ui';
-  type Q = { topic: string; note: string; q: string; options: string[]; answer: number; why: string };
+  type Q = { unit: number; topic: string; note: string; q: string; options: string[]; answer: number; why: string };
   const root = document.querySelector<HTMLElement>('[data-cbt]');
   if (root) {
     const bank: Q[] = JSON.parse(root.dataset.cbt!), $ = <T extends HTMLElement = HTMLElement>(k: string) => root.querySelector<T>(`[data-${k}]`)!, stages = ['start', 'run', 'done'];
-    let set: Q[] = [], ans: (number | null)[] = [], seen: boolean[] = [], mark: boolean[] = [], at = 0, end = 0, tick = 0, sure = false;
+    let unit = 1, set: Q[] = [], ans: (number | null)[] = [], seen: boolean[] = [], mark: boolean[] = [], at = 0, end = 0, tick = 0, sure = false;
     const stage = (s: string) => stages.forEach((x) => ($(x).hidden = x !== s));
     const unsure = () => { sure = false; $('sure').textContent = ''; $('end').textContent = 'Submit test'; };
-    const best = () => { const b = load<{ s: number; of: number } | null>('fwc-cuet', null); $('best').hidden = !b; if (b) $('best').textContent = `Your best result: ${b.s} of ${b.of} marks.`; };
+    type Best = { s: number; of: number }; const old = load<any>('fwc-cuet', null), scores: Record<string, Best> = old?.of ? { 1: old } : old ?? {}; // the first form of the test kept one score, for Unit 1
+    const best = () => { const b = scores[unit]; $('best').hidden = !b; if (b) $('best').textContent = `Your best result here: ${b.s} of ${b.of} marks.`; };
+    const choose = (n: number) => { const b = root.querySelector<HTMLElement>(`[data-unit="${n}"]`); if (!b) return; unit = n; root.querySelectorAll('[data-unit]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); const f = $('full'), all = Math.min(75, +b.dataset.count!); f.dataset.n = String(all); f.querySelector('strong')!.textContent = n ? `All ${all} questions` : `${all} questions`; f.querySelector('span')!.textContent = `${all * 1.2} minutes${n ? '' : ', the length of the real paper'}`; best(); };
+    root.querySelectorAll<HTMLElement>('[data-unit]').forEach((b) => b.addEventListener('click', () => choose(+b.dataset.unit!)));
     const pal = () => $('pal').replaceChildren(...set.map((_, i) => { const st = mark[i] ? 'mark' : ans[i] !== null ? 'ans' : seen[i] ? 'seen' : ''; return h('button', { type: 'button', class: st, 'aria-current': i === at ? 'true' : undefined, 'aria-label': `Question ${i + 1}, ${mark[i] ? `marked for review${ans[i] !== null ? ', answered' : ''}` : ans[i] !== null ? 'answered' : seen[i] ? 'not answered' : 'not seen'}`, onclick: () => go(i) }, String(i + 1)); }));
     const draw = () => {
       const q = set[at]; $('at').textContent = `Question ${at + 1} of ${set.length}`; $('q').textContent = q.q;
@@ -44,15 +49,15 @@ import { base } from '../lib/notes';
       $('score').textContent = `${score} of ${of} marks`; $('sum').textContent = `${late ? 'The time ended and the test was submitted. ' : ''}${right} correct (+${right * 4}), ${wrong} wrong (−${wrong}), ${left} not answered.`;
       const by = new Map<string, number[]>(); set.forEach((q, i) => { const b = by.get(q.topic) ?? [0, 0]; b[1]++; if (ans[i] === q.answer - 1) b[0]++; by.set(q.topic, b); });
       $('by').replaceChildren(...[...by].map(([t, [a, b]]) => h('div', {}, h('span', {}, t), h('meter', { min: 0, max: b, value: a, 'aria-label': `${t}: ${a} of ${b} correct` }), h('b', {}, `${a}/${b}`))));
-      const old = load<{ s: number; of: number } | null>('fwc-cuet', null); if (!old || score / of > old.s / old.of) keep('fwc-cuet', { s: score, of });
+      const was = scores[unit]; if (!was || score / of > was.s / was.of) { scores[unit] = { s: score, of }; keep('fwc-cuet', scores); }
       const none = right === set.length; root.querySelectorAll('[data-show]').forEach((b) => b.setAttribute('aria-pressed', String((b as HTMLElement).dataset.show === (none ? 'all' : 'wrong')))); review(none); stage('done'); $('score').focus({ preventScroll: true }); scrollTo(0, 0);
     };
-    root.querySelectorAll<HTMLElement>('[data-n]').forEach((b) => b.addEventListener('click', () => { const n = +b.dataset.n!; set = mix(bank).slice(0, n); ans = set.map(() => null); seen = set.map(() => false); mark = set.map(() => false); end = Date.now() + n * 72000; stage('run'); go(0); scrollTo(0, 0); clock(); tick = window.setInterval(clock, 500); }));
+    root.querySelectorAll<HTMLElement>('[data-n]').forEach((b) => b.addEventListener('click', () => { const n = +b.dataset.n!; set = mix(bank.filter((q) => !unit || q.unit === unit)).slice(0, n); ans = set.map(() => null); seen = set.map(() => false); mark = set.map(() => false); end = Date.now() + n * 72000; stage('run'); go(0); scrollTo(0, 0); clock(); tick = window.setInterval(clock, 500); }));
     $('prev').addEventListener('click', () => go(at - 1)); $('next').addEventListener('click', () => go(at + 1));
     $('clear').addEventListener('click', () => { ans[at] = null; unsure(); draw(); }); $('mark').addEventListener('click', () => { mark[at] = !mark[at]; draw(); });
     $('end').addEventListener('click', () => { const left = ans.filter((a) => a === null).length; if (!sure) { sure = true; $('sure').textContent = left ? `${left} not answered. Press again to submit.` : 'Press again to submit.'; $('end').textContent = 'Submit now'; } else finish(); });
     $('again').addEventListener('click', () => { best(); stage('start'); scrollTo(0, 0); });
     root.querySelectorAll<HTMLElement>('[data-show]').forEach((b) => b.addEventListener('click', () => { root.querySelectorAll('[data-show]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); review(b.dataset.show === 'all'); }));
-    addEventListener('beforeunload', (e) => { if (tick) e.preventDefault(); }); best();
+    addEventListener('beforeunload', (e) => { if (tick) e.preventDefault(); }); choose(+(location.hash.match(/^#unit-(\d+)$/)?.[1] ?? 1)); if (!root.querySelector('[data-unit][aria-pressed="true"]')) choose(1);
   }
 </script>

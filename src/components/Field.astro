@@ -1,0 +1,13 @@
+---
+/** Physical evidence: a yard to be searched, and the notes as numbered tags tied to what was found. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props;
+---
+<div class="survey not-content">
+  <div class="plot" data-plot></div>
+  <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><b aria-hidden="true">{i + 1}</b><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  import { mountSearch } from '../lib/search';
+  document.querySelectorAll<HTMLElement>('[data-plot]').forEach((el) => mountSearch(el, false));
+</script>

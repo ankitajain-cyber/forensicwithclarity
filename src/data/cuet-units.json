@@ -49,23 +49,39 @@
   "name": "Physical evidence",
   "topics": [
    {
-    "name": "Definition and types",
-    "notes": []
+    "name": "Definition",
+    "notes": [
+     "physical-evidence/what-is-physical-evidence"
+    ]
+   },
+   {
+    "name": "Types",
+    "notes": [
+     "physical-evidence/types-of-physical-evidence",
+     "physical-evidence/common-physical-evidence"
+    ]
    },
    {
     "name": "Class and individual characteristics",
     "notes": [
-     "introduction-to-forensic-science/principles-comparison-analysis-probability"
+     "physical-evidence/class-characteristics",
+     "physical-evidence/individual-characteristics"
     ]
    },
    {
     "name": "Searching methods at the scene of crime",
-    "notes": []
+    "notes": [
+     "physical-evidence/before-the-search",
+     "physical-evidence/search-methods",
+     "physical-evidence/searching-people-vehicles-and-hidden-traces"
+    ]
    },
    {
     "name": "Chain of custody",
     "notes": [
-     "introduction-to-forensic-science/how-a-case-moves-through-the-laboratory"
+     "physical-evidence/collecting-and-packing",
+     "physical-evidence/chain-of-custody",
+     "physical-evidence/search-seizure-and-custody-in-law"
     ]
    }
   ]

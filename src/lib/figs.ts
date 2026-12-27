@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -92,4 +92,16 @@ export const FIGS: Fig[] = [
   { id: 'aas-graph', note: `${aas}measurement-and-calibration`, after: 'standard-graph', title: 'Read the standard graph', text: 'Find the concentration that gives the absorbance of the sample.' },
   { id: 'aas-fix', note: `${aas}interferences`, after: 'summary', title: 'Correct the fault', text: 'Choose the remedy that fits each problem.' },
   { id: 'aas-which', note: `${aas}applications-in-forensic-science`, after: 'metallic-poisons', title: 'Choose the atomiser', text: 'Match each case to the most suitable method.' },
+  { id: 'pe-is', note: `${phy}what-is-physical-evidence`, after: 'physical-and-testimonial-evidence', title: 'Object or statement?', text: 'Decide what kind of evidence each one is.' },
+  { id: 'pe-type', note: `${phy}types-of-physical-evidence`, after: 'by-the-way-it-is-produced', title: 'Name the type', text: 'Place each finding in one of the five types.' },
+  { id: 'pe-nature', note: `${phy}common-physical-evidence`, after: 'documents-and-devices', title: 'What is its nature?', text: 'Decide which class each item belongs to.' },
+  { id: 'pe-rifle', note: `${phy}class-characteristics`, after: 'a-worked-example-the-rifled-barrel', title: 'Exclude the weapons', text: 'Compare the design features of five weapons with the bullet.' },
+  { id: 'pe-class', note: `${phy}individual-characteristics`, after: 'class-and-individual-compared', title: 'Class or individual?', text: 'Judge each feature.' },
+  { id: 'pe-shoe', note: `${phy}individual-characteristics`, after: 'the-steps-of-a-comparison', title: 'Compare four shoes', text: 'Decide what the examiner may report about each shoe.' },
+  { id: 'pe-search', note: `${phy}search-methods`, after: 'the-methods-compared', title: 'Search the yard', text: 'Choose a method and count what it finds.' },
+  { id: 'pe-method', note: `${phy}search-methods`, after: 'the-methods-compared', title: 'Choose the method', text: 'Match each scene with the search that suits it.' },
+  { id: 'pe-light', note: `${phy}searching-people-vehicles-and-hidden-traces`, after: 'tools-of-recovery', title: 'Make it visible', text: 'Choose the light or tool that reveals the trace.' },
+  { id: 'pe-pack', note: `${phy}collecting-and-packing`, after: 'containers', title: 'Pack it', text: 'Choose the right container.' },
+  { id: 'pe-chain', note: `${phy}chain-of-custody`, after: 'how-a-chain-breaks', title: 'Find the break', text: 'Read each register and find the faulty entry, if there is one.' },
+  { id: 'pe-law', note: `${phy}search-seizure-and-custody-in-law`, after: 'section-193-sequence-of-custody', title: 'Which section?', text: 'Match each event with the BNSS.' },
 ];

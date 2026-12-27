@@ -8,12 +8,13 @@ import { groove, region, rng, type Type } from '../lib/lips';
 import { band } from '../lib/lines';
 import { stria } from '../lib/stria';
 const { page = true } = Astro.props, H = page ? 'h1' : 'h2', hid = page ? '_top' : 'subjects';
-const order = ['scope', 'medicine', 'biology', 'glass', 'mass', 'flame', 'lips', 'cctv', 'room'], at = (n: string) => order.indexOf(worldOf(n));
+const order = ['scope', 'field', 'medicine', 'biology', 'glass', 'mass', 'flame', 'lips', 'cctv', 'room'], at = (n: string) => order.indexOf(worldOf(n));
 const ready = (await getSubjects()).sort((a, b) => at(a.name) - at(b.name)), next = subjects.filter((s) => !ready.some((r) => r.name === s.name)), total = ready.reduce((n, s) => n + s.notes.length, 0);
 const g = shatter(12, 180, 170, 400, 400, 9), r = rng(4), ts: Type[] = ['I', 'II', 'III', "I'"];
 const lips = (['u', 'l'] as const).map((l) => region(l) + Array.from({ length: 34 }, (_, i) => groove(ts[i % 4], l, -0.9 + i * 0.0545, r)).join('')).join('');
 const cells = Array.from({ length: 26 }, (_, i) => [((i * 97) % 400) + r() * 30, ((i * 61) % 400) + r() * 30, 26 + r() * 22]);
 const art: Record<string, [string, string]> = {
+  field: ['0 0 400 400', `<path class="ln" d="M20 40H380V110H20V180H380V250H20V320H380"/>${[[90, 110, 1], [290, 180, 2], [140, 250, 3], [320, 320, 4]].map(([x, y, n]) => `<g transform="translate(${x} ${y})"><path class="tg" d="M-38 34L-26-34H26L38 34Z"/><text y="20" text-anchor="middle">${n}</text></g>`).join('')}`],
   flame: ['0 0 1000 1000', `<g transform="rotate(90) translate(0 -1000) scale(1 10)">${band('h', [[120, 14], [300, 40], [560, 14], [640, 14], [860, 40]])}</g>`],
   mass: ['0 0 720 720', [[70, 90], [150, 210], [230, 60], [310, 640], [390, 130], [470, 330], [550, 50], [630, 460]].map(([x, y]) => `<path d="M${x} 720V${720 - y}"/>`).join('')],
   scope: ['0 0 720 720', stria(77, 0, 357) + `<g transform="translate(0 -150)">${stria(77, 363, 357)}</g>`],

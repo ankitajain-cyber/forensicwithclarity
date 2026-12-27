@@ -1581,5 +1581,236 @@
         "a": "Those that do not damage the exhibit."
       }
     ]
+  },
+  {
+    "note": "physical-evidence/what-is-physical-evidence",
+    "cards": [
+      {
+        "q": "Define physical evidence.",
+        "a": "Any material object, mark or impression that can help to establish a fact about an incident."
+      },
+      {
+        "q": "Which two heads of evidence appear in section 2(1)(e) of the BSA?",
+        "a": "Oral and documentary evidence."
+      },
+      {
+        "q": "Under which provision may a court ask for a material thing to be produced?",
+        "a": "The second proviso to section 55 of the BSA, 2023."
+      },
+      {
+        "q": "Why is physical evidence called a silent witness?",
+        "a": "It records a fact without memory or motive. An expert still has to interpret it."
+      }
+    ]
+  },
+  {
+    "note": "physical-evidence/types-of-physical-evidence",
+    "cards": [
+      {
+        "q": "Name the five types by the way evidence is produced.",
+        "a": "Transient, conditional, pattern, transfer and associative."
+      },
+      {
+        "q": "Give two examples of transient evidence.",
+        "a": "Odour and temperature."
+      },
+      {
+        "q": "What is conditional evidence?",
+        "a": "A state produced by an event or action, such as a light left on."
+      },
+      {
+        "q": "How do real and demonstrative evidence differ?",
+        "a": "Real evidence is the object itself. Demonstrative evidence explains it, such as a sketch or model."
+      }
+    ]
+  },
+  {
+    "note": "physical-evidence/common-physical-evidence",
+    "cards": [
+      {
+        "q": "Which part of a hair is best for nuclear DNA?",
+        "a": "The root."
+      },
+      {
+        "q": "What may layers of paint show?",
+        "a": "The type and sequence of coats, and the possible make of a vehicle."
+      },
+      {
+        "q": "What does gunshot residue on a hand show?",
+        "a": "Presence near a discharge. It does not prove that the person fired."
+      },
+      {
+        "q": "Where does the search begin in a burglary?",
+        "a": "At the point of entry."
+      }
+    ]
+  },
+  {
+    "note": "physical-evidence/class-characteristics",
+    "cards": [
+      {
+        "q": "Define class characteristics.",
+        "a": "Measurable features that show a restricted group source."
+      },
+      {
+        "q": "What can a true class difference prove?",
+        "a": "Exclusion of that source."
+      },
+      {
+        "q": "Name three class characteristics of a rifled barrel.",
+        "a": "Calibre, number of grooves and direction of twist."
+      },
+      {
+        "q": "What are subclass characteristics?",
+        "a": "Features shared by objects made one after another by the same tool, before it wears."
+      }
+    ]
+  },
+  {
+    "note": "physical-evidence/individual-characteristics",
+    "cards": [
+      {
+        "q": "How do individual characteristics arise?",
+        "a": "By chance, through wear, damage, growth or irregular manufacture."
+      },
+      {
+        "q": "What is a physical match?",
+        "a": "A fit between broken or torn pieces, with surface marks that continue across the join."
+      },
+      {
+        "q": "Which features are compared first?",
+        "a": "Class characteristics."
+      },
+      {
+        "q": "Is a fixed number of ridge details required everywhere?",
+        "a": "No. The IAI resolved in 1973 that no valid basis existed for a fixed minimum."
+      }
+    ]
+  },
+  {
+    "note": "physical-evidence/before-the-search",
+    "cards": [
+      {
+        "q": "What is the purpose of the preliminary survey?",
+        "a": "To see the scene as a whole, note transient evidence and plan the search without touching anything."
+      },
+      {
+        "q": "How large should the first boundary be?",
+        "a": "Larger than the visible scene. It may be reduced later."
+      },
+      {
+        "q": "What should a searcher do on finding an item?",
+        "a": "Stop, mark it and call for it to be recorded."
+      },
+      {
+        "q": "What is checked in the final survey?",
+        "a": "That all areas were covered, all exhibits are packed, records are complete and nothing is left behind."
+      }
+    ]
+  },
+  {
+    "note": "physical-evidence/search-methods",
+    "cards": [
+      {
+        "q": "Which method covers the ground twice at right angles?",
+        "a": "The grid, or double strip, method."
+      },
+      {
+        "q": "Which method suits rooms and vehicles?",
+        "a": "The zone method."
+      },
+      {
+        "q": "What is the weakness of the wheel method?",
+        "a": "The gaps between the rays widen away from the centre."
+      },
+      {
+        "q": "What is the weakness of a spiral in a square area?",
+        "a": "The corners are missed."
+      }
+    ]
+  },
+  {
+    "note": "physical-evidence/searching-people-vehicles-and-hidden-traces",
+    "cards": [
+      {
+        "q": "Which light reveals shoeprints in dust?",
+        "a": "Oblique light, held low from the side."
+      },
+      {
+        "q": "What does a pink Kastle-Meyer test mean?",
+        "a": "Blood may be present. A confirmatory test is still needed."
+      },
+      {
+        "q": "Name one cause of a false positive with luminol.",
+        "a": "Bleach."
+      },
+      {
+        "q": "Why does a suspect undress over clean paper?",
+        "a": "To catch traces that fall from the clothing."
+      }
+    ]
+  },
+  {
+    "note": "physical-evidence/collecting-and-packing",
+    "cards": [
+      {
+        "q": "How is wet bloodstained clothing packed?",
+        "a": "Air-dried, and then placed in paper."
+      },
+      {
+        "q": "Why is fire debris packed in an airtight can?",
+        "a": "The vapour of an accelerant would otherwise escape."
+      },
+      {
+        "q": "What is a substrate control?",
+        "a": "A sample of the unstained surface close to the evidence."
+      },
+      {
+        "q": "Where is the seal or signature placed?",
+        "a": "Across the edge of the closure, so that opening leaves a mark."
+      }
+    ]
+  },
+  {
+    "note": "physical-evidence/chain-of-custody",
+    "cards": [
+      {
+        "q": "When does the chain of custody begin?",
+        "a": "At the point of collection."
+      },
+      {
+        "q": "What is the quickest test of an unbroken chain?",
+        "a": "Each person who gives the exhibit is the person who last received it."
+      },
+      {
+        "q": "What is a malkhana?",
+        "a": "The store of a police station, where seized property is kept."
+      },
+      {
+        "q": "Does a break always exclude the evidence?",
+        "a": "No. The court considers how serious it is, and whether the exhibit could have been altered."
+      }
+    ]
+  },
+  {
+    "note": "physical-evidence/search-seizure-and-custody-in-law",
+    "cards": [
+      {
+        "q": "Which section requires audio-video recording of search and seizure?",
+        "a": "Section 105 of the BNSS."
+      },
+      {
+        "q": "How many witnesses attend a search under section 103?",
+        "a": "Two or more independent and respectable inhabitants of the locality."
+      },
+      {
+        "q": "For which item must the police report state the sequence of custody?",
+        "a": "An electronic device, under section 193 of the BNSS."
+      },
+      {
+        "q": "Within what time should a DNA sample reach the laboratory?",
+        "a": "48 hours of collection, under the Supreme Court directions of 2025."
+      }
+    ]
   }
 ]

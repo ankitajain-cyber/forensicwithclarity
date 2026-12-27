@@ -857,5 +857,65 @@
     ],
     "answer": 2,
     "why": "The lamp and wavelength must be changed for each element."
+  },
+  {
+    "q": "A broken headlamp piece fits the lamp of a car along the whole edge. This is",
+    "options": [
+      "A class association",
+      "A physical match",
+      "Conditional evidence",
+      "A presumptive test"
+    ],
+    "answer": 2,
+    "why": "Irregular broken edges that fit together show one original object.",
+    "note": "physical-evidence/individual-characteristics"
+  },
+  {
+    "q": "Which search method leaves the corners of a square area unsearched?",
+    "options": [
+      "Line",
+      "Grid",
+      "Zone",
+      "Spiral"
+    ],
+    "answer": 4,
+    "why": "The path is curved, so the corners lie outside it.",
+    "note": "physical-evidence/search-methods"
+  },
+  {
+    "q": "Which container suits debris that smells of petrol?",
+    "options": [
+      "Paper bag",
+      "Airtight metal can",
+      "Cotton cloth",
+      "Open tray"
+    ],
+    "answer": 2,
+    "why": "The vapour escapes through porous packing.",
+    "note": "physical-evidence/collecting-and-packing"
+  },
+  {
+    "q": "The chain of custody begins",
+    "options": [
+      "In court",
+      "At the laboratory",
+      "At the point of collection",
+      "When the report is signed"
+    ],
+    "answer": 3,
+    "why": "Every moment from collection has to be accounted for.",
+    "note": "physical-evidence/chain-of-custody"
+  },
+  {
+    "q": "A ceiling fan found running is an example of",
+    "options": [
+      "Conditional evidence",
+      "Transfer evidence",
+      "Associative evidence",
+      "Biological evidence"
+    ],
+    "answer": 1,
+    "why": "It is a state produced by an action.",
+    "note": "physical-evidence/types-of-physical-evidence"
   }
 ]
