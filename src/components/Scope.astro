@@ -1,0 +1,26 @@
+---
+/** The introduction: two bullets under a comparison microscope. The reader turns one until the marks run across. */
+import { base } from '../lib/notes';
+import { stria, P } from '../lib/stria';
+const { notes } = Astro.props;
+---
+<div class="scope not-content" data-scope={P}>
+  <div class="eye">
+    <svg viewBox="0 0 720 720" role="img" aria-label="Two fired bullets seen side by side in a comparison microscope">
+      <defs><clipPath id="sc-r"><circle cx="360" cy="360" r="352" /></clipPath><linearGradient id="sc-g" x2="0" y2="1"><stop offset="0" stop-color="#1a0a02" stop-opacity=".88" /><stop offset=".32" stop-color="#1a0a02" stop-opacity="0" /><stop offset=".62" stop-color="#1a0a02" stop-opacity="0" /><stop offset="1" stop-color="#1a0a02" stop-opacity=".9" /></linearGradient></defs>
+      <g clip-path="url(#sc-r)"><g transform={`translate(0 ${-P})`} set:html={stria(77, 0, 357)} /><g data-turn transform={`translate(0 ${-P + 150})`} set:html={stria(77, 363, 357, 2.4)} /><rect width="720" height="720" fill="url(#sc-g)" /><rect x="357" width="6" height="720" fill="#071f18" /></g>
+    </svg>
+    <label><span data-say>Turn the bullet on the right until the marks run across.</span><input type="range" min="-360" max="359" value="150" aria-label="Turn the right-hand bullet" /></label>
+  </div>
+  <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><b aria-hidden="true">{i + 1}</b><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-scope]').forEach((box) => {
+    const P = Number(box.dataset.scope), i = box.querySelector('input')!, g = box.querySelector('[data-turn]')!, s = box.querySelector('[data-say]')!, svg = box.querySelector('svg')!;
+    const goal = Math.round((Math.random() - 0.5) * 420), wrap = (n: number) => ((((n + P / 2) % P) + P) % P) - P / 2; let was = '';
+    const show = () => { const d = wrap(+i.value - goal), off = Math.abs(d), hit = off < 5; g.setAttribute('transform', `translate(0 ${-P + (hit ? 0 : d)})`); box.classList.toggle('hit', hit); const t = hit ? 'The marks agree. One barrel could have fired both.' : off < 26 ? 'Close. Turn it a little more.' : 'Turn the bullet on the right until the marks run across.'; if (t !== was) s.textContent = was = t; };
+    s.setAttribute('role', 'status'); i.addEventListener('input', show); let y = 0, v = 0, on = false;
+    svg.addEventListener('pointerdown', (e) => { on = true; y = e.clientY; v = +i.value; svg.setPointerCapture(e.pointerId); });
+    svg.addEventListener('pointermove', (e) => { if (!on) return; i.value = String(wrap(v + ((e.clientY - y) * 720) / svg.clientHeight)); show(); }); ['pointerup', 'pointercancel'].forEach((k) => svg.addEventListener(k, () => { on = false; })); show();
+  });
+</script>

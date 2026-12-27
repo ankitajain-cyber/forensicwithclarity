@@ -1,5 +1,10 @@
 [
   {
+    "term": "Accreditation",
+    "text": "Recognition by an independent body that a laboratory is competent. In India, NABL.",
+    "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
+  },
+  {
     "term": "Actin and myosin",
     "text": "The muscle proteins that slide past each other to make a muscle contract.",
     "note": "forensic-medicine/rigor-mortis"
@@ -23,6 +28,11 @@
     "term": "Annealing",
     "text": "Slow cooling that removes stress from glass.",
     "note": "glass/types-of-glass"
+  },
+  {
+    "term": "Anthropometry",
+    "text": "Identification by measurements of the body. Developed by Bertillon in 1879.",
+    "note": "introduction-to-forensic-science/branches-of-forensic-science"
   },
   {
     "term": "Asphyxia",
@@ -100,9 +110,19 @@
     "note": "forensic-medicine/livor-mortis"
   },
   {
+    "term": "Contextual bias",
+    "text": "Influence on an examination by information that is not needed for it.",
+    "note": "introduction-to-forensic-science/ethics-and-responsibilities"
+  },
+  {
     "term": "Coroner",
     "text": "An official who inquires into unnatural or suspicious deaths in some countries.",
     "note": "forensic-medicine/inquest-and-dying-declaration"
+  },
+  {
+    "term": "Criminalistics",
+    "text": "The recognition, identification, individualisation and evaluation of physical evidence.",
+    "note": "introduction-to-forensic-science/what-is-forensic-science"
   },
   {
     "term": "Degloving",
@@ -115,14 +135,34 @@
     "note": "glass/density"
   },
   {
+    "term": "DFSS",
+    "text": "Directorate of Forensic Science Services, under the Ministry of Home Affairs.",
+    "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
+  },
+  {
     "term": "Dispersion",
     "text": "The variation of refractive index with the wavelength of light.",
     "note": "glass/refractive-index-and-elements"
   },
   {
+    "term": "Dry-labbing",
+    "text": "Reporting the result of a test that was never carried out.",
+    "note": "introduction-to-forensic-science/ethics-and-responsibilities"
+  },
+  {
     "term": "Dying declaration",
     "text": "A statement by a person about the cause of their own death.",
     "note": "forensic-medicine/inquest-and-dying-declaration"
+  },
+  {
+    "term": "Exchange principle",
+    "text": "Whenever two objects come into contact, traces pass between them. Associated with Locard.",
+    "note": "introduction-to-forensic-science/principles-individuality-exchange-change"
+  },
+  {
+    "term": "Expert witness",
+    "text": "A person with special knowledge who may give an opinion in court.",
+    "note": "introduction-to-forensic-science/ethics-and-responsibilities"
   },
   {
     "term": "Fibrinogen",
@@ -168,6 +208,11 @@
     "term": "Heat stiffening",
     "text": "Stiffness caused by heat coagulating muscle proteins.",
     "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Individualisation",
+    "text": "Showing that an item came from one particular source.",
+    "note": "introduction-to-forensic-science/what-is-forensic-science"
   },
   {
     "term": "Inquest",
@@ -265,6 +310,16 @@
     "note": "forensic-medicine/algor-mortis"
   },
   {
+    "term": "Proficiency testing",
+    "text": "Checking a laboratory with samples whose composition is known to the organiser.",
+    "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
+  },
+  {
+    "term": "Prosecutor's fallacy",
+    "text": "Treating the chance of a random agreement as the chance of innocence.",
+    "note": "introduction-to-forensic-science/principles-comparison-analysis-probability"
+  },
+  {
     "term": "Pugilistic attitude",
     "text": "The boxer-like pose of a burnt body, caused by heat.",
     "note": "forensic-medicine/rigor-mortis"
@@ -298,6 +353,11 @@
     "term": "Rigor mortis",
     "text": "Stiffening of the muscles after death.",
     "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Secondary transfer",
+    "text": "Transfer of a trace through an intermediate person or object.",
+    "note": "introduction-to-forensic-science/principles-individuality-exchange-change"
   },
   {
     "term": "Skin slippage",

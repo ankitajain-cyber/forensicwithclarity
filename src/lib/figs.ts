@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -56,4 +56,13 @@ export const FIGS: Fig[] = [
   { id: 'glass-column', note: `${gla}density`, after: 'calibration-and-use', title: 'Load the column', text: 'Drop each fragment and watch where it comes to rest.' },
   { id: 'glass-method', note: `${gla}elemental-analysis`, after: 'methods-compared', title: 'Choose the instrument', text: 'Match each request to the method that suits it.' },
   { id: 'glass-case', note: `${gla}interpreting-glass-evidence`, after: 'the-three-possible-results', title: 'Four fragments, one window', text: 'Test each fragment against the window, then decide.' },
+  { id: 'ifs-steps', note: `${ifs}what-is-forensic-science`, after: 'the-four-steps-of-criminalistics', title: 'Which step is this?', text: 'Assign each action to one of the four steps.' },
+  { id: 'ifs-who', note: `${ifs}branches-of-forensic-science`, after: 'founders-of-the-branches', title: 'Pair the founder and the branch', text: 'Match all eight.' },
+  { id: 'ifs-line', note: `${ifs}history-of-forensic-science`, after: 'the-twentieth-century', title: 'Build the timeline', text: 'Decide where each event belongs before its year is shown.' },
+  { id: 'ifs-first', note: `${ifs}forensic-science-in-india`, after: 'administration', title: 'Which came first?', text: 'Choose the earlier of the two and keep the run going.' },
+  { id: 'ifs-exchange', note: `${ifs}principles-individuality-exchange-change`, after: 'factors-that-affect-exchange', title: 'Make the contact', text: 'Bring two surfaces together, then let the hours pass.' },
+  { id: 'ifs-odds', note: `${ifs}principles-comparison-analysis-probability`, after: 'combining-independent-features', title: 'Who could have left the shoeprint?', text: 'Add one feature at a time and count the people who still agree.' },
+  { id: 'ifs-principle', note: `${ifs}principles-comparison-analysis-probability`, after: 'gunshot-residue-as-a-caution', title: 'Name the principle', text: 'Seven principles, eight situations.' },
+  { id: 'ifs-lab', note: `${ifs}organisation-of-forensic-laboratories`, after: 'scientific-divisions', title: 'Send it to the right division', text: 'Direct each exhibit to the division that would examine it.' },
+  { id: 'ifs-ethics', note: `${ifs}ethics-and-responsibilities`, after: 'common-breaches', title: 'Would you allow it?', text: 'Judge the conduct of the scientist.' },
 ];

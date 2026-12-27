@@ -650,5 +650,237 @@
         "a": "No. Fragments may have been lost or never transferred."
       }
     ]
+  },
+  {
+    "note": "introduction-to-forensic-science/what-is-forensic-science",
+    "cards": [
+      {
+        "q": "What does the Latin word forensis mean?",
+        "a": "Of the forum, or before the forum."
+      },
+      {
+        "q": "What does scire mean?",
+        "a": "To know."
+      },
+      {
+        "q": "Name the four steps of criminalistics.",
+        "a": "Recognition, identification, individualisation and evaluation."
+      },
+      {
+        "q": "Does the forensic scientist decide guilt?",
+        "a": "No. The court decides."
+      },
+      {
+        "q": "Which section of the BSA covers expert opinion?",
+        "a": "Section 39 (earlier Section 45, Evidence Act)."
+      },
+      {
+        "q": "For which offences does Section 176(3) BNSS require a forensic visit?",
+        "a": "Offences punishable with seven years or more."
+      }
+    ]
+  },
+  {
+    "note": "introduction-to-forensic-science/branches-of-forensic-science",
+    "cards": [
+      {
+        "q": "Who is the father of forensic toxicology?",
+        "a": "Mathieu Orfila."
+      },
+      {
+        "q": "Who is the father of forensic odontology?",
+        "a": "Oscar Amoedo."
+      },
+      {
+        "q": "Which branch identifies skeletal remains?",
+        "a": "Forensic anthropology."
+      },
+      {
+        "q": "What is anthropometry?",
+        "a": "Measurement of the living body, as in Bertillon’s system."
+      },
+      {
+        "q": "Which Goddard is the father of forensic ballistics?",
+        "a": "Calvin Goddard. Henry Goddard compared a bullet in 1835."
+      },
+      {
+        "q": "Why are bite marks treated with caution?",
+        "a": "A 2022 NIST review found that their comparison lacks a sufficient scientific foundation."
+      }
+    ]
+  },
+  {
+    "note": "introduction-to-forensic-science/history-of-forensic-science",
+    "cards": [
+      {
+        "q": "Who examined the body of Julius Caesar?",
+        "a": "Antistius, in 44 BCE."
+      },
+      {
+        "q": "Who wrote The Washing Away of Wrongs, and when?",
+        "a": "Song Ci, in 1247."
+      },
+      {
+        "q": "What did James Marsh develop in 1836?",
+        "a": "A sensitive test for arsenic."
+      },
+      {
+        "q": "Who first described fingerprint ridges in 1686?",
+        "a": "Marcello Malpighi."
+      },
+      {
+        "q": "When did Landsteiner discover blood groups, and when did he receive the Nobel Prize?",
+        "a": "Discovery in 1901. Nobel Prize in 1930."
+      },
+      {
+        "q": "Name two events of 1910.",
+        "a": "Locard’s laboratory in Lyon, and Osborn’s Questioned Documents."
+      },
+      {
+        "q": "What did the case of the two pigs show?",
+        "a": "Ash is found in the mouth only if the victim was breathing during the fire."
+      }
+    ]
+  },
+  {
+    "note": "introduction-to-forensic-science/forensic-science-in-india",
+    "cards": [
+      {
+        "q": "Where and when was the first chemical examiner’s laboratory set up?",
+        "a": "Madras, 1849."
+      },
+      {
+        "q": "Where was the first fingerprint bureau?",
+        "a": "Calcutta, 1897."
+      },
+      {
+        "q": "When was the first State laboratory set up?",
+        "a": "1952, in Calcutta."
+      },
+      {
+        "q": "When was the first CFSL set up?",
+        "a": "1957, in Calcutta."
+      },
+      {
+        "q": "Which two officers worked on the Henry system?",
+        "a": "Azizul Haque and Hem Chandra Bose."
+      },
+      {
+        "q": "When was the NCRB set up?",
+        "a": "1986."
+      },
+      {
+        "q": "When did the NFSU begin?",
+        "a": "1 October 2020, at Gandhinagar."
+      }
+    ]
+  },
+  {
+    "note": "introduction-to-forensic-science/principles-individuality-exchange-change",
+    "cards": [
+      {
+        "q": "State the law of individuality.",
+        "a": "Every object, natural or man-made, has an individuality not duplicated in any other."
+      },
+      {
+        "q": "With whom is the principle of exchange associated?",
+        "a": "Edmond Locard."
+      },
+      {
+        "q": "Does absence of a trace prove that there was no contact?",
+        "a": "No. It may be too small to find, or already lost."
+      },
+      {
+        "q": "What is secondary transfer?",
+        "a": "A trace that arrives indirectly, through another person or object."
+      },
+      {
+        "q": "What does the law of progressive change demand?",
+        "a": "Prompt action."
+      }
+    ]
+  },
+  {
+    "note": "introduction-to-forensic-science/principles-comparison-analysis-probability",
+    "cards": [
+      {
+        "q": "State the principle of comparison.",
+        "a": "Only likes can be compared."
+      },
+      {
+        "q": "State the principle of analysis.",
+        "a": "The analysis can be no better than the sample analysed."
+      },
+      {
+        "q": "What is the formula for probability of success?",
+        "a": "P = Ns ÷ (Ns + Nf)."
+      },
+      {
+        "q": "When may probabilities be multiplied?",
+        "a": "When the features are independent."
+      },
+      {
+        "q": "What is the prosecutor’s fallacy?",
+        "a": "Treating the chance of a random agreement as the chance that the suspect is innocent."
+      },
+      {
+        "q": "Which characteristics are compared first?",
+        "a": "Class characteristics."
+      }
+    ]
+  },
+  {
+    "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories",
+    "cards": [
+      {
+        "q": "What does DFSS stand for?",
+        "a": "Directorate of Forensic Science Services."
+      },
+      {
+        "q": "When was it formed, and from what?",
+        "a": "2002, from the BPR&D."
+      },
+      {
+        "q": "Which CFSL is under the CBI?",
+        "a": "CFSL New Delhi."
+      },
+      {
+        "q": "Name the six laboratories under the DFSS.",
+        "a": "Kolkata, Hyderabad, Chandigarh, Pune, Bhopal and Guwahati."
+      },
+      {
+        "q": "What is proficiency testing?",
+        "a": "Samples of known composition are sent to laboratories and their answers are compared."
+      },
+      {
+        "q": "Which body accredits laboratories in India?",
+        "a": "NABL, under ISO/IEC 17025."
+      }
+    ]
+  },
+  {
+    "note": "introduction-to-forensic-science/ethics-and-responsibilities",
+    "cards": [
+      {
+        "q": "What is a tenet?",
+        "a": "A principle that is held to be true."
+      },
+      {
+        "q": "What four things support expertise?",
+        "a": "Experimental work, quality control, technology and databases."
+      },
+      {
+        "q": "How does an expert witness differ from an ordinary witness?",
+        "a": "An expert may give an opinion."
+      },
+      {
+        "q": "What is dry-labbing?",
+        "a": "Reporting a test that was never carried out."
+      },
+      {
+        "q": "What is contextual bias?",
+        "a": "Influence on a result by information not needed for the examination."
+      }
+    ]
   }
 ]

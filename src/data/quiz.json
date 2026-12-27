@@ -505,5 +505,93 @@
     ],
     "answer": 3,
     "why": "The liquid is densest at the bottom of the tube."
+  },
+  {
+    "q": "Who wrote Traité des poisons (1814)?",
+    "options": [
+      "Marsh",
+      "Orfila",
+      "Scheele",
+      "Virchow"
+    ],
+    "answer": 2,
+    "why": "Mathieu Orfila is regarded as the father of toxicology."
+  },
+  {
+    "q": "The Marsh test of 1836 detects which substance?",
+    "options": [
+      "Arsenic",
+      "Cyanide",
+      "Alcohol",
+      "Lead"
+    ],
+    "answer": 1,
+    "why": "James Marsh published a sensitive test for arsenic."
+  },
+  {
+    "q": "In which city was the first fingerprint bureau set up?",
+    "options": [
+      "Madras",
+      "Shimla",
+      "Calcutta",
+      "London"
+    ],
+    "answer": 3,
+    "why": "It was established in Calcutta in 1897."
+  },
+  {
+    "q": "Which central laboratory works under the CBI?",
+    "options": [
+      "Hyderabad",
+      "Chandigarh",
+      "Kolkata",
+      "New Delhi"
+    ],
+    "answer": 4,
+    "why": "The other six in the notes are under the DFSS."
+  },
+  {
+    "q": "\"Only likes can be compared\" states which principle?",
+    "options": [
+      "Comparison",
+      "Analysis",
+      "Exchange",
+      "Probability"
+    ],
+    "answer": 1,
+    "why": "Questioned and known samples must be of the same kind."
+  },
+  {
+    "q": "Three independent features occur in 1 in 10, 1 in 5 and 1 in 4 people. How often do all three occur together?",
+    "options": [
+      "1 in 19",
+      "1 in 100",
+      "1 in 200",
+      "1 in 400"
+    ],
+    "answer": 3,
+    "why": "Independent probabilities are multiplied: 10 × 5 × 4 = 200."
+  },
+  {
+    "q": "The Directorate of Forensic Science was separated from which body in 2002?",
+    "options": [
+      "NCRB",
+      "BPR&D",
+      "NIA",
+      "CBI"
+    ],
+    "answer": 2,
+    "why": "It was formed from the Bureau of Police Research and Development."
+  },
+  {
+    "q": "The word criminalistics refers chiefly to the examination of what?",
+    "options": [
+      "Criminal behaviour",
+      "Physical evidence",
+      "Punishment",
+      "Witness statements"
+    ],
+    "answer": 2,
+    "why": "The study of crime and criminal behaviour is criminology."
   }
 ]
