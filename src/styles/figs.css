@@ -65,3 +65,12 @@
 .dyn .dy { stroke: #b9b2ab; stroke-width: 11; } .dyn .e { stroke: #ffcd1a; stroke-width: 1.4; opacity: 0.8; } .dyn path.ionp { stroke: #ff7a1a; stroke-width: 4; fill: none; } .dyn circle.ionp { fill: #ff7a1a; } .two-btn { display: flex; gap: 0.6rem; }
 @media (max-width: 40rem) { .fig :is(.quad, .tof) text { font-size: 25px; } }
 .fig :is(.drop, .laser, .quad, .tof, .dyn, .sticks, .bars) svg { width: min(100%, 76svh); margin-inline: auto; } .laser svg, .drop svg { max-width: 66svh; }
+/* atomic absorption */
+.fig .dark { background: #0f1317; } .fig .dark text { fill: #e6eaed; font-size: 19px; } .fig :is(.dark, .ovenc, .graphc) svg { width: min(100%, 76svh); margin-inline: auto; } @media (max-width: 40rem) { .fig .dark text { font-size: 25px; } }
+.levels .lv { stroke: #aeb8bf; stroke-width: 6; } .levels .wv { fill: none; stroke-width: 6; } .levels .jump { stroke: #aeb8bf; stroke-width: 2.5; stroke-dasharray: 5 6; } .levels circle { fill: #f2d21b; }
+.beer .slot, .dropf .bn { fill: #7c878f; } .beer .ray { fill: #f2d21b; } .beer circle { fill: #58c4ff; }
+.pulse .em { fill: #f08a1c; opacity: 0.75; } .pulse .sg { fill: none; stroke: #f4f6f7; stroke-width: 4; } .pulse .ax, .slit .ax { stroke: #7c878f; stroke-width: 2; }
+.hcl .tube { fill: #1b2329; stroke: #7c878f; stroke-width: 4; } .hcl .cath { fill: #c98a4b; } .hcl .an { stroke: #aeb8bf; stroke-width: 9; } .hcl .volt { fill: none; stroke: #f2d21b; stroke-width: 4; } .hcl .gas { fill: #ff6a4d; } .hcl .met { fill: #c98a4b; } .hcl .hot { fill: #5fe0b4; } .hcl .out { stroke: #5fe0b4; stroke-width: 4; }
+.dropf .f1 { fill: #1d4f9c; opacity: 0.75; } .dropf .f2 { fill: #7fc6ff; opacity: 0.8; } .dropf .wet { fill: #e6f4ff; } .dropf .sol { fill: #fff; } .dropf .at { fill: #f2d21b; } .dropf .ox { fill: #e2574c; } .dropf .pl { stroke: #0f1317; stroke-width: 3; } .dropf .bm { stroke: #f2d21b; stroke-width: 12; opacity: 0.95; } .dropf .bm.lo { stroke-width: 4; }
+.slit .open { fill: #f4f6f7; opacity: 0.16; } .slit path { stroke: #59646c; stroke-width: 9; } .slit .own { stroke: #5fe0b4; } .slit .bad { stroke: #ff6a4d; } .ovenc .pk { fill: var(--good); opacity: 0.85; } .graphc .smp { stroke: #c2410c; stroke-width: 4; } .graphc .here { fill: #c2410c; }
+.fig .dropf svg { width: min(100%, 58svh); } .fig .levels svg { width: min(100%, 68svh); } @media (max-width: 40rem) { .fig :is(.dropf, .levels) svg { width: 100%; } }

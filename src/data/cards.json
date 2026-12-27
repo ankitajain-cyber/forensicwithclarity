@@ -1231,5 +1231,288 @@
         "a": "No. It means nothing was found above the limit of detection."
       }
     ]
+  },
+  {
+    "note": "atomic-absorption-spectroscopy/what-is-aas",
+    "cards": [
+      {
+        "q": "Who introduced AAS, and when?",
+        "a": "Alan Walsh, in the 1950s."
+      },
+      {
+        "q": "What does AAS measure?",
+        "a": "The light absorbed by free atoms of a metal."
+      },
+      {
+        "q": "Does AAS show the compound in which a metal was present?",
+        "a": "No. It gives the total metal content only."
+      },
+      {
+        "q": "About how many elements can be determined?",
+        "a": "60 to 70."
+      },
+      {
+        "q": "Why are Al, Ti and W difficult?",
+        "a": "They form stable oxides in the flame."
+      }
+    ]
+  },
+  {
+    "note": "atomic-absorption-spectroscopy/principle-of-aas",
+    "cards": [
+      {
+        "q": "In which state must the atoms be to absorb?",
+        "a": "The gaseous ground state."
+      },
+      {
+        "q": "What is a resonance line?",
+        "a": "The wavelength that raises an electron from the ground state to an excited state."
+      },
+      {
+        "q": "What is f in the absorption equation?",
+        "a": "The oscillator strength."
+      },
+      {
+        "q": "How does temperature affect the signal?",
+        "a": "Indirectly, by changing the number of atoms produced."
+      },
+      {
+        "q": "Write the working equation of AAS.",
+        "a": "A = log (I₀ ÷ I) = k × c × l"
+      },
+      {
+        "q": "What is the absorbance at 10% transmittance?",
+        "a": "1.0"
+      }
+    ]
+  },
+  {
+    "note": "atomic-absorption-spectroscopy/instrument-and-chopper",
+    "cards": [
+      {
+        "q": "Name the five main parts in order.",
+        "a": "Radiation source, chopper, atomiser, monochromator and detector."
+      },
+      {
+        "q": "Where is the chopper placed?",
+        "a": "Between the lamp and the flame."
+      },
+      {
+        "q": "Which current is amplified?",
+        "a": "The pulsating current that comes from the lamp."
+      },
+      {
+        "q": "What does a double beam correct?",
+        "a": "Drift of the lamp."
+      },
+      {
+        "q": "Why is a line source used?",
+        "a": "The absorption line is extremely narrow."
+      }
+    ]
+  },
+  {
+    "note": "atomic-absorption-spectroscopy/radiation-sources",
+    "cards": [
+      {
+        "q": "What is the cathode of a hollow cathode lamp made of?",
+        "a": "The element to be determined."
+      },
+      {
+        "q": "What is the anode made of?",
+        "a": "Tungsten."
+      },
+      {
+        "q": "Which gases fill the lamp?",
+        "a": "Neon or argon, at low pressure."
+      },
+      {
+        "q": "What is sputtering?",
+        "a": "The removal of atoms from the cathode by the impact of gas ions."
+      },
+      {
+        "q": "Expand EDL.",
+        "a": "Electrodeless discharge lamp."
+      },
+      {
+        "q": "What excites the metal in an EDL?",
+        "a": "An argon plasma produced by a microwave or radiofrequency field."
+      }
+    ]
+  },
+  {
+    "note": "atomic-absorption-spectroscopy/flame-atomisation",
+    "cards": [
+      {
+        "q": "Give the steps of atomisation in order.",
+        "a": "Nebulisation, desolvation, vaporisation, atomisation, with slight excitation and ionisation."
+      },
+      {
+        "q": "What removes the coarse droplets?",
+        "a": "The spray chamber."
+      },
+      {
+        "q": "What is the approximate temperature of an air and acetylene flame?",
+        "a": "2,300 °C."
+      },
+      {
+        "q": "Which flame is used for aluminium?",
+        "a": "Nitrous oxide and acetylene."
+      },
+      {
+        "q": "How much of the solution reaches the usual flame?",
+        "a": "About 5 to 10%."
+      }
+    ]
+  },
+  {
+    "note": "atomic-absorption-spectroscopy/burners",
+    "cards": [
+      {
+        "q": "Where do the gases mix in a total consumption burner?",
+        "a": "At the opening, at the base of the flame."
+      },
+      {
+        "q": "Which burner is quiet and laminar?",
+        "a": "The premixed burner."
+      },
+      {
+        "q": "What is flashback?",
+        "a": "Burning of the mixed gases back into the chamber."
+      },
+      {
+        "q": "How thick is the preheating zone?",
+        "a": "About 1 mm."
+      },
+      {
+        "q": "Which region is rich in free atoms?",
+        "a": "The interzonal region."
+      }
+    ]
+  },
+  {
+    "note": "atomic-absorption-spectroscopy/graphite-furnace-hydride-and-cold-vapour",
+    "cards": [
+      {
+        "q": "What two functions does the graphite tube serve?",
+        "a": "Sample container and heating element."
+      },
+      {
+        "q": "Name the stages of heating.",
+        "a": "Drying, pyrolysis, atomisation and cleaning."
+      },
+      {
+        "q": "Why is argon used?",
+        "a": "To protect the graphite from burning in air and to carry away smoke."
+      },
+      {
+        "q": "What gas does arsenic form in hydride generation?",
+        "a": "Arsine, AsH₃."
+      },
+      {
+        "q": "Which metal is measured by cold vapour?",
+        "a": "Mercury, at 253.7 nm."
+      }
+    ]
+  },
+  {
+    "note": "atomic-absorption-spectroscopy/monochromator-and-detector",
+    "cards": [
+      {
+        "q": "What does the monochromator do?",
+        "a": "It selects one absorbing line from the lines of the lamp."
+      },
+      {
+        "q": "Which device is used in modern monochromators?",
+        "a": "A grating."
+      },
+      {
+        "q": "What happens if the slit is too wide?",
+        "a": "Unwanted lines enter and the absorbance is lowered."
+      },
+      {
+        "q": "Which detector is most common?",
+        "a": "The photomultiplier tube."
+      },
+      {
+        "q": "What does the photocathode release?",
+        "a": "Electrons, in proportion to the intensity of the light."
+      }
+    ]
+  },
+  {
+    "note": "atomic-absorption-spectroscopy/measurement-and-calibration",
+    "cards": [
+      {
+        "q": "What is the blank used for?",
+        "a": "To set zero absorbance, or 100% transmittance."
+      },
+      {
+        "q": "Which acid is commonly used for digestion?",
+        "a": "Nitric acid."
+      },
+      {
+        "q": "What if a sample reads above the highest standard?",
+        "a": "Dilute it and measure again."
+      },
+      {
+        "q": "When is standard addition used?",
+        "a": "When the matrix affects the signal and cannot be copied."
+      },
+      {
+        "q": "What absorbance corresponds to 1% absorption?",
+        "a": "0.0044"
+      }
+    ]
+  },
+  {
+    "note": "atomic-absorption-spectroscopy/interferences",
+    "cards": [
+      {
+        "q": "How does phosphate affect calcium?",
+        "a": "It lowers the signal by forming a stable compound."
+      },
+      {
+        "q": "Name a releasing agent.",
+        "a": "Lanthanum or strontium."
+      },
+      {
+        "q": "Name an ionisation suppressant.",
+        "a": "Caesium or potassium."
+      },
+      {
+        "q": "Name three methods of background correction.",
+        "a": "Deuterium lamp, Zeeman effect and Smith-Hieftje."
+      },
+      {
+        "q": "What does a recovery of 60% suggest?",
+        "a": "That something in the sample is suppressing the signal."
+      }
+    ]
+  },
+  {
+    "note": "atomic-absorption-spectroscopy/applications-in-forensic-science",
+    "cards": [
+      {
+        "q": "Which method suits mercury?",
+        "a": "Cold vapour AAS."
+      },
+      {
+        "q": "Which three elements are sought in gunshot residue?",
+        "a": "Lead, barium and antimony."
+      },
+      {
+        "q": "Why is AAS no longer preferred for gunshot residue?",
+        "a": "It measures totals and cannot examine single particles."
+      },
+      {
+        "q": "Why is soil collected in exhumation?",
+        "a": "As a control, since arsenic occurs naturally in soil."
+      },
+      {
+        "q": "Can AAS detect every pesticide?",
+        "a": "No. Only those that contain a metal or an element such as arsenic."
+      }
+    ]
   }
 ]

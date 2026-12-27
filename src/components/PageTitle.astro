@@ -5,6 +5,7 @@ import { base, minutes, getSubjects } from '../lib/notes';
 import { shatter } from '../lib/glass';
 import { stria, P } from '../lib/stria';
 import { titleSticks } from '../lib/spectra';
+import { band } from '../lib/lines';
 import { worldAt } from '../lib/worlds';
 const { entry, lastUpdated } = Astro.locals.starlightRoute;
 const parts = Astro.url.pathname.slice(base.length).split('/').filter(Boolean);
@@ -27,6 +28,7 @@ const broken = isNote && world === 'glass' ? shatter(30 + at * 7, 640, 300, 1000
     {broken && <svg class="title-art glassart" viewBox="0 0 1000 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">{broken.shards.map((d, i) => <path d={d} class={`s${i % 4}`} />)}<path class="ring" d={broken.rings} /><path class="crack" d={broken.radial} /></svg>}
     {isNote && world === 'scope' && <svg class="title-art scopeart" viewBox="0 0 720 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g transform={`translate(0 ${-P})`} set:html={stria(77, 0, 357)} /><g transform={`translate(0 ${-P + (subject!.notes.length - at) * 41})`} set:html={stria(77, 363, 357, 2.4)} /></svg>}
     {isNote && world === 'mass' && <svg class="title-art massart" viewBox="0 0 1000 420" preserveAspectRatio="none" aria-hidden="true" set:html={titleSticks(at, subject!.notes.length)} />}
+    {isNote && world === 'flame' && <svg class="title-art flameart" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true" set:html={band('t', Array.from({ length: subject!.notes.length }, (_, i) => [60 + i * 88, i === at - 1 ? 30 : 3]))} />}
     {subject && <p class="crumb"><a href={`${base}notes/${subject.slug}/`}>{subject.name}</a></p>}
     {isBench && <p class="crumb"><a href={`${base}lab/`}>Lab</a></p>}
     {isCase && <p class="crumb"><a href={`${base}cases/`}>Case files</a></p>}

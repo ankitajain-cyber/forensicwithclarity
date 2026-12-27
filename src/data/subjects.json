@@ -60,6 +60,11 @@
     "art": "mass"
   },
   {
+    "name": "Atomic Absorption Spectroscopy",
+    "text": "Measuring metals by the light they take away: the lamp, the flame, the furnace, and the search for metallic poisons.",
+    "art": "flame"
+  },
+  {
     "name": "Crime Scene Investigation",
     "text": "Securing, searching and recording a scene.",
     "art": "print"

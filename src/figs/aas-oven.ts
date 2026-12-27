@@ -1,0 +1,14 @@
+import { btn, h, range, say, svg } from '../lib/ui';
+const X = (t: number) => 60 + t * 6, Y = (c: number) => 230 - c * 0.072;
+export default function (el: HTMLElement) {
+  const art = svg('-30 0 750 280', 'Temperature programme and the signal it gives', '<g data-g></g>', 'chart ovenc'), g = art.querySelector('[data-g]')!, out = h('p', { class: 'big', role: 'status' }), s = say();
+  const draw = (run = false) => {
+    const a = d.v, b = p.v, c = t.v; let peak = 100, why = '', head = 'A clean, sharp peak';
+    if (a < 100) { peak = 25; head = 'The sample spattered'; why = 'The solvent was still present when the temperature rose, so it boiled and threw out part of the sample.'; } else if (a > 150) { peak = 35; head = 'The sample spattered'; why = 'The solvent boiled violently. Drying should be gentle, just above its boiling point.'; }
+    else if (b > 800) { peak = 12; head = 'The lead was lost'; why = 'Lead is volatile and escaped during pyrolysis, before the reading. A matrix modifier would allow a higher temperature.'; } else if (b < 350) { peak = 60; head = 'Smoke at the moment of reading'; why = 'Organic matter was not destroyed. It smokes during atomisation and adds a false background.'; }
+    else if (c < 1500) { peak = 28; head = 'A low, broad peak'; why = 'The tube is not hot enough to release all the atoms at once.'; } else if (c > 2300) { peak = 72; head = 'A good peak, but too hot'; why = 'The atoms leave the tube sooner and the graphite wears out faster. Use the lowest temperature that gives a full peak.'; } else why = 'The solvent went first, then the matrix, and the lead was atomised in one burst.';
+    g.innerHTML = `<g class="grid">${[0, 1000, 2000, 3000].map((v) => `<path d="M60 ${Y(v)}H700"/><text x="52" y="${Y(v) + 6}" text-anchor="end">${v}</text>`).join('')}<text x="120" y="262">drying</text><text x="290" y="262">pyrolysis</text><text x="480" y="262">atomisation</text></g><path class="l" d="M60 ${Y(25)}L110 ${Y(a)}H240L280 ${Y(b)}H440L460 ${Y(c)}H600L620 ${Y(25)}H700"/>${run ? `<path class="pk" d="M455 230C${peak < 30 && head[2] === 'l' ? 480 : 474} 230 480 ${230 - peak * 2} 496 ${230 - peak * 2}S${head[2] === 'l' ? 560 : 520} 230 ${head[2] === 'l' ? 600 : 545} 230Z"/>` : ''}`;
+    out.textContent = run ? head : 'Programme not yet run'; s.textContent = run ? why : 'Set each stage, then run it.';
+  };
+  const d = range('Drying', 60, 250, 10, 200, (v) => `${v} °C`, () => draw()), p = range('Pyrolysis', 200, 1400, 50, 1100, (v) => `${v} °C`, () => draw()), t = range('Atomisation', 1000, 3000, 100, 1300, (v) => `${v} °C`, () => draw()); el.append(out, art, h('div', { class: 'ctl' }, d.el, p.el, t.el, btn('Run', () => draw(true))), s, h('p', { class: 'note' }, 'Simplified, for lead with no matrix modifier. Working values are found by trial on each instrument.')); draw();
+}

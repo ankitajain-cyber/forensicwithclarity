@@ -725,5 +725,137 @@
     ],
     "answer": 1,
     "why": "Category A techniques have the greatest discriminating power."
+  },
+  {
+    "q": "Who introduced atomic absorption spectroscopy in the 1950s?",
+    "options": [
+      "Robert Bunsen",
+      "Alan Walsh",
+      "James Marsh",
+      "Gustav Kirchhoff"
+    ],
+    "answer": 2,
+    "why": "Walsh used a lamp that emits the same narrow line that the atoms absorb."
+  },
+  {
+    "q": "Absorption in AAS is due to atoms in the",
+    "options": [
+      "Excited state",
+      "Ionised state",
+      "Ground state",
+      "Solid state"
+    ],
+    "answer": 3,
+    "why": "Nearly all atoms in the flame remain in the ground state."
+  },
+  {
+    "q": "The cathode of a hollow cathode lamp is made of",
+    "options": [
+      "Tungsten",
+      "Graphite",
+      "Platinum",
+      "The element to be determined"
+    ],
+    "answer": 4,
+    "why": "The lamp then emits the lines of that element."
+  },
+  {
+    "q": "What is the function of the chopper?",
+    "options": [
+      "To select a wavelength",
+      "To pulse the light from the lamp",
+      "To break the liquid into droplets",
+      "To cool the flame"
+    ],
+    "answer": 2,
+    "why": "Only the pulsating signal is amplified, so light from the flame is ignored."
+  },
+  {
+    "q": "Which method is used to determine mercury without a flame?",
+    "options": [
+      "Cold vapour",
+      "Total consumption burner",
+      "Flame emission",
+      "Pyrolysis"
+    ],
+    "answer": 1,
+    "why": "Mercury has enough vapour pressure at room temperature."
+  },
+  {
+    "q": "Which flame is preferred for aluminium?",
+    "options": [
+      "Air and propane",
+      "Air and acetylene",
+      "Nitrous oxide and acetylene",
+      "Air and hydrogen"
+    ],
+    "answer": 3,
+    "why": "It is hotter and breaks the stable oxide."
+  },
+  {
+    "q": "Lanthanum is added in the determination of calcium to overcome",
+    "options": [
+      "Ionisation",
+      "Phosphate interference",
+      "Spectral overlap",
+      "Lamp drift"
+    ],
+    "answer": 2,
+    "why": "It binds the phosphate and releases the calcium."
+  },
+  {
+    "q": "Which is the correct order of heating in a graphite furnace?",
+    "options": [
+      "Pyrolysis, drying, atomisation",
+      "Drying, atomisation, pyrolysis",
+      "Drying, pyrolysis, atomisation",
+      "Atomisation, drying, pyrolysis"
+    ],
+    "answer": 3,
+    "why": "The solvent is removed first, then the matrix, and then the atoms are formed."
+  },
+  {
+    "q": "A transmittance of 10% corresponds to an absorbance of",
+    "options": [
+      "0.1",
+      "0.9",
+      "1.0",
+      "10"
+    ],
+    "answer": 3,
+    "why": "A = log (100 ÷ 10) = 1."
+  },
+  {
+    "q": "Arsenic is converted to which gas in hydride generation?",
+    "options": [
+      "Arsine",
+      "Stibine",
+      "Phosphine",
+      "Ammonia"
+    ],
+    "answer": 1,
+    "why": "Sodium borohydride converts arsenic to arsine, AsH₃."
+  },
+  {
+    "q": "Which part removes large droplets before the flame?",
+    "options": [
+      "Monochromator",
+      "Spray chamber",
+      "Photocathode",
+      "Chopper"
+    ],
+    "answer": 2,
+    "why": "Only droplets of suitable size are carried forward."
+  },
+  {
+    "q": "A main limitation of ordinary AAS is that it",
+    "options": [
+      "Cannot measure metals",
+      "Measures one element at a time",
+      "Needs no standards",
+      "Works only with solids"
+    ],
+    "answer": 2,
+    "why": "The lamp and wavelength must be changed for each element."
   }
 ]

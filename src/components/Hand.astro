@@ -5,13 +5,15 @@ import { base, getSubjects } from '../lib/notes';
 import { worldOf } from '../lib/worlds';
 import { shatter } from '../lib/glass';
 import { groove, region, rng, type Type } from '../lib/lips';
+import { band } from '../lib/lines';
 import { stria } from '../lib/stria';
-const order = ['scope', 'medicine', 'biology', 'glass', 'mass', 'lips', 'cctv', 'room'], at = (n: string) => order.indexOf(worldOf(n));
+const order = ['scope', 'medicine', 'biology', 'glass', 'mass', 'flame', 'lips', 'cctv', 'room'], at = (n: string) => order.indexOf(worldOf(n));
 const ready = (await getSubjects()).sort((a, b) => at(a.name) - at(b.name)), next = subjects.filter((s) => !ready.some((r) => r.name === s.name)), total = ready.reduce((n, s) => n + s.notes.length, 0);
 const g = shatter(12, 180, 170, 400, 400, 9), r = rng(4), ts: Type[] = ['I', 'II', 'III', "I'"];
 const lips = (['u', 'l'] as const).map((l) => region(l) + Array.from({ length: 34 }, (_, i) => groove(ts[i % 4], l, -0.9 + i * 0.0545, r)).join('')).join('');
 const cells = Array.from({ length: 26 }, (_, i) => [((i * 97) % 400) + r() * 30, ((i * 61) % 400) + r() * 30, 26 + r() * 22]);
 const art: Record<string, [string, string]> = {
+  flame: ['0 0 1000 1000', `<g transform="rotate(90) translate(0 -1000) scale(1 10)">${band('h', [[120, 14], [300, 40], [560, 14], [640, 14], [860, 40]])}</g>`],
   mass: ['0 0 720 720', [[70, 90], [150, 210], [230, 60], [310, 640], [390, 130], [470, 330], [550, 50], [630, 460]].map(([x, y]) => `<path d="M${x} 720V${720 - y}"/>`).join('')],
   scope: ['0 0 720 720', stria(77, 0, 357) + `<g transform="translate(0 -150)">${stria(77, 363, 357)}</g>`],
   medicine: ['0 0 400 400', `<path d="M30 0V370H400" class="ln"/>${[80, 150, 220, 290].map((y) => `<path d="M30 ${y}H400" class="gd"/>`).join('')}<path d="M30 60C90 66 110 92 150 160S260 312 400 326" class="cv"/>`],

@@ -80,3 +80,4 @@
   html[data-view='cards'] .tbl.stack tbody tr { padding: 0.55rem 0; } html[data-view='cards'] .tbl.stack td { margin: 0 !important; line-height: 1.4; } html[data-view='cards'] .tbl.stack td[data-h]:not(:first-child)::before { margin-top: 0.1rem; line-height: 1.3; }
 }
 @media screen { html[data-view='cards'] .deckhead + dialog + * { margin-top: 0.6rem; } }
+@media (max-width: 50rem) { html[data-view='cards'] .title-art.flameart { height: 3.4rem; } html[data-view='cards'] :is(.title:has(~ .flameart), .title:has(.flameart)) { padding-bottom: 5rem; } }

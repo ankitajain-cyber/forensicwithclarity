@@ -1,0 +1,40 @@
+---
+/** Atomic absorption: two metals are hidden in the flame. The reader tries one lamp after another and watches for the light that goes missing. */
+import { base } from '../lib/notes';
+import { METALS, at, band } from '../lib/lines';
+const { notes } = Astro.props;
+---
+<div class="flame not-content" data-flame={JSON.stringify(METALS)}>
+  <svg class="light" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true" data-band set:html={band('p', [])} />
+  <div class="cols">
+    <div class="rig">
+      <p class="ask" data-say role="status">Two metals are hidden in this sample. Fit a lamp and see whether its light is absorbed.</p>
+      <div class="lamps" role="group" aria-label="Lamp">{METALS.map(([n]) => <button type="button" data-m={n} aria-pressed="false">{n}</button>)}</div>
+      <svg viewBox="0 0 720 380" role="img" aria-label="A lamp, a flame and a detector in a line">
+        <path class="metal" d="M20 120H150L176 146V194L150 220H20Z" /><path class="cup" d="M112 150H70V190H112" />
+        <path data-in class="beam" d="M176 170H346" /><path data-out class="beam" d="M346 170H560" />
+        <path class="fire" d="M250 300C224 214 286 190 300 96C322 150 330 120 346 44C364 122 374 148 392 98C408 192 468 214 442 300Z" /><path class="core" d="M292 300C284 250 326 226 346 158C366 226 408 250 400 300Z" />
+        <path class="metal" d="M226 300H466V326H380V372H312V326H226Z" /><path class="metal" d="M560 116H700V224H560Z" /><rect class="dial" x="582" y="136" width="96" height="68" /><path data-needle class="needle" d="M630 198L630 146" />
+        <text x="24" y="104">lamp</text><text x="700" y="100" text-anchor="end">light received</text><text x="476" y="320">sample</text>
+      </svg>
+      <button type="button" class="fwc-btn" data-new hidden>Another sample</button>
+    </div>
+    <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><b aria-hidden="true">{i + 1}</b><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+  </div>
+</div>
+<script>
+  import { at, band } from '../lib/lines';
+  document.querySelectorAll<HTMLElement>('[data-flame]').forEach((box) => {
+    const M: [string, number, string][] = JSON.parse(box.dataset.flame!), $ = <T extends Element>(k: string) => box.querySelector<T>(`[data-${k}]`)!, bs = [...box.querySelectorAll<HTMLButtonElement>('[data-m]')], say = $<HTMLElement>('say'), again = $<HTMLButtonElement>('new');
+    let hid: string[] = [], tried = new Set<string>();
+    const fresh = () => { hid = [...M].sort(() => Math.random() - 0.5).slice(0, 2).map((m) => m[0]); tried = new Set(); };
+    const show = (n?: string) => {
+      const m = M.find((x) => x[0] === n), hit = !!m && hid.includes(m[0]); if (m) tried.add(m[0]); const found = hid.filter((x) => tried.has(x));
+      box.classList.toggle('lit', !!m); ['in', 'out'].forEach((k) => { $<SVGElement>(k).style.stroke = m ? m[2] : ''; }); $<SVGElement>('out').style.strokeWidth = hit ? '5' : ''; $('needle').setAttribute('transform', `rotate(${!m ? -48 : hit ? -14 : 46} 630 198)`);
+      bs.forEach((b) => { b.setAttribute('aria-pressed', String(b.dataset.m === n)); b.classList.toggle('got', found.includes(b.dataset.m!)); });
+      $('band').innerHTML = band('p', M.filter((x) => found.includes(x[0])).map((x) => [at(x[1]), 16])); again.hidden = found.length < 2;
+      if (m) say.textContent = `${m[0]}, ${m[1].toFixed(1)} nm. ${hit ? 'Part of the light is missing, so the metal is present.' : 'All the light passes. The metal was not detected.'}${found.length === 2 ? ` The sample contains ${found.join(' and ').toLowerCase()}.` : ''}`; else say.textContent = 'Two metals are hidden in this sample. Fit a lamp and see whether its light is absorbed.';
+    };
+    bs.forEach((b) => b.addEventListener('click', () => show(b.dataset.m))); again.addEventListener('click', () => { fresh(); show(); bs[0].focus(); }); fresh(); show();
+  });
+</script>

@@ -1,0 +1,12 @@
+import { btn, h, say, svg } from '../lib/ui';
+const STEPS = ['A potential is applied between the electrodes', 'The inert gas is ionised', 'Positive gas ions strike the cathode', 'Atoms of the metal are thrown out', 'Collisions excite the metal atoms', 'The atoms return and emit their own lines'];
+export default function (el: HTMLElement) {
+  let k = 0; const art = svg('0 0 720 280', 'A hollow cathode lamp', '<path class="tube" d="M60 40H560L640 90V190L560 240H60Z"/><path class="cath" d="M330 96H190V184H330V166H210V114H330Z"/><path class="an" d="M60 212H420"/><text x="190" y="82">cathode</text><text x="430" y="218">anode</text><g data-g></g>', 'dark hcl'), g = art.querySelector('[data-g]')!, q = h('p', { class: 'big' }), s = say(), pool = h('div', { class: 'pool' }), again = btn('Start again', () => { k = 0; s.textContent = ''; draw(); });
+  const dots = (c: string, n: number, x: number, y: number, w: number, hh: number, r: number) => Array.from({ length: n }, (_, i) => { const a = Math.sin(i * 12.9 + n) * 4375.85, b = Math.sin(i * 78.2 + n) * 1254.3; return `<circle class="${c}" cx="${(x + (a - Math.floor(a)) * w).toFixed(0)}" cy="${(y + (b - Math.floor(b)) * hh).toFixed(0)}" r="${r}"/>`; }).join('');
+  const draw = () => {
+    g.innerHTML = (k > 0 ? '<path class="volt" d="M190 140H20V262H60V212"/>' : '') + (k > 1 && k < 4 ? dots('gas', k > 2 ? 9 : 14, k > 2 ? 226 : 350, k > 2 ? 120 : 76, k > 2 ? 90 : 200, k > 2 ? 42 : 110, 6) : '') + (k > 3 ? dots(k > 4 ? 'hot' : 'met', 13, 222, 122, 120, 38, 7) : '') + (k > 5 ? '<path class="out" d="M350 128H716M350 140H716M350 152H716"/>' : '');
+    const done = k === STEPS.length; q.textContent = done ? 'The lamp is lit' : k ? `Step ${k + 1}: what happens next?` : 'What happens first?'; again.hidden = !done; pool.hidden = done; if (done) { s.textContent = 'The light carries the lines of the cathode metal and no other metal, which makes the measurement specific.'; again.focus({ preventScroll: true }); }
+    pool.replaceChildren(...STEPS.map((t, i) => [t, i] as const).filter(([, i]) => i >= k).sort((a, b) => ((a[1] * 5 + 2) % 7) - ((b[1] * 5 + 2) % 7)).map(([t, i]) => h('button', { type: 'button', onclick: () => { if (i === k) { k++; s.textContent = `${t}.`; draw(); if (k < STEPS.length) pool.querySelector('button')?.focus({ preventScroll: true }); } else s.textContent = 'Not yet. Something must happen before that.'; } }, t)));
+  };
+  el.append(q, art, pool, s, again); draw();
+}

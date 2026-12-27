@@ -121,3 +121,7 @@ html[data-theme='dark']:has([data-world='scope']) { --field: #0a4636; --field-in
 html:has([data-world='mass']) { --field: #ff7f24; --field-ink: #1c0d02; --field-2: #1c0d02; --bg: #fff7f0; --ink: #1c1009; --accent: #a83c00; --soft: #ffe3cd; --title-width: 82%; --title-weight: 800; }
 html[data-theme='dark']:has([data-world='mass']) { --field: #ff7f24; --field-ink: #1c0d02; --field-2: #120802; --bg: #130b06; --sheet: #22150d; --ink: #fbe9db; --accent: #ffa566; --soft: #33200f; }
 .title-art.massart { top: auto; bottom: 0; height: 64%; width: 100%; } .massart path { stroke: #1c0d02; stroke-width: 3; vector-effect: non-scaling-stroke; opacity: 0.32; } .massart .own { opacity: 1; stroke-width: 9; } .title[data-world='mass'] :is(h1, .lede, .meta) { max-width: 34rem; } @media (min-width: 50.01rem) { .title-art.massart { left: auto; width: 46%; } }
+/* Atomic absorption: silver, crossed by a band of light with pieces missing */
+html:has([data-world='flame']) { --field: #ccd3d8; --field-ink: #0f1317; --field-2: #0f1317; --bg: #f5f7f8; --ink: #12181c; --accent: #4b2a86; --soft: #dfe5e9; --title-width: 100%; --title-weight: 620; }
+html[data-theme='dark']:has([data-world='flame']) { --field: #ccd3d8; --field-ink: #0f1317; --field-2: #07090b; --bg: #0c1013; --sheet: #171d22; --ink: #e8edf0; --accent: #c0a6ff; --soft: #232c33; }
+.title-art.flameart { top: auto; bottom: 0; height: 2.6rem; width: 100%; } .title[data-world='flame'] { padding-bottom: 4.6rem; }

@@ -5,6 +5,11 @@
     "note": "mass-spectrometry/maldi"
   },
   {
+    "term": "Absorbance",
+    "text": "The logarithm of the light entering divided by the light leaving a sample.",
+    "note": "atomic-absorption-spectroscopy/principle-of-aas"
+  },
+  {
     "term": "Accreditation",
     "text": "Recognition by an independent body that a laboratory is competent. In India, NABL.",
     "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
@@ -43,6 +48,11 @@
     "term": "Asphyxia",
     "text": "A mode of death in which the lungs or breathing fail first.",
     "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Atomiser",
+    "text": "The part of an atomic absorption instrument that turns the sample into free atoms.",
+    "note": "atomic-absorption-spectroscopy/flame-atomisation"
   },
   {
     "term": "Autolysis",
@@ -100,6 +110,11 @@
     "note": "lip-prints/history-of-cheiloscopy"
   },
   {
+    "term": "Chopper",
+    "text": "A rotating shutter that breaks the light of the lamp into pulses.",
+    "note": "atomic-absorption-spectroscopy/instrument-and-chopper"
+  },
+  {
     "term": "Coma",
     "text": "A mode of death in which the brain fails first.",
     "note": "forensic-medicine/death"
@@ -150,6 +165,11 @@
     "note": "glass/density"
   },
   {
+    "term": "Desolvation",
+    "text": "Evaporation of the solvent, which leaves dry particles.",
+    "note": "atomic-absorption-spectroscopy/flame-atomisation"
+  },
+  {
     "term": "DFSS",
     "text": "Directorate of Forensic Science Services, under the Ministry of Home Affairs.",
     "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
@@ -180,6 +200,11 @@
     "note": "mass-spectrometry/detectors"
   },
   {
+    "term": "Electrodeless discharge lamp",
+    "text": "A bright lamp in which a microwave or radio field excites a sealed metal.",
+    "note": "atomic-absorption-spectroscopy/radiation-sources"
+  },
+  {
     "term": "Electron ionisation",
     "text": "Formation of ions by a beam of electrons, usually at 70 eV.",
     "note": "mass-spectrometry/electron-ionisation"
@@ -200,6 +225,11 @@
     "note": "forensic-biology/blood-and-its-components"
   },
   {
+    "term": "Flashback",
+    "text": "Burning of premixed gases back into the burner chamber.",
+    "note": "atomic-absorption-spectroscopy/burners"
+  },
+  {
     "term": "Float glass",
     "text": "Flat glass formed on a bath of molten tin.",
     "note": "glass/types-of-glass"
@@ -213,6 +243,16 @@
     "term": "Gastromalacia",
     "text": "Softening of the stomach wall by digestive juices after death.",
     "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Graphite furnace",
+    "text": "A small graphite tube, heated by a current, in which a sample is atomised.",
+    "note": "atomic-absorption-spectroscopy/graphite-furnace-hydride-and-cold-vapour"
+  },
+  {
+    "term": "Ground state",
+    "text": "The lowest energy state of an atom.",
+    "note": "atomic-absorption-spectroscopy/principle-of-aas"
   },
   {
     "term": "Hackle marks",
@@ -238,6 +278,16 @@
     "term": "Heat stiffening",
     "text": "Stiffness caused by heat coagulating muscle proteins.",
     "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Hollow cathode lamp",
+    "text": "A lamp whose cathode is made of the element to be measured, and which emits the lines of that element.",
+    "note": "atomic-absorption-spectroscopy/radiation-sources"
+  },
+  {
+    "term": "Hydride generation",
+    "text": "Conversion of elements such as arsenic into a gas before measurement.",
+    "note": "atomic-absorption-spectroscopy/graphite-furnace-hydride-and-cold-vapour"
   },
   {
     "term": "Individualisation",
@@ -268,6 +318,11 @@
     "term": "Latent print",
     "text": "A print that cannot be seen until it has been developed.",
     "note": "lip-prints/lip-prints-at-the-scene"
+  },
+  {
+    "term": "Limit of detection",
+    "text": "The smallest amount that can be told apart from a blank.",
+    "note": "atomic-absorption-spectroscopy/measurement-and-calibration"
   },
   {
     "term": "Livor mortis",
@@ -310,6 +365,11 @@
     "note": "glass/refractive-index-and-elements"
   },
   {
+    "term": "Matrix modifier",
+    "text": "A substance that makes the analyte less volatile, or the matrix more volatile, in a furnace.",
+    "note": "atomic-absorption-spectroscopy/graphite-furnace-hydride-and-cold-vapour"
+  },
+  {
     "term": "Mechanism of death",
     "text": "What went wrong in the body, such as sepsis.",
     "note": "forensic-medicine/death"
@@ -325,9 +385,19 @@
     "note": "mass-spectrometry/reading-a-mass-spectrum"
   },
   {
+    "term": "Monochromator",
+    "text": "A device that selects light of one wavelength.",
+    "note": "atomic-absorption-spectroscopy/monochromator-and-detector"
+  },
+  {
     "term": "Mummification",
     "text": "Drying and shrivelling of a body, which preserves its features.",
     "note": "forensic-medicine/late-changes"
+  },
+  {
+    "term": "Nebulisation",
+    "text": "Conversion of a liquid into a fine mist.",
+    "note": "atomic-absorption-spectroscopy/flame-atomisation"
   },
   {
     "term": "Nitrogen rule",
@@ -340,6 +410,11 @@
     "note": "forensic-medicine/rigor-mortis"
   },
   {
+    "term": "Oscillator strength",
+    "text": "A measure of how strongly an atom absorbs at a given line.",
+    "note": "atomic-absorption-spectroscopy/principle-of-aas"
+  },
+  {
     "term": "Petechiae",
     "text": "Tiny pinpoint bleeding spots in the skin or eyes.",
     "note": "forensic-medicine/introduction"
@@ -348,6 +423,11 @@
     "term": "Philtrum",
     "text": "The shallow vertical groove above the centre of the upper lip.",
     "note": "lip-prints/anatomy-of-the-lips"
+  },
+  {
+    "term": "Photomultiplier tube",
+    "text": "A detector that turns light into electrons and multiplies them.",
+    "note": "atomic-absorption-spectroscopy/monochromator-and-detector"
   },
   {
     "term": "Plasma",
@@ -420,6 +500,16 @@
     "note": "glass/refractive-index-and-elements"
   },
   {
+    "term": "Releasing agent",
+    "text": "A substance that binds an interfering ion and leaves the analyte free.",
+    "note": "atomic-absorption-spectroscopy/interferences"
+  },
+  {
+    "term": "Resonance line",
+    "text": "The wavelength that raises an atom from its ground state to an excited state.",
+    "note": "atomic-absorption-spectroscopy/principle-of-aas"
+  },
+  {
     "term": "Retention time",
     "text": "The time a compound takes to pass through a chromatographic column.",
     "note": "mass-spectrometry/mass-spectrometry-in-forensic-science"
@@ -458,6 +548,11 @@
     "term": "Sputtering",
     "text": "Removal of material from a surface struck by fast particles.",
     "note": "mass-spectrometry/fast-atom-bombardment"
+  },
+  {
+    "term": "Standard addition",
+    "text": "Calibration in which known amounts of the analyte are added to the sample itself.",
+    "note": "atomic-absorption-spectroscopy/measurement-and-calibration"
   },
   {
     "term": "Sulphhaemoglobin",

@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -77,4 +77,16 @@ export const FIGS: Fig[] = [
   { id: 'ms-tof', note: `${mas}time-of-flight-and-magnetic-sector`, after: 'worked-example', title: 'Race to the detector', text: 'Set the voltage, release the ions and read their times.' },
   { id: 'ms-dynode', note: `${mas}detectors`, after: 'electron-multiplier', title: 'Count the cascade', text: 'Add dynodes and see how one ion becomes a measurable signal.' },
   { id: 'ms-liquor', note: `${mas}mass-spectrometry-in-forensic-science`, after: 'identification-of-a-drug', title: 'What is in the liquor?', text: 'Two alcohols share a base peak. Compare each unknown with a reference.' },
+  { id: 'aas-can', note: `${aas}what-is-aas`, after: 'which-elements', title: 'Can AAS answer this?', text: 'Decide whether the technique suits each request.' },
+  { id: 'aas-match', note: `${aas}principle-of-aas`, after: 'resonance-line', title: 'Find the resonance line', text: 'Change the wavelength until the sodium atom absorbs.' },
+  { id: 'aas-beer', note: `${aas}principle-of-aas`, after: 'beer-lambert-law', title: 'Dim the light', text: 'Add more metal, or lengthen the flame, and read the absorbance.' },
+  { id: 'aas-chop', note: `${aas}instrument-and-chopper`, after: 'the-solution', title: 'Switch on the chopper', text: 'See what the light of the flame does to the reading.' },
+  { id: 'aas-hcl', note: `${aas}radiation-sources`, after: 'working', title: 'Light the lamp', text: 'Choose what happens next, from the first step to the last.' },
+  { id: 'aas-drop', note: `${aas}flame-atomisation`, after: '6-partial-ionisation', title: 'Follow the droplet', text: 'Move up the flame and watch the sample become atoms.' },
+  { id: 'aas-burn', note: `${aas}burners`, after: 'the-two-compared', title: 'Which burner?', text: 'Assign each statement to the right burner.' },
+  { id: 'aas-oven', note: `${aas}graphite-furnace-hydride-and-cold-vapour`, after: 'procedure', title: 'Set the furnace', text: 'Choose three temperatures for lead, then run the programme.' },
+  { id: 'aas-slit', note: `${aas}monochromator-and-detector`, after: 'slit-width', title: 'Set the slit', text: 'Admit the nickel line at 232.0 nm and keep its neighbours out.' },
+  { id: 'aas-graph', note: `${aas}measurement-and-calibration`, after: 'standard-graph', title: 'Read the standard graph', text: 'Find the concentration that gives the absorbance of the sample.' },
+  { id: 'aas-fix', note: `${aas}interferences`, after: 'summary', title: 'Correct the fault', text: 'Choose the remedy that fits each problem.' },
+  { id: 'aas-which', note: `${aas}applications-in-forensic-science`, after: 'metallic-poisons', title: 'Choose the atomiser', text: 'Match each case to the most suitable method.' },
 ];
