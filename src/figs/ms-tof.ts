@@ -1,0 +1,12 @@
+import { btn, calm, h, range, say, svg } from '../lib/ui';
+const M = [100, 400, 900], Yy = [70, 160, 250], X0 = 130, X1 = 690;
+// t = L√(m/2zeV) with L = 1 m, z = 1. The answer is in microseconds.
+const time = (m: number, kv: number) => 1e6 * Math.sqrt((m * 1.66054e-27) / (2 * 1.60218e-19 * kv * 1000));
+export default function (el: HTMLElement) {
+  const art = svg('0 0 760 320', 'Three ions in a flight tube one metre long', `<path class="pl8" d="M70 30V290"/><path class="gridl" d="M${X0} 30V290"/><path class="det2" d="M${X1 + 22} 30V290"/>${Yy.map((y) => `<path class="lane" d="M70 ${y}H${X1 + 14}"/>`).join('')}${M.map((m, i) => `<g data-i><circle cx="70" cy="${Yy[i]}" r="${13 + i * 5}"/></g>`).join('')}<text x="54" y="314">plate</text><text x="${X0 + 8}" y="314">grid</text><text x="${X1 + 32}" y="314" text-anchor="end">detector</text>`, 'tof'), dots = [...art.querySelectorAll<SVGGElement>('[data-i]')], tb = h('div', { class: 'tbl3' }), out = h('p', { class: 'big', role: 'status' }), s = say(); let id = 0;
+  const put = (k: number[]) => dots.forEach((d, i) => d.setAttribute('transform', `translate(${(X1 - 70) * Math.min(1, k[i])} 0)`));
+  const table = (now: number) => tb.replaceChildren(...M.map((m) => { const t = time(m, v.v); return h('div', {}, h('span', {}, `m/z ${m}`), h('strong', {}, now >= t ? `${t.toFixed(2)} µs` : 'in flight')); }));
+  const reset = () => { cancelAnimationFrame(id); put([0, 0, 0]); tb.replaceChildren(...M.map((m) => h('div', {}, h('span', {}, `m/z ${m}`), h('strong', {}, 'waiting')))); out.textContent = 'Ready'; s.textContent = 'All three carry one charge. Which will arrive first, and by how much?'; };
+  const run = () => { cancelAnimationFrame(id); const T = M.map((m) => time(m, v.v)), end = T[2]; let a = 0; out.textContent = 'In flight'; const done = () => { put([1, 1, 1]); table(1e9); out.textContent = `${T.map((t) => t.toFixed(1)).join(', ')} µs`; s.textContent = 'The masses are in the ratio 1 : 4 : 9 and the times in the ratio 1 : 2 : 3. Time follows the square root of m/z.'; }; if (calm()) return done(); const step = (n: number) => { a ||= n; const now = ((n - a) / 2600) * 15.3; if (now >= end) return done(); put(T.map((t) => now / t)); table(now); id = requestAnimationFrame(step); }; id = requestAnimationFrame(step); };
+  const v = range('Accelerating voltage', 5, 30, 1, 20, (x) => `${x} kV`, reset); el.append(out, art, tb, h('div', { class: 'ctl' }, v.el, btn('Release the ions', run)), s, h('p', { class: 'note' }, 'Calculated for a drift path of 1 metre.')); reset();
+}

@@ -1,0 +1,44 @@
+---
+/** Mass spectrometry: ions bent by a magnet. The reader sweeps the field, and each ion that finds the slit is drawn on the chart. */
+import { base } from '../lib/notes';
+import { SPECTRA } from '../lib/spectra';
+const { notes } = Astro.props;
+const pool = ['acetone', 'ethanol', 'toluene'].map((k) => SPECTRA[k]);
+const X = (m: number) => 40 + (m - 10) * 7.1;
+---
+<div class="sector not-content" data-sector={JSON.stringify(pool)}>
+  <div class="rig">
+    <label><span data-say>Sweep the magnet. Each ion that reaches the detector draws a peak.</span><input type="range" min="10" max="100" step="0.5" value="22" aria-label="Magnet setting, shown as the m/z that reaches the detector" /></label>
+    <svg viewBox="0 0 720 720" role="img" aria-label="A magnetic sector instrument above the spectrum it records">
+      <path class="mag" d="M210 30H560V320H210Z" /><path class="tube" d="M20 62H210A238 238 0 0 1 448 300V392H392V300A182 182 0 0 0 210 118H20Z" />
+      <g data-beams></g>
+      <path class="wall" d="M170 400H396M444 400H700" /><path class="cup" data-cup d="M396 408V440H444V408" />
+      <text x="24" y="44">ions in</text><text x="546" y="66" text-anchor="end">magnet</text><text x="458" y="442">detector</text>
+      {[10, 20, 30, 40, 50, 60, 70, 80, 90, 100].map((m) => <><path class="gr" d={`M${X(m)} 480V670`} /><text x={X(m)} y="700" text-anchor="middle">{m}</text></>)}
+      <path class="ax" d="M40 670H690" /><path class="pen" data-pen d="M0 480V670" /><g data-trace></g>
+    </svg>
+    <button type="button" class="fwc-btn" data-new hidden>Another sample</button>
+  </div>
+  <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><b aria-hidden="true">{i + 1}</b><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-sector]').forEach((box) => {
+    type S = { name: string; mw: number; peaks: [number, number][] };
+    const pool: S[] = JSON.parse(box.dataset.sector!), $ = <T extends Element>(k: string) => box.querySelector<T>(`[data-${k}]`)!, i = box.querySelector('input')!, say = $<HTMLElement>('say'), again = $<HTMLButtonElement>('new');
+    const X = (m: number) => 40 + (m - 10) * 7.1, R = 210, CX = 210, CY = 90; let at = Math.floor(Math.random() * pool.length), last = +i.value, seen = new Set<number>();
+    say.setAttribute('role', 'status');
+    // An ion of mass m, when the field is set to bring mass s to the slit, follows an arc of radius R√(m/s).
+    const path = (m: number, s: number) => { const r = R * Math.sqrt(m / s), c = 1 - R / r, end = c < -0.94 ? 2.8 : Math.acos(Math.max(-1, Math.min(1, c))), x = CX + r * Math.sin(end), y = CY + r * (1 - Math.cos(end)), go = c < -0.94 ? 0 : (392 - y) / Math.max(0.05, Math.sin(end)); return `M20 ${CY}H${CX}A${r.toFixed(1)} ${r.toFixed(1)} 0 0 1 ${x.toFixed(1)} ${y.toFixed(1)}l${(go * Math.cos(end)).toFixed(1)} ${(go * Math.sin(end)).toFixed(1)}`; };
+    const draw = () => {
+      const s = +i.value, S = pool[at], lo = Math.min(s, last) - 0.5, hi = Math.max(s, last) + 0.5; last = s;
+      S.peaks.forEach(([m]) => { if (m >= lo && m <= hi) seen.add(m); });
+      const hit = S.peaks.find(([m]) => Math.abs(m - s) <= 0.5);
+      $('beams').innerHTML = S.peaks.map(([m, h]) => `<path class="${m === hit?.[0] ? 'on' : ''}" stroke-width="${(2 + h / 14).toFixed(1)}" d="${path(m, m === hit?.[0] ? m : s)}"/>`).join('');
+      $('trace').innerHTML = S.peaks.filter(([m]) => seen.has(m)).map(([m, h]) => `<path d="M${X(m)} 670V${670 - h * 1.75}"/>`).join('');
+      $('pen').setAttribute('d', `M${X(s)} 480V670`); $('cup').classList.toggle('on', !!hit); i.setAttribute('aria-valuetext', `m/z ${s}`);
+      const all = seen.size === S.peaks.length, base = S.peaks.find((p) => p[1] === 100)![0]; again.hidden = !all;
+      const t = all ? `Base peak ${base}, molecular ion ${S.mw}. The sample is ${S.name.toLowerCase()}.` : hit ? `m/z ${hit[0]} has reached the detector.` : seen.size ? `m/z ${Math.floor(s)}: nothing is reaching the detector. ${seen.size} ${seen.size === 1 ? 'peak' : 'peaks'} recorded.` : 'Sweep the magnet. Each ion that reaches the detector draws a peak.'; if (say.textContent !== t) say.textContent = t;
+    };
+    i.addEventListener('input', draw); again.addEventListener('click', () => { at = (at + 1) % pool.length; seen = new Set(); i.value = '10'; last = 10; draw(); i.focus(); }); draw();
+  });
+</script>

@@ -882,5 +882,354 @@
         "a": "Influence on a result by information not needed for the examination."
       }
     ]
+  },
+  {
+    "note": "mass-spectrometry/what-is-mass-spectrometry",
+    "cards": [
+      {
+        "q": "What does mass spectrometry measure?",
+        "a": "The mass-to-charge ratio of ions and their relative abundance."
+      },
+      {
+        "q": "Write the equation for the formation of a molecular ion.",
+        "a": "M + e⁻ → M⁺• + 2e⁻"
+      },
+      {
+        "q": "Name the three essential components.",
+        "a": "Ionisation source, mass analyser and detector."
+      },
+      {
+        "q": "Why is the technique destructive?",
+        "a": "The portion of the sample that is analysed is consumed."
+      },
+      {
+        "q": "Why is a vacuum needed?",
+        "a": "To prevent collisions between the ions and molecules of air."
+      },
+      {
+        "q": "What is formed with an even-electron ion?",
+        "a": "A radical."
+      }
+    ]
+  },
+  {
+    "note": "mass-spectrometry/reading-a-mass-spectrum",
+    "cards": [
+      {
+        "q": "What is the base peak?",
+        "a": "The tallest peak, set at 100%."
+      },
+      {
+        "q": "What does the molecular ion peak give?",
+        "a": "The molecular weight."
+      },
+      {
+        "q": "Which group is usually lost in a loss of 15?",
+        "a": "A methyl group, CH₃."
+      },
+      {
+        "q": "What M : M+2 ratio does one chlorine atom give?",
+        "a": "About 3 : 1."
+      },
+      {
+        "q": "What M : M+2 ratio does one bromine atom give?",
+        "a": "About 1 : 1."
+      },
+      {
+        "q": "State the nitrogen rule.",
+        "a": "An odd number of nitrogen atoms gives an odd molecular weight."
+      }
+    ]
+  },
+  {
+    "note": "mass-spectrometry/electron-ionisation",
+    "cards": [
+      {
+        "q": "What is the standard electron energy in EI?",
+        "a": "70 eV."
+      },
+      {
+        "q": "Is EI hard or soft?",
+        "a": "Hard. It causes much fragmentation."
+      },
+      {
+        "q": "What is the function of the repeller?",
+        "a": "It pushes the positive ions out towards the slits."
+      },
+      {
+        "q": "Name the three gas-phase techniques.",
+        "a": "Electron, chemical and field ionisation."
+      },
+      {
+        "q": "Why can EI spectra be searched in libraries?",
+        "a": "They are recorded at the same energy and are reproducible."
+      }
+    ]
+  },
+  {
+    "note": "mass-spectrometry/chemical-and-field-ionisation",
+    "cards": [
+      {
+        "q": "Name three reagent gases for positive CI.",
+        "a": "Methane, isobutane and ammonia."
+      },
+      {
+        "q": "What is the main ion in positive CI?",
+        "a": "[M+H]⁺, one unit above the molecular weight."
+      },
+      {
+        "q": "Why are there no large CI libraries?",
+        "a": "The spectra vary from laboratory to laboratory."
+      },
+      {
+        "q": "What removes the electron in field ionisation?",
+        "a": "A very strong electric field at a sharp metal anode."
+      },
+      {
+        "q": "How does field desorption differ?",
+        "a": "The sample is placed on the emitter and need not be vaporised first."
+      }
+    ]
+  },
+  {
+    "note": "mass-spectrometry/electrospray-ionisation",
+    "cards": [
+      {
+        "q": "What is a Taylor cone?",
+        "a": "The cone of liquid drawn out at the charged capillary tip."
+      },
+      {
+        "q": "What is the Rayleigh limit?",
+        "a": "The point at which repulsion of charge equals the surface tension of the droplet."
+      },
+      {
+        "q": "What is Coulomb fission?",
+        "a": "The bursting of a droplet into smaller charged droplets."
+      },
+      {
+        "q": "Expand IEM and CRM.",
+        "a": "Ion evaporation model and charge residue model."
+      },
+      {
+        "q": "Why does ESI suit proteins?",
+        "a": "Multiple charging brings their m/z into a measurable range."
+      },
+      {
+        "q": "What is the main limitation of ESI?",
+        "a": "Matrix effects from salts and buffers, which reduce sensitivity."
+      }
+    ]
+  },
+  {
+    "note": "mass-spectrometry/apci-appi-and-thermospray",
+    "cards": [
+      {
+        "q": "What ionises the solvent in APCI?",
+        "a": "A corona discharge from a high-voltage needle."
+      },
+      {
+        "q": "Which compounds suit APPI best?",
+        "a": "Non-polar compounds without acidic or basic sites."
+      },
+      {
+        "q": "Name a common dopant.",
+        "a": "Toluene."
+      },
+      {
+        "q": "Which gas is often used in the VUV lamp?",
+        "a": "Krypton."
+      },
+      {
+        "q": "What condition must direct APPI satisfy?",
+        "a": "The photon energy must exceed the ionisation energy of the analyte."
+      },
+      {
+        "q": "Which buffer is used in thermospray?",
+        "a": "A volatile one, such as ammonium acetate."
+      }
+    ]
+  },
+  {
+    "note": "mass-spectrometry/fast-atom-bombardment",
+    "cards": [
+      {
+        "q": "Which gases supply the atom beam in FAB?",
+        "a": "Argon or xenon."
+      },
+      {
+        "q": "Name a common FAB matrix.",
+        "a": "Glycerol."
+      },
+      {
+        "q": "Which samples suit FAB?",
+        "a": "Polar, non-volatile and thermally unstable compounds."
+      },
+      {
+        "q": "What strikes the surface in SIMS?",
+        "a": "A beam of ions."
+      },
+      {
+        "q": "Which isotope is used in plasma desorption?",
+        "a": "Californium-252."
+      }
+    ]
+  },
+  {
+    "note": "mass-spectrometry/maldi",
+    "cards": [
+      {
+        "q": "Expand MALDI.",
+        "a": "Matrix-assisted laser desorption ionisation."
+      },
+      {
+        "q": "What absorbs the laser energy?",
+        "a": "The matrix."
+      },
+      {
+        "q": "Name a matrix used for proteins.",
+        "a": "Sinapinic acid."
+      },
+      {
+        "q": "How does the analyte become charged?",
+        "a": "By proton transfer from the excited matrix."
+      },
+      {
+        "q": "Which analyser is usually used with MALDI?",
+        "a": "Time of flight."
+      }
+    ]
+  },
+  {
+    "note": "mass-spectrometry/choosing-an-ionisation-method",
+    "cards": [
+      {
+        "q": "What does hard ionisation mainly reveal?",
+        "a": "Structure, through fragments."
+      },
+      {
+        "q": "What does soft ionisation mainly reveal?",
+        "a": "Molecular weight."
+      },
+      {
+        "q": "Where does [M+Na]⁺ appear?",
+        "a": "At M + 23."
+      },
+      {
+        "q": "Which source suits a volatile drug in GC?",
+        "a": "Electron ionisation."
+      },
+      {
+        "q": "Which two sources suit proteins?",
+        "a": "ESI and MALDI."
+      }
+    ]
+  },
+  {
+    "note": "mass-spectrometry/quadrupole-and-ion-trap",
+    "cards": [
+      {
+        "q": "Which part is called the heart of the instrument?",
+        "a": "The mass analyser."
+      },
+      {
+        "q": "Which voltages are applied to a quadrupole?",
+        "a": "Direct current and radiofrequency."
+      },
+      {
+        "q": "What is kept constant during a scan?",
+        "a": "The ratio of the DC and RF voltages."
+      },
+      {
+        "q": "What happens to non-resonant ions?",
+        "a": "They follow unstable paths, strike the rods and are lost."
+      },
+      {
+        "q": "What does q2 do in a triple quadrupole?",
+        "a": "It breaks the selected ion by collision with a gas."
+      },
+      {
+        "q": "Define resolution.",
+        "a": "m ÷ Δm."
+      }
+    ]
+  },
+  {
+    "note": "mass-spectrometry/time-of-flight-and-magnetic-sector",
+    "cards": [
+      {
+        "q": "Which ions arrive first in TOF?",
+        "a": "The lightest."
+      },
+      {
+        "q": "How does flight time depend on m/z?",
+        "a": "It is proportional to the square root of m/z."
+      },
+      {
+        "q": "What is the function of a reflectron?",
+        "a": "It corrects differences in energy and improves resolution."
+      },
+      {
+        "q": "What does double focusing correct?",
+        "a": "Differences in direction and energy."
+      },
+      {
+        "q": "What does ICR measure?",
+        "a": "The frequency at which ions circle in a magnetic field."
+      }
+    ]
+  },
+  {
+    "note": "mass-spectrometry/detectors",
+    "cards": [
+      {
+        "q": "Name four detectors.",
+        "a": "Photographic plate, Faraday cup, electron multiplier and electro-optical ion detector."
+      },
+      {
+        "q": "What is a dynode?",
+        "a": "An electrode that releases several electrons when struck."
+      },
+      {
+        "q": "Which detector gives no amplification but is very stable?",
+        "a": "The Faraday cup."
+      },
+      {
+        "q": "Which is the most widely used detector?",
+        "a": "The electron multiplier."
+      },
+      {
+        "q": "Which detector combines a microchannel plate and a phosphor screen?",
+        "a": "The electro-optical ion detector."
+      }
+    ]
+  },
+  {
+    "note": "mass-spectrometry/mass-spectrometry-in-forensic-science",
+    "cards": [
+      {
+        "q": "What does GC add to MS?",
+        "a": "Separation of the mixture and a retention time."
+      },
+      {
+        "q": "Which technique measures elements in glass?",
+        "a": "ICP-MS."
+      },
+      {
+        "q": "Name three characteristic ions of cocaine in EI.",
+        "a": "m/z 82, 182 and 303."
+      },
+      {
+        "q": "What is the base peak of methamphetamine in EI?",
+        "a": "m/z 58."
+      },
+      {
+        "q": "In which SWGDRUG category is mass spectrometry placed?",
+        "a": "Category A."
+      },
+      {
+        "q": "Does \"not detected\" prove absence?",
+        "a": "No. It means nothing was found above the limit of detection."
+      }
+    ]
   }
 ]

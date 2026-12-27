@@ -147,3 +147,18 @@
 .h-next svg rect { fill: #fff8e2; stroke: #14110a; stroke-width: 7; stroke-dasharray: 20 13; } .hand details { scroll-margin-top: 5rem; }
 @media (min-width: 75rem) { .hand ul { grid-template-columns: repeat(3, 1fr); } } @media (min-width: 75rem) and (max-height: 54rem) { .hand ol a { min-height: 1.82rem; } .hand .go { min-height: 2.6rem; margin-top: 0.6rem; } }
 @media (min-width: 75rem) { .hand details:not([open]) summary { padding-inline: 0.8rem 1rem; } .hand details:not([open]) summary strong { font-size: clamp(1rem, 1.36vw, 1.3rem); } }
+/* Mass spectrometry */
+.w-mass { background: #ff7f24; color: #1c0d02; padding-bottom: clamp(1.6rem, 4vw, 3rem); } .w-mass > header :is(h1, h2) { font-stretch: 78%; font-weight: 820; font-size: clamp(2.9rem, 9.5vw, 7.4rem); line-height: 0.9; }
+.sector { padding-inline: var(--sl-content-pad-x); display: grid; gap: 1.8rem 3.4rem; } .sector .rig { display: grid; gap: 1rem; align-self: start; } .sector svg { display: block; width: min(100%, 44rem, 66svh); height: auto; } .sector svg text { font-size: 21px; font-weight: 640; fill: #1c0d02; } .sector .mag { fill: #d95f0c; } .sector .tube { fill: #fff3e8; } .sector [data-beams] path { fill: none; stroke: #1c0d02; opacity: 0.4; } .sector [data-beams] .on { stroke: #c81e2a; opacity: 1; }
+.sector .wall { stroke: #1c0d02; stroke-width: 9; } .sector .cup { fill: none; stroke: #1c0d02; stroke-width: 7; } .sector .cup.on { fill: #ffcd1a; } .sector .gr { stroke: #1c0d02; stroke-opacity: 0.22; stroke-width: 1.5; } .sector .ax { stroke: #1c0d02; stroke-width: 4; } .sector .pen { stroke: #fff3e8; stroke-width: 4; } .sector [data-trace] path { stroke: #1c0d02; stroke-width: 8; }
+.sector label { display: grid; gap: 0.5rem; width: min(100%, 44rem); font-weight: 680; font-size: 1.15rem; } .sector label span { min-height: 2.8em; } .sector input { width: 100%; min-height: 2.75rem; accent-color: #1c0d02; margin: 0; } .sector .fwc-btn { justify-self: start; }
+.sector ol { list-style: none; margin: 0; padding: 0; } .sector li { margin: 0; } .sector li a { display: grid; grid-template-columns: 2.4rem 1fr; gap: 0.1rem 0.7rem; padding-block: 0.7rem; color: inherit; text-decoration: none; border-top: 2px solid #1c0d0259; } .sector li b { grid-row: span 2; font-size: 1.5rem; line-height: 1.1; font-weight: 500; } .sector li strong { font-size: 1.3rem; line-height: 1.15; font-weight: 740; } .sector li span { font-size: 1.05rem; line-height: 1.35; } .sector li a:hover { background: #ffffff40; }
+@media (max-width: 40rem) { .sector svg text { font-size: 28px; } }
+@media (min-width: 62rem) { .sector { grid-template-columns: 1fr 1.05fr; } .sector .rig { position: sticky; top: 5rem; } }
+.h-mass { --c: #ff7f24; --c-ink: #1c0d02; } .h-mass svg path { stroke: #1c0d02; stroke-width: 16; }
+/* On wide screens a closed subject card is read like the spine of a book, so the hand has room to grow. */
+@media (min-width: 75rem) {
+  .hand details:not([open]) summary { display: flex; flex-direction: row; align-items: flex-start; gap: 0.15rem; padding: 1.1rem 0.4rem 1rem 0.75rem; } .hand details:not([open]) summary :is(strong, span) { writing-mode: vertical-rl; white-space: nowrap; min-height: 0; } .hand details:not([open]) summary strong { font-size: clamp(1.5rem, 1.9vw, 1.95rem); line-height: 1.05; hyphens: none; order: 2; } .hand details:not([open]) summary span { display: none; }
+  .hand details:not([open]) summary svg { inset: auto 0 0; width: 100%; height: 6.6rem; }
+}
+@media (min-width: 75rem) { .hand .h-next:not([open]) summary span { display: block; font-size: 1.12rem; line-height: 1.1; padding-top: 0.15rem; order: 3; } }

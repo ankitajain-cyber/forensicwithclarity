@@ -1,0 +1,8 @@
+import { h, pick, say, svg } from '../lib/ui';
+const X = (m: number) => 40 + (m - 60) * 2.62;
+const D = { ei: { p: [[82, 88], [94, 30], [105, 26], [182, 100], [272, 9], [303, 24]], t: 'Many fragments', s: 'The energetic electrons break the molecule. The ions at m/z 82, 182 and 303 are used to identify cocaine, and 303 is the molecular ion.' }, ci: { p: [[182, 22], [304, 100]], t: 'One strong peak, at 304', s: 'A proton has been added, so the main ion is [M+H]⁺ at 303 + 1. The molecular weight is clear, but little is learnt of the structure.' }, fi: { p: [[303, 100]], t: 'The molecular ion alone', s: 'The field removes an electron and adds almost no energy, so M⁺• at m/z 303 survives.' } };
+export default function (el: HTMLElement) {
+  const art = svg('0 0 760 350', 'Simplified spectrum of cocaine', `<g class="grid"><path d="M30 300H740"/>${[100, 150, 200, 250, 300].map((m) => `<text x="${X(m)}" y="330" text-anchor="middle">${m}</text>`).join('')}<text x="740" y="330" text-anchor="end">m/z</text></g><g data-p></g>`, 'chart sticks'), out = h('p', { class: 'big', role: 'status' }), s = say();
+  const draw = (k: keyof typeof D) => { const d = D[k]; out.textContent = d.t; s.textContent = d.s; art.querySelector('[data-p]')!.innerHTML = d.p.map(([m, v]) => `<path class="st${m > 300 ? ' mol' : ''}" d="M${X(m)} 300V${300 - v * 2.45}"/><text x="${X(m)}" y="${290 - v * 2.45}" text-anchor="middle">${m}</text>`).join(''); };
+  const p = pick('Ionisation source', [['ei', 'Electron'], ['ci', 'Chemical'], ['fi', 'Field']], 'ei', draw); el.append(p.el, out, art, s, h('p', { class: 'note' }, 'Simplified. The positions are correct and the heights are approximate.')); draw('ei');
+}

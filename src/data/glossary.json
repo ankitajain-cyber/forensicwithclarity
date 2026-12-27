@@ -1,5 +1,10 @@
 [
   {
+    "term": "Ablation",
+    "text": "Removal of material from a surface by a laser pulse.",
+    "note": "mass-spectrometry/maldi"
+  },
+  {
     "term": "Accreditation",
     "text": "Recognition by an independent body that a laboratory is competent. In India, NABL.",
     "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
@@ -48,6 +53,11 @@
     "term": "Backward fragmentation",
     "text": "The flight of glass fragments back towards the person who strikes the pane.",
     "note": "glass/collecting-glass"
+  },
+  {
+    "term": "Base peak",
+    "text": "The tallest peak in a mass spectrum, given the value 100%.",
+    "note": "mass-spectrometry/reading-a-mass-spectrum"
   },
   {
     "term": "Becke line",
@@ -120,6 +130,11 @@
     "note": "forensic-medicine/inquest-and-dying-declaration"
   },
   {
+    "term": "Coulomb fission",
+    "text": "The division of a droplet that has passed the Rayleigh limit.",
+    "note": "mass-spectrometry/electrospray-ionisation"
+  },
+  {
     "term": "Criminalistics",
     "text": "The recognition, identification, individualisation and evaluation of physical evidence.",
     "note": "introduction-to-forensic-science/what-is-forensic-science"
@@ -145,6 +160,11 @@
     "note": "glass/refractive-index-and-elements"
   },
   {
+    "term": "Dopant",
+    "text": "A substance added in APPI that is ionised by the light and then ionises the analyte.",
+    "note": "mass-spectrometry/apci-appi-and-thermospray"
+  },
+  {
     "term": "Dry-labbing",
     "text": "Reporting the result of a test that was never carried out.",
     "note": "introduction-to-forensic-science/ethics-and-responsibilities"
@@ -153,6 +173,16 @@
     "term": "Dying declaration",
     "text": "A statement by a person about the cause of their own death.",
     "note": "forensic-medicine/inquest-and-dying-declaration"
+  },
+  {
+    "term": "Dynode",
+    "text": "An electrode in an electron multiplier that releases several electrons when struck.",
+    "note": "mass-spectrometry/detectors"
+  },
+  {
+    "term": "Electron ionisation",
+    "text": "Formation of ions by a beam of electrons, usually at 70 eV.",
+    "note": "mass-spectrometry/electron-ionisation"
   },
   {
     "term": "Exchange principle",
@@ -220,6 +250,11 @@
     "note": "forensic-medicine/inquest-and-dying-declaration"
   },
   {
+    "term": "Ion suppression",
+    "text": "Loss of signal when other substances compete with the analyte for ionisation.",
+    "note": "mass-spectrometry/electrospray-ionisation"
+  },
+  {
     "term": "Isotropic",
     "text": "Having the same optical properties in every direction.",
     "note": "glass/examining-glass"
@@ -250,6 +285,11 @@
     "note": "forensic-medicine/decomposition"
   },
   {
+    "term": "MALDI",
+    "text": "Matrix-assisted laser desorption ionisation.",
+    "note": "mass-spectrometry/maldi"
+  },
+  {
     "term": "Manner of death",
     "text": "The circumstances: natural, accident, suicide or homicide.",
     "note": "forensic-medicine/death"
@@ -258,6 +298,11 @@
     "term": "Marbling",
     "text": "A branching pattern of stained surface veins during putrefaction.",
     "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Mass-to-charge ratio",
+    "text": "The mass of an ion divided by the number of its charges. Written m/z.",
+    "note": "mass-spectrometry/what-is-mass-spectrometry"
   },
   {
     "term": "Match point",
@@ -275,9 +320,19 @@
     "note": "forensic-medicine/death"
   },
   {
+    "term": "Molecular ion",
+    "text": "The ion formed when a molecule loses one electron without breaking. Written M⁺•.",
+    "note": "mass-spectrometry/reading-a-mass-spectrum"
+  },
+  {
     "term": "Mummification",
     "text": "Drying and shrivelling of a body, which preserves its features.",
     "note": "forensic-medicine/late-changes"
+  },
+  {
+    "term": "Nitrogen rule",
+    "text": "An odd number of nitrogen atoms gives a common organic compound an odd molecular weight.",
+    "note": "mass-spectrometry/reading-a-mass-spectrum"
   },
   {
     "term": "Nysten's law",
@@ -330,9 +385,24 @@
     "note": "forensic-medicine/decomposition"
   },
   {
+    "term": "Quadrupole",
+    "text": "A mass analyser of four rods that passes ions of one m/z at a time.",
+    "note": "mass-spectrometry/quadrupole-and-ion-trap"
+  },
+  {
     "term": "Radial fracture",
     "text": "A crack that runs outward from the point of impact.",
     "note": "glass/fractures"
+  },
+  {
+    "term": "Rayleigh limit",
+    "text": "The charge at which repulsion overcomes the surface tension of a droplet.",
+    "note": "mass-spectrometry/electrospray-ionisation"
+  },
+  {
+    "term": "Reagent gas",
+    "text": "The gas that is ionised first in chemical ionisation and then ionises the sample.",
+    "note": "mass-spectrometry/chemical-and-field-ionisation"
   },
   {
     "term": "Ream marks",
@@ -340,9 +410,19 @@
     "note": "glass/examining-glass"
   },
   {
+    "term": "Reflectron",
+    "text": "An ion mirror that improves the resolution of a time-of-flight analyser.",
+    "note": "mass-spectrometry/time-of-flight-and-magnetic-sector"
+  },
+  {
     "term": "Refractive index",
     "text": "The ratio of the speed of light in a vacuum to its speed in a material.",
     "note": "glass/refractive-index-and-elements"
+  },
+  {
+    "term": "Retention time",
+    "text": "The time a compound takes to pass through a chromatographic column.",
+    "note": "mass-spectrometry/mass-spectrometry-in-forensic-science"
   },
   {
     "term": "Rib marks",
@@ -365,9 +445,19 @@
     "note": "forensic-medicine/decomposition"
   },
   {
+    "term": "Soft ionisation",
+    "text": "Ionisation that leaves most molecules unbroken.",
+    "note": "mass-spectrometry/choosing-an-ionisation-method"
+  },
+  {
     "term": "Somatic death",
     "text": "Death of the person as a whole, when brain, heart and lungs stop for good.",
     "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Sputtering",
+    "text": "Removal of material from a surface struck by fast particles.",
+    "note": "mass-spectrometry/fast-atom-bombardment"
   },
   {
     "term": "Sulphhaemoglobin",
@@ -395,6 +485,16 @@
     "note": "forensic-medicine/signs-of-death"
   },
   {
+    "term": "Tandem mass spectrometry",
+    "text": "Selection of an ion, its fragmentation, and analysis of the fragments. Written MS/MS.",
+    "note": "mass-spectrometry/quadrupole-and-ion-trap"
+  },
+  {
+    "term": "Taylor cone",
+    "text": "The cone of liquid at the tip of a charged electrospray capillary.",
+    "note": "mass-spectrometry/electrospray-ionisation"
+  },
+  {
     "term": "Tempered glass",
     "text": "Safety glass with compressed surfaces, which breaks into dice.",
     "note": "glass/types-of-glass"
@@ -403,6 +503,11 @@
     "term": "Trace elements",
     "text": "Elements present in very small amounts, usually not controlled by the maker.",
     "note": "glass/elemental-analysis"
+  },
+  {
+    "term": "Tropylium ion",
+    "text": "The stable ion C₇H₇⁺ at m/z 91, formed by toluene and many related compounds.",
+    "note": "mass-spectrometry/reading-a-mass-spectrum"
   },
   {
     "term": "Vermilion",

@@ -1,0 +1,19 @@
+import { SPECTRA, label } from '../lib/spectra';
+import { btn, h, say, svg } from '../lib/ui';
+const Y = (v: number) => 318 - v * 2.7;
+type Q = [string, string, number, string];
+const ASK: Q[] = [
+  ['acetone', 'Tap the base peak.', 43, 'It is the tallest peak and is set at 100%.'], ['acetone', 'Tap the molecular ion of this compound, which has a molecular weight of 58.', 58, 'M⁺• has the mass of the intact molecule.'], ['acetone', 'Which peak remains after a methyl group (15) is lost from the molecular ion?', 43, '58 − 15 = 43.'],
+  ['ethanol', 'Tap the molecular ion. The molecular weight is 46.', 46, 'It is weak here, because ethanol fragments easily.'], ['ethanol', 'Tap the ion formed by the loss of a single hydrogen atom.', 45, '46 − 1 = 45.'], ['ethanol', 'Which ion is left when the bond between the two carbon atoms breaks and CH₃ is lost?', 31, '46 − 15 = 31, the ion CH₂OH⁺.'],
+  ['toluene', 'Tap the tropylium ion, C₇H₇⁺.', 91, '7 × 12 + 7 = 91. It is very stable, so it is the base peak.'], ['toluene', 'Tap the molecular ion. Toluene is C₇H₈.', 92, '7 × 12 + 8 = 92.'],
+];
+export default function (el: HTMLElement) {
+  let n = 0, right = 0, tried = false; const q = h('p', { class: 'big' }), s = say(), left = h('span', { class: 'left' }), place = h('div'), next = btn('Next', () => { n++; if (n === ASK.length) { q.textContent = `${right} of ${ASK.length} correct at the first attempt`; s.textContent = ''; left.textContent = ''; next.textContent = 'Start again'; return; } if (n > ASK.length) { n = 0; right = 0; } show(); });
+  const show = () => {
+    const [k, ask, want, why] = ASK[n], S = SPECTRA[k], lo = S.peaks[0][0] - 6, X = (m: number) => 75 + ((m - lo) * 640) / (S.mw + 6 - lo); tried = false; q.textContent = ask; s.textContent = `Spectrum of ${S.name.toLowerCase()}.`; left.textContent = `${n + 1} of ${ASK.length}`; next.hidden = true; next.textContent = 'Next';
+    const art = svg('0 0 760 372', `Mass spectrum of ${S.name.toLowerCase()}`, `<g class="grid">${[0, 50, 100].map((v) => `<path d="M62 ${Y(v)}H745"/><text x="52" y="${Y(v) + 6}" text-anchor="end">${v}</text>`).join('')}${[10, 20, 30, 40, 50, 60, 70, 80, 90].filter((m) => m > lo && m < S.mw + 5).map((m) => `<text x="${X(m)}" y="346" text-anchor="middle">${m}</text>`).join('')}<text x="745" y="368" text-anchor="end">m/z</text></g>${S.peaks.map(([m, v], i) => { const a = S.peaks[i - 1]?.[0] ?? 0, b = S.peaks[i + 1]?.[0] ?? 200, l = X(m) - Math.min(22, (X(m) - X(a)) / 2), r = X(m) + Math.min(22, (X(b) - X(m)) / 2); return `<g class="hot" role="button" tabindex="0" data-m="${m}" aria-label="Peak at m/z ${m}, height ${v}%"><rect x="${l}" y="20" width="${r - l}" height="300" fill="transparent"/><path class="st" d="M${X(m)} 318V${Y(v)}"/></g>`; }).join('')}<text data-t text-anchor="middle"></text>`, 'chart sticks'), t = art.querySelector('[data-t]')!;
+    const go = (g: SVGGElement) => { if (!next.hidden) return; const m = +g.dataset.m!, ok = m === want, j = S.peaks.findIndex((p) => p[0] === m), v = S.peaks[j][1], L = label(S.peaks, j, X(m), 10); art.querySelectorAll('.hot').forEach((x) => x.classList.remove('no')); g.classList.add(ok ? 'yes' : 'no'); t.textContent = String(m); t.setAttribute('x', String(L.x)); t.setAttribute('text-anchor', L.a); t.setAttribute('y', String(L.beside ? Y(v) + 18 : Math.max(38, Y(v) - 8))); if (ok) { if (!tried) right++; s.replaceChildren(h('strong', {}, 'Correct. '), why); next.hidden = false; next.focus({ preventScroll: true }); } else { tried = true; s.textContent = `That peak is at m/z ${m}. Try again.`; } };
+    art.querySelectorAll<SVGGElement>('.hot').forEach((g) => { g.addEventListener('click', () => go(g)); g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(g); } }); }); place.replaceChildren(art);
+  };
+  el.append(left, q, place, s, next); show();
+}

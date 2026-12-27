@@ -593,5 +593,137 @@
     ],
     "answer": 2,
     "why": "The study of crime and criminal behaviour is criminology."
+  },
+  {
+    "q": "Which is the tallest peak in a mass spectrum?",
+    "options": [
+      "Molecular ion peak",
+      "Base peak",
+      "Isotope peak",
+      "Metastable peak"
+    ],
+    "answer": 2,
+    "why": "It is assigned a relative abundance of 100%."
+  },
+  {
+    "q": "The standard electron energy in electron ionisation is",
+    "options": [
+      "10 eV",
+      "25 eV",
+      "70 eV",
+      "200 eV"
+    ],
+    "answer": 3,
+    "why": "Spectra recorded at 70 eV are reproducible and can be searched in libraries."
+  },
+  {
+    "q": "Which technique uses a reagent gas such as methane?",
+    "options": [
+      "Chemical ionisation",
+      "Field ionisation",
+      "MALDI",
+      "Electrospray"
+    ],
+    "answer": 1,
+    "why": "The ionised gas transfers a proton to the sample."
+  },
+  {
+    "q": "Coulomb fission is a step in which technique?",
+    "options": [
+      "FAB",
+      "Electron ionisation",
+      "Electrospray ionisation",
+      "Plasma desorption"
+    ],
+    "answer": 3,
+    "why": "A droplet bursts when repulsion exceeds its surface tension."
+  },
+  {
+    "q": "Sinapinic acid is used as a matrix in",
+    "options": [
+      "MALDI",
+      "APCI",
+      "Thermospray",
+      "Field ionisation"
+    ],
+    "answer": 1,
+    "why": "It absorbs the ultraviolet laser light and is commonly used for proteins."
+  },
+  {
+    "q": "In a time-of-flight analyser, which ion reaches the detector first?",
+    "options": [
+      "The heaviest",
+      "The lightest",
+      "The most abundant",
+      "All together"
+    ],
+    "answer": 2,
+    "why": "With equal charge and kinetic energy, a lighter ion travels faster."
+  },
+  {
+    "q": "Which analyser consists of four parallel rods?",
+    "options": [
+      "Magnetic sector",
+      "Quadrupole",
+      "Time of flight",
+      "Ion cyclotron resonance"
+    ],
+    "answer": 2,
+    "why": "The rods carry DC and radiofrequency voltages."
+  },
+  {
+    "q": "M and M+2 peaks of about equal height suggest",
+    "options": [
+      "One chlorine atom",
+      "One bromine atom",
+      "One nitrogen atom",
+      "One sulphur atom"
+    ],
+    "answer": 2,
+    "why": "The two isotopes of bromine occur in nearly equal amounts."
+  },
+  {
+    "q": "A dynode is part of which detector?",
+    "options": [
+      "Faraday cup",
+      "Photographic plate",
+      "Electron multiplier",
+      "Flame ionisation detector"
+    ],
+    "answer": 3,
+    "why": "Each dynode releases several electrons for every one it receives."
+  },
+  {
+    "q": "A corona discharge is used in",
+    "options": [
+      "APCI",
+      "FAB",
+      "MALDI",
+      "Electron ionisation"
+    ],
+    "answer": 1,
+    "why": "The discharge ionises the solvent, which then ionises the analyte."
+  },
+  {
+    "q": "In fast atom bombardment, the beam usually consists of",
+    "options": [
+      "Electrons",
+      "Protons",
+      "Argon or xenon atoms",
+      "Photons"
+    ],
+    "answer": 3,
+    "why": "The atoms are neutral and carry energy of several keV."
+  },
+  {
+    "q": "Under SWGDRUG recommendations, mass spectrometry belongs to",
+    "options": [
+      "Category A",
+      "Category B",
+      "Category C",
+      "None"
+    ],
+    "answer": 1,
+    "why": "Category A techniques have the greatest discriminating power."
   }
 ]

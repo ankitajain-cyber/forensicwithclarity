@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -65,4 +65,16 @@ export const FIGS: Fig[] = [
   { id: 'ifs-principle', note: `${ifs}principles-comparison-analysis-probability`, after: 'gunshot-residue-as-a-caution', title: 'Name the principle', text: 'Seven principles, eight situations.' },
   { id: 'ifs-lab', note: `${ifs}organisation-of-forensic-laboratories`, after: 'scientific-divisions', title: 'Send it to the right division', text: 'Direct each exhibit to the division that would examine it.' },
   { id: 'ifs-ethics', note: `${ifs}ethics-and-responsibilities`, after: 'common-breaches', title: 'Would you allow it?', text: 'Judge the conduct of the scientist.' },
+  { id: 'ms-part', note: `${mas}what-is-mass-spectrometry`, after: 'parts-of-a-mass-spectrometer', title: 'Which part does it?', text: 'Assign each event to the part of the instrument where it happens.' },
+  { id: 'ms-read', note: `${mas}reading-a-mass-spectrum`, after: 'three-worked-spectra', title: 'Read the spectrum', text: 'Tap the peak that answers the question.' },
+  { id: 'ms-energy', note: `${mas}electron-ionisation`, after: 'why-70-ev-is-used', title: 'Raise the energy', text: 'Increase the energy of the electrons and watch toluene respond.' },
+  { id: 'ms-soft', note: `${mas}chemical-and-field-ionisation`, after: 'ei-ci-and-fi-compared', title: 'One molecule, three sources', text: 'Change the source and compare the spectra of cocaine.' },
+  { id: 'ms-drop', note: `${mas}electrospray-ionisation`, after: '4-coulomb-fission', title: 'Dry the droplet', text: 'Evaporate the solvent until the droplet can no longer hold its charge.' },
+  { id: 'ms-dopant', note: `${mas}apci-appi-and-thermospray`, after: 'dopant-assisted-appi', title: 'Is the light strong enough?', text: 'Set the ionisation energy of the analyte, then try a dopant.' },
+  { id: 'ms-laser', note: `${mas}maldi`, after: 'why-it-is-joined-to-time-of-flight', title: 'Fire the laser', text: 'Prepare the spot in three ways and compare what leaves the plate.' },
+  { id: 'ms-choose', note: `${mas}choosing-an-ionisation-method`, after: 'worked-examples', title: 'Choose the source', text: 'Match each sample to the technique that suits it.' },
+  { id: 'ms-quad', note: `${mas}quadrupole-and-ion-trap`, after: 'scanning', title: 'Tune the four rods', text: 'Raise the voltages together and see which ion passes.' },
+  { id: 'ms-tof', note: `${mas}time-of-flight-and-magnetic-sector`, after: 'worked-example', title: 'Race to the detector', text: 'Set the voltage, release the ions and read their times.' },
+  { id: 'ms-dynode', note: `${mas}detectors`, after: 'electron-multiplier', title: 'Count the cascade', text: 'Add dynodes and see how one ion becomes a measurable signal.' },
+  { id: 'ms-liquor', note: `${mas}mass-spectrometry-in-forensic-science`, after: 'identification-of-a-drug', title: 'What is in the liquor?', text: 'Two alcohols share a base peak. Compare each unknown with a reference.' },
 ];
