@@ -2,6 +2,10 @@
 import { BENCHES } from '../lib/benches';
 import { base } from '../lib/notes';
 ---
+<a class="sceneCard not-content" href={`${base}lab/crime-scene/`} data-bench="crime-scene">
+  <img src={`${base}scene/poster.webp`} width="1600" height="900" alt="" loading="lazy" />
+  <span><strong>Work a crime scene</strong><span>Walk through a flat at night as the scene officer. Search it, record it, pack and seal what you find, then answer for it in court.</span><em>Open</em></span>
+</a>
 <div class="fwc-tiles not-content">
   {BENCHES.map((b) => (
     <a href={`${base}lab/${b.id}/`} data-bench={b.id}>
@@ -20,3 +24,11 @@ import { base } from '../lib/notes';
   import { load } from '../lib/bench';
   const d = load<Record<string, 1>>('fwc-bench', {}); document.querySelectorAll<HTMLElement>('[data-bench]').forEach((a) => { if (d[a.dataset.bench!]) a.querySelector('em')!.textContent = 'Open again'; });
 </script>
+<style>
+  .sceneCard { display: grid; position: relative; margin-bottom: 1.4rem; background: #0d0f10; color: #f7f5ec; text-decoration: none; overflow: hidden; }
+  .sceneCard > * { grid-area: 1 / 1; }
+  .sceneCard img { width: 100%; height: clamp(21rem, 44vw, 30rem); object-fit: cover; object-position: 50% 60%; display: block; }
+  .sceneCard > span { align-self: end; justify-self: start; display: grid; gap: 0.35rem; margin: clamp(0.7rem, 2.4vw, 1.6rem); padding: 1rem 1.2rem; max-width: 25rem; background: #f7f5ec; color: #14110a; border-top: 0.45rem solid #ffcd1a; line-height: 1.4; }
+  .sceneCard strong { font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.1; color: inherit; } .sceneCard em { font-style: normal; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+  .sceneCard:hover > span { background: #ffcd1a; } .sceneCard:focus-visible { outline: 3px solid #0b4f8a; outline-offset: 3px; }
+</style>

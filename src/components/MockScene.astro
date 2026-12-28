@@ -1,0 +1,33 @@
+---
+import { base } from '../lib/notes';
+---
+<section class="ms not-content" data-ms data-base={base}>
+  <img src={`${base}scene/poster.webp`} width="1600" height="900" alt="A study at night with papers over the floor, a fallen chair and a broken window." />
+  <div class="ms-in"><p class="ms-k">Flat 14, second floor. 23:40</p><p class="ms-t">The resident was found injured and is in hospital. The room is as it was left. You are the scene officer.</p><button type="button" class="fwc-btn gold" data-go>Enter the scene</button><p class="ms-s">About 20 minutes. Sound helps. The download is about 3 MB.</p><p class="ms-s" data-err role="status" hidden></p></div>
+</section>
+<template id="ms-ui">
+  <div class="sc" role="application" aria-label="Crime scene">
+    <canvas tabindex="0"></canvas><i class="sc-dot"></i><i class="sc-flash"></i>
+    <div class="sc-view" hidden><b></b><p data-v></p><div class="sc-vb"><button type="button" data-a="out">Wider</button><button type="button" data-a="in">Closer</button><button type="button" data-a="flash"></button><button type="button" data-a="lower">Lower camera</button></div></div>
+    <p class="sc-hint" aria-live="polite"></p>
+    <div class="sc-say" role="status" hidden><p></p><button type="button" data-a="write">Write it down<kbd>N</kbd></button></div>
+    <div class="sc-top"><button type="button" data-a="menu">Pause<kbd>Esc</kbd></button><button type="button" data-a="file">Case file<kbd>Tab</kbd></button><button type="button" data-a="kit">Kit<kbd>Q</kbd></button></div>
+    <p class="sc-tool"></p>
+    <div class="sc-stick" aria-hidden="true"><i></i></div>
+    <div class="sc-pad"><button type="button" data-a="crouch">Crouch</button><button type="button" data-a="look">Look closely</button><button type="button" data-a="light">Torch</button><button type="button" data-a="use" class="big">Use</button></div>
+    <div class="sc-kit" hidden><h2>Kit</h2><div data-tools></div></div>
+    <div class="sc-pack" hidden><p></p><div><button type="button" data-a="cancel">Put it back in hand</button><button type="button" data-a="finish">Packet is finished</button></div></div>
+    <div class="sc-over" hidden></div>
+  </div>
+</template>
+<script>
+  import { tried } from '../lib/bench';
+  const root = document.querySelector<HTMLElement>('[data-ms]')!, go = root.querySelector<HTMLButtonElement>('[data-go]')!, err = root.querySelector<HTMLElement>('[data-err]')!;
+  go.addEventListener('click', async () => {
+    go.disabled = true; go.textContent = 'Opening the flat';
+    try {
+      const c = document.createElement('canvas'); if (!c.getContext('webgl2')) throw new Error('gl'); const { open } = await import('../scene/ui'); await open(root.dataset.base!, (n) => { go.textContent = `Opening the flat, ${Math.round(n * 100)}%`; }); tried('crime-scene');
+    } catch (e) { err.hidden = false; err.textContent = (e as Error).message === 'gl' ? 'This browser cannot draw 3D scenes. Try a recent version of Chrome, Edge, Safari or Firefox.' : 'The scene did not load. Check the connection and try again.'; if ((e as Error).message !== 'gl') console.error(e); }
+    go.disabled = false; go.textContent = 'Enter the scene';
+  });
+</script>

@@ -83,3 +83,11 @@ test('visitors get no way to edit the site', () => {
   assert.ok(!config.includes('editLink'), 'no edit links on pages');
   assert.ok(!existsSync(new URL('../src/pages/admin.astro', import.meta.url)), 'the posting panel is not a public page');
 });
+
+test('the crime scene has all its files and its notes exist', () => {
+  const at = (p) => new URL(`../${p}`, import.meta.url), names = ['room.glb', 'hands.glb', 'on.webp', 'off.webp', 'on-s.webp', 'off-s.webp', 'env-on.webp', 'env-off.webp', 'clock.webp', 'papers.webp', 'poster.webp', 'light.json'];
+  for (const n of names) assert.ok(existsSync(at(`public/scene/${n}`)), n);
+  const src = readFileSync(at('src/scene/review.ts'), 'utf8'), links = [...src.matchAll(/N\('([^']+)'\)/g)].map((m) => m[1]); assert.ok(links.length > 10);
+  const all = readdirSync(at('src/content/docs/notes/'), { recursive: true }).map((f) => f.toLowerCase().replace(/&/g, '').replace(/[^a-z0-9/.]+/g, '-'));
+  for (const l of links) assert.ok(all.some((f) => f.endsWith(`${l.split('/').pop()}.md`)), l);
+});
