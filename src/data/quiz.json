@@ -1313,5 +1313,89 @@
     "answer": 2,
     "why": "The template records the position and direction of each minutia.",
     "note": "fingerprints/how-an-afis-works"
+  },
+  {
+    "q": "A dry, dusty shoeprint on a carpet is best recovered by",
+    "options": [
+      "Dental stone",
+      "Superglue",
+      "An electrostatic lifter",
+      "Ninhydrin"
+    ],
+    "answer": 3,
+    "why": "The charge draws dry dust to the film.",
+    "note": "footprints-and-tracks/lifting-and-enhancing-shoeprints"
+  },
+  {
+    "q": "A cast of dental stone should dry before cleaning for",
+    "options": [
+      "5 minutes",
+      "48 hours",
+      "2 hours",
+      "30 days"
+    ],
+    "answer": 2,
+    "why": "It hardens in minutes but dries slowly.",
+    "note": "footprints-and-tracks/casting-an-impression"
+  },
+  {
+    "q": "Which reagent develops prints on paper that was soaked in water?",
+    "options": [
+      "DFO",
+      "Silver nitrate",
+      "Ninhydrin",
+      "Physical developer"
+    ],
+    "answer": 4,
+    "why": "It reacts with fats, which water does not remove.",
+    "note": "fingerprints/chemical-development"
+  },
+  {
+    "q": "ACE-V ends with",
+    "options": [
+      "Verification",
+      "Validation",
+      "Visualisation",
+      "Value"
+    ],
+    "answer": 1,
+    "why": "A second examiner repeats the work.",
+    "note": "fingerprints/comparing-fingerprints"
+  },
+  {
+    "q": "A pattern without a delta is",
+    "options": [
+      "A loop",
+      "A whorl",
+      "An arch",
+      "An accidental"
+    ],
+    "answer": 3,
+    "why": "A loop has one delta, and a whorl has two or more.",
+    "note": "fingerprints/patterns-and-ridge-characteristics"
+  },
+  {
+    "q": "Satellite drops around a letter indicate",
+    "options": [
+      "Laser printing",
+      "Inkjet printing",
+      "A typewriter",
+      "Photocopying"
+    ],
+    "answer": 2,
+    "why": "Drops of liquid ink scatter around the letter.",
+    "note": "questioned-documents/computer-printed-documents"
+  },
+  {
+    "q": "Three parallel lines on soft ground suggest",
+    "options": [
+      "A tractor",
+      "A bicycle",
+      "A car",
+      "An auto-rickshaw"
+    ],
+    "answer": 4,
+    "why": "One front wheel runs between two rear wheels.",
+    "note": "footprints-and-tracks/tracks-of-vehicles"
   }
 ]

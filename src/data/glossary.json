@@ -125,6 +125,11 @@
     "note": "glass/collecting-glass"
   },
   {
+    "term": "Banding",
+    "text": "Light or dark bands in printed matter, caused by uneven movement.",
+    "note": "questioned-documents/computer-printed-documents"
+  },
+  {
     "term": "Base peak",
     "text": "The tallest peak in a mass spectrum, given the value 100%.",
     "note": "mass-spectrometry/reading-a-mass-spectrum"
@@ -143,6 +148,11 @@
     "term": "Bertillonage",
     "text": "Identification by body measurements, the system that fingerprints replaced.",
     "note": "fingerprints/history-of-fingerprints"
+  },
+  {
+    "term": "Bifurcation",
+    "text": "The division of one ridge into two.",
+    "note": "fingerprints/patterns-and-ridge-characteristics"
   },
   {
     "term": "Blanching",
@@ -320,6 +330,11 @@
     "note": "introduction-to-forensic-science/ethics-and-responsibilities"
   },
   {
+    "term": "Core",
+    "text": "The approximate centre of a fingerprint pattern.",
+    "note": "fingerprints/patterns-and-ridge-characteristics"
+  },
+  {
     "term": "Coroner",
     "text": "An official who inquires into unnatural or suspicious deaths in some countries.",
     "note": "forensic-medicine/inquest-and-dying-declaration"
@@ -345,6 +360,11 @@
     "note": "crime-scene-investigation/sketching-the-scene"
   },
   {
+    "term": "Cyanoacrylate fuming",
+    "text": "The use of superglue vapour, which forms a white polymer on the ridges of a print.",
+    "note": "fingerprints/powders-and-superglue"
+  },
+  {
     "term": "Dandy roll",
     "text": "The roller that presses a watermark into wet paper.",
     "note": "questioned-documents/paper"
@@ -360,9 +380,19 @@
     "note": "forensic-medicine/decomposition"
   },
   {
+    "term": "Delta",
+    "text": "The point where ridges flowing in three directions meet.",
+    "note": "fingerprints/patterns-and-ridge-characteristics"
+  },
+  {
     "term": "Density gradient column",
     "text": "A tube of liquid whose density increases from top to bottom, used to compare small fragments.",
     "note": "glass/density"
+  },
+  {
+    "term": "Dental stone",
+    "text": "A hard form of gypsum plaster, used to cast impressions.",
+    "note": "footprints-and-tracks/casting-an-impression"
   },
   {
     "term": "Depth of field",
@@ -373,6 +403,11 @@
     "term": "Desolvation",
     "text": "Evaporation of the solvent, which leaves dry particles.",
     "note": "atomic-absorption-spectroscopy/flame-atomisation"
+  },
+  {
+    "term": "DFO",
+    "text": "A reagent for amino acids. It gives a print that fluoresces.",
+    "note": "fingerprints/chemical-development"
   },
   {
     "term": "DFSS",
@@ -420,6 +455,11 @@
     "note": "mass-spectrometry/detectors"
   },
   {
+    "term": "Eccrine gland",
+    "text": "The sweat gland that opens on the ridges of the fingers, palms and soles.",
+    "note": "fingerprints/latent-prints-at-the-scene"
+  },
+  {
     "term": "Edgeoscopy",
     "text": "The study of the shapes along the edges of friction ridges.",
     "note": "fingerprints/people-behind-fingerprints"
@@ -433,6 +473,11 @@
     "term": "Electron ionisation",
     "text": "Formation of ions by a beam of electrons, usually at 70 eV.",
     "note": "mass-spectrometry/electron-ionisation"
+  },
+  {
+    "term": "Electrostatic dust lifter",
+    "text": "A device that uses a high voltage to draw a print in dust onto a film.",
+    "note": "footprints-and-tracks/lifting-and-enhancing-shoeprints"
   },
   {
     "term": "Elevation",
@@ -505,6 +550,11 @@
     "note": "glass/types-of-glass"
   },
   {
+    "term": "Foot angle",
+    "text": "The angle between the long axis of a footprint and the direction of walking.",
+    "note": "footprints-and-tracks/the-walking-picture"
+  },
+  {
     "term": "Forensic pathology",
     "text": "The branch that interprets autopsy findings in medico-legal deaths.",
     "note": "forensic-medicine/introduction"
@@ -523,6 +573,11 @@
     "term": "Fugitive ink",
     "text": "A security ink that runs when it is touched by water or a solvent.",
     "note": "questioned-documents/passports"
+  },
+  {
+    "term": "Gait line",
+    "text": "The line that joins the centres of successive heels.",
+    "note": "footprints-and-tracks/the-walking-picture"
   },
   {
     "term": "Garland",
@@ -715,6 +770,11 @@
     "note": "forensic-medicine/decomposition"
   },
   {
+    "term": "Machine identification code",
+    "text": "A pattern of yellow dots that many colour laser printers add to a page.",
+    "note": "questioned-documents/computer-printed-documents"
+  },
+  {
     "term": "Machine-readable zone",
     "text": "The lines of characters at the foot of a passport page that a scanner reads.",
     "note": "questioned-documents/passports"
@@ -763,6 +823,11 @@
     "term": "Minimisation",
     "text": "Offering excuses that make an offence seem less serious, in order to obtain a confession.",
     "note": "police-science/false-confessions-and-deception"
+  },
+  {
+    "term": "Minutiae",
+    "text": "The points at which single ridges end, divide or change. They are also called ridge characteristics.",
+    "note": "fingerprints/patterns-and-ridge-characteristics"
   },
   {
     "term": "Misinformation effect",
@@ -815,6 +880,11 @@
     "note": "atomic-absorption-spectroscopy/flame-atomisation"
   },
   {
+    "term": "Ninhydrin",
+    "text": "A reagent that turns purple with the amino acids of a print.",
+    "note": "fingerprints/chemical-development"
+  },
+  {
     "term": "Nitrogen rule",
     "text": "An odd number of nitrogen atoms gives a common organic compound an odd molecular weight.",
     "note": "mass-spectrometry/reading-a-mass-spectrum"
@@ -838,6 +908,11 @@
     "term": "Oscillator strength",
     "text": "A measure of how strongly an atom absorbs at a given line.",
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
+  },
+  {
+    "term": "Outsole",
+    "text": "The part of a shoe that touches the ground.",
+    "note": "footprints-and-tracks/the-shoe-and-its-sole"
   },
   {
     "term": "PEACE model",
@@ -870,6 +945,11 @@
     "note": "atomic-absorption-spectroscopy/monochromator-and-detector"
   },
   {
+    "term": "Physical developer",
+    "text": "A silver solution that develops the fats of a print, even on paper that has been wet.",
+    "note": "fingerprints/chemical-development"
+  },
+  {
     "term": "Physical match",
     "text": "A fit between broken or torn pieces that shows they were once one object.",
     "note": "physical-evidence/individual-characteristics"
@@ -888,6 +968,11 @@
     "term": "Plasma",
     "text": "The straw-coloured liquid part of blood.",
     "note": "forensic-biology/blood-and-its-components"
+  },
+  {
+    "term": "Plastic print",
+    "text": "A print moulded in a soft material such as wax or putty.",
+    "note": "fingerprints/latent-prints-at-the-scene"
   },
   {
     "term": "Platelets",
@@ -968,6 +1053,11 @@
     "term": "Radial fracture",
     "text": "A crack that runs outward from the point of impact.",
     "note": "glass/fractures"
+  },
+  {
+    "term": "Randomly acquired characteristic",
+    "text": "A mark such as a cut or tear that a sole or tyre gains by chance.",
+    "note": "footprints-and-tracks/the-shoe-and-its-sole"
   },
   {
     "term": "Rapport",
@@ -1060,6 +1150,21 @@
     "note": "crime-scene-investigation/sketching-the-scene"
   },
   {
+    "term": "Ruhemann's purple",
+    "text": "The purple product of ninhydrin and amino acids.",
+    "note": "fingerprints/chemical-development"
+  },
+  {
+    "term": "Satellite drops",
+    "text": "Stray ink drops around inkjet print.",
+    "note": "questioned-documents/computer-printed-documents"
+  },
+  {
+    "term": "Schallamach pattern",
+    "text": "A fine, feathered wear pattern on rubber.",
+    "note": "footprints-and-tracks/the-shoe-and-its-sole"
+  },
+  {
     "term": "Secondary scene",
     "text": "A place other than the primary scene where evidence of the offence is found.",
     "note": "crime-scene-investigation/types-of-crime-scenes"
@@ -1095,6 +1200,11 @@
     "note": "forensic-medicine/decomposition"
   },
   {
+    "term": "Small particle reagent",
+    "text": "A suspension of molybdenum disulphide, used for prints on wet surfaces.",
+    "note": "fingerprints/powders-and-superglue"
+  },
+  {
     "term": "Soft ionisation",
     "text": "Ionisation that leaves most molecules unbroken.",
     "note": "mass-spectrometry/choosing-an-ionisation-method"
@@ -1128,6 +1238,11 @@
     "term": "Standard addition",
     "text": "Calibration in which known amounts of the analyte are added to the sample itself.",
     "note": "atomic-absorption-spectroscopy/measurement-and-calibration"
+  },
+  {
+    "term": "Stride length",
+    "text": "The distance between two successive prints of the same foot.",
+    "note": "footprints-and-tracks/the-walking-picture"
   },
   {
     "term": "Subclass characteristics",
@@ -1225,6 +1340,11 @@
     "note": "police-science/children-and-vulnerable-witnesses"
   },
   {
+    "term": "Vacuum metal deposition",
+    "text": "Development of prints by thin layers of gold and zinc in a vacuum.",
+    "note": "fingerprints/powders-and-superglue"
+  },
+  {
     "term": "Vermilion",
     "text": "The reddish part of the lip, which carries the grooves recorded in a lip print.",
     "note": "lip-prints/anatomy-of-the-lips"
@@ -1248,6 +1368,11 @@
     "term": "VSC",
     "text": "Video Spectral Comparator, which records a document at selected wavelengths.",
     "note": "questioned-documents/tools-for-document-examination"
+  },
+  {
+    "term": "Walking picture",
+    "text": "The arrangement of successive footprints of one person.",
+    "note": "footprints-and-tracks/the-walking-picture"
   },
   {
     "term": "Watermark",

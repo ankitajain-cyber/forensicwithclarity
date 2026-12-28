@@ -2,7 +2,7 @@
 title: "Indian currency and its security features"
 description: "Who prints and issues Indian money, what each note carries, and how a counterfeit is recognised."
 sidebar:
-  order: 16
+  order: 17
 ---
 
 A banknote is the document that people examine most often, and usually for less than a second. Its security features are arranged for that second: to be **seen**, **felt** and **turned**.

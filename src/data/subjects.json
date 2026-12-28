@@ -20,6 +20,11 @@
     "art": "field"
   },
   {
+    "name": "Footprints and Tracks",
+    "text": "What feet, shoes and wheels leave behind, how the mark is recorded and cast, and how far it can be traced to its source.",
+    "art": "earth"
+  },
+  {
     "name": "Indian Police",
     "text": "How the police in India developed, what the Constitution provides, and the work of each State and Central organisation.",
     "art": "force"
@@ -36,7 +41,7 @@
   },
   {
     "name": "Fingerprints",
-    "text": "How ridges became a method of identification, and the systems that file and find a print: Henry, Battley, NCIC, FACTS and NAFIS.",
+    "text": "How a print is found, developed, compared and proved in court, and the systems that file and search it.",
     "art": "prints"
   },
   {

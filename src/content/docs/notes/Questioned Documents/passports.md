@@ -2,7 +2,7 @@
 title: "Passports and their examination"
 description: "The types of Indian passport, the features that protect them, and how the printed zone checks itself."
 sidebar:
-  order: 17
+  order: 18
 ---
 
 A passport makes two statements: that the book is genuine, and that the person carrying it is the person described. Fraud can attack either one. An examiner must therefore check the **document** and the **holder**.

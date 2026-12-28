@@ -2,7 +2,7 @@
 title: "Henry system: the primary"
 description: "Ten fingers, five pairs, one fraction and a cabinet of 1,024 pigeonholes."
 sidebar:
-  order: 4
+  order: 5
 ---
 
 A fingerprint record is only useful if it can be found again. The Henry system turns the patterns on ten fingers into a short formula, and the formula says where the card is kept.

@@ -3204,5 +3204,241 @@
         "a": "A close candidate from a large search can mislead examiners."
       }
     ]
+  },
+  {
+    "note": "fingerprints/patterns-and-ridge-characteristics",
+    "cards": [
+      {
+        "q": "How many deltas has a loop?",
+        "a": "One."
+      },
+      {
+        "q": "In which skin layer is the ridge pattern set?",
+        "a": "The basal layer, where the epidermis meets the dermis."
+      },
+      {
+        "q": "Which finger side does an ulnar loop open towards?",
+        "a": "The side of the little finger."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/latent-prints-at-the-scene",
+    "cards": [
+      {
+        "q": "Which gland is found on the ridges of the fingers?",
+        "a": "The eccrine sweat gland."
+      },
+      {
+        "q": "Name the three kinds of scene print.",
+        "a": "Visible, plastic and latent."
+      },
+      {
+        "q": "Which part of the residue survives best on paper?",
+        "a": "Amino acids."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/powders-and-superglue",
+    "cards": [
+      {
+        "q": "What does superglue vapour form on a print?",
+        "a": "A solid white polymer."
+      },
+      {
+        "q": "Which two metals are used in vacuum metal deposition?",
+        "a": "Gold first, then zinc."
+      },
+      {
+        "q": "What is small particle reagent made of?",
+        "a": "Fine molybdenum disulphide in water with a detergent."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/chemical-development",
+    "cards": [
+      {
+        "q": "What colour is a ninhydrin print?",
+        "a": "Purple. The product is called Ruhemann's purple."
+      },
+      {
+        "q": "Which reagent works on paper that has been wet?",
+        "a": "Physical developer."
+      },
+      {
+        "q": "What does silver nitrate react with?",
+        "a": "The chloride in salt."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/recording-and-lifting-prints",
+    "cards": [
+      {
+        "q": "What is done before a print is lifted?",
+        "a": "It is photographed with a scale."
+      },
+      {
+        "q": "Which lifter gives a mirror image?",
+        "a": "A gelatin or rubber lifter."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/comparing-fingerprints",
+    "cards": [
+      {
+        "q": "What do the letters ACE-V stand for?",
+        "a": "Analysis, Comparison, Evaluation and Verification."
+      },
+      {
+        "q": "Who introduced poroscopy?",
+        "a": "Edmond Locard, in 1912."
+      },
+      {
+        "q": "Who described edgeoscopy?",
+        "a": "Salil Kumar Chatterjee, in 1962."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/fingerprints-in-court",
+    "cards": [
+      {
+        "q": "Which case held that finger impressions do not violate Article 20(3)?",
+        "a": "State of Bombay v. Kathi Kalu Oghad, 1961."
+      },
+      {
+        "q": "How long are records kept under the Identification Act, 2022?",
+        "a": "75 years."
+      },
+      {
+        "q": "Does Indian law fix a number of matching points?",
+        "a": "No."
+      }
+    ]
+  },
+  {
+    "note": "footprints-and-tracks/foot-and-shoe-prints",
+    "cards": [
+      {
+        "q": "What is a negative footprint?",
+        "a": "A print made when the sole removes material, such as dust."
+      },
+      {
+        "q": "Which light reveals latent footprints?",
+        "a": "A strong light held almost level with the floor."
+      }
+    ]
+  },
+  {
+    "note": "footprints-and-tracks/the-bare-footprint",
+    "cards": [
+      {
+        "q": "What is the rough rule for stature?",
+        "a": "The length of the foot divided by 0.15."
+      },
+      {
+        "q": "Which feature can identify a bare foot?",
+        "a": "The friction ridges of the sole."
+      }
+    ]
+  },
+  {
+    "note": "footprints-and-tracks/the-shoe-and-its-sole",
+    "cards": [
+      {
+        "q": "What is a Schallamach pattern?",
+        "a": "A fine, feathered pattern on rubber worn by friction."
+      },
+      {
+        "q": "Which part of a shoe links it to its wearer?",
+        "a": "The insole."
+      }
+    ]
+  },
+  {
+    "note": "footprints-and-tracks/the-walking-picture",
+    "cards": [
+      {
+        "q": "What is the stride length?",
+        "a": "The distance between two successive prints of the same foot."
+      },
+      {
+        "q": "What is the foot angle?",
+        "a": "The angle between the foot line and the direction line."
+      }
+    ]
+  },
+  {
+    "note": "footprints-and-tracks/casting-an-impression",
+    "cards": [
+      {
+        "q": "How much water is mixed with 900 g of dental stone?",
+        "a": "About 300 ml, depending on the product."
+      },
+      {
+        "q": "How long does a cast dry before cleaning?",
+        "a": "48 hours."
+      }
+    ]
+  },
+  {
+    "note": "footprints-and-tracks/lifting-and-enhancing-shoeprints",
+    "cards": [
+      {
+        "q": "Which prints are recovered by an electrostatic lifter?",
+        "a": "Prints in dry dust."
+      },
+      {
+        "q": "Why does thiocyanate reveal soil?",
+        "a": "It turns red with iron."
+      }
+    ]
+  },
+  {
+    "note": "footprints-and-tracks/comparing-shoeprints",
+    "cards": [
+      {
+        "q": "What did Pritam Singh v. State of Punjab say of footprints?",
+        "a": "Their identification is a rudimentary science, and much reliance cannot be placed on it."
+      },
+      {
+        "q": "What does \"association of class characteristics\" mean?",
+        "a": "Design and size agree, and other shoes of the same kind could have made the print."
+      }
+    ]
+  },
+  {
+    "note": "footprints-and-tracks/tracks-of-vehicles",
+    "cards": [
+      {
+        "q": "What does the repeat distance of a tyre defect show?",
+        "a": "The circumference of the tyre."
+      },
+      {
+        "q": "How many lines does an auto-rickshaw leave?",
+        "a": "Three."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/computer-printed-documents",
+    "cards": [
+      {
+        "q": "How is inkjet print recognised under a microscope?",
+        "a": "The ink soaks into the fibres, and stray satellite drops are present."
+      },
+      {
+        "q": "What does the distance between repeated marks equal?",
+        "a": "The circumference of the damaged part."
+      },
+      {
+        "q": "Which printers print yellow tracking dots?",
+        "a": "Many colour laser printers and copiers."
+      }
+    ]
   }
 ]

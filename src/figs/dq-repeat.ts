@@ -1,0 +1,11 @@
+import { btn, h, range, say, svg } from '../lib/ui';
+import { int, mix } from '../lib/bench';
+/** A page with a mark that repeats once in every turn of a damaged part. */
+export default (el: HTMLElement) => {
+  let parts: [string, number][] = [], a = 0, y0 = 0, x = 0; const d = svg('0 0 420 594', 'A printed page with a repeated black mark, and a ruler in millimetres', '', 'page8'), s = say(), row = h('div', { class: 'opts6' }), next = btn('Next page', () => start());
+  const R = range('Second line of the ruler', 20, 200, 1, 60, (v) => `${v} mm`, () => draw());
+  const draw = () => { const g = parts[a][1]; d.querySelector('svg')!.innerHTML = `<rect class="pg8" width="420" height="594"/>${Array.from({ length: 25 }, (_, i) => `<rect class="tx8" x="50" y="${50 + i * 20}" width="${[320, 306, 318, 290, 180][i % 5]}" height="7"/>`).join('')}${Array.from({ length: 12 }, (_, i) => y0 + i * g * 2).filter((y) => y < 588).map((y) => `<path class="sp8a" d="M${x} ${y}l9 -4 5 6 -7 7 -8 -3z"/>`).join('')}<path class="ru8" d="M0 ${y0}H420M0 ${y0 + R.v * 2}H420"/><path class="ru8 v" d="M22 ${y0}V${y0 + R.v * 2}"/>`; };
+  const start = () => { const c = mix([75, 94, 63, 44, 53, 82, 38]).slice(0, 3); parts = [['Drum', c[0]], ['Developing roller', c[1]], ['Fuser roller', c[2]]]; a = int(0, 2); y0 = int(20, 60); x = int(120, 330); R.v = 120; el.dataset.a = `${parts[a][1]},${a}`; next.hidden = true; s.textContent = 'Move the second line to the next mark. Then select the part with that circumference.';
+    row.replaceChildren(...parts.map(([t, c], i) => h('button', { type: 'button', onclick: (e: Event) => { if (Math.abs(R.v - parts[a][1]) > 2 && Math.abs(R.v - parts[a][1] * 2) > 3) { s.textContent = 'The ruler does not reach from one mark to the next.'; return; } const ok = i === a; row.querySelectorAll('button').forEach((b, j) => { b.disabled = true; if (j === a) b.classList.add('yes'); }); if (!ok) (e.currentTarget as HTMLElement).classList.add('no'); s.replaceChildren(h('strong', {}, ok ? 'Correct. ' : `${parts[a][0]}. `), `The mark returns every ${parts[a][1]} mm, once in each turn of that part.`); next.hidden = false; next.focus({ preventScroll: true }); } }, `${t}, ${c} mm`))); draw(); };
+  el.append(h('div', { class: 'name6' }, d, h('div', { class: 'side' }, R.el, s, row, next))); start();
+};

@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/', trk = 'footprints-and-tracks/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -181,4 +181,22 @@ export const FIGS: Fig[] = [
   { id: 'dq-mrz', note: `${que}passports`, after: 'the-two-zones', title: 'Check the number', text: 'The last digit is calculated from the others.' },
   { id: 'dq-court', note: `${que}expert-evidence-on-documents`, after: 'examination-of-the-witness', title: 'Which stage is this?', text: 'Place each question in the examination of the expert.' },
   { id: 'rd-afis', note: `${fin}how-an-afis-works`, after: 'the-candidate-list', title: 'Who is the first candidate?', text: 'The score decides the order, and the examiner decides the match.' },
+  { id: 'rd-pattern', note: `${fin}patterns-and-ridge-characteristics`, after: 'eight-patterns', title: 'Name the pattern', text: 'Find the core and the deltas first.' },
+  { id: 'rd-minutia', note: `${fin}patterns-and-ridge-characteristics`, after: 'ridge-characteristics', title: 'Name the ridge detail', text: 'One detail is ringed in each patch of ridges.' },
+  { id: 'rd-surface', note: `${fin}latent-prints-at-the-scene`, after: 'porous-and-non-porous-surfaces', title: 'What kind of surface is it?', text: 'The method of development depends on the answer.' },
+  { id: 'rd-fume', note: `${fin}powders-and-superglue`, after: 'superglue-fuming', title: 'Run the fuming chamber', text: 'Stop when the ridges are clear, and before they drown.' },
+  { id: 'rd-order', note: `${fin}chemical-development`, after: 'the-order-of-treatment', title: 'Put the methods in order', text: 'Begin with the method that harms least.' },
+  { id: 'rd-photo', note: `${fin}recording-and-lifting-prints`, after: 'photograph-first', title: 'Set the camera', text: 'Make a photograph that can be used for comparison.' },
+  { id: 'rd-ace', note: `${fin}comparing-fingerprints`, after: 'the-conclusions', title: 'Compare two prints', text: 'The latent print is partial. Decide what it supports.' },
+  { id: 'rd-law', note: `${fin}fingerprints-in-court`, after: 'the-opinion-of-the-expert', title: 'Which law applies?', text: 'Place each rule under its source.' },
+  { id: 'ft-kind', note: `${trk}foot-and-shoe-prints`, after: 'two-dimensions-and-three', title: 'What kind of mark is it?', text: 'Consider what the sole added, removed or pressed.' },
+  { id: 'ft-foot', note: `${trk}the-bare-footprint`, after: 'parts-of-a-footprint', title: 'Read a bare footprint', text: 'A left foot, seen from above.' },
+  { id: 'ft-height', note: `${trk}the-bare-footprint`, after: 'stature', title: 'From foot to height', text: 'Change the length and read the range.' },
+  { id: 'ft-sole', note: `${trk}the-shoe-and-its-sole`, after: 'randomly-acquired-characteristics', title: 'Class, wear or random?', text: 'One feature of the sole is coloured.' },
+  { id: 'ft-walk', note: `${trk}the-walking-picture`, after: 'reading-the-pattern', title: 'Read the track', text: 'One step is measured in each track.' },
+  { id: 'ft-cast', note: `${trk}casting-an-impression`, after: 'the-procedure-in-soil', title: 'Make a cast', text: 'Set the water, the pouring and the time.' },
+  { id: 'ft-lift', note: `${trk}lifting-and-enhancing-shoeprints`, after: 'order-of-work', title: 'Choose the method', text: 'Match each print with its method of recovery.' },
+  { id: 'ft-level', note: `${trk}comparing-shoeprints`, after: 'the-scale-of-conclusions', title: 'What can the report say?', text: 'Choose the conclusion that the features support.' },
+  { id: 'ft-track', note: `${trk}tracks-of-vehicles`, after: 'counting-the-lines', title: 'Which vehicle passed?', text: 'Count the lines before you look at the tread.' },
+  { id: 'dq-repeat', note: `${que}computer-printed-documents`, after: 'linking-a-page-to-a-machine', title: 'Measure the repeated mark', text: 'The interval shows which part is damaged.' },
 ];

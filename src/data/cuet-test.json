@@ -4198,5 +4198,705 @@
   ],
   "answer": 2,
   "why": "The court may still summon the expert."
+ },
+ {
+  "unit": 7,
+  "topic": "Fingerprints",
+  "note": "fingerprints/patterns-and-ridge-characteristics",
+  "q": "How many deltas are present in a plain arch?",
+  "options": [
+   "None",
+   "One",
+   "Two",
+   "Three"
+  ],
+  "answer": 1,
+  "why": "An arch has no delta, a loop has one, and a whorl has two or more."
+ },
+ {
+  "unit": 7,
+  "topic": "Fingerprints",
+  "note": "fingerprints/patterns-and-ridge-characteristics",
+  "q": "The most common fingerprint pattern in most populations is the",
+  "options": [
+   "Arch",
+   "Whorl",
+   "Loop",
+   "Accidental"
+  ],
+  "answer": 3,
+  "why": "Loops form about 60 to 65 per cent of all patterns."
+ },
+ {
+  "unit": 7,
+  "topic": "Fingerprints",
+  "note": "fingerprints/patterns-and-ridge-characteristics",
+  "q": "A loop that opens towards the thumb is called",
+  "options": [
+   "Ulnar",
+   "Radial",
+   "Tented",
+   "Central pocket"
+  ],
+  "answer": 2,
+  "why": "The radius lies on the side of the thumb."
+ },
+ {
+  "unit": 7,
+  "topic": "Fingerprints",
+  "note": "fingerprints/patterns-and-ridge-characteristics",
+  "q": "A ridge that divides and joins again forms",
+  "options": [
+   "A spur",
+   "A dot",
+   "A delta",
+   "An enclosure"
+  ],
+  "answer": 4,
+  "why": "It is also called a lake."
+ },
+ {
+  "unit": 7,
+  "topic": "Fingerprints",
+  "note": "fingerprints/history-of-fingerprints",
+  "q": "The first fingerprint bureau in the world was opened in 1897 at",
+  "options": [
+   "London",
+   "Calcutta",
+   "Paris",
+   "Buenos Aires"
+  ],
+  "answer": 2,
+  "why": "It was opened before the bureau at Scotland Yard, which began in 1901."
+ },
+ {
+  "unit": 7,
+  "topic": "Fingerprints",
+  "note": "fingerprints/patterns-and-ridge-characteristics",
+  "q": "A cut destroys a ridge pattern permanently only if it reaches the",
+  "options": [
+   "Dermis",
+   "Outer dead layer",
+   "Sweat on the surface",
+   "Nail plate"
+  ],
+  "answer": 1,
+  "why": "The form of the ridges is set where the epidermis meets the dermis."
+ },
+ {
+  "unit": 7,
+  "topic": "Classification",
+  "note": "fingerprints/henry-system-primary",
+  "q": "The primary classification of the Henry system is based on the presence of",
+  "options": [
+   "Loops",
+   "Arches",
+   "Scars",
+   "Whorls"
+  ],
+  "answer": 4,
+  "why": "Each finger has a value that counts only when it bears a whorl."
+ },
+ {
+  "unit": 7,
+  "topic": "Classification",
+  "note": "fingerprints/henry-system-primary",
+  "q": "The number of groups in the Henry primary classification is",
+  "options": [
+   "32",
+   "256",
+   "1,024",
+   "10,000"
+  ],
+  "answer": 3,
+  "why": "There are 32 possible numerators and 32 denominators."
+ },
+ {
+  "unit": 7,
+  "topic": "Classification",
+  "note": "fingerprints/henry-system-primary",
+  "q": "A set of ten prints with no whorl has the primary",
+  "options": [
+   "0/0",
+   "32/32",
+   "1/1",
+   "1/32"
+  ],
+  "answer": 3,
+  "why": "One is added to both the numerator and the denominator."
+ },
+ {
+  "unit": 7,
+  "topic": "Classification",
+  "note": "fingerprints/battley-single-digit-system",
+  "q": "The Battley system was designed to file",
+  "options": [
+   "Ten-finger slips",
+   "Single fingerprints",
+   "Palm prints only",
+   "Footprints"
+  ],
+  "answer": 2,
+  "why": "A scene seldom yields all ten fingers."
+ },
+ {
+  "unit": 7,
+  "topic": "Classification",
+  "note": "fingerprints/facts-and-nafis",
+  "q": "The national automated fingerprint system launched in India in 2022 is",
+  "options": [
+   "CODIS",
+   "NCIC",
+   "IBIS",
+   "NAFIS"
+  ],
+  "answer": 4,
+  "why": "It is maintained by the National Crime Records Bureau."
+ },
+ {
+  "unit": 7,
+  "topic": "Development and comparison",
+  "note": "fingerprints/latent-prints-at-the-scene",
+  "q": "Which gland opens on the ridges of the fingers?",
+  "options": [
+   "Eccrine",
+   "Sebaceous",
+   "Apocrine",
+   "Mammary"
+  ],
+  "answer": 1,
+  "why": "Oil reaches the fingers only when they touch the face or hair."
+ },
+ {
+  "unit": 7,
+  "topic": "Development and comparison",
+  "note": "fingerprints/chemical-development",
+  "q": "Ninhydrin reacts with which part of the residue?",
+  "options": [
+   "Amino acids",
+   "Chlorides",
+   "Squalene",
+   "Water"
+  ],
+  "answer": 1,
+  "why": "The product is Ruhemann's purple."
+ },
+ {
+  "unit": 7,
+  "topic": "Development and comparison",
+  "note": "fingerprints/chemical-development",
+  "q": "Silver nitrate develops a print by reacting with",
+  "options": [
+   "Fats",
+   "Proteins",
+   "Chlorides",
+   "Urea"
+  ],
+  "answer": 3,
+  "why": "Silver chloride forms and darkens in light."
+ },
+ {
+  "unit": 7,
+  "topic": "Development and comparison",
+  "note": "fingerprints/chemical-development",
+  "q": "The reagent suited to a letter that was soaked in rain is",
+  "options": [
+   "DFO",
+   "Physical developer",
+   "Ninhydrin",
+   "Silver nitrate"
+  ],
+  "answer": 2,
+  "why": "Water removes amino acids and salt, but not the fats."
+ },
+ {
+  "unit": 7,
+  "topic": "Development and comparison",
+  "note": "fingerprints/powders-and-superglue",
+  "q": "The polymer in superglue fuming is formed from",
+  "options": [
+   "Polystyrene",
+   "Formaldehyde",
+   "Rhodamine 6G",
+   "Cyanoacrylate"
+  ],
+  "answer": 4,
+  "why": "Rhodamine 6G is a dye that may be applied afterwards."
+ },
+ {
+  "unit": 7,
+  "topic": "Development and comparison",
+  "note": "fingerprints/powders-and-superglue",
+  "q": "In vacuum metal deposition, zinc settles mainly on",
+  "options": [
+   "The ridges of the print only",
+   "The background and furrows",
+   "The back of the exhibit",
+   "No part of the exhibit"
+  ],
+  "answer": 2,
+  "why": "Gold sinks into the residue on the ridges, so zinc does not settle there."
+ },
+ {
+  "unit": 7,
+  "topic": "Development and comparison",
+  "note": "fingerprints/powders-and-superglue",
+  "q": "Small particle reagent is a suspension of",
+  "options": [
+   "Molybdenum disulphide",
+   "Lead carbonate",
+   "Iodine",
+   "Potassium dichromate"
+  ],
+  "answer": 1,
+  "why": "It adheres to the fats of a print on a wet surface."
+ },
+ {
+  "unit": 7,
+  "topic": "Development and comparison",
+  "note": "fingerprints/comparing-fingerprints",
+  "q": "ACE-V stands for Analysis, Comparison, Evaluation and",
+  "options": [
+   "Validation",
+   "Visualisation",
+   "Variation",
+   "Verification"
+  ],
+  "answer": 4,
+  "why": "A second examiner repeats the examination."
+ },
+ {
+  "unit": 7,
+  "topic": "Development and comparison",
+  "note": "fingerprints/fingerprints-in-court",
+  "q": "The Supreme Court held that finger impressions are not self-incriminating testimony in",
+  "options": [
+   "Mohan Lal v. Ajit Singh",
+   "Pritam Singh v. State of Punjab",
+   "State of Bombay v. Kathi Kalu Oghad",
+   "Murari Lal v. State of Madhya Pradesh"
+  ],
+  "answer": 3,
+  "why": "The decision of 1961 was given by eleven judges."
+ },
+ {
+  "unit": 7,
+  "topic": "Questioned documents",
+  "note": "questioned-documents/questioned-documents",
+  "q": "A document becomes a questioned document when",
+  "options": [
+   "It is more than thirty years old",
+   "It is written by hand",
+   "Its origin is disputed",
+   "It bears a seal"
+  ],
+  "answer": 3,
+  "why": "Any document may be questioned, printed or handwritten."
+ },
+ {
+  "unit": 7,
+  "topic": "Questioned documents",
+  "note": "questioned-documents/standards-and-specimens",
+  "q": "Writing made in the ordinary course of business, before the dispute, is",
+  "options": [
+   "A requested specimen",
+   "An admitted writing",
+   "A simulated specimen",
+   "An indented writing"
+  ],
+  "answer": 2,
+  "why": "The writer had no reason to disguise it."
+ },
+ {
+  "unit": 7,
+  "topic": "Questioned documents",
+  "note": "questioned-documents/handling-and-preservation",
+  "q": "A disputed document should be kept in",
+  "options": [
+   "A tightly folded packet",
+   "A laminated sheet",
+   "An envelope that is written upon",
+   "An unfolded clean cover"
+  ],
+  "answer": 4,
+  "why": "Folding, laminating and writing on the cover can all destroy evidence."
+ },
+ {
+  "unit": 7,
+  "topic": "Questioned documents",
+  "note": "questioned-documents/paper",
+  "q": "Paper is made mainly of",
+  "options": [
+   "Cellulose",
+   "Keratin",
+   "Starch",
+   "Gelatin"
+  ],
+  "answer": 1,
+  "why": "Cellulose fibres come from wood and other plants."
+ },
+ {
+  "unit": 7,
+  "topic": "Questioned documents",
+  "note": "questioned-documents/inks-and-writing-instruments",
+  "q": "The dyes of two ballpoint inks are separated by",
+  "options": [
+   "Thin-layer chromatography",
+   "Atomic absorption spectroscopy",
+   "Refractometry",
+   "Superglue fuming"
+  ],
+  "answer": 1,
+  "why": "Spots are compared in number, colour and position."
+ },
+ {
+  "unit": 7,
+  "topic": "Questioned documents",
+  "note": "questioned-documents/tools-for-document-examination",
+  "q": "ESDA is used to reveal",
+  "options": [
+   "Watermarks",
+   "Ink dyes",
+   "Indented writing",
+   "Paper fibres"
+  ],
+  "answer": 3,
+  "why": "It develops shallow indentations with charge and toner."
+ },
+ {
+  "unit": 7,
+  "topic": "Questioned documents",
+  "note": "questioned-documents/tools-for-document-examination",
+  "q": "VSC stands for",
+  "options": [
+   "Visual Signature Checker",
+   "Video Spectral Comparator",
+   "Variable Spectrum Camera",
+   "Verified Specimen Copy"
+  ],
+  "answer": 2,
+  "why": "It compares inks and papers in ultraviolet, visible and infrared light."
+ },
+ {
+  "unit": 7,
+  "topic": "Handwriting and alterations",
+  "note": "questioned-documents/principles-of-handwriting",
+  "q": "Two genuine signatures that coincide in every detail suggest",
+  "options": [
+   "Natural variation",
+   "Good penmanship",
+   "Old age",
+   "Tracing"
+  ],
+  "answer": 4,
+  "why": "No person writes twice in exactly the same way."
+ },
+ {
+  "unit": 7,
+  "topic": "Handwriting and alterations",
+  "note": "questioned-documents/principles-of-handwriting",
+  "q": "Differences between repeated writings of one person are called",
+  "options": [
+   "Deliberate disguise",
+   "Natural variation",
+   "Forgery",
+   "Tremor"
+  ],
+  "answer": 2,
+  "why": "They form a range, and the questioned writing is compared with that range."
+ },
+ {
+  "unit": 7,
+  "topic": "Handwriting and alterations",
+  "note": "questioned-documents/characteristics-of-handwriting",
+  "q": "Which of these is a line quality feature?",
+  "options": [
+   "Tremor",
+   "Margin",
+   "Date form",
+   "Letterhead"
+  ],
+  "answer": 1,
+  "why": "Line quality includes speed, pressure and smoothness."
+ },
+ {
+  "unit": 7,
+  "topic": "Handwriting and alterations",
+  "note": "questioned-documents/forgery-of-signatures",
+  "q": "A forgery made without any model of the genuine signature is",
+  "options": [
+   "Traced forgery",
+   "Simulated forgery",
+   "Freehand copying of a model",
+   "Simple forgery"
+  ],
+  "answer": 4,
+  "why": "The forger does not know the form of the genuine signature."
+ },
+ {
+  "unit": 7,
+  "topic": "Handwriting and alterations",
+  "note": "questioned-documents/forgery-of-signatures",
+  "q": "Slow, drawn lines with blunt ends are typical of",
+  "options": [
+   "A genuine fluent signature",
+   "Shorthand",
+   "A simulated signature",
+   "Typewriting"
+  ],
+  "answer": 3,
+  "why": "The writer attends to form and loses speed."
+ },
+ {
+  "unit": 7,
+  "topic": "Handwriting and alterations",
+  "note": "questioned-documents/alterations-and-erasures",
+  "q": "Which light is best for showing a mechanical erasure?",
+  "options": [
+   "Infrared light only",
+   "Red safelight",
+   "Oblique light",
+   "Polarised sunlight"
+  ],
+  "answer": 3,
+  "why": "Raised and torn fibres cast shadows."
+ },
+ {
+  "unit": 7,
+  "topic": "Handwriting and alterations",
+  "note": "questioned-documents/alterations-and-erasures",
+  "q": "Writing covered with another ink may be read when",
+  "options": [
+   "The page is heated in a hot oven",
+   "Infrared passes the covering ink",
+   "The page is washed in water",
+   "A pencil is rubbed over the line"
+  ],
+  "answer": 2,
+  "why": "The method works when the two inks differ in the infrared."
+ },
+ {
+  "unit": 7,
+  "topic": "Handwriting and alterations",
+  "note": "questioned-documents/indented-and-secret-writing",
+  "q": "Shading indentations with a pencil is",
+  "options": [
+   "The standard method",
+   "Required before ESDA",
+   "Used only on photocopies",
+   "Forbidden"
+  ],
+  "answer": 4,
+  "why": "Oblique light and ESDA leave the document unharmed."
+ },
+ {
+  "unit": 7,
+  "topic": "Handwriting and alterations",
+  "note": "questioned-documents/expert-evidence-on-documents",
+  "q": "The opinion of a handwriting expert is relevant under",
+  "options": [
+   "Section 39 of the BSA",
+   "Section 63 of the BSA",
+   "Section 336 of the BNS",
+   "Section 173 of the BNSS"
+  ],
+  "answer": 1,
+  "why": "It corresponds to section 45 of the Evidence Act."
+ },
+ {
+  "unit": 7,
+  "topic": "Typed and printed documents",
+  "note": "questioned-documents/typewritten-documents",
+  "q": "A letter that always prints higher than its neighbours on a typewriter shows",
+  "options": [
+   "A defect of alignment",
+   "A recent change of ribbon",
+   "A photocopy",
+   "A change of paper"
+  ],
+  "answer": 1,
+  "why": "Such defects help to identify one machine."
+ },
+ {
+  "unit": 7,
+  "topic": "Typed and printed documents",
+  "note": "questioned-documents/photocopied-documents",
+  "q": "Most office photocopiers work by",
+  "options": [
+   "Offset printing",
+   "Letterpress",
+   "Xerography",
+   "Sublimation"
+  ],
+  "answer": 3,
+  "why": "Charge, light, toner and heat are used in turn."
+ },
+ {
+  "unit": 7,
+  "topic": "Typed and printed documents",
+  "note": "questioned-documents/photocopied-documents",
+  "q": "Specks that appear in the same place on every copy are usually",
+  "options": [
+   "Watermarks",
+   "Trash marks",
+   "Fibres of the paper",
+   "Ink satellites"
+  ],
+  "answer": 2,
+  "why": "They come from dirt or scratches on the glass or the drum."
+ },
+ {
+  "unit": 7,
+  "topic": "Typed and printed documents",
+  "note": "questioned-documents/computer-printed-documents",
+  "q": "Under a microscope, ink that has soaked into the fibres with stray drops around the letters indicates",
+  "options": [
+   "A laser printer",
+   "A photocopier",
+   "Offset lithography",
+   "An inkjet printer"
+  ],
+  "answer": 4,
+  "why": "Toner would lie on top of the fibres."
+ },
+ {
+  "unit": 7,
+  "topic": "Typed and printed documents",
+  "note": "questioned-documents/computer-printed-documents",
+  "q": "A black spot returns every 75 mm down a laser-printed page. The circumference of the damaged part is",
+  "options": [
+   "37.5 mm",
+   "75 mm",
+   "150 mm",
+   "24 mm"
+  ],
+  "answer": 2,
+  "why": "The spot prints once in every turn."
+ },
+ {
+  "unit": 7,
+  "topic": "Typed and printed documents",
+  "note": "questioned-documents/computer-printed-documents",
+  "q": "The pattern of yellow dots on some pages is produced by",
+  "options": [
+   "Colour laser printers",
+   "Inkjet printers",
+   "Dot matrix printers",
+   "Thermal receipt printers"
+  ],
+  "answer": 1,
+  "why": "The dots can encode the serial number of the machine."
+ },
+ {
+  "unit": 7,
+  "topic": "Impressions and tracks",
+  "note": "footprints-and-tracks/foot-and-shoe-prints",
+  "q": "A print made when a clean sole removes dust is",
+  "options": [
+   "Positive",
+   "Plastic",
+   "Three-dimensional",
+   "Negative"
+  ],
+  "answer": 4,
+  "why": "The raised parts of the sole take the dust away."
+ },
+ {
+  "unit": 7,
+  "topic": "Impressions and tracks",
+  "note": "footprints-and-tracks/casting-an-impression",
+  "q": "The material preferred for casting a shoe impression in soil is",
+  "options": [
+   "Candle wax",
+   "Silver nitrate",
+   "Dental stone",
+   "Glass wool"
+  ],
+  "answer": 3,
+  "why": "It is harder than plaster of Paris and records finer detail."
+ },
+ {
+  "unit": 7,
+  "topic": "Impressions and tracks",
+  "note": "footprints-and-tracks/the-bare-footprint",
+  "q": "By the 15 per cent rule, a foot of 27 cm suggests a height of about",
+  "options": [
+   "150 cm",
+   "165 cm",
+   "180 cm",
+   "200 cm"
+  ],
+  "answer": 3,
+  "why": "27 divided by 0.15 is 180. The answer should be reported as a range."
+ },
+ {
+  "unit": 7,
+  "topic": "Impressions and tracks",
+  "note": "footprints-and-tracks/the-walking-picture",
+  "q": "The distance between two successive prints of the same foot is the",
+  "options": [
+   "Step length",
+   "Stride length",
+   "Foot angle",
+   "Step width"
+  ],
+  "answer": 2,
+  "why": "It equals two steps."
+ },
+ {
+  "unit": 7,
+  "topic": "Impressions and tracks",
+  "note": "footprints-and-tracks/the-shoe-and-its-sole",
+  "q": "A random cut in a shoe sole is important because it is",
+  "options": [
+   "A class characteristic",
+   "A feature of the mould",
+   "A measure of size",
+   "An individual characteristic"
+  ],
+  "answer": 4,
+  "why": "It is acquired by chance during use."
+ },
+ {
+  "unit": 7,
+  "topic": "Impressions and tracks",
+  "note": "footprints-and-tracks/lifting-and-enhancing-shoeprints",
+  "q": "A shoeprint in dry dust on a carpet is recovered by",
+  "options": [
+   "An electrostatic lifter",
+   "Dental stone",
+   "Ninhydrin",
+   "Small particle reagent"
+  ],
+  "answer": 1,
+  "why": "A high voltage draws the dust onto a film."
+ },
+ {
+  "unit": 7,
+  "topic": "Impressions and tracks",
+  "note": "footprints-and-tracks/tracks-of-vehicles",
+  "q": "A cut in a tyre appears in the track every 200 cm. This distance is the",
+  "options": [
+   "Circumference of the tyre",
+   "Wheelbase of the vehicle",
+   "Track width",
+   "Diameter of the rim"
+  ],
+  "answer": 1,
+  "why": "The defect marks the ground once in each turn."
+ },
+ {
+  "unit": 7,
+  "topic": "Impressions and tracks",
+  "note": "footprints-and-tracks/comparing-shoeprints",
+  "q": "The Supreme Court called the identification of footprints a rudimentary science in",
+  "options": [
+   "Jaspal Singh v. State of Punjab",
+   "Mohan Lal v. Ajit Singh",
+   "Pritam Singh v. State of Punjab",
+   "Kathi Kalu Oghad"
+  ],
+  "answer": 3,
+  "why": "The judgment is reported in AIR 1956 SC 415."
  }
 ]

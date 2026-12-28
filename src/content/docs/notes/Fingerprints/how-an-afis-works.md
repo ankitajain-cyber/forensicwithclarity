@@ -2,7 +2,7 @@
 title: "How an AFIS works"
 description: "From the ridge to the candidate list: capture, minutiae, matching and the examiner who decides."
 sidebar:
-  order: 9
+  order: 10
 ---
 
 A search that once occupied a clerk for days is now completed in minutes. The computer does not see a loop or a whorl as a person does. It sees a set of points, and asks how well one set can be placed over another.

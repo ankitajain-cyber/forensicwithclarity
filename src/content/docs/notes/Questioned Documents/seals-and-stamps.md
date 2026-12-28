@@ -2,7 +2,7 @@
 title: "Seals and stamps"
 description: "Impressions made by a die, the types of stamp, and the marks that connect one impression with one stamp."
 sidebar:
-  order: 15
+  order: 16
 ---
 
 A round stamp and an illegible initial persuade many people that a paper is official. Those who forge documents know this. The impression must therefore be examined as carefully as the signature beside it.

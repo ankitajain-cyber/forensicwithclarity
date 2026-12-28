@@ -2,7 +2,7 @@
 title: "NCIC classification"
 description: "Two characters for each finger, twenty for each person."
 sidebar:
-  order: 7
+  order: 8
 ---
 
 The Henry formula was written for a filing cabinet. The first police computers needed something different: a plain line of characters that could be typed, stored and compared.

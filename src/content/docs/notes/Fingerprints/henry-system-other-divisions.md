@@ -2,7 +2,7 @@
 title: "Henry system: the other divisions"
 description: "Major, secondary, sub-secondary, final and key, and how the complete formula is written."
 sidebar:
-  order: 5
+  order: 6
 ---
 
 The [primary](../henry-system-primary/) divides a collection into 1,024 groups. In a large bureau, one of those groups alone may hold thousands of cards. The remaining divisions break them into smaller ones, by means of pattern letters, ridge counts and ridge tracings.

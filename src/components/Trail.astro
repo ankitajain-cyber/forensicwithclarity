@@ -1,0 +1,13 @@
+---
+/** Footprints: a yard crossed by three people, and the notes as plaster casts laid out in the order of a walk. */
+import { base } from '../lib/notes'; import { outline } from '../lib/tread';
+const { notes } = Astro.props;
+---
+<div class="walk9 not-content">
+  <div class="yardbox9" data-yard></div>
+  <ol>{notes.map((n: any, i: number) => <li class={i % 2 ? 'r' : 'l'}><a href={`${base}${n.id}/`} data-note={n.id}><svg viewBox="-46 -100 92 200" aria-hidden="true"><g transform={`scale(${i % 2 ? -1 : 1} 1) rotate(6)`}><path class="ca9" d={outline} /></g><text y="-22" text-anchor="middle">{i + 1}</text></svg><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  import { mountYard } from '../lib/yard';
+  document.querySelectorAll<HTMLElement>('[data-yard]').forEach(mountYard);
+</script>

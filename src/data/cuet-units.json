@@ -293,7 +293,8 @@
     "notes": [
      "fingerprints/history-of-fingerprints",
      "fingerprints/people-behind-fingerprints",
-     "fingerprints/scope-of-fingerprint-science"
+     "fingerprints/scope-of-fingerprint-science",
+     "fingerprints/patterns-and-ridge-characteristics"
     ]
    },
    {
@@ -309,7 +310,14 @@
    },
    {
     "name": "Location, development, preservation and matching",
-    "notes": []
+    "notes": [
+     "fingerprints/latent-prints-at-the-scene",
+     "fingerprints/powders-and-superglue",
+     "fingerprints/chemical-development",
+     "fingerprints/recording-and-lifting-prints",
+     "fingerprints/comparing-fingerprints",
+     "fingerprints/fingerprints-in-court"
+    ]
    },
    {
     "name": "Questioned documents, paper and writing instruments",
@@ -351,12 +359,23 @@
     "name": "Typed and computer-generated documents",
     "notes": [
      "questioned-documents/typewritten-documents",
-     "questioned-documents/photocopied-documents"
+     "questioned-documents/photocopied-documents",
+     "questioned-documents/computer-printed-documents"
     ]
    },
    {
     "name": "Foot and shoe prints, tyre and track marks",
-    "notes": []
+    "notes": [
+     "footprints-and-tracks/foot-and-shoe-prints",
+     "footprints-and-tracks/the-bare-footprint",
+     "footprints-and-tracks/the-shoe-and-its-sole",
+     "footprints-and-tracks/the-walking-picture",
+     "footprints-and-tracks/casting-an-impression",
+     "footprints-and-tracks/lifting-and-enhancing-shoeprints",
+     "footprints-and-tracks/comparing-shoeprints",
+     "footprints-and-tracks/tracks-of-vehicles",
+     "crime-scene-reconstruction/tyre-marks"
+    ]
    }
   ]
  },

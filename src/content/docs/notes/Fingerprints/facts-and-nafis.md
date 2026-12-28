@@ -2,7 +2,7 @@
 title: "FACTS and NAFIS"
 description: "How India moved from paper cards to one national fingerprint database."
 sidebar:
-  order: 8
+  order: 9
 ---
 
 India gave the world its first fingerprint bureau and its most widely used classification. A century later, the same collection of paper had become a problem.

@@ -2,7 +2,7 @@
 title: "The document expert in court"
 description: "What the law says about opinions on handwriting, how a witness is examined, and what the courts have held."
 sidebar:
-  order: 18
+  order: 19
 ---
 
 An ordinary witness tells the court what he or she saw. An expert is allowed to tell the court what it means. The privilege is an exception, and the law surrounds it with conditions.

@@ -2,7 +2,7 @@
 title: "Battley single-digit system"
 description: "A file for one finger at a time, and the circle reading that made it work."
 sidebar:
-  order: 6
+  order: 7
 ---
 
 The Henry system asks for ten fingers. A burglar usually leaves one or two. Single-digit systems were made for the prints that are actually found at scenes.
