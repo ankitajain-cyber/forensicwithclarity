@@ -22,6 +22,36 @@ A dome camera suits a shop ceiling, where people should not be able to tell exac
 
 Two points are commonly misunderstood. Infrared imaging is **not** thermal imaging. A PTZ camera, for all its reach, **cannot observe every direction at once** and may miss an event while it points elsewhere. It should be paired with a fixed overview camera.
 
+## Dome and bullet cameras compared
+
+These are the two designs met most often. They form an image in the same way and differ in shape, mounting, reach and protection.
+
+| | Dome | Bullet |
+|---|---|---|
+| **Mounting** | Ceiling or high on a wall | Wall or pole, on a bracket |
+| **Visibility** | Discreet, with the direction of the lens hidden | Conspicuous, with an obvious direction |
+| **Reach** | Short to medium, with a wide view | Medium to long, with a narrower view |
+| **Protection** | Smooth cover, often rated IK10 for impact | Weatherproof body, but easier to knock, cover or turn |
+| **At night** | The cover may reflect the camera's own infrared light | Strong infrared, without reflection from a cover |
+| **Adjustment** | Harder once installed | Easily re-aimed |
+| **Best suited to** | Shops, banks, lobbies, lifts, corridors | Gates, boundaries, car parks, roads |
+
+A bullet camera usually has a sun shield over the lens and a ring of infrared LEDs, with a range often quoted as 30 to 80 m. Both types are made in weatherproof versions rated IP66 or IP67. In these ratings the letters **IP** stand for ingress protection, against dust and water, and have nothing to do with Internet Protocol.
+
+### What this means for the footage
+
+A dome fixed high on a ceiling looks steeply downward. Faces are foreshortened, and a cap may hide them entirely. A bullet camera at a gate may give a better view of a face or a plate, but an offender can turn it aside before the offence. The movement of the picture as this happens is itself evidence and should be noted. The type of camera and its mounting height belong in the examiner's record.
+
+## Choosing a camera
+
+| Question | Bearing on the choice |
+|---|---|
+| What must be proved? | General observation, recognition of a known person and identification of a stranger need different levels of detail |
+| How far away is the subject? | A long, narrow view calls for a longer focal length |
+| Is damage likely? | Impact-rated domes suit places within reach |
+| What is the light like at night? | Infrared range, or additional lighting, must match the distance |
+| Should it be noticed? | A visible camera deters. A discreet one is less likely to be avoided |
+
 ## Other types
 
 | Camera | Distinguishing feature | Limitation |
@@ -33,6 +63,8 @@ Two points are commonly misunderstood. Infrared imaging is **not** thermal imagi
 | **Fish-eye** | An ultra-wide lens covering close to 180° or more | Strong distortion |
 | **Varifocal** | An adjustable focal length allows a wider or narrower view | The setting chosen determines which details are captured |
 | **Drone** | Records from a moving, elevated position | Affected by height, vibration, weather and battery life. Aviation and privacy law apply |
+
+Lenses, night imaging, resolution and network cameras are treated separately in the notes that follow.
 
 ## Considerations for the examiner
 

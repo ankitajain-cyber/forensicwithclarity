@@ -2,7 +2,7 @@
 title: "CCTV evidence in court"
 description: "The admissibility of CCTV footage in India under the Bharatiya Sakshya Adhiniyam, 2023."
 sidebar:
-  order: 9
+  order: 17
 ---
 
 CCTV recordings are **electronic records**. Whether a court admits them, and the weight it gives them, depends on the law, the manner in which they are produced and the facts of the case.
@@ -16,6 +16,19 @@ The Bharatiya Sakshya Adhiniyam (BSA), 2023 came into force on **1 July 2024**, 
 | **61** | Legal recognition of electronic and digital records |
 | **62** | Contents of electronic records are to be proved in accordance with Section 63 |
 | **63** | Conditions for the admission of electronic records, including the certificate |
+
+Section 63 corresponds to **Section 65B of the Indian Evidence Act, 1872**, which the BSA replaced. Older judgments speak of a "65B certificate". The definition of "document" in **Section 2(1)(d)** includes electronic and digital records, and the explanations to **Section 57** describe when such records are treated as primary evidence.
+
+Two provisions of the Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 also bear on CCTV. **Section 105** requires search and seizure to be recorded by audio-video means. **Section 176(3)** provides for a forensic expert to visit the scene where an offence is punishable with imprisonment of seven years or more.
+
+## Conditions for a copy
+
+Under Section 63, a printed, stored or copied output may be treated as a document without production of the original device, if the conditions are met. In outline:
+
+1. the device was used regularly to create, store or process information in the period concerned
+2. information of that kind was regularly fed into it in the ordinary course of the activity
+3. the device was operating properly, or any fault did not affect the record or its accuracy
+4. the output reproduces, or is derived from, that information
 
 ## The Section 63 certificate
 
@@ -32,6 +45,31 @@ In *Pune Bar Association v. Union of India* (2026), the Supreme Court upheld Sec
 
 For an actual case, the current text of the Act and its Schedule must be used.
 
+## Admissibility and weight
+
+These are separate questions.
+
+| | Admissibility | Weight |
+|---|---|---|
+| **Question** | May the court receive the footage? | How far should the court rely on it? |
+| **Depends on** | Relevance, and compliance with the statutory conditions | Quality, continuity, timing, handling and explanation |
+
+Footage may be properly certified and yet prove little, because the picture is dark or the custody is doubtful.
+
+## Leading judgments
+
+The first four were decided under the earlier Act and are read with the BSA in mind.
+
+| Case | Principle |
+|---|---|
+| *Anvar P.V. v. P.K. Basheer* (2014) | Secondary electronic evidence requires the certificate |
+| *Tomaso Bruno v. State of U.P.* (2015) | Failure to produce the best available CCTV evidence may lead to an adverse inference |
+| *Shafhi Mohammad v. State of H.P.* (2018) | Relaxed the requirement where the party did not possess the device. **Overruled in 2020** |
+| *Arjun Panditrao Khotkar v. Kailash Kushanrao Gorantyal* (2020) | The certificate is a condition of admissibility. It is not needed where the original itself is produced |
+| *Paramvir Singh Saini v. Baljit Singh* (2020) | Directed the installation of CCTV in police stations |
+
+Two of these are examined in the note on [case studies](../cctv-cases/).
+
 ## Matters the court considers
 
 | Matter | Explanation |
@@ -42,6 +80,17 @@ For an actual case, the current text of the Act and its Schedule must be used.
 | **Original or derivative** | Recorder data, a native export, a converted clip and an enhanced clip are distinct things |
 | **Expert evidence** | An examiner may explain the acquisition, technical properties, clock differences and processing |
 | **Limitations** | Poor quality, blind spots, incorrect timestamps and gaps may reduce reliability |
+
+## The work of the expert
+
+1. Collect the footage correctly, or establish how it was collected.
+2. Verify the hash and the chain of custody.
+3. Complete Part B of the certificate accurately.
+4. Examine authenticity, where it is in question.
+5. Enhance and extract frames in a repeatable way.
+6. Describe what the footage shows without claiming identity or intent beyond it.
+7. Separate observation from opinion in the report.
+8. Explain the limitations in court without waiting to be asked.
 
 ## Illustrative case: theft at a shop
 
@@ -61,6 +110,8 @@ No identification should be claimed that the quality of the image cannot support
 
 ## References checked
 
+- Supreme Court of India: [Arjun Panditrao Khotkar v. Kailash Kushanrao Gorantyal, judgment of 14 July 2020](https://api.sci.gov.in/supremecourt/2017/39058/39058_2017_34_1501_22897_Judgement_14-Jul-2020.pdf)
+- Law Web: [Tomaso Bruno, omission to produce CCTV footage](https://www.lawweb.in/2015/01/whether-omission-to-produce-cctv.html)
 - Taxmann: [Bharatiya Sakshya Adhiniyam 2023, key changes](https://www.taxmann.com/post/blog/bharatiya-sakshya-adhiniyam-2023), on the date of commencement and Section 61
 - Taxmann: [Section 63 BSA certificate](https://www.taxmann.com/post/blog/section-63-bsa-certificate)
 - LiveLaw: [Supreme Court rejects challenge to Section 63(4) BSA](https://www.livelaw.in/top-stories/supreme-court-rejects-challenge-to-s634-bsa-mandating-hash-value-disclosure-for-electronic-evidence-535950)

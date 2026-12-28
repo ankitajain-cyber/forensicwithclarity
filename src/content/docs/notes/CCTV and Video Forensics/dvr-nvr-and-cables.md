@@ -2,7 +2,7 @@
 title: "Analogue and IP systems, DVR, NVR and cables"
 description: "The differences between analogue and IP systems, DVR and NVR recorders, and the cables that connect them."
 sidebar:
-  order: 3
+  order: 7
 ---
 
 ![Analogue camera to DVR by coaxial cable, and IP camera to NVR by Ethernet](./dvr-nvr.svg)
@@ -25,6 +25,20 @@ Whether a system is analogue or IP-based determines where the video is encoded, 
 
 An old shop that already has coaxial cable may choose HD-over-coax, while a new campus may choose IP cameras with PoE. Hybrid recorders accept both, so the examiner should inspect the actual system instead of relying on its label.
 
+## How each camera produces its picture
+
+**An analogue camera** sends a continuous electrical signal, the composite video baseband signal (CVBS), to the recorder. The signal follows the PAL or NTSC standard and travels on coaxial cable with BNC connectors for about 300 m on RG-59. Detail is stated in television lines (TVL), typically 480 to 960. The camera does little beyond forming the picture. The DVR digitises, compresses and stores it.
+
+**An IP camera** contains a small computer, whose parts work in sequence.
+
+1. The **lens** focuses the scene on a CMOS **sensor**.
+2. The **image signal processor** corrects colour and exposure and reduces noise.
+3. The **encoder** compresses the video, usually to H.264 or H.265.
+4. The **network interface** divides the data into packets and sends them, commonly by the streaming protocol RTSP.
+5. A **card slot**, where present, keeps a local copy.
+
+An IP camera commonly produces two streams: a high-quality **main stream** for recording and a smaller **sub-stream** for viewing on a phone. An export of the sub-stream made by mistake loses detail that the recorder still holds.
+
 ## Recorders
 
 A **digital video recorder (DVR)** records from cameras connected directly to it and digitises the signal where necessary. A **network video recorder (NVR)** records digital streams that arrive over a network from IP cameras.
@@ -38,7 +52,17 @@ A **digital video recorder (DVR)** records from cameras connected directly to it
 | **Number of cameras** | Limited by the number of inputs | Depends on the limits of the network and recorder |
 | **Points to verify** | Channel mapping, recorder clock, proprietary export format, logs | Network and source details, camera clock, storage in the camera, export format, logs |
 
-Both store video digitally. They differ in the type of camera, the place where encoding occurs and the route by which the video travels.
+Both store video digitally. They differ in the type of camera, the place where encoding occurs and the route by which the video travels. **Hybrid recorders**, sold as XVR or HVR, accept both kinds of camera and are common where a system has been upgraded in stages.
+
+### What a recorder can tell the examiner
+
+| Source within the recorder | Value |
+|---|---|
+| Recorded video | The primary recording in most systems |
+| Event and system logs | Loss of power, loss of video, motion events, logins, playback, exports, deletion and formatting |
+| Date and time settings | The offset by which every event time must be corrected |
+| Recording settings | Continuous or motion recording, resolution and retention, which may explain a gap |
+| User accounts | The persons who had access |
 
 ## Cables
 
@@ -52,4 +76,26 @@ Both store video digitally. They differ in the type of camera, the place where e
 | **HDMI, VGA** | Recorder to monitor | For display only. VGA is older and analogue |
 | **USB** | Recorder to storage device | Mainly for exporting footage |
 
-The type of cable proves nothing about whether footage is complete. What must be recorded is the method by which it was exported.
+### Coaxial cable
+
+From the inside outward, coaxial cable has a central copper conductor, a dielectric insulator, a metal shield of braid or foil, and an outer jacket. The conductor carries the signal and the shield keeps out interference. A Siamese cable joins this to a pair of power wires.
+
+### Ethernet and PoE
+
+Ethernet cable has four twisted pairs and ends in RJ45 connectors. One run is limited to **100 m**. Cat5e carries up to 1 Gbps. Cat6 suffers less crosstalk and carries 10 Gbps over short runs. Under Power over Ethernet, the same cable also supplies the camera.
+
+| Standard | Name | Power at the source | Power at the device |
+|---|---|---|---|
+| IEEE 802.3af | PoE | 15.4 W | 12.95 W |
+| IEEE 802.3at | PoE+ | 30 W | 25.5 W |
+| IEEE 802.3bt | PoE++ | 60 W or 90 W | 51 W or about 71 W |
+
+The power may come from a PoE switch, a single-link injector or the NVR itself. Because one switch may power every camera, its failure can end all recording at the same moment.
+
+### Fibre
+
+Fibre carries data as light. Single-mode fibre reaches many kilometres and multi-mode fibre serves shorter distances. Fibre is unaffected by electrical interference and is used between buildings and along roads.
+
+### Tracing the cables at a scene
+
+Following each cable shows which camera feeds which channel, and where the recorder is. A cut or unplugged cable may explain missing footage and should be photographed before it is touched. The type of cable proves nothing about whether footage is complete. What must be recorded is the method by which it was exported.
