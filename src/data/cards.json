@@ -2869,5 +2869,340 @@
         "a": "Whether an arrested person is connected with an unsolved scene print."
       }
     ]
+  },
+  {
+    "note": "questioned-documents/questioned-documents",
+    "cards": [
+      {
+        "q": "When does a genuine document become a questioned document?",
+        "a": "When its origin, authorship, age or content is disputed."
+      },
+      {
+        "q": "Which section of the BNS defines a document?",
+        "a": "Section 2(8)."
+      },
+      {
+        "q": "Which subject claims to read character from handwriting?",
+        "a": "Graphology. It has no part in document examination."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/standards-and-specimens",
+    "cards": [
+      {
+        "q": "What are the two kinds of standard?",
+        "a": "Admitted (collected) and requested (specimen)."
+      },
+      {
+        "q": "Which law allows a Magistrate to order specimen writing?",
+        "a": "Section 349 of the BNSS."
+      },
+      {
+        "q": "About how many specimens of a disputed signature are taken?",
+        "a": "Thirty, on at least three sheets."
+      },
+      {
+        "q": "What did State of Bombay v. Kathi Kalu Oghad decide on specimens?",
+        "a": "Giving a specimen is not being a witness against oneself."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/handling-and-preservation",
+    "cards": [
+      {
+        "q": "How is charred paper packed?",
+        "a": "In a rigid box, between layers of cotton wool, without straightening it."
+      },
+      {
+        "q": "Why should an envelope be labelled before use?",
+        "a": "Writing on it afterwards would indent the document inside."
+      },
+      {
+        "q": "What prevents mould on a large quantity of wet paper?",
+        "a": "Freezing."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/principles-of-handwriting",
+    "cards": [
+      {
+        "q": "Name the three principles of handwriting comparison.",
+        "a": "Individuality, natural variation and fundamental divergence."
+      },
+      {
+        "q": "Which arm movement gives the most skilled writing?",
+        "a": "Forearm movement."
+      },
+      {
+        "q": "Why does exact agreement of two signatures arouse suspicion?",
+        "a": "Natural writing always varies, so one is probably traced or copied."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/characteristics-of-handwriting",
+    "cards": [
+      {
+        "q": "What is a garland connection?",
+        "a": "A cup-shaped connecting stroke, open at the top."
+      },
+      {
+        "q": "Which is more constant, size or proportion?",
+        "a": "Proportion."
+      },
+      {
+        "q": "What two questions decide the weight of a feature?",
+        "a": "How unusual it is, and how regularly the writer uses it."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/terms-used-in-handwriting",
+    "cards": [
+      {
+        "q": "What is a holograph?",
+        "a": "A document written entirely in the hand of its signatory."
+      },
+      {
+        "q": "What is a hiatus?",
+        "a": "A gap in a line that should be continuous."
+      },
+      {
+        "q": "What is a codicil?",
+        "a": "A document that adds to or changes a will."
+      },
+      {
+        "q": "What is an allograph?",
+        "a": "One of the forms in which a letter can be written."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/forgery-of-signatures",
+    "cards": [
+      {
+        "q": "Which BNS section deals with forgery?",
+        "a": "Section 336."
+      },
+      {
+        "q": "What is a simulated forgery?",
+        "a": "A freehand copy made by eye from a model."
+      },
+      {
+        "q": "Which features survive most disguises?",
+        "a": "Small letters, connections, spacing and proportions."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/alterations-and-erasures",
+    "cards": [
+      {
+        "q": "Name the four kinds of alteration.",
+        "a": "Addition, deletion, obliteration and substitution."
+      },
+      {
+        "q": "Which light shows a chemical erasure best?",
+        "a": "Ultraviolet."
+      },
+      {
+        "q": "Which reagent restores erased iron-gall ink?",
+        "a": "Ammonium sulphide."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/indented-and-secret-writing",
+    "cards": [
+      {
+        "q": "What does ESDA stand for?",
+        "a": "Electrostatic Detection Apparatus."
+      },
+      {
+        "q": "Which film covers the document in ESDA?",
+        "a": "A thin polymer film, commonly Mylar."
+      },
+      {
+        "q": "What colour do lead nitrate and sodium iodide give?",
+        "a": "Yellow, from lead iodide."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/paper",
+    "cards": [
+      {
+        "q": "Which substance makes newspaper turn yellow?",
+        "a": "Lignin."
+      },
+      {
+        "q": "What does sizing do?",
+        "a": "It limits absorption, so that ink does not spread."
+      },
+      {
+        "q": "How were the Hitler diaries exposed by their paper?",
+        "a": "It contained an optical brightener introduced after the Second World War."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/inks-and-writing-instruments",
+    "cards": [
+      {
+        "q": "What are the three parts of an ink?",
+        "a": "Colorant, vehicle and additives."
+      },
+      {
+        "q": "What do two nib tracks indicate?",
+        "a": "A dip pen or a fountain pen."
+      },
+      {
+        "q": "What does an identical TLC pattern prove?",
+        "a": "That the inks have the same or a similar formula, and not that one pen was used."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/tools-for-document-examination",
+    "cards": [
+      {
+        "q": "What does VSC stand for?",
+        "a": "Video Spectral Comparator."
+      },
+      {
+        "q": "Which light reveals a watermark?",
+        "a": "Transmitted light."
+      },
+      {
+        "q": "What is the difference between VSC and ESDA?",
+        "a": "A VSC sees differences of material. ESDA sees differences of surface."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/typewritten-documents",
+    "cards": [
+      {
+        "q": "How many characters per inch have pica and elite?",
+        "a": "10 and 12."
+      },
+      {
+        "q": "Who patented the typewriter in 1868?",
+        "a": "Sholes, Glidden and Soule."
+      },
+      {
+        "q": "What is an \"off its feet\" defect?",
+        "a": "One side of a letter prints more heavily than the other."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/photocopied-documents",
+    "cards": [
+      {
+        "q": "Who invented xerography, and when?",
+        "a": "Chester Carlson, in 1938."
+      },
+      {
+        "q": "What are trash marks?",
+        "a": "Marks from dirt or scratches on the glass, lid, lens or drum."
+      },
+      {
+        "q": "Name the six steps of photocopying.",
+        "a": "Charging, exposure, developing, transfer, fusing and cleaning."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/seals-and-stamps",
+    "cards": [
+      {
+        "q": "What is the squeegee effect?",
+        "a": "A darker outline round inked letters, where pressure has driven the ink to the edges."
+      },
+      {
+        "q": "What is the difference between dry and wet seals?",
+        "a": "A dry seal leaves relief without ink. A wet seal transfers ink."
+      },
+      {
+        "q": "In which stamp does ink pass through the die?",
+        "a": "A pre-inked stamp."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/indian-currency",
+    "cards": [
+      {
+        "q": "Who signs the one-rupee note?",
+        "a": "The Finance Secretary."
+      },
+      {
+        "q": "Which mint uses no mark?",
+        "a": "Kolkata."
+      },
+      {
+        "q": "How many bleed lines has the ₹500 note on each side?",
+        "a": "Five."
+      },
+      {
+        "q": "To which colours does the security thread change?",
+        "a": "From green to blue."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/passports",
+    "cards": [
+      {
+        "q": "What colour is an Indian official passport?",
+        "a": "White."
+      },
+      {
+        "q": "Which weights are used for the MRZ check digit?",
+        "a": "7, 3 and 1, repeated."
+      },
+      {
+        "q": "What is a ghost image?",
+        "a": "A second, paler copy of the holder's photograph."
+      }
+    ]
+  },
+  {
+    "note": "questioned-documents/expert-evidence-on-documents",
+    "cards": [
+      {
+        "q": "Which section of the BSA makes expert opinion relevant?",
+        "a": "Section 39."
+      },
+      {
+        "q": "When may leading questions ordinarily be asked?",
+        "a": "In cross-examination."
+      },
+      {
+        "q": "What did Murari Lal decide?",
+        "a": "There is no fixed rule that a handwriting expert must be corroborated, but the opinion needs caution and good reasons."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/how-an-afis-works",
+    "cards": [
+      {
+        "q": "What does an AFIS store for each minutia?",
+        "a": "Its position, direction and type."
+      },
+      {
+        "q": "Which volar pad usually gives an arch?",
+        "a": "A low pad."
+      },
+      {
+        "q": "What does the Mayfield case show?",
+        "a": "A close candidate from a large search can mislead examiners."
+      }
+    ]
   }
 ]

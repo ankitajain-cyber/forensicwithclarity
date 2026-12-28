@@ -1,0 +1,13 @@
+---
+/** Questioned Documents: one altered receipt under five lamps, and the notes as numbered security rosettes. */
+import { base } from '../lib/notes'; import { rosette } from '../lib/rosette';
+const { notes } = Astro.props;
+---
+<div class="deed8 not-content">
+  <div class="counter8" data-counter></div>
+  <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><svg viewBox="-112 -112 224 224" aria-hidden="true"><Fragment set:html={rosette(i + 1, `z${i}`)} /><text y="15" text-anchor="middle">{i + 1}</text></svg><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  import { mountCounter } from '../lib/lamp';
+  document.querySelectorAll<HTMLElement>('[data-counter]').forEach(mountCounter);
+</script>

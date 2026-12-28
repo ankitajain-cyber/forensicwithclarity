@@ -1217,5 +1217,101 @@
     "answer": 1,
     "why": "Each finger is filed separately.",
     "note": "fingerprints/battley-single-digit-system"
+  },
+  {
+    "q": "Indented writing is developed without damage by",
+    "options": [
+      "Iodine vapour",
+      "ESDA",
+      "TLC",
+      "Shading with a pencil"
+    ],
+    "answer": 2,
+    "why": "ESDA uses static charge and toner on a film above the document.",
+    "note": "questioned-documents/indented-and-secret-writing"
+  },
+  {
+    "q": "Which is best seen in transmitted light?",
+    "options": [
+      "Watermark",
+      "Fluorescent fibre",
+      "Shine of pencil",
+      "Embossed seal"
+    ],
+    "answer": 1,
+    "why": "A watermark is a change in the thickness of the paper.",
+    "note": "questioned-documents/tools-for-document-examination"
+  },
+  {
+    "q": "A ball-point entry dated 1925 is suspicious because",
+    "options": [
+      "The ink fades in 20 years",
+      "Ball-point pens came into general sale in the 1940s",
+      "Dates were not then written",
+      "Paper was not then made from wood"
+    ],
+    "answer": 2,
+    "why": "No writing can be older than its instrument.",
+    "note": "questioned-documents/inks-and-writing-instruments"
+  },
+  {
+    "q": "Two genuine signatures of one person",
+    "options": [
+      "Coincide exactly",
+      "Never resemble one another",
+      "Show natural variation",
+      "Have the same number of pen lifts always"
+    ],
+    "answer": 3,
+    "why": "Exact agreement suggests tracing.",
+    "note": "questioned-documents/principles-of-handwriting"
+  },
+  {
+    "q": "A coin with a small diamond below the year was struck at",
+    "options": [
+      "Mumbai",
+      "Kolkata",
+      "Noida",
+      "Hyderabad"
+    ],
+    "answer": 1,
+    "why": "Hyderabad uses a star, Noida a dot, and Kolkata no mark.",
+    "note": "questioned-documents/indian-currency"
+  },
+  {
+    "q": "Trash marks on a photocopy come from",
+    "options": [
+      "The paper mill",
+      "Dirt or scratches in the machine",
+      "The signature",
+      "The fuser temperature"
+    ],
+    "answer": 2,
+    "why": "They are individual while they last.",
+    "note": "questioned-documents/photocopied-documents"
+  },
+  {
+    "q": "The cover of an ordinary Indian passport is",
+    "options": [
+      "White",
+      "Maroon",
+      "Dark blue",
+      "Green"
+    ],
+    "answer": 3,
+    "why": "White is official, and maroon is diplomatic.",
+    "note": "questioned-documents/passports"
+  },
+  {
+    "q": "An AFIS compares prints by means of their",
+    "options": [
+      "Colour",
+      "Minutiae",
+      "Names",
+      "Ages"
+    ],
+    "answer": 2,
+    "why": "The template records the position and direction of each minutia.",
+    "note": "fingerprints/how-an-afis-works"
   }
 ]

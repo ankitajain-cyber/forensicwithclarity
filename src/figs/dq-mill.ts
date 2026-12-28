@@ -1,0 +1,2 @@
+import { pairs } from '../lib/games';
+export default (el: HTMLElement) => pairs(el, [['China clay', 'Opacity and smoothness'], ['Rosin', 'Prevents ink from spreading'], ['Optical brightener', 'Glows blue in ultraviolet'], ['Dandy roll', 'Watermark'], ['Calender', 'Polished surface'], ['Lignin', 'Turns the paper yellow'], ['Cellulose', 'The fibres of the sheet'], ['Digester', 'Cooks the wood chips']], 'Select a material or a machine, then its effect.');

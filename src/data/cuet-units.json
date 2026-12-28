@@ -303,7 +303,8 @@
      "fingerprints/henry-system-other-divisions",
      "fingerprints/battley-single-digit-system",
      "fingerprints/ncic-classification",
-     "fingerprints/facts-and-nafis"
+     "fingerprints/facts-and-nafis",
+     "fingerprints/how-an-afis-works"
     ]
    },
    {
@@ -312,23 +313,46 @@
    },
    {
     "name": "Questioned documents, paper and writing instruments",
-    "notes": []
+    "notes": [
+     "questioned-documents/questioned-documents",
+     "questioned-documents/standards-and-specimens",
+     "questioned-documents/handling-and-preservation",
+     "questioned-documents/paper",
+     "questioned-documents/inks-and-writing-instruments",
+     "questioned-documents/seals-and-stamps",
+     "questioned-documents/indian-currency",
+     "questioned-documents/passports"
+    ]
    },
    {
     "name": "Tools for document examination",
-    "notes": []
+    "notes": [
+     "questioned-documents/tools-for-document-examination"
+    ]
    },
    {
     "name": "Handwriting: characteristics and comparison",
-    "notes": []
+    "notes": [
+     "questioned-documents/principles-of-handwriting",
+     "questioned-documents/characteristics-of-handwriting",
+     "questioned-documents/terms-used-in-handwriting",
+     "questioned-documents/expert-evidence-on-documents"
+    ]
    },
    {
     "name": "Disguised and indented writing, alterations",
-    "notes": []
+    "notes": [
+     "questioned-documents/forgery-of-signatures",
+     "questioned-documents/alterations-and-erasures",
+     "questioned-documents/indented-and-secret-writing"
+    ]
    },
    {
     "name": "Typed and computer-generated documents",
-    "notes": []
+    "notes": [
+     "questioned-documents/typewritten-documents",
+     "questioned-documents/photocopied-documents"
+    ]
    },
    {
     "name": "Foot and shoe prints, tyre and track marks",

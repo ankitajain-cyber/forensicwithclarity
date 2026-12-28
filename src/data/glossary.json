@@ -65,6 +65,11 @@
     "note": "police-science/interrogation-of-suspects"
   },
   {
+    "term": "Allograph",
+    "text": "One of the forms in which a letter can be written.",
+    "note": "questioned-documents/terms-used-in-handwriting"
+  },
+  {
     "term": "Angle of impact",
     "text": "The acute angle between the path of a drop of blood and the surface it strikes.",
     "note": "crime-scene-reconstruction/angle-and-area-of-origin"
@@ -78,6 +83,11 @@
     "term": "Anthropometry",
     "text": "Identification by measurements of the body. Developed by Bertillon in 1879.",
     "note": "introduction-to-forensic-science/branches-of-forensic-science"
+  },
+  {
+    "term": "Arcade",
+    "text": "An arched connecting stroke, closed at the top.",
+    "note": "questioned-documents/characteristics-of-handwriting"
   },
   {
     "term": "Area of convergence",
@@ -140,9 +150,29 @@
     "note": "forensic-medicine/livor-mortis"
   },
   {
+    "term": "Bleed lines",
+    "text": "Raised angular lines at the edges of higher-value Indian banknotes.",
+    "note": "questioned-documents/indian-currency"
+  },
+  {
+    "term": "Brain writing",
+    "text": "A name for handwriting that stresses its control by the brain, whichever part of the body holds the pen.",
+    "note": "questioned-documents/principles-of-handwriting"
+  },
+  {
+    "term": "Burr striations",
+    "text": "Fine uninked lines in a ball-point stroke that show its direction.",
+    "note": "questioned-documents/inks-and-writing-instruments"
+  },
+  {
     "term": "Cadaveric spasm",
     "text": "Muscles that stay contracted from the moment of death, with no loose stage first.",
     "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Candidate list",
+    "text": "The records with the highest scores, which an AFIS returns to the examiner.",
+    "note": "fingerprints/how-an-afis-works"
   },
   {
     "term": "CAPF",
@@ -213,6 +243,11 @@
     "term": "CoBRA",
     "text": "Commando Battalion for Resolute Action, a unit of the CRPF.",
     "note": "indian-police/internal-security-forces"
+  },
+  {
+    "term": "Codicil",
+    "text": "A document that adds to or changes a will.",
+    "note": "questioned-documents/terms-used-in-handwriting"
   },
   {
     "term": "Coefficient of friction",
@@ -310,6 +345,11 @@
     "note": "crime-scene-investigation/sketching-the-scene"
   },
   {
+    "term": "Dandy roll",
+    "text": "The roller that presses a watermark into wet paper.",
+    "note": "questioned-documents/paper"
+  },
+  {
     "term": "Daroga",
     "text": "The paid officer in charge of a thana under the regulation of 1792.",
     "note": "indian-police/police-under-british-rule"
@@ -405,14 +445,29 @@
     "note": "crime-scene-investigation/protecting-the-scene"
   },
   {
+    "term": "Elite",
+    "text": "Typewriter spacing of 12 characters per inch.",
+    "note": "questioned-documents/typewritten-documents"
+  },
+  {
     "term": "Entry log",
     "text": "The list of every person who enters and leaves a protected scene.",
     "note": "crime-scene-investigation/protecting-the-scene"
   },
   {
+    "term": "ESDA",
+    "text": "Electrostatic Detection Apparatus, which reveals indented writing with charge and toner.",
+    "note": "questioned-documents/indented-and-secret-writing"
+  },
+  {
     "term": "Exchange principle",
     "text": "Whenever two objects come into contact, traces pass between them. Associated with Locard.",
     "note": "introduction-to-forensic-science/principles-individuality-exchange-change"
+  },
+  {
+    "term": "Exemplar",
+    "text": "A writing or sample of known origin, used for comparison. Also called a standard.",
+    "note": "questioned-documents/standards-and-specimens"
   },
   {
     "term": "Expert witness",
@@ -465,6 +520,16 @@
     "note": "fingerprints/history-of-fingerprints"
   },
   {
+    "term": "Fugitive ink",
+    "text": "A security ink that runs when it is touched by water or a solvent.",
+    "note": "questioned-documents/passports"
+  },
+  {
+    "term": "Garland",
+    "text": "A cup-shaped connecting stroke, open at the top.",
+    "note": "questioned-documents/characteristics-of-handwriting"
+  },
+  {
     "term": "Gastromalacia",
     "text": "Softening of the stomach wall by digestive juices after death.",
     "note": "forensic-medicine/decomposition"
@@ -473,6 +538,11 @@
     "term": "General diary",
     "text": "The station record in which the events of the day are entered in order.",
     "note": "indian-police/organisation-of-state-police"
+  },
+  {
+    "term": "Gooping",
+    "text": "Small excess deposits of ink left by a ball-point pen.",
+    "note": "questioned-documents/terms-used-in-handwriting"
   },
   {
     "term": "Graphite furnace",
@@ -488,6 +558,11 @@
     "term": "Ground state",
     "text": "The lowest energy state of an atom.",
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
+  },
+  {
+    "term": "Guilloche",
+    "text": "A security pattern of fine continuous curves.",
+    "note": "questioned-documents/passports"
   },
   {
     "term": "Hackle marks",
@@ -515,9 +590,19 @@
     "note": "forensic-medicine/rigor-mortis"
   },
   {
+    "term": "Hiatus",
+    "text": "A gap in a written line that should be continuous.",
+    "note": "questioned-documents/terms-used-in-handwriting"
+  },
+  {
     "term": "Hollow cathode lamp",
     "text": "A lamp whose cathode is made of the element to be measured, and which emits the lines of that element.",
     "note": "atomic-absorption-spectroscopy/radiation-sources"
+  },
+  {
+    "term": "Holograph",
+    "text": "A document written entirely in the hand of the person who signs it.",
+    "note": "questioned-documents/terms-used-in-handwriting"
   },
   {
     "term": "Hostile witness",
@@ -535,6 +620,11 @@
     "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire"
   },
   {
+    "term": "Indented writing",
+    "text": "The impression left on a sheet by writing on a sheet above it.",
+    "note": "questioned-documents/indented-and-secret-writing"
+  },
+  {
     "term": "Individual characteristics",
     "text": "Features arising by chance that point to a single source.",
     "note": "physical-evidence/individual-characteristics"
@@ -548,6 +638,11 @@
     "term": "Inquest",
     "text": "A legal inquiry into a sudden, suspicious or unnatural death.",
     "note": "forensic-medicine/inquest-and-dying-declaration"
+  },
+  {
+    "term": "Intaglio",
+    "text": "Printing from an engraved plate, which leaves raised ink that can be felt.",
+    "note": "questioned-documents/indian-currency"
   },
   {
     "term": "Internalised confession",
@@ -595,6 +690,16 @@
     "note": "atomic-absorption-spectroscopy/measurement-and-calibration"
   },
   {
+    "term": "Line quality",
+    "text": "The smoothness, speed and freedom shown by a written stroke.",
+    "note": "questioned-documents/characteristics-of-handwriting"
+  },
+  {
+    "term": "Livescan",
+    "text": "The capture of fingerprints directly on a glass plate, without ink.",
+    "note": "fingerprints/how-an-afis-works"
+  },
+  {
     "term": "Livor mortis",
     "text": "The purple staining that appears on the lowest parts of the body after death.",
     "note": "forensic-medicine/livor-mortis"
@@ -608,6 +713,11 @@
     "term": "Maceration",
     "text": "Autolysis, without bacteria, of a fetus that died in the uterus.",
     "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Machine-readable zone",
+    "text": "The lines of characters at the foot of a passport page that a scanner reads.",
+    "note": "questioned-documents/passports"
   },
   {
     "term": "MALDI",
@@ -690,6 +800,11 @@
     "note": "fingerprints/facts-and-nafis"
   },
   {
+    "term": "Natural variation",
+    "text": "The normal range of differences in the writing of one person.",
+    "note": "questioned-documents/principles-of-handwriting"
+  },
+  {
     "term": "NCIC classification",
     "text": "A code of 20 characters, two for each finger, used by the National Crime Information Center.",
     "note": "fingerprints/ncic-classification"
@@ -715,6 +830,11 @@
     "note": "physical-evidence/searching-people-vehicles-and-hidden-traces"
   },
   {
+    "term": "Obliteration",
+    "text": "The covering of writing so that it cannot be read.",
+    "note": "questioned-documents/alterations-and-erasures"
+  },
+  {
     "term": "Oscillator strength",
     "text": "A measure of how strongly an atom absorbs at a given line.",
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
@@ -723,6 +843,11 @@
     "term": "PEACE model",
     "text": "A five-stage method of interviewing developed in England and Wales.",
     "note": "police-science/interview-of-witnesses"
+  },
+  {
+    "term": "Pen lift",
+    "text": "A break in the line made by raising the pen.",
+    "note": "questioned-documents/characteristics-of-handwriting"
   },
   {
     "term": "Penology",
@@ -748,6 +873,11 @@
     "term": "Physical match",
     "text": "A fit between broken or torn pieces that shows they were once one object.",
     "note": "physical-evidence/individual-characteristics"
+  },
+  {
+    "term": "Pica",
+    "text": "Typewriter spacing of 10 characters per inch.",
+    "note": "questioned-documents/typewritten-documents"
   },
   {
     "term": "Pigeonholes",
@@ -828,6 +958,11 @@
     "term": "Quadrupole",
     "text": "A mass analyser of four rods that passes ions of one m/z at a time.",
     "note": "mass-spectrometry/quadrupole-and-ion-trap"
+  },
+  {
+    "term": "Questioned document",
+    "text": "A document whose origin, authorship, age or content is disputed.",
+    "note": "questioned-documents/questioned-documents"
   },
   {
     "term": "Radial fracture",
@@ -940,6 +1075,16 @@
     "note": "indian-police/police-in-the-constitution"
   },
   {
+    "term": "Simulated forgery",
+    "text": "A freehand copy of a signature, made by eye from a model.",
+    "note": "questioned-documents/forgery-of-signatures"
+  },
+  {
+    "term": "Sizing",
+    "text": "A treatment that limits the absorption of ink by paper.",
+    "note": "questioned-documents/paper"
+  },
+  {
     "term": "Skid mark",
     "text": "The mark of a locked wheel sliding along the road.",
     "note": "crime-scene-reconstruction/skid-marks-and-speed"
@@ -968,6 +1113,11 @@
     "term": "Sputtering",
     "text": "Removal of material from a surface struck by fast particles.",
     "note": "mass-spectrometry/fast-atom-bombardment"
+  },
+  {
+    "term": "Squeegee effect",
+    "text": "A darker outline round stamped letters, caused by pressure on liquid ink.",
+    "note": "questioned-documents/seals-and-stamps"
   },
   {
     "term": "Staged scene",
@@ -1035,6 +1185,11 @@
     "note": "glass/elemental-analysis"
   },
   {
+    "term": "Traced forgery",
+    "text": "A signature made by following the outline of a genuine one.",
+    "note": "questioned-documents/forgery-of-signatures"
+  },
+  {
     "term": "Track width",
     "text": "The distance between the centres of the left and right tyres on one axle.",
     "note": "crime-scene-reconstruction/tyre-marks"
@@ -1043,6 +1198,11 @@
     "term": "Transient evidence",
     "text": "Evidence that is temporary and easily changed or lost, such as an odour.",
     "note": "physical-evidence/types-of-physical-evidence"
+  },
+  {
+    "term": "Trash marks",
+    "text": "Marks on a photocopy from dirt or scratches in the machine.",
+    "note": "questioned-documents/photocopied-documents"
   },
   {
     "term": "Triangulation",
@@ -1080,6 +1240,21 @@
     "note": "crime-scene-reconstruction/bloodstain-patterns"
   },
   {
+    "term": "Volar pads",
+    "text": "Swellings on the fingertips of a foetus that influence the type of ridge pattern.",
+    "note": "fingerprints/how-an-afis-works"
+  },
+  {
+    "term": "VSC",
+    "text": "Video Spectral Comparator, which records a document at selected wavelengths.",
+    "note": "questioned-documents/tools-for-document-examination"
+  },
+  {
+    "term": "Watermark",
+    "text": "A design formed in paper by a change of thickness during manufacture.",
+    "note": "questioned-documents/paper"
+  },
+  {
     "term": "Weapon focus",
     "text": "The drawing of attention to a weapon and away from the face of the person who holds it.",
     "note": "police-science/witnesses-and-memory"
@@ -1088,6 +1263,11 @@
     "term": "Wheelbase",
     "text": "The distance between the centres of the front and rear axles.",
     "note": "crime-scene-reconstruction/tyre-marks"
+  },
+  {
+    "term": "Xerography",
+    "text": "A dry copying process that uses electrical charge, toner and heat.",
+    "note": "questioned-documents/photocopied-documents"
   },
   {
     "term": "Yaw mark",

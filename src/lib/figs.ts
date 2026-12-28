@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -162,4 +162,23 @@ export const FIGS: Fig[] = [
   { id: 'rd-circle', note: `${fin}battley-single-digit-system`, after: 'the-circle-reading', title: 'Take a circle reading', text: 'Place the dot on the core, then read the ring.' },
   { id: 'rd-ncic', note: `${fin}ncic-classification`, after: 'writing-the-code', title: 'Write the code', text: 'Code ten fingers, from the right thumb to the left little finger.' },
   { id: 'rd-search', note: `${fin}facts-and-nafis`, after: 'facts', title: 'Which search is needed?', text: 'Choose the search that answers each question.' },
+  { id: 'dq-ask', note: `${que}questioned-documents`, after: 'what-the-examiner-is-asked', title: 'What is in dispute?', text: 'Decide which question each case raises.' },
+  { id: 'dq-take', note: `${que}standards-and-specimens`, after: 'requested-specimens', title: 'Is the specimen fair?', text: 'Judge the conduct of the officer.' },
+  { id: 'dq-keep', note: `${que}handling-and-preservation`, after: 'wet-torn-and-shredded-documents', title: 'Which document needs this?', text: 'Assign each rule to the kind of damage.' },
+  { id: 'dq-vary', note: `${que}principles-of-handwriting`, after: 'the-three-principles', title: 'Find the tracing', text: 'Six signatures bear one name. Two of them are too much alike.' },
+  { id: 'dq-match', note: `${que}characteristics-of-handwriting`, after: 'general-characteristics', title: 'Match the writing', text: 'Change your own line until it has the character of the other.' },
+  { id: 'dq-part', note: `${que}terms-used-in-handwriting`, after: 'parts-of-a-letter', title: 'Name the part', text: 'Look inside the ring.' },
+  { id: 'dq-fake', note: `${que}forgery-of-signatures`, after: 'signs-of-a-forged-signature', title: 'Genuine or forged?', text: 'Eight signatures. Judge the form and the line.' },
+  { id: 'dq-change', note: `${que}alterations-and-erasures`, after: 'additions', title: 'Recover the amount', text: 'Move the lamp from visible light into the infrared.' },
+  { id: 'dq-esda', note: `${que}indented-and-secret-writing`, after: 'indented-writing', title: 'Read the missing page', text: 'A six-figure number was written on the sheet above.' },
+  { id: 'dq-mill', note: `${que}paper`, after: 'additives', title: 'What does it do?', text: 'Match each material or machine with its effect.' },
+  { id: 'dq-tlc', note: `${que}inks-and-writing-instruments`, after: 'examination-of-ink', title: 'Run the plate', text: 'Find the known ink that agrees with the questioned one.' },
+  { id: 'dq-tool', note: `${que}tools-for-document-examination`, after: 'analytical-instruments', title: 'Choose the instrument', text: 'Each question has one best place to begin.' },
+  { id: 'dq-type', note: `${que}typewritten-documents`, after: 'identification-of-the-machine', title: 'Find the machine', text: 'Compare the defects, and not the words.' },
+  { id: 'dq-drum', note: `${que}photocopied-documents`, after: 'the-process', title: 'Follow the drum', text: 'Six steps make one copy.' },
+  { id: 'dq-stamp', note: `${que}seals-and-stamps`, after: 'recognising-the-type', title: 'What made this letter?', text: 'Read the edges and the ink.' },
+  { id: 'dq-note', note: `${que}indian-currency`, after: 'the-mahatma-gandhi-new-series', title: 'Name the value', text: 'Only the size, the colour and the raised marks are shown.' },
+  { id: 'dq-mrz', note: `${que}passports`, after: 'the-two-zones', title: 'Check the number', text: 'The last digit is calculated from the others.' },
+  { id: 'dq-court', note: `${que}expert-evidence-on-documents`, after: 'examination-of-the-witness', title: 'Which stage is this?', text: 'Place each question in the examination of the expert.' },
+  { id: 'rd-afis', note: `${fin}how-an-afis-works`, after: 'the-candidate-list', title: 'Who is the first candidate?', text: 'The score decides the order, and the examiner decides the match.' },
 ];

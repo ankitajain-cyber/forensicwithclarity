@@ -1,5 +1,5 @@
 ---
-import { badge } from '../lib/badges';
+import { rosette, waves } from '../lib/rosette'; import { badge } from '../lib/badges';
 /** Straight after the room: a hand of cards, one for each subject with its topics inside, and one for the divisions still to come. */
 import subjects from '../data/subjects.json';
 import { base } from '../lib/notes';
@@ -15,6 +15,7 @@ const g = shatter(12, 180, 170, 400, 400, 9), r = rng(4), ts: Type[] = ['I', 'II
 const lips = (['u', 'l'] as const).map((l) => region(l) + Array.from({ length: 34 }, (_, i) => groove(ts[i % 4], l, -0.9 + i * 0.0545, r)).join('')).join('');
 const cells = Array.from({ length: 26 }, (_, i) => [((i * 97) % 400) + r() * 30, ((i * 61) % 400) + r() * 30, 26 + r() * 22]);
 const art: Record<string, [string, string]> = {
+  deed: ['0 0 400 400', `<path class="wv8" d="${waves(420, 400, 12)}"/><g transform="translate(210 200) scale(1.75)">${rosette(4, 'ha')}</g>`],
   prints: ['0 0 400 400', `<image href="${base}prints/b-whorl.webp" x="30" y="6" width="400" height="488"/>`],
   road: ['0 0 400 400', `<path class="dash" d="M0 330H400"/><path class="rub" d="M0 150C120 150 180 130 240 80S330 -20 340 -40M0 210C140 210 220 184 290 126S390 10 400 -20"/>`],
   plan: ['0 0 400 400', `<path class="grid" d="${Array.from({ length: 10 }, (_, i) => `M${i * 44} 0V400M0 ${i * 44}H400`).join('')}"/><path class="wall" d="M44 400V88H210M298 88H400"/><path class="dim" d="M44 264H250V400M44 246V282"/><circle class="spot" cx="250" cy="264" r="24"/>`],

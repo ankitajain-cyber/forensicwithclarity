@@ -46,8 +46,8 @@
   },
   {
     "name": "Questioned Documents",
-    "text": "Handwriting, signatures, inks and altered documents.",
-    "art": "print"
+    "text": "Who wrote it, what was changed, and what the page once said: handwriting, forgery, inks, paper, machines, currency and passports.",
+    "art": "deed"
   },
   {
     "name": "Cyber Forensics",

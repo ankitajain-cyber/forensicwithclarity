@@ -1,0 +1,13 @@
+import { btn, h, range, say, svg } from '../lib/ui';
+import { mix } from '../lib/bench';
+/** A chromatogram of one questioned ink and three known inks. */
+const DYE = [['#5b2fb0', 0.86], ['#2148c7', 0.72], ['#1c8fd1', 0.55], ['#d02d7a', 0.44], ['#e58a12', 0.3], ['#12806a', 0.18]] as const;
+export default (el: HTMLElement) => {
+  let mixs: number[][] = [], ans = 0, shown = 0; const d = svg('0 0 460 400', 'A plate with four inks: the questioned ink, and inks A, B and C', '', 'plate8'), s = say(), T = range('Solvent has risen', 0, 100, 2, 0, (v) => `${v}%`, () => draw()), row = h('div', { class: 'opts6' }), next = btn('New plate', () => start());
+  const draw = () => { shown = T.v / 100; const f = 340 - 290 * shown; d.querySelector('svg')!.innerHTML = `<rect class="pl8a" x="20" y="16" width="420" height="368"/><rect class="wet8" x="20" y="${f}" width="420" height="${384 - f}"/><path class="fr8" d="M20 ${f}H440"/><path class="or8" d="M20 340H440"/>${mixs.map((m, i) => { const x = 74 + i * 104; return `${m.map((k) => `<ellipse cx="${x}" cy="${340 - 290 * shown * DYE[k][1]}" rx="${11 + shown * 7}" ry="${11 - shown * 2}" fill="${DYE[k][0]}" style="mix-blend-mode:multiply" opacity="${shown < 0.05 ? 0.6 : 0.86}"/>`).join('')}<text x="${x}" y="374" text-anchor="middle">${['Q', 'A', 'B', 'C'][i]}</text>`; }).join('')}`; };
+  const start = () => {
+    const all = mix([0, 1, 2, 3, 4, 5]), q = all.slice(0, 3).sort(), alt = (n: number) => [...q.filter((_, i) => i !== n), all[3 + n]].sort(), list = mix([q, alt(0), alt(1)]); const none = Math.random() < 0.25; if (none) list[list.indexOf(q)] = alt(2); ans = none ? 3 : list.indexOf(q); mixs = [q, ...list]; T.v = 0; el.dataset.a = String(ans); next.hidden = true; s.textContent = 'Four inks of the same colour. Let the solvent rise, then compare the spots.';
+    row.replaceChildren(...['Ink A', 'Ink B', 'Ink C', 'None of them'].map((t, i) => h('button', { type: 'button', onclick: (e: Event) => { if (T.v < 60) { s.textContent = 'The dyes have not separated yet.'; return; } const ok = i === ans; row.querySelectorAll('button').forEach((b, j) => { b.disabled = true; if (j === ans) b.classList.add('yes'); }); if (!ok) (e.currentTarget as HTMLElement).classList.add('no'); s.replaceChildren(h('strong', {}, ok ? 'Correct. ' : `${['Ink A', 'Ink B', 'Ink C', 'None of them'][ans]}. `), ans === 3 ? 'Every known ink differs from Q in at least one dye. All three are excluded.' : 'The dyes agree in number, colour and position. The formula is the same, but the pen is not identified.'); next.hidden = false; next.focus({ preventScroll: true }); } }, t))); draw();
+  };
+  el.append(h('div', { class: 'name6' }, d, h('div', { class: 'side' }, T.el, s, row, next))); start();
+};
