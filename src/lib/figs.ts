@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -152,4 +152,14 @@ export const FIGS: Fig[] = [
   { id: 'rc-skid', note: `${rec}skid-marks-and-speed`, after: 'slope-of-the-road', title: 'How long is the skid?', text: 'Set the speed, the road and the slope.' },
   { id: 'rc-report', note: `${rec}writing-the-report`, after: 'facts-first', title: 'Where does it belong?', text: 'Sort each sentence of a draft report.' },
   { id: 'rc-codes', note: `${rec}old-and-new-criminal-laws`, after: 'evidence', title: 'Old section, new section', text: 'Eight sections, chosen at random each time.' },
+  { id: 'rd-line', note: `${fin}history-of-fingerprints`, after: 'official-acceptance', title: 'Put the history in order', text: 'Place each event between its neighbours.' },
+  { id: 'rd-who', note: `${fin}people-behind-fingerprints`, after: 'names-that-are-often-confused', title: 'Who did what?', text: 'Match each person with a contribution.' },
+  { id: 'rd-use', note: `${fin}scope-of-fingerprint-science`, after: 'two-different-questions', title: 'One record or many?', text: 'Decide which question each search asks.' },
+  { id: 'rd-primary', note: `${fin}henry-system-primary`, after: 'a-worked-example', title: 'Work out the primary', text: 'Read the ten prints and write the fraction.' },
+  { id: 'rd-major', note: `${fin}henry-system-other-divisions`, after: 'major-division-the-thumbs', title: 'Two thumbs, one division', text: 'Use the counts to choose a letter for each thumb.' },
+  { id: 'rd-letter', note: `${fin}henry-system-other-divisions`, after: 'secondary-the-index-fingers', title: 'Name the pattern and its letter', text: 'Follow the ridges and look for the deltas.' },
+  { id: 'rd-formula', note: `${fin}henry-system-other-divisions`, after: 'the-complete-formula', title: 'Take the formula apart', text: 'Select a part to see the fingers that produced it.' },
+  { id: 'rd-circle', note: `${fin}battley-single-digit-system`, after: 'the-circle-reading', title: 'Take a circle reading', text: 'Place the dot on the core, then read the ring.' },
+  { id: 'rd-ncic', note: `${fin}ncic-classification`, after: 'writing-the-code', title: 'Write the code', text: 'Code ten fingers, from the right thumb to the left little finger.' },
+  { id: 'rd-search', note: `${fin}facts-and-nafis`, after: 'facts', title: 'Which search is needed?', text: 'Choose the search that answers each question.' },
 ];

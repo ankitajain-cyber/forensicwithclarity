@@ -2713,5 +2713,161 @@
         "a": "The IPC."
       }
     ]
+  },
+  {
+    "note": "fingerprints/history-of-fingerprints",
+    "cards": [
+      {
+        "q": "Who first described friction ridges in detail, and when?",
+        "a": "Nehemiah Grew, in 1684."
+      },
+      {
+        "q": "Who first wrote that ridge arrangements are never duplicated?",
+        "a": "J. C. A. Mayer, in 1788."
+      },
+      {
+        "q": "How many patterns did Purkinje name?",
+        "a": "Nine, in 1823."
+      },
+      {
+        "q": "In which year did the Calcutta bureau open?",
+        "a": "1897."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/people-behind-fingerprints",
+    "cards": [
+      {
+        "q": "What did Haque contribute to the Henry system?",
+        "a": "Its mathematical basis."
+      },
+      {
+        "q": "What did Hem Chandra Bose devise for sending prints between cities?",
+        "a": "A telegraphic code."
+      },
+      {
+        "q": "Who proposed edgeoscopy?",
+        "a": "Salil Kumar Chatterjee, in 1962."
+      },
+      {
+        "q": "Where did Faulds publish his proposal of 1880?",
+        "a": "In the journal Nature."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/scope-of-fingerprint-science",
+    "cards": [
+      {
+        "q": "How does verification differ from identification?",
+        "a": "Verification compares one print with one record. Identification compares it with many."
+      },
+      {
+        "q": "What does ACE-V stand for?",
+        "a": "Analysis, Comparison, Evaluation and Verification."
+      },
+      {
+        "q": "What is level 3 detail?",
+        "a": "The pores and the edges of the ridges."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/henry-system-primary",
+    "cards": [
+      {
+        "q": "What are the values of the five pairs?",
+        "a": "16, 8, 4, 2 and 1."
+      },
+      {
+        "q": "Which fingers form the numerator of the primary?",
+        "a": "The even fingers: 2, 4, 6, 8 and 10."
+      },
+      {
+        "q": "Why are there 1,024 pigeonholes?",
+        "a": "32 numerators × 32 denominators."
+      },
+      {
+        "q": "What is the primary when no finger has a whorl?",
+        "a": "1/1."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/henry-system-other-divisions",
+    "cards": [
+      {
+        "q": "Which fingers give the major division?",
+        "a": "The two thumbs."
+      },
+      {
+        "q": "Which fingers give the secondary?",
+        "a": "The two index fingers."
+      },
+      {
+        "q": "What are the limits of I and O for a loop on the ring finger?",
+        "a": "I is 1 to 13. O is 14 or more."
+      },
+      {
+        "q": "Where does the key stand in the formula?",
+        "a": "At the extreme left."
+      },
+      {
+        "q": "Which finger gives the final?",
+        "a": "The right little finger, or the left if the right is not a loop."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/battley-single-digit-system",
+    "cards": [
+      {
+        "q": "When was the Battley system developed, and by whom?",
+        "a": "In 1929, by Harry Battley and Frederick Cherrill."
+      },
+      {
+        "q": "What do the letters B to H mean in a circle reading?",
+        "a": "The seven rings around the centre circle A, each 2 mm wide."
+      },
+      {
+        "q": "How many Battley cards does one person need?",
+        "a": "Ten, one for each finger."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/ncic-classification",
+    "cards": [
+      {
+        "q": "How is a radial loop of 9 ridges coded in NCIC?",
+        "a": "59."
+      },
+      {
+        "q": "What do XX and SR mean?",
+        "a": "XX is a missing or amputated finger. SR is complete scarring or mutilation."
+      },
+      {
+        "q": "How is a double loop whorl with a meeting tracing coded?",
+        "a": "dM."
+      }
+    ]
+  },
+  {
+    "note": "fingerprints/facts-and-nafis",
+    "cards": [
+      {
+        "q": "When was NAFIS launched?",
+        "a": "On 17 August 2022."
+      },
+      {
+        "q": "What is the NFN?",
+        "a": "A ten-digit National Fingerprint Number, given to each arrested person for life."
+      },
+      {
+        "q": "What does a ten-print to latent search find?",
+        "a": "Whether an arrested person is connected with an unsolved scene print."
+      }
+    ]
   }
 ]

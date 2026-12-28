@@ -162,3 +162,10 @@ html[data-theme='dark']:has([data-world='road']) { --field: #3b3f41; --field-ink
 .roadart .dash, .cross6 .ln6 { fill: none; stroke: #fff; stroke-width: 9; stroke-dasharray: 74 52; } .roadart .rub { fill: none; stroke: #17191a; stroke-width: 34; opacity: 0.72; } .roadart .base { fill: #fff; stroke: #17191a; stroke-width: 7; } .roadart .cap { fill: #ffcd1a; stroke: #17191a; stroke-width: 7; } .roadart text { font-size: 118px; font-weight: 800; fill: #17191a; }
 .title-art.roadart { left: auto; right: 0; width: min(52%, 46rem); } .title[data-world='road'] :is(h1, .lede, .meta) { max-width: 34rem; }
 @media (min-width: 50.01rem) and (max-width: 72rem) { .title-art.roadart { display: none; } } @media (max-width: 50rem) { .title-art.roadart { width: 100%; right: 0; left: 0; } .roadart g { transform: translate(500px, 140px) scale(0.8); } html[data-view='cards'] .roadart g { transform: translate(560px, 186px) scale(0.52); } }
+/* Fingerprints: black ink on yellow, and the boxes of a fingerprint form */
+html:has([data-world='prints']) { --field: #ffd61f; --field-ink: #111111; --field-2: #111111; --bg: #fffdf3; --ink: #111111; --accent: #6b5200; --soft: #f6ecc0; --title-width: 100%; --title-weight: 780; }
+html[data-theme='dark']:has([data-world='prints']) { --field: #ffd61f; --field-ink: #111111; --field-2: #111111; --bg: #12110c; --sheet: #1d1b12; --ink: #f4f0df; --accent: #ffd61f; --soft: #38331c; }
+html:has([data-world='prints']) header.header, .title[data-world='prints'], .w-prints { --mark: #111111; --on-mark: #ffd61f; }
+.printart, .pr7 { display: block; background: currentColor; -webkit-mask: var(--p) center / contain no-repeat; mask: var(--p) center / contain no-repeat; }
+.title-art.printart { left: auto; right: -3rem; top: -7rem; bottom: auto; width: 38rem; height: 46.4rem; color: #111; opacity: 1; } .title[data-world='prints'] :is(h1, .lede, .meta) { max-width: 34rem; }
+@media (min-width: 50.01rem) and (max-width: 80rem) { .title-art.printart { width: 26rem; height: 31.7rem; top: -3rem; right: -7rem; } } @media (max-width: 50rem) { .title-art.printart { width: 17rem; height: 20.8rem; top: -4.5rem; right: -5rem; } }

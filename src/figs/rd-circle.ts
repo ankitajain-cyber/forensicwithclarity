@@ -1,0 +1,18 @@
+import { btn, h, say } from '../lib/ui';
+import { el as node } from '../lib/bench';
+import { src } from '../lib/ten';
+/** Battley's glass. The dot goes on the core, and the ring that holds the delta gives the letter. 22 units are one millimetre. */
+const MM = 22, R = [1, 3, 5, 7, 9, 11, 13, 15], K = 'ABCDEFGH', PR = [['loop', 0.52, 0.42, 0.22, 0.72, 'delta'], ['whorl', 0.5, 0.45, 0.17, 0.74, 'left delta'], ['pocket', 0.522, 0.437, 0.6, 0.6, 'right delta'], ['tented', 0.5, 0.4, 0.5, 0.66, 'delta']] as const;
+export default (el: HTMLElement) => {
+  let at = 0, k = 1, done = 0, good = 0, set = false, a = ''; const s = say(), run = h('span', { class: 'left' }), row = h('div', { class: 'opts6 let7' }), d = h('div', { class: 'draw glass7', html: `<svg viewBox="-350 -350 700 700" role="group" aria-label="A synthetic print under a glass marked with seven rings"><image/><g class="gl7">${R.map((r, i) => `<circle r="${r * MM}" class="r${i}"/>`).join('')}<circle r="5" class="dot7"/>${R.map((r, i) => (i ? `<text x="0" y="${-(r - 1) * MM + 8}" text-anchor="middle">${K[i]}</text>` : '')).join('')}</g><g class="an7"></g></svg>` });
+  const sv = d.querySelector('svg')!, im = sv.querySelector('image')!, gl = sv.querySelector<SVGGElement>('.gl7')!, an = sv.querySelector('.an7')!, put = btn('Place the dot on the core', () => lay()), next = btn('Next print', () => { at = (at + 1) % PR.length; ask(); });
+  const lay = () => { if (set) return; set = true; gl.setAttribute('transform', 'translate(0 0)'); gl.classList.add('ok'); put.hidden = true; row.hidden = false; s.replaceChildren(h('strong', {}, 'The dot is on the core. '), `In which ring does the ${PR[at][5]} lie?`); };
+  const ask = () => {
+    const [id, cx, cy, dx, dy] = PR[at], W = 440, H = 540; let mm = 0; do { k = 0.72 + Math.random() * 0.62; mm = (Math.hypot((dx - cx) * W, (dy - cy) * H) * k) / MM; } while (R.some((r) => Math.abs(r - mm) < 0.4) || mm > 14.6);
+    const i = R.findIndex((r) => mm < r), X = (dx - cx) * W * k, Y = (dy - cy) * H * k; a = K[i]; el.dataset.a = a; set = false; im.setAttribute('href', src(`n-${id}`)); im.setAttribute('width', String(W * k)); im.setAttribute('height', String(H * k)); im.setAttribute('x', String(-cx * W * k)); im.setAttribute('y', String(-cy * H * k));
+    gl.setAttribute('transform', 'translate(120 -110)'); gl.classList.remove('ok'); an.replaceChildren(); put.hidden = false; row.hidden = true; next.hidden = true; s.textContent = 'Tap the core of the print to place the dot.';
+    row.replaceChildren(...[...K].map((c, j) => h('button', { type: 'button', onclick: (e: Event) => { const ok = c === a; done++; if (ok) good++; row.querySelectorAll('button').forEach((b) => { b.disabled = true; if (b.textContent === a) b.classList.add('yes'); }); if (!ok) (e.currentTarget as HTMLElement).classList.add('no'); an.append(node('path', { d: `M0 0L${X} ${Y}` }), node('circle', { cx: X, cy: Y, r: 13 })); s.replaceChildren(h('strong', {}, ok ? 'Correct. ' : `The reading is ${a}. `), `The ${PR[at][5]} is ${mm.toFixed(1)} mm from the core. Ring ${a} runs from ${i ? R[i - 1] : 0} to ${R[i]} mm.`); run.textContent = `${good} of ${done} correct`; next.hidden = false; next.focus({ preventScroll: true }); }, 'data-k': j }, c)));
+  };
+  sv.addEventListener('click', (e) => { if (set) return; const r = sv.getBoundingClientRect(), x = ((e.clientX - r.left) / r.width) * 700 - 350, y = ((e.clientY - r.top) / r.height) * 700 - 350; if (Math.hypot(x, y) < 42) lay(); else { gl.setAttribute('transform', `translate(${x} ${y})`); s.textContent = 'That is not the core. Look for the centre of the pattern.'; } });
+  el.append(h('div', { class: 'cir7' }, d, h('div', { class: 'side' }, run, s, put, row, next))); ask();
+};

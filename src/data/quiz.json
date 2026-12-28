@@ -1157,5 +1157,65 @@
     "answer": 2,
     "why": "Water on hot glass is the usual reason.",
     "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire"
+  },
+  {
+    "q": "A person has whorls only on the two thumbs. The primary classification is",
+    "options": [
+      "5/17",
+      "17/5",
+      "21/1",
+      "1/21"
+    ],
+    "answer": 1,
+    "why": "The right thumb is finger 1 and adds 16 below. The left thumb is finger 6 and adds 4 above.",
+    "note": "fingerprints/henry-system-primary"
+  },
+  {
+    "q": "Who first proposed in print that scene prints could identify an offender?",
+    "options": [
+      "Galton",
+      "Herschel",
+      "Faulds",
+      "Henry"
+    ],
+    "answer": 3,
+    "why": "His letter appeared in Nature in October 1880.",
+    "note": "fingerprints/people-behind-fingerprints"
+  },
+  {
+    "q": "In NCIC classification, an ulnar loop of 7 ridges is written as",
+    "options": [
+      "57",
+      "07",
+      "U7",
+      "70"
+    ],
+    "answer": 2,
+    "why": "The count is used as it is, with a zero in front.",
+    "note": "fingerprints/ncic-classification"
+  },
+  {
+    "q": "Which division of the Henry system uses the index fingers alone?",
+    "options": [
+      "Major",
+      "Final",
+      "Key",
+      "Secondary"
+    ],
+    "answer": 4,
+    "why": "It is the pattern of the right index over the left index.",
+    "note": "fingerprints/henry-system-other-divisions"
+  },
+  {
+    "q": "The Battley system was made mainly for",
+    "options": [
+      "Single prints from scenes",
+      "Complete ten-print sets",
+      "Palm prints",
+      "Footprints"
+    ],
+    "answer": 1,
+    "why": "Each finger is filed separately.",
+    "note": "fingerprints/battley-single-digit-system"
   }
 ]

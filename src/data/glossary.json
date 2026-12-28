@@ -20,6 +20,11 @@
     "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
   },
   {
+    "term": "ACE-V",
+    "text": "Analysis, Comparison, Evaluation and Verification: the method by which two prints are compared.",
+    "note": "fingerprints/scope-of-fingerprint-science"
+  },
+  {
     "term": "Actin and myosin",
     "text": "The muscle proteins that slide past each other to make a muscle contract.",
     "note": "forensic-medicine/rigor-mortis"
@@ -33,6 +38,11 @@
     "term": "Admissibility",
     "text": "Whether the law allows a piece of evidence to be placed before the court.",
     "note": "crime-scene-investigation/scene-records-in-court"
+  },
+  {
+    "term": "AFIS",
+    "text": "Automated Fingerprint Identification System: a computer system that stores and searches fingerprints.",
+    "note": "fingerprints/facts-and-nafis"
   },
   {
     "term": "AGMUT cadre",
@@ -120,6 +130,11 @@
     "note": "glass/refractive-index-and-elements"
   },
   {
+    "term": "Bertillonage",
+    "text": "Identification by body measurements, the system that fingerprints replaced.",
+    "note": "fingerprints/history-of-fingerprints"
+  },
+  {
     "term": "Blanching",
     "text": "Fading of staining when pressed, seen before livor is fixed.",
     "note": "forensic-medicine/livor-mortis"
@@ -178,6 +193,11 @@
     "term": "Chopper",
     "text": "A rotating shutter that breaks the light of the lamp into pulses.",
     "note": "atomic-absorption-spectroscopy/instrument-and-chopper"
+  },
+  {
+    "term": "Circle reading",
+    "text": "A letter that gives the distance between two points of a print, read from the rings on a Battley glass.",
+    "note": "fingerprints/battley-single-digit-system"
   },
   {
     "term": "Class characteristics",
@@ -360,6 +380,11 @@
     "note": "mass-spectrometry/detectors"
   },
   {
+    "term": "Edgeoscopy",
+    "text": "The study of the shapes along the edges of friction ridges.",
+    "note": "fingerprints/people-behind-fingerprints"
+  },
+  {
     "term": "Electrodeless discharge lamp",
     "text": "A bright lamp in which a microwave or radio field excites a sealed metal.",
     "note": "atomic-absorption-spectroscopy/radiation-sources"
@@ -433,6 +458,11 @@
     "term": "Forwarding letter",
     "text": "The letter that lists the exhibits and the questions for the laboratory.",
     "note": "introduction-to-forensic-science/how-a-case-moves-through-the-laboratory"
+  },
+  {
+    "term": "Friction ridge",
+    "text": "A raised line of skin on the fingers, palms, toes or soles.",
+    "note": "fingerprints/history-of-fingerprints"
   },
   {
     "term": "Gastromalacia",
@@ -655,6 +685,16 @@
     "note": "police-science/false-confessions-and-deception"
   },
   {
+    "term": "National Fingerprint Number",
+    "text": "The ten-digit number that NAFIS gives to each person arrested for a crime.",
+    "note": "fingerprints/facts-and-nafis"
+  },
+  {
+    "term": "NCIC classification",
+    "text": "A code of 20 characters, two for each finger, used by the National Crime Information Center.",
+    "note": "fingerprints/ncic-classification"
+  },
+  {
     "term": "Nebulisation",
     "text": "Conversion of a liquid into a fine mist.",
     "note": "atomic-absorption-spectroscopy/flame-atomisation"
@@ -710,6 +750,11 @@
     "note": "physical-evidence/individual-characteristics"
   },
   {
+    "term": "Pigeonholes",
+    "text": "The 1,024 compartments in which ten-print cards were filed by their primary classification.",
+    "note": "fingerprints/henry-system-primary"
+  },
+  {
     "term": "Plasma",
     "text": "The straw-coloured liquid part of blood.",
     "note": "forensic-biology/blood-and-its-components"
@@ -735,6 +780,11 @@
     "note": "police-science/false-confessions-and-deception"
   },
   {
+    "term": "Poroscopy",
+    "text": "The study of the pores on friction ridges.",
+    "note": "fingerprints/scope-of-fingerprint-science"
+  },
+  {
     "term": "Postmortem caloricity",
     "text": "A rise in body temperature for a while after death.",
     "note": "forensic-medicine/algor-mortis"
@@ -743,6 +793,11 @@
     "term": "Presumptive test",
     "text": "A quick test that shows a substance may be present and needs confirmation.",
     "note": "physical-evidence/searching-people-vehicles-and-hidden-traces"
+  },
+  {
+    "term": "Primary classification",
+    "text": "The first division of the Henry system, a fraction calculated from the whorls on ten fingers.",
+    "note": "fingerprints/henry-system-primary"
   },
   {
     "term": "Primary scene",
@@ -848,6 +903,16 @@
     "term": "Rib marks",
     "text": "Curved ridges on a broken glass edge, which meet one face at a right angle.",
     "note": "glass/rib-and-hackle-marks"
+  },
+  {
+    "term": "Ridge count",
+    "text": "The number of ridges that cross or touch a line between the delta and the core of a loop.",
+    "note": "fingerprints/henry-system-other-divisions"
+  },
+  {
+    "term": "Ridge tracing",
+    "text": "Following a ridge from the left delta of a whorl to the right delta, to record it as inner, meeting or outer.",
+    "note": "fingerprints/henry-system-other-divisions"
   },
   {
     "term": "Rigor mortis",

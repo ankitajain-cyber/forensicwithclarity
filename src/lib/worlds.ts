@@ -2,10 +2,10 @@ import subjects from '../data/subjects.json';
 import { base, getSubjects } from './notes';
 
 /** Each subject has its own look. "room" is the look of every page outside a subject. */
-export type World = 'room' | 'medicine' | 'biology' | 'cctv' | 'lips' | 'glass' | 'scope' | 'mass' | 'flame' | 'field' | 'force' | 'diary' | 'plan' | 'road' | 'course';
+export type World = 'room' | 'medicine' | 'biology' | 'cctv' | 'lips' | 'glass' | 'scope' | 'mass' | 'flame' | 'field' | 'force' | 'diary' | 'plan' | 'road' | 'prints' | 'course';
 export const worldOf = (name: string): World => {
   const art = subjects.find((s) => s.name === name)?.art;
-  return art === 'medicine' || art === 'biology' || art === 'cctv' || art === 'lips' || art === 'glass' || art === 'scope' || art === 'mass' || art === 'flame' || art === 'field' || art === 'force' || art === 'diary' || art === 'plan' || art === 'road' ? art : 'room';
+  return art === 'medicine' || art === 'biology' || art === 'cctv' || art === 'lips' || art === 'glass' || art === 'scope' || art === 'mass' || art === 'flame' || art === 'field' || art === 'force' || art === 'diary' || art === 'plan' || art === 'road' || art === 'prints' ? art : 'room';
 };
 export async function worldAt(pathname: string): Promise<World> {
   const [a, slug] = pathname.slice(base.length).split('/');

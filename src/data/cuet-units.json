@@ -290,11 +290,21 @@
   "topics": [
    {
     "name": "Fingerprints: history, types and patterns",
-    "notes": []
+    "notes": [
+     "fingerprints/history-of-fingerprints",
+     "fingerprints/people-behind-fingerprints",
+     "fingerprints/scope-of-fingerprint-science"
+    ]
    },
    {
     "name": "Classification systems",
-    "notes": []
+    "notes": [
+     "fingerprints/henry-system-primary",
+     "fingerprints/henry-system-other-divisions",
+     "fingerprints/battley-single-digit-system",
+     "fingerprints/ncic-classification",
+     "fingerprints/facts-and-nafis"
+    ]
    },
    {
     "name": "Location, development, preservation and matching",
