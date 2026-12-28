@@ -17,6 +17,7 @@ export class Sound {
   shutter() { this.burst(2600, 0.035, 0.5, 'bandpass'); this.burst(1700, 0.05, 0.4, 'bandpass', 0.07); }
   click() { this.burst(1900, 0.025, 0.35, 'bandpass'); }
   paper() { this.burst(4300, 0.25, 0.12, 'bandpass'); this.burst(3100, 0.2, 0.1, 'bandpass', 0.12); }
+  good() { [523, 659, 988].forEach((f, i) => this.tone(f, 0.5, 0.05, i * 0.09)); }
   soft() { this.burst(900, 0.16, 0.06, 'bandpass'); }
   buzz() { for (let i = 0; i < 2; i++) { this.tone(145, 0.42, 0.11, i * 0.62); this.tone(97, 0.42, 0.08, i * 0.62); } }
   stop() { this.ctx?.close(); this.ctx = undefined; }
