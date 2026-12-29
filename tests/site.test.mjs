@@ -78,6 +78,13 @@ test('the CUET PG course names real notes and its questions are complete', () =>
   for (const q of bank) assert.ok(new Set(q.options).size === 4 && q.options[q.answer - 1] && q.why && q.topic && q.note, q.q);
 });
 
+test('the practice papers follow the balance of the past papers', () => {
+  const papers = load('cuet-practice.json'), past = load('cuet-past.json'), want = [4, 4, 2, 1, 3, 4, 15, 9, 9, 7, 7, 6, 4];
+  for (const n of [1, 2, 3]) { const p = papers.filter((q) => q.paper === n); assert.equal(p.length, 75); want.forEach((w, i) => assert.equal(p.filter((q) => q.unit === i + 1).length, w, `paper ${n}, unit ${i + 1}`)); }
+  for (const q of papers) { assert.ok(new Set(q.options).size === 4 && q.options[q.answer - 1] && q.why, q.q); if (q.kind === 'match') assert.equal(q.rows.length, 4); if (['order', 'several'].includes(q.kind)) assert.ok(q.list.length >= 3, q.q); }
+  for (const p of past) assert.equal(p.units.reduce((a, b) => a + b), Object.values(p.kinds).reduce((a, b) => a + b), p.name);
+});
+
 test('visitors get no way to edit the site', () => {
   const config = readFileSync(new URL('../astro.config.mjs', import.meta.url), 'utf8');
   assert.ok(!config.includes('editLink'), 'no edit links on pages');

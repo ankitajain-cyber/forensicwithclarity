@@ -1,0 +1,3658 @@
+[
+ {
+  "paper": 1,
+  "unit": 9,
+  "kind": "single",
+  "q": "In reverse phase HPLC,",
+  "options": [
+   "Both phases are non-polar",
+   "The stationary phase is polar and the mobile phase is non-polar",
+   "The stationary phase is non-polar and the mobile phase is polar",
+   "Both phases are gases"
+  ],
+  "answer": 3,
+  "why": "A C18 column with water and methanol is the usual example."
+ },
+ {
+  "paper": 1,
+  "unit": 10,
+  "kind": "statements",
+  "q": "Read the two statements.",
+  "options": [
+   "Both statements are correct",
+   "Neither statement is correct",
+   "Only Statement I is correct",
+   "Only Statement II is correct"
+  ],
+  "answer": 1,
+  "why": "Inflammation and healing need a living body.",
+  "list": [
+   "Statement I: Healing changes in a wound suggest that it was caused before death.",
+   "Statement II: A wound caused after death shows no vital reaction."
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 12,
+  "kind": "single",
+  "q": "“Only the light absorbed by a substance can bring about a photochemical change.” This is the law of",
+  "options": [
+   "Hess",
+   "Grotthuss and Draper",
+   "Stark and Einstein",
+   "Beer and Lambert"
+  ],
+  "answer": 2,
+  "why": "Stark and Einstein stated that one molecule absorbs one photon."
+ },
+ {
+  "paper": 1,
+  "unit": 9,
+  "kind": "single",
+  "q": "Alcohol in blood is best measured by",
+  "options": [
+   "Paper chromatography",
+   "Headspace gas chromatography",
+   "Neutron activation analysis",
+   "X-ray diffraction"
+  ],
+  "answer": 2,
+  "why": "Only the vapour above the sample is injected, so the blood does not reach the column."
+ },
+ {
+  "paper": 1,
+  "unit": 8,
+  "kind": "single",
+  "q": "A hair has a medullary index of 0.65. It is most likely from",
+  "options": [
+   "An animal",
+   "A human scalp",
+   "A human beard",
+   "A human infant"
+  ],
+  "answer": 1,
+  "why": "The index is below about one third in human hair and above one half in most animals."
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "assertion",
+  "q": "Read the assertion (A) and the reason (R).",
+  "options": [
+   "Both A and R are correct, and R explains A",
+   "Both A and R are correct, but R does not explain A",
+   "A is correct and R is not",
+   "A is not correct and R is"
+  ],
+  "answer": 1,
+  "why": "Natural variation makes exact agreement a sign of tracing.",
+  "list": [
+   "Assertion: Two signatures that match exactly when laid one over the other may be suspected.",
+   "Reason: A person never signs in exactly the same way twice."
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 13,
+  "kind": "single",
+  "q": "The resolving power of a microscope improves when",
+  "options": [
+   "The numerical aperture is made smaller",
+   "Red light replaces blue light",
+   "The eyepiece alone is made stronger",
+   "Light of shorter wavelength is used"
+  ],
+  "answer": 4,
+  "why": "The least distance resolved is about 0.61λ divided by the numerical aperture."
+ },
+ {
+  "paper": 1,
+  "unit": 10,
+  "kind": "single",
+  "q": "A wound that is deeper than it is long or wide is",
+  "options": [
+   "A contusion",
+   "An abrasion",
+   "A stab wound",
+   "A laceration"
+  ],
+  "answer": 3,
+  "why": "Depth is the greatest dimension of a stab wound."
+ },
+ {
+  "paper": 1,
+  "unit": 12,
+  "kind": "single",
+  "q": "The metal in haemoglobin is held in a ring called",
+  "options": [
+   "Pyrimidine",
+   "Furan",
+   "Porphyrin",
+   "Pyran"
+  ],
+  "answer": 3,
+  "why": "The iron is bound to four nitrogen atoms of the ring."
+ },
+ {
+  "paper": 1,
+  "unit": 8,
+  "kind": "single",
+  "q": "Which marker shows whether a sample is from a male or a female?",
+  "options": [
+   "FGA",
+   "TH01",
+   "TPOX",
+   "Amelogenin"
+  ],
+  "answer": 4,
+  "why": "The X and Y forms of the amelogenin gene differ in length."
+ },
+ {
+  "paper": 1,
+  "unit": 11,
+  "kind": "single",
+  "q": "The Stas-Otto method is used to extract",
+  "options": [
+   "Mineral acids",
+   "Metals",
+   "Gases",
+   "Non-volatile organic poisons"
+  ],
+  "answer": 4,
+  "why": "It was first used for nicotine in 1850."
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "single",
+  "q": "A watermark is formed in paper by the",
+  "options": [
+   "Doctor blade",
+   "Platen",
+   "Dandy roll",
+   "Toner drum"
+  ],
+  "answer": 3,
+  "why": "The raised design on the roll thins the wet paper."
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "single",
+  "q": "Gooping and burr striations are seen in writing made with a",
+  "options": [
+   "Fountain pen",
+   "Pencil",
+   "Ball point pen",
+   "Fibre tip pen"
+  ],
+  "answer": 3,
+  "why": "Both come from the ball and its paste ink."
+ },
+ {
+  "paper": 1,
+  "unit": 8,
+  "kind": "single",
+  "q": "The Takayama test for blood gives",
+  "options": [
+   "Brown crystals of haemin",
+   "A purple precipitate",
+   "A blue glow",
+   "Pink crystals of haemochromogen"
+  ],
+  "answer": 4,
+  "why": "Brown haemin crystals are given by the Teichmann test."
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "several",
+  "q": "Which are individual features of a shoe print?",
+  "options": [
+   "B and C only",
+   "A and D only",
+   "A and B only",
+   "C and D only"
+  ],
+  "answer": 2,
+  "why": "Damage and fixed objects belong to one shoe; pattern and size are shared by many.",
+  "list": [
+   "A cut in the sole",
+   "The brand pattern",
+   "The size",
+   "A stone fixed in the sole"
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "single",
+  "q": "About how many of all fingerprint patterns are loops?",
+  "options": [
+   "Nearly all",
+   "One third",
+   "One twentieth",
+   "Two thirds"
+  ],
+  "answer": 4,
+  "why": "Whorls make up most of the rest, and arches about one in twenty."
+ },
+ {
+  "paper": 1,
+  "unit": 6,
+  "kind": "single",
+  "q": "On a pane broken by a blow, a second set of cracks stops where it meets cracks already present. This shows",
+  "options": [
+   "The order of the blows",
+   "The weight of the object",
+   "The age of the glass",
+   "The thickness of the pane"
+  ],
+  "answer": 1,
+  "why": "A later crack cannot cross an earlier one."
+ },
+ {
+  "paper": 1,
+  "unit": 13,
+  "kind": "single",
+  "q": "A car skids 40 m to rest on a road with a coefficient of friction of 0.5. Taking g as 10 m/s², its speed at the start was",
+  "options": [
+   "10 m/s",
+   "40 m/s",
+   "20 m/s",
+   "14 m/s"
+  ],
+  "answer": 3,
+  "why": "v = √(2μgd) = √(2 × 0.5 × 10 × 40) = 20 m/s."
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "single",
+  "q": "A writer copies a genuine signature by eye, without tracing. This is",
+  "options": [
+   "Forgery by impersonation",
+   "Simulated forgery",
+   "Traced forgery",
+   "Mechanical forgery"
+  ],
+  "answer": 2,
+  "why": "It needs a model signature and practice, and often shows tremor and pen lifts."
+ },
+ {
+  "paper": 1,
+  "unit": 13,
+  "kind": "single",
+  "q": "Light travels at 2 × 10⁸ m/s in a glass. Its refractive index is",
+  "options": [
+   "1.5",
+   "1.33",
+   "2.0",
+   "0.67"
+  ],
+  "answer": 1,
+  "why": "n = c/v = 3 × 10⁸ / 2 × 10⁸ = 1.5."
+ },
+ {
+  "paper": 1,
+  "unit": 8,
+  "kind": "single",
+  "q": "Acid phosphatase is tested to detect",
+  "options": [
+   "Urine",
+   "Saliva",
+   "Semen",
+   "Sweat"
+  ],
+  "answer": 3,
+  "why": "Seminal fluid is very rich in this enzyme."
+ },
+ {
+  "paper": 1,
+  "unit": 10,
+  "kind": "single",
+  "q": "Adipocere forms best in a place that is",
+  "options": [
+   "Warm and damp",
+   "Hot and dry",
+   "High and windy",
+   "Frozen"
+  ],
+  "answer": 1,
+  "why": "Hot dry air leads to mummification instead."
+ },
+ {
+  "paper": 1,
+  "unit": 5,
+  "kind": "single",
+  "q": "An object is fixed by its distances from two permanent points. This sketching method is",
+  "options": [
+   "Triangulation",
+   "Cross projection",
+   "The rectangular coordinate method",
+   "The baseline method"
+  ],
+  "answer": 1,
+  "why": "Two fixed points and the object form a triangle."
+ },
+ {
+  "paper": 1,
+  "unit": 12,
+  "kind": "single",
+  "q": "Which molecule is trigonal planar?",
+  "options": [
+   "BF₃",
+   "NH₃",
+   "CH₄",
+   "H₂O"
+  ],
+  "answer": 1,
+  "why": "Boron has three bond pairs and no lone pair."
+ },
+ {
+  "paper": 1,
+  "unit": 10,
+  "kind": "order",
+  "q": "Rigor mortis is usually noticed first in the small muscles. Arrange its order of appearance.",
+  "options": [
+   "D, A, B, C",
+   "B, D, A, C",
+   "B, C, A, D",
+   "A, D, B, C"
+  ],
+  "answer": 4,
+  "why": "It passes off in the same order.",
+  "list": [
+   "Eyelids",
+   "Upper limbs",
+   "Lower limbs",
+   "Jaw"
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 9,
+  "kind": "order",
+  "q": "Arrange these radiations by increasing wavelength.",
+  "options": [
+   "A, B, D, E, C",
+   "A, C, E, D, B",
+   "A, C, D, B, E",
+   "C, A, D, E, B"
+  ],
+  "answer": 1,
+  "why": "Energy falls as the wavelength increases.",
+  "list": [
+   "X-rays",
+   "Ultraviolet",
+   "Microwaves",
+   "Visible",
+   "Infrared"
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 2,
+  "kind": "single",
+  "q": "A torn piece of paint that fits exactly into the damaged area of a car door is an example of",
+  "options": [
+   "Class characteristics",
+   "Individual characteristics",
+   "Testimonial evidence",
+   "Hearsay evidence"
+  ],
+  "answer": 2,
+  "why": "A physical fit points to one source only."
+ },
+ {
+  "paper": 1,
+  "unit": 11,
+  "kind": "single",
+  "q": "White bands across the nails, called Mees’ lines, are seen in poisoning by",
+  "options": [
+   "Strychnine",
+   "Opium",
+   "Cyanide",
+   "Arsenic"
+  ],
+  "answer": 4,
+  "why": "They appear some weeks after exposure."
+ },
+ {
+  "paper": 1,
+  "unit": 13,
+  "kind": "single",
+  "q": "In a double slit experiment, the fringe width increases when",
+  "options": [
+   "The screen is moved farther away",
+   "The slits are moved farther apart",
+   "Light of shorter wavelength is used",
+   "The light is made brighter"
+  ],
+  "answer": 1,
+  "why": "Fringe width is λD/d."
+ },
+ {
+  "paper": 1,
+  "unit": 1,
+  "kind": "single",
+  "q": "The police laboratory set up at Lyon in 1910, regarded as the first of its kind, was founded by",
+  "options": [
+   "Alphonse Bertillon",
+   "Edmond Locard",
+   "Albert Osborn",
+   "Hans Gross"
+  ],
+  "answer": 2,
+  "why": "Locard began it in two attic rooms given by the Lyon police."
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "single",
+  "q": "Ninhydrin develops latent prints on paper by reacting with",
+  "options": [
+   "Sodium chloride",
+   "Water",
+   "Amino acids",
+   "Fatty acids"
+  ],
+  "answer": 3,
+  "why": "The product is a purple dye called Ruhemann’s purple."
+ },
+ {
+  "paper": 1,
+  "unit": 6,
+  "kind": "single",
+  "q": "An elliptical stain on a wall is twice as long as it is wide. The blood struck the wall at about",
+  "options": [
+   "45°",
+   "60°",
+   "90°",
+   "30°"
+  ],
+  "answer": 4,
+  "why": "The sine of the angle is width divided by length. Here it is 0.5, which gives 30°."
+ },
+ {
+  "paper": 1,
+  "unit": 11,
+  "kind": "match",
+  "q": "Match each poison with its antidote.",
+  "options": [
+   "A-III, B-IV, C-II, D-I",
+   "A-II, B-IV, C-I, D-III",
+   "A-I, B-IV, C-III, D-II",
+   "A-I, B-IV, C-II, D-III"
+  ],
+  "answer": 1,
+  "why": "Pralidoxime is often given with atropine.",
+  "rows": [
+   [
+    "Opioids",
+    "N-acetylcysteine"
+   ],
+   [
+    "Organophosphates",
+    "Fomepizole"
+   ],
+   [
+    "Methanol",
+    "Naloxone"
+   ],
+   [
+    "Paracetamol",
+    "Atropine"
+   ]
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 6,
+  "kind": "single",
+  "q": "A V-shaped burn pattern on a wall usually points towards",
+  "options": [
+   "The last place reached by the fire",
+   "A place low on the wall where the fire burned",
+   "The position of the fire engine",
+   "The type of paint"
+  ],
+  "answer": 2,
+  "why": "Heat and smoke rise and spread, so the narrow end lies near the burning item."
+ },
+ {
+  "paper": 1,
+  "unit": 10,
+  "kind": "single",
+  "q": "Cherry red post-mortem staining suggests poisoning by",
+  "options": [
+   "Alcohol",
+   "Opium",
+   "Arsenic",
+   "Carbon monoxide"
+  ],
+  "answer": 4,
+  "why": "The colour is that of carboxyhaemoglobin."
+ },
+ {
+  "paper": 1,
+  "unit": 5,
+  "kind": "order",
+  "q": "Arrange the photographs of a scene in the usual order.",
+  "options": [
+   "A, C, B, D",
+   "D, A, C, B",
+   "C, A, D, B",
+   "D, A, B, C"
+  ],
+  "answer": 3,
+  "why": "Work goes from the general to the particular, and the scale is added last.",
+  "list": [
+   "Mid-range views",
+   "Close-up with a scale",
+   "Overall views",
+   "Close-up without a scale"
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 11,
+  "kind": "single",
+  "q": "The venom of the sea snake acts mainly on",
+  "options": [
+   "Blood vessels",
+   "Skin only",
+   "Muscle",
+   "Liver"
+  ],
+  "answer": 3,
+  "why": "It is myotoxic and causes severe muscle pain and weakness."
+ },
+ {
+  "paper": 1,
+  "unit": 2,
+  "kind": "order",
+  "q": "Arrange the steps for a blood-stained shirt found at a scene.",
+  "options": [
+   "C, B, A, D, E",
+   "C, E, A, D, B",
+   "E, B, C, D, A",
+   "E, B, A, D, C"
+  ],
+  "answer": 1,
+  "why": "Wet stains decay if packed at once, and nothing is moved before it is photographed.",
+  "list": [
+   "Dry it in air",
+   "Collect it with gloves",
+   "Photograph it where it lies",
+   "Pack it in paper",
+   "Seal and label the packet"
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 9,
+  "kind": "several",
+  "q": "Which are parts of an ultraviolet-visible spectrophotometer?",
+  "options": [
+   "A, B and D only",
+   "A, C and D only",
+   "B, C and D only",
+   "A, B and C only"
+  ],
+  "answer": 1,
+  "why": "The hollow cathode lamp belongs to atomic absorption.",
+  "list": [
+   "Deuterium lamp",
+   "Monochromator",
+   "Hollow cathode lamp",
+   "Cuvette"
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 12,
+  "kind": "single",
+  "q": "Phosphorescence is emission from",
+  "options": [
+   "The ground state to a triplet state",
+   "The triplet state to the ground state",
+   "One vibrational level to another",
+   "An excited singlet state to the ground state"
+  ],
+  "answer": 2,
+  "why": "The spin must change, so the emission is slow."
+ },
+ {
+  "paper": 1,
+  "unit": 12,
+  "kind": "single",
+  "q": "The spin-only magnetic moment of a zinc(II) ion is",
+  "options": [
+   "5.92 BM",
+   "2.83 BM",
+   "1.73 BM",
+   "0"
+  ],
+  "answer": 4,
+  "why": "Zinc(II) is d¹⁰ and has no unpaired electron."
+ },
+ {
+  "paper": 1,
+  "unit": 3,
+  "kind": "match",
+  "q": "Match each force with the border it guards.",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-I, C-III, D-IV",
+   "A-III, B-I, C-II, D-IV"
+  ],
+  "answer": 3,
+  "why": "Each border has been given to one lead force.",
+  "rows": [
+   [
+    "Assam Rifles",
+    "Nepal and Bhutan"
+   ],
+   [
+    "Sashastra Seema Bal",
+    "Myanmar"
+   ],
+   [
+    "Indo-Tibetan Border Police",
+    "China"
+   ],
+   [
+    "Border Security Force",
+    "Pakistan and Bangladesh"
+   ]
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "order",
+  "q": "Arrange these names by the date of their first work on fingerprints.",
+  "options": [
+   "A, B, D, C",
+   "C, A, D, B",
+   "B, C, D, A",
+   "C, B, D, A"
+  ],
+  "answer": 2,
+  "why": "1823, 1858, 1880 and the late 1890s.",
+  "list": [
+   "William Herschel",
+   "Edward Henry",
+   "Jan Purkinje",
+   "Henry Faulds"
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "single",
+  "q": "Indented writing on the page below is best recovered with",
+  "options": [
+   "Electrostatic detection apparatus",
+   "Gas chromatograph",
+   "Atomic absorption spectrometer",
+   "Phase contrast microscope"
+  ],
+  "answer": 1,
+  "why": "ESDA shows the indentations with toner and does not harm the paper."
+ },
+ {
+  "paper": 1,
+  "unit": 2,
+  "kind": "single",
+  "q": "Debris from a suspected arson is best packed in",
+  "options": [
+   "A cardboard box",
+   "A paper envelope",
+   "A cotton cloth bag",
+   "A clean airtight metal can"
+  ],
+  "answer": 4,
+  "why": "Accelerants are volatile and escape through paper, cloth and board."
+ },
+ {
+  "paper": 1,
+  "unit": 5,
+  "kind": "statements",
+  "q": "Read the two statements.",
+  "options": [
+   "Both statements are correct",
+   "Neither statement is correct",
+   "Only Statement I is correct",
+   "Only Statement II is correct"
+  ],
+  "answer": 3,
+  "why": "A larger f-number means a smaller aperture, and so a greater depth of field.",
+  "list": [
+   "Statement I: A small aperture gives a greater depth of field.",
+   "Statement II: A larger f-number means a larger aperture."
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "single",
+  "q": "In the Henry system, a person with no whorl on any finger has the primary classification",
+  "options": [
+   "1/1",
+   "32/32",
+   "0/0",
+   "16/16"
+  ],
+  "answer": 1,
+  "why": "One is added above and below, so the figure is never zero."
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "single",
+  "q": "The instrument that compares inks by their behaviour under infrared and other light is the",
+  "options": [
+   "Centrifuge",
+   "Electrostatic detection apparatus",
+   "Polarimeter",
+   "Video spectral comparator"
+  ],
+  "answer": 4,
+  "why": "Inks that look alike may absorb or glow differently in infrared."
+ },
+ {
+  "paper": 1,
+  "unit": 11,
+  "kind": "assertion",
+  "q": "Read the assertion (A) and the reason (R).",
+  "options": [
+   "Both A and R are correct, and R explains A",
+   "Both A and R are correct, but R does not explain A",
+   "A is correct and R is not",
+   "A is not correct and R is"
+  ],
+  "answer": 1,
+  "why": "Without it, alcohol may be lost or formed on storage.",
+  "list": [
+   "Assertion: Sodium fluoride is added to blood sent for alcohol estimation.",
+   "Reason: It stops the enzymes and organisms that could change the alcohol content."
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 10,
+  "kind": "single",
+  "q": "A ligature mark that is oblique, high on the neck and not complete suggests",
+  "options": [
+   "Strangulation by ligature",
+   "Hanging",
+   "Drowning",
+   "Throttling"
+  ],
+  "answer": 2,
+  "why": "In ligature strangulation the mark is usually horizontal and complete."
+ },
+ {
+  "paper": 1,
+  "unit": 2,
+  "kind": "several",
+  "q": "Which of these are transient evidence?",
+  "options": [
+   "A and B only",
+   "B and D only",
+   "C and D only",
+   "A and C only"
+  ],
+  "answer": 4,
+  "why": "Odour and temperature are lost with time, so they are recorded first.",
+  "list": [
+   "An odour of petrol",
+   "A glass fragment",
+   "The temperature of the body",
+   "A firearm"
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 1,
+  "kind": "assertion",
+  "q": "Read the assertion (A) and the reason (R).",
+  "options": [
+   "Both A and R are correct, and R explains A",
+   "Both A and R are correct, but R does not explain A",
+   "A is correct and R is not",
+   "A is not correct and R is"
+  ],
+  "answer": 1,
+  "why": "The duty to the court is the reason for reporting every finding.",
+  "list": [
+   "Assertion: An expert must report a finding even when it goes against the party that sent the exhibits.",
+   "Reason: The first duty of an expert is to assist the court."
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 8,
+  "kind": "single",
+  "q": "The enzyme used in the polymerase chain reaction is stable to heat because it comes from",
+  "options": [
+   "Yeast",
+   "A bacterium of hot springs",
+   "Human liver",
+   "A plant virus"
+  ],
+  "answer": 2,
+  "why": "Taq polymerase is from Thermus aquaticus."
+ },
+ {
+  "paper": 1,
+  "unit": 8,
+  "kind": "single",
+  "q": "A person of blood group O has in the plasma",
+  "options": [
+   "No antibody",
+   "Both anti-A and anti-B",
+   "Anti-B only",
+   "Anti-A only"
+  ],
+  "answer": 2,
+  "why": "Red cells of group O carry neither A nor B antigen."
+ },
+ {
+  "paper": 1,
+  "unit": 9,
+  "kind": "order",
+  "q": "Arrange the parts of a mass spectrometer in the order the sample meets them.",
+  "options": [
+   "B, D, A, C",
+   "C, D, A, B",
+   "D, C, A, B",
+   "D, B, A, C"
+  ],
+  "answer": 4,
+  "why": "Ions are made, sorted by mass-to-charge ratio and then counted.",
+  "list": [
+   "Mass analyser",
+   "Ion source",
+   "Detector",
+   "Sample inlet"
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 8,
+  "kind": "assertion",
+  "q": "Read the assertion (A) and the reason (R).",
+  "options": [
+   "Both A and R are correct, and R explains A",
+   "Both A and R are correct, but R does not explain A",
+   "A is correct and R is not",
+   "A is not correct and R is"
+  ],
+  "answer": 1,
+  "why": "Many copies survive where nuclear DNA is lost.",
+  "list": [
+   "Assertion: Mitochondrial DNA is useful for a hair shaft without a root.",
+   "Reason: Each cell has many copies of mitochondrial DNA."
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 6,
+  "kind": "single",
+  "q": "Opinion of an expert, earlier under Section 45 of the Indian Evidence Act, is now under which section of the Bharatiya Sakshya Adhiniyam, 2023?",
+  "options": [
+   "Section 63",
+   "Section 26",
+   "Section 39",
+   "Section 109"
+  ],
+  "answer": 3,
+  "why": "Section 39 now covers opinions of experts; Section 63 covers electronic records."
+ },
+ {
+  "paper": 1,
+  "unit": 4,
+  "kind": "single",
+  "q": "In the cognitive interview, a witness is first asked to",
+  "options": [
+   "Answer a list of yes or no questions",
+   "Return in the mind to the place and the feelings of the time",
+   "Agree with the account of another witness",
+   "Sign a written statement"
+  ],
+  "answer": 2,
+  "why": "Bringing back the context helps the memory of the event."
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "match",
+  "q": "Match each method with the surface it suits.",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-III, C-IV, D-I",
+   "A-III, B-I, C-IV, D-II",
+   "A-II, B-I, C-IV, D-III"
+  ],
+  "answer": 2,
+  "why": "The surface decides the method.",
+  "rows": [
+   [
+    "Gentian violet",
+    "Dry plastic"
+   ],
+   [
+    "Small particle reagent",
+    "Sticky side of tape"
+   ],
+   [
+    "Ninhydrin",
+    "Wet non-porous surface"
+   ],
+   [
+    "Cyanoacrylate fuming",
+    "Paper"
+   ]
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 9,
+  "kind": "single",
+  "q": "The usual source of radiation in atomic absorption spectroscopy is the",
+  "options": [
+   "Deuterium lamp",
+   "Nernst glower",
+   "Hollow cathode lamp",
+   "Mercury arc lamp"
+  ],
+  "answer": 3,
+  "why": "The cathode is made of the element to be measured and gives its narrow lines."
+ },
+ {
+  "paper": 1,
+  "unit": 11,
+  "kind": "single",
+  "q": "Heroin is made from morphine by",
+  "options": [
+   "Acetylation",
+   "Reduction",
+   "Oxidation",
+   "Hydrolysis"
+  ],
+  "answer": 1,
+  "why": "Heroin is diacetylmorphine."
+ },
+ {
+  "paper": 1,
+  "unit": 3,
+  "kind": "single",
+  "q": "“Police” is placed by the Seventh Schedule of the Constitution in the",
+  "options": [
+   "Union List",
+   "Residuary powers",
+   "Concurrent List",
+   "State List"
+  ],
+  "answer": 4,
+  "why": "It is Entry 2 of the State List."
+ },
+ {
+  "paper": 1,
+  "unit": 11,
+  "kind": "single",
+  "q": "The Duquenois-Levine test is used for",
+  "options": [
+   "Cocaine",
+   "Heroin",
+   "Cannabis",
+   "Barbiturates"
+  ],
+  "answer": 3,
+  "why": "A purple colour that passes into chloroform is a positive result."
+ },
+ {
+  "paper": 1,
+  "unit": 10,
+  "kind": "single",
+  "q": "The fern-like pattern on the skin after a lightning strike is called",
+  "options": [
+   "Marbling",
+   "Lichtenberg figures",
+   "Joule burn",
+   "Tache noire"
+  ],
+  "answer": 2,
+  "why": "It is also called arborescent marking and fades within hours or days."
+ },
+ {
+  "paper": 1,
+  "unit": 1,
+  "kind": "single",
+  "q": "That no two objects are exactly alike, even two made by the same machine, is the principle of",
+  "options": [
+   "Probability",
+   "Progressive change",
+   "Individuality",
+   "Comparison"
+  ],
+  "answer": 3,
+  "why": "The principle of individuality is the ground on which identification rests."
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "single",
+  "q": "The study of sweat pores for identification is called",
+  "options": [
+   "Poroscopy",
+   "Podoscopy",
+   "Edgeoscopy",
+   "Cheiloscopy"
+  ],
+  "answer": 1,
+  "why": "It was put forward by Locard in 1912."
+ },
+ {
+  "paper": 1,
+  "unit": 1,
+  "kind": "match",
+  "q": "Match each person with the field.",
+  "options": [
+   "A-III, B-IV, C-II, D-I",
+   "A-I, B-IV, C-III, D-II",
+   "A-IV, B-III, C-I, D-II",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "answer": 1,
+  "why": "Lattes published his method for dried stains in 1915.",
+  "rows": [
+   [
+    "Francis Galton",
+    "Grouping of dried bloodstains"
+   ],
+   [
+    "Hans Gross",
+    "Microscopy"
+   ],
+   [
+    "Walter McCrone",
+    "Fingerprints"
+   ],
+   [
+    "Leone Lattes",
+    "Criminal investigation"
+   ]
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 12,
+  "kind": "single",
+  "q": "Across a period from left to right, the atomic radius generally",
+  "options": [
+   "Stays the same",
+   "Decreases",
+   "Increases",
+   "Doubles"
+  ],
+  "answer": 2,
+  "why": "The nuclear charge increases while the shell stays the same."
+ },
+ {
+  "paper": 1,
+  "unit": 8,
+  "kind": "match",
+  "q": "Match each fluid with its test.",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-III, B-IV, C-II, D-I",
+   "A-II, B-IV, C-I, D-III",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": 3,
+  "why": "The Florence test gives crystals with choline.",
+  "rows": [
+   [
+    "Saliva",
+    "Florence test"
+   ],
+   [
+    "Urine",
+    "Starch-iodine test"
+   ],
+   [
+    "Semen",
+    "Kastle-Meyer test"
+   ],
+   [
+    "Blood",
+    "Creatinine test"
+   ]
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 8,
+  "kind": "order",
+  "q": "Arrange the steps of RFLP.",
+  "options": [
+   "B, A, C, E, D",
+   "B, D, E, C, A",
+   "E, A, C, B, D",
+   "B, C, A, E, D"
+  ],
+  "answer": 1,
+  "why": "The fragments are cut, separated, moved to a membrane and then marked.",
+  "list": [
+   "Cutting with a restriction enzyme",
+   "Extraction of DNA",
+   "Gel electrophoresis",
+   "Hybridisation with a probe",
+   "Southern blotting"
+  ]
+ },
+ {
+  "paper": 1,
+  "unit": 9,
+  "kind": "single",
+  "q": "Proteins are separated by their isoelectric point in",
+  "options": [
+   "Affinity chromatography",
+   "Gel filtration",
+   "Isoelectric focusing",
+   "Paper chromatography"
+  ],
+  "answer": 3,
+  "why": "A protein stops where the pH equals its isoelectric point."
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "single",
+  "q": "A loop on the right hand that opens towards the thumb is a",
+  "options": [
+   "Twinned loop",
+   "Tented arch",
+   "Ulnar loop",
+   "Radial loop"
+  ],
+  "answer": 4,
+  "why": "The radius bone lies on the side of the thumb."
+ },
+ {
+  "paper": 1,
+  "unit": 7,
+  "kind": "single",
+  "q": "The best material for a cast of a footprint in soil is",
+  "options": [
+   "Dental stone",
+   "Lead",
+   "Clay",
+   "Molten wax"
+  ],
+  "answer": 1,
+  "why": "Dental stone is hard, keeps detail and needs no reinforcement."
+ },
+ {
+  "paper": 1,
+  "unit": 9,
+  "kind": "single",
+  "q": "Which gas chromatography detector responds to every compound, even to permanent gases, and does not destroy the sample?",
+  "options": [
+   "Flame photometric detector",
+   "Electron capture detector",
+   "Nitrogen phosphorus detector",
+   "Thermal conductivity detector"
+  ],
+  "answer": 4,
+  "why": "It responds to any compound whose conductivity differs from that of the carrier gas."
+ },
+ {
+  "paper": 1,
+  "unit": 9,
+  "kind": "single",
+  "q": "On a thin layer plate the solvent moves 10 cm and the spot moves 4 cm. The Rf value is",
+  "options": [
+   "0.6",
+   "0.4",
+   "4.0",
+   "2.5"
+  ],
+  "answer": 2,
+  "why": "Rf is the distance moved by the spot divided by the distance moved by the solvent."
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "single",
+  "q": "Writing altered on purpose to hide the identity of the writer is",
+  "options": [
+   "Natural writing",
+   "Guided writing",
+   "Disguised writing",
+   "Contemporary writing"
+  ],
+  "answer": 3,
+  "why": "It is seldom kept up well through a long text."
+ },
+ {
+  "paper": 2,
+  "unit": 13,
+  "kind": "single",
+  "q": "That light waves are transverse is shown by",
+  "options": [
+   "Polarisation",
+   "Refraction",
+   "Reflection",
+   "Interference"
+  ],
+  "answer": 1,
+  "why": "Only transverse waves can be polarised."
+ },
+ {
+  "paper": 2,
+  "unit": 11,
+  "kind": "single",
+  "q": "The part of the poppy from which opium is taken is the",
+  "options": [
+   "Unripe capsule",
+   "Ripe seed",
+   "Root",
+   "Dried leaf"
+  ],
+  "answer": 1,
+  "why": "The capsule is cut and the milky juice is collected."
+ },
+ {
+  "paper": 2,
+  "unit": 8,
+  "kind": "single",
+  "q": "The luminol test for blood is based on",
+  "options": [
+   "Sublimation",
+   "Agglutination",
+   "Precipitation",
+   "Chemiluminescence"
+  ],
+  "answer": 4,
+  "why": "It is a sensitive test and is not specific to blood."
+ },
+ {
+  "paper": 2,
+  "unit": 1,
+  "kind": "single",
+  "q": "The first teaching department of criminology and forensic science in an Indian university was started at",
+  "options": [
+   "Kolkata",
+   "Hyderabad",
+   "Sagar",
+   "Chandigarh"
+  ],
+  "answer": 3,
+  "why": "The department at the University of Saugor began in 1959."
+ },
+ {
+  "paper": 2,
+  "unit": 9,
+  "kind": "order",
+  "q": "Arrange the parts of a gas chromatograph.",
+  "options": [
+   "C, E, A, D, B",
+   "A, E, C, D, B",
+   "B, D, A, E, C",
+   "C, E, B, D, A"
+  ],
+  "answer": 1,
+  "why": "The gas carries the vapour through the column to the detector.",
+  "list": [
+   "Column",
+   "Recorder",
+   "Carrier gas cylinder",
+   "Detector",
+   "Injector"
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 11,
+  "kind": "single",
+  "q": "Strychnine acts mainly on the",
+  "options": [
+   "Bone marrow",
+   "Liver",
+   "Skin",
+   "Spinal cord"
+  ],
+  "answer": 4,
+  "why": "It causes violent convulsions with the mind clear."
+ },
+ {
+  "paper": 2,
+  "unit": 8,
+  "kind": "single",
+  "q": "A man passes the DNA of his Y chromosome to",
+  "options": [
+   "His daughters only",
+   "His sons only",
+   "All his children",
+   "None of his children"
+  ],
+  "answer": 2,
+  "why": "A Y-STR profile is shared by males of one paternal line."
+ },
+ {
+  "paper": 2,
+  "unit": 2,
+  "kind": "single",
+  "q": "The written record of every person who has held an exhibit, from the scene to the court, is the",
+  "options": [
+   "Charge sheet",
+   "Inquest report",
+   "Chain of custody",
+   "Case diary"
+  ],
+  "answer": 3,
+  "why": "A gap in it allows the other side to question the exhibit."
+ },
+ {
+  "paper": 2,
+  "unit": 13,
+  "kind": "single",
+  "q": "Synthetic fibres with double refraction are best examined with a",
+  "options": [
+   "Phase contrast microscope",
+   "Comparison microscope for bullets",
+   "Polarising microscope",
+   "Simple magnifier"
+  ],
+  "answer": 3,
+  "why": "The colours seen between crossed polars depend on the birefringence."
+ },
+ {
+  "paper": 2,
+  "unit": 13,
+  "kind": "single",
+  "q": "The numerical aperture of an objective is given by",
+  "options": [
+   "n cos θ",
+   "n tan θ",
+   "sin θ / n",
+   "n sin θ"
+  ],
+  "answer": 4,
+  "why": "n is the refractive index of the medium and θ is half the angle of the cone of light."
+ },
+ {
+  "paper": 2,
+  "unit": 12,
+  "kind": "single",
+  "q": "Which is a Lewis acid?",
+  "options": [
+   "Cl⁻",
+   "NH₃",
+   "H₂O",
+   "BF₃"
+  ],
+  "answer": 4,
+  "why": "It has an empty orbital and accepts a pair of electrons."
+ },
+ {
+  "paper": 2,
+  "unit": 9,
+  "kind": "single",
+  "q": "The method that changes a stable element into a radioactive one and measures its gamma rays is",
+  "options": [
+   "Electrophoresis",
+   "Neutron activation analysis",
+   "Atomic absorption",
+   "Polarography"
+  ],
+  "answer": 2,
+  "why": "It is very sensitive and needs a source of neutrons."
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "order",
+  "q": "Arrange the work on a latent print.",
+  "options": [
+   "E, D, A, C, B",
+   "D, C, A, E, B",
+   "E, C, A, D, B",
+   "D, E, A, C, B"
+  ],
+  "answer": 1,
+  "why": "A print is photographed before it is lifted, since lifting may destroy it.",
+  "list": [
+   "Development",
+   "Comparison",
+   "Lifting",
+   "Photography",
+   "Location"
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 3,
+  "kind": "single",
+  "q": "The Central Industrial Security Force mainly protects",
+  "options": [
+   "State highways",
+   "Industrial units, airports and government buildings",
+   "Coastal waters",
+   "The border with Nepal"
+  ],
+  "answer": 2,
+  "why": "It was raised in 1969."
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "assertion",
+  "q": "Read the assertion (A) and the reason (R).",
+  "options": [
+   "Both A and R are correct, and R explains A",
+   "Both A and R are correct, but R does not explain A",
+   "A is correct and R is not",
+   "A is not correct and R is"
+  ],
+  "answer": 1,
+  "why": "The genes are the same and the growth conditions are not.",
+  "list": [
+   "Assertion: Fingerprints of identical twins are different.",
+   "Reason: Ridge detail is influenced by conditions during growth in the womb."
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 11,
+  "kind": "single",
+  "q": "A blue line on the gums, called the Burtonian line, suggests chronic poisoning by",
+  "options": [
+   "Thallium",
+   "Arsenic",
+   "Lead",
+   "Mercury"
+  ],
+  "answer": 3,
+  "why": "It is due to lead sulphide."
+ },
+ {
+  "paper": 2,
+  "unit": 11,
+  "kind": "several",
+  "q": "Which are depressants of the central nervous system?",
+  "options": [
+   "A and B only",
+   "B and D only",
+   "C and D only",
+   "A and C only"
+  ],
+  "answer": 4,
+  "why": "Cocaine and amphetamine are stimulants.",
+  "list": [
+   "Barbiturates",
+   "Cocaine",
+   "Benzodiazepines",
+   "Amphetamine"
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 10,
+  "kind": "single",
+  "q": "The Gustafson method estimates age from",
+  "options": [
+   "The pelvis",
+   "The skull sutures",
+   "Hair",
+   "Teeth"
+  ],
+  "answer": 4,
+  "why": "It uses six changes seen in adult teeth."
+ },
+ {
+  "paper": 2,
+  "unit": 1,
+  "kind": "match",
+  "q": "Match each branch with its material.",
+  "options": [
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-III, C-I, D-IV",
+   "A-III, B-IV, C-II, D-I",
+   "A-IV, B-I, C-III, D-II"
+  ],
+  "answer": 1,
+  "why": "Each branch is named after the thing it studies.",
+  "rows": [
+   [
+    "Odontology",
+    "Bones"
+   ],
+   [
+    "Entomology",
+    "Bite marks"
+   ],
+   [
+    "Palynology",
+    "Pollen"
+   ],
+   [
+    "Anthropology",
+    "Insects"
+   ]
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 8,
+  "kind": "single",
+  "q": "Short tandem repeats have a repeating unit of about",
+  "options": [
+   "500 base pairs",
+   "1000 base pairs",
+   "50 to 100 base pairs",
+   "2 to 6 base pairs"
+  ],
+  "answer": 4,
+  "why": "The small size lets them survive in old samples."
+ },
+ {
+  "paper": 2,
+  "unit": 11,
+  "kind": "single",
+  "q": "LSD is made from a substance found in",
+  "options": [
+   "Poppy",
+   "Ergot",
+   "Tobacco",
+   "Coca"
+  ],
+  "answer": 2,
+  "why": "Ergot is the fungus Claviceps purpurea."
+ },
+ {
+  "paper": 2,
+  "unit": 2,
+  "kind": "single",
+  "q": "A search in which the area is covered by parallel lanes and then again at right angles is the",
+  "options": [
+   "Grid method",
+   "Wheel method",
+   "Spiral method",
+   "Strip method"
+  ],
+  "answer": 1,
+  "why": "It is slow, but each part is seen twice."
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "single",
+  "q": "A latent print on raw wood darkens in light after silver nitrate is applied. The reaction is with",
+  "options": [
+   "Amino acids",
+   "Urea",
+   "Oils",
+   "Chlorides of sweat"
+  ],
+  "answer": 4,
+  "why": "The silver chloride formed darkens in light."
+ },
+ {
+  "paper": 2,
+  "unit": 8,
+  "kind": "single",
+  "q": "Diatoms resist acid digestion because their walls contain",
+  "options": [
+   "Keratin",
+   "Chitin",
+   "Cellulose",
+   "Silica"
+  ],
+  "answer": 4,
+  "why": "The wall, called a frustule, stays after tissue has dissolved."
+ },
+ {
+  "paper": 2,
+  "unit": 9,
+  "kind": "single",
+  "q": "In SDS-PAGE, proteins separate mainly by",
+  "options": [
+   "Molecular size",
+   "Colour",
+   "Isoelectric point",
+   "Magnetic moment"
+  ],
+  "answer": 1,
+  "why": "SDS gives all proteins a similar charge for their mass."
+ },
+ {
+  "paper": 2,
+  "unit": 10,
+  "kind": "single",
+  "q": "The finding most helpful in deciding that a body was alive when it entered the water is",
+  "options": [
+   "Mud on the clothes",
+   "Diatoms in the bone marrow",
+   "Wrinkled skin of the hands",
+   "Cold skin"
+  ],
+  "answer": 2,
+  "why": "They reach the marrow only through a working circulation, and are compared with those of the water."
+ },
+ {
+  "paper": 2,
+  "unit": 1,
+  "kind": "order",
+  "q": "Arrange these events in India from the earliest.",
+  "options": [
+   "B, D, A, C",
+   "B, A, C, D",
+   "C, A, D, B",
+   "D, A, C, B"
+  ],
+  "answer": 2,
+  "why": "1849, 1897, 1955 and 2020.",
+  "list": [
+   "Fingerprint Bureau, Calcutta",
+   "Chemical Examiner’s Laboratory, Madras",
+   "Central Fingerprint Bureau, Calcutta",
+   "National Forensic Sciences University"
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 2,
+  "kind": "statements",
+  "q": "Read the two statements.",
+  "options": [
+   "Both statements are correct",
+   "Neither statement is correct",
+   "Only Statement I is correct",
+   "Only Statement II is correct"
+  ],
+  "answer": 3,
+  "why": "A difference in class excludes; agreement only narrows the group.",
+  "list": [
+   "Statement I: Class characteristics can exclude a suspected source.",
+   "Statement II: Class characteristics alone can prove a single source."
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "single",
+  "q": "The point on a ridge at or nearest to the place where two type lines divide is the",
+  "options": [
+   "Bifurcation",
+   "Core",
+   "Delta",
+   "Island"
+  ],
+  "answer": 3,
+  "why": "Ridge counting is done between the delta and the core."
+ },
+ {
+  "paper": 2,
+  "unit": 10,
+  "kind": "single",
+  "q": "Fracture of the hyoid bone is most often linked with",
+  "options": [
+   "Burning",
+   "Poisoning",
+   "Throttling",
+   "Drowning"
+  ],
+  "answer": 3,
+  "why": "It is commoner in older people, whose bone is less flexible."
+ },
+ {
+  "paper": 2,
+  "unit": 5,
+  "kind": "single",
+  "q": "The first duty of the first officer to reach a scene is to",
+  "options": [
+   "Save life and secure the place",
+   "Draw the finished sketch",
+   "Question the neighbours",
+   "Lift fingerprints"
+  ],
+  "answer": 1,
+  "why": "Aid to the injured comes first, and then protection of the scene."
+ },
+ {
+  "paper": 2,
+  "unit": 11,
+  "kind": "single",
+  "q": "The active principle of dhatura that dilates the pupils and dries the mouth is",
+  "options": [
+   "Ricin",
+   "Hyoscyamine",
+   "Nicotine",
+   "Morphine"
+  ],
+  "answer": 2,
+  "why": "Hyoscine and atropine are found with it."
+ },
+ {
+  "paper": 2,
+  "unit": 1,
+  "kind": "single",
+  "q": "“Things change with the passage of time.” In forensic science this is the law of",
+  "options": [
+   "Circumstantial facts",
+   "Individuality",
+   "Exchange",
+   "Progressive change"
+  ],
+  "answer": 4,
+  "why": "It is the reason for quick collection and dated standards."
+ },
+ {
+  "paper": 2,
+  "unit": 8,
+  "kind": "order",
+  "q": "Arrange the steps of one cycle of PCR.",
+  "options": [
+   "B, C, A",
+   "A, C, B",
+   "B, A, C",
+   "A, B, C"
+  ],
+  "answer": 1,
+  "why": "About 95°C, 50 to 65°C and 72°C.",
+  "list": [
+   "Warming so that the new strand grows",
+   "Heating to separate the strands",
+   "Cooling so that primers attach"
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 12,
+  "kind": "single",
+  "q": "Carbon monoxide is dangerous because it",
+  "options": [
+   "Raises the acidity of the stomach",
+   "Removes iron from the blood",
+   "Binds to the iron of haemoglobin far more strongly than oxygen",
+   "Destroys the red cells"
+  ],
+  "answer": 3,
+  "why": "Its affinity is more than 200 times that of oxygen."
+ },
+ {
+  "paper": 2,
+  "unit": 8,
+  "kind": "single",
+  "q": "Semen without sperm cells may be identified by testing for",
+  "options": [
+   "Pepsin",
+   "Amylase",
+   "Prostate specific antigen",
+   "Urea"
+  ],
+  "answer": 3,
+  "why": "The antigen, also called p30, is present even after vasectomy."
+ },
+ {
+  "paper": 2,
+  "unit": 9,
+  "kind": "single",
+  "q": "Separation in gel exclusion chromatography gives first",
+  "options": [
+   "The most coloured molecules",
+   "The most acidic molecules",
+   "The smallest molecules",
+   "The largest molecules"
+  ],
+  "answer": 4,
+  "why": "Large molecules cannot enter the pores and pass quickly."
+ },
+ {
+  "paper": 2,
+  "unit": 12,
+  "kind": "single",
+  "q": "Which compound gives the iodoform test?",
+  "options": [
+   "Methanol",
+   "Benzaldehyde",
+   "Acetone",
+   "Formaldehyde"
+  ],
+  "answer": 3,
+  "why": "The test needs a CH₃CO group, or a CH₃CH(OH) group."
+ },
+ {
+  "paper": 2,
+  "unit": 12,
+  "kind": "single",
+  "q": "Fluorescence is emission in which the electron",
+  "options": [
+   "Returns to the ground state without a change of spin",
+   "Moves to a higher level",
+   "Leaves the molecule",
+   "Returns to the ground state with a change of spin"
+  ],
+  "answer": 1,
+  "why": "It is a quick change from the first excited singlet state."
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "single",
+  "q": "The number of primary groups in the Henry system is",
+  "options": [
+   "32",
+   "512",
+   "1024",
+   "256"
+  ],
+  "answer": 3,
+  "why": "32 × 32 gives 1024."
+ },
+ {
+  "paper": 2,
+  "unit": 9,
+  "kind": "match",
+  "q": "Match each technique with what it measures.",
+  "options": [
+   "A-I, B-IV, C-III, D-II",
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "answer": 2,
+  "why": "Each technique answers a different question about a sample.",
+  "rows": [
+   [
+    "Mass spectrometry",
+    "Crystal structure"
+   ],
+   [
+    "Infrared spectroscopy",
+    "Vibration of bonds"
+   ],
+   [
+    "Atomic absorption spectroscopy",
+    "Metals"
+   ],
+   [
+    "X-ray diffraction",
+    "Mass-to-charge ratio"
+   ]
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 8,
+  "kind": "match",
+  "q": "Match each part of a hair with its description.",
+  "options": [
+   "A-I, B-IV, C-III, D-II",
+   "A-IV, B-I, C-II, D-III",
+   "A-IV, B-I, C-III, D-II",
+   "A-III, B-I, C-II, D-IV"
+  ],
+  "answer": 3,
+  "why": "The scale pattern of the cuticle helps to separate species.",
+  "rows": [
+   [
+    "Cuticle",
+    "Layer with most of the pigment"
+   ],
+   [
+    "Cortex",
+    "Part within the follicle"
+   ],
+   [
+    "Medulla",
+    "Central canal"
+   ],
+   [
+    "Root",
+    "Overlapping scales"
+   ]
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "single",
+  "q": "Iodine fuming depends on the property of",
+  "options": [
+   "Sublimation",
+   "Magnetism",
+   "Radioactivity",
+   "Fluorescence"
+  ],
+  "answer": 1,
+  "why": "Iodine vapour is absorbed by the oils and the colour soon fades."
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "single",
+  "q": "Which light is used first to look for indented writing without any instrument?",
+  "options": [
+   "Direct light from above",
+   "Low oblique light",
+   "Red filter light",
+   "X-rays"
+  ],
+  "answer": 2,
+  "why": "The grooves throw small shadows."
+ },
+ {
+  "paper": 2,
+  "unit": 10,
+  "kind": "single",
+  "q": "Blackening and tattooing around a gunshot wound show that",
+  "options": [
+   "The shot was fired from close range",
+   "The wound was made after death",
+   "The shot was fired from a great distance",
+   "It is an exit wound"
+  ],
+  "answer": 1,
+  "why": "Smoke and unburnt powder travel only a short distance."
+ },
+ {
+  "paper": 2,
+  "unit": 6,
+  "kind": "single",
+  "q": "Blood thrown from a moving weapon on to a ceiling makes a",
+  "options": [
+   "Void",
+   "Pool",
+   "Cast-off pattern",
+   "Transfer pattern"
+  ],
+  "answer": 3,
+  "why": "The stains often lie in a line that follows the swing."
+ },
+ {
+  "paper": 2,
+  "unit": 10,
+  "kind": "single",
+  "q": "By the rule of nines, burns of the whole front of the trunk in an adult cover",
+  "options": [
+   "9%",
+   "18%",
+   "36%",
+   "27%"
+  ],
+  "answer": 2,
+  "why": "The front and the back of the trunk count as 18% each."
+ },
+ {
+  "paper": 2,
+  "unit": 12,
+  "kind": "single",
+  "q": "The hybridisation of carbon in ethyne is",
+  "options": [
+   "sp²",
+   "sp",
+   "sp³",
+   "sp³d"
+  ],
+  "answer": 2,
+  "why": "Each carbon has two sigma bonds, so the molecule is linear."
+ },
+ {
+  "paper": 2,
+  "unit": 8,
+  "kind": "single",
+  "q": "The species from which a bloodstain came is found by the",
+  "options": [
+   "Phadebas test",
+   "Precipitin test",
+   "Florence test",
+   "Creatinine test"
+  ],
+  "answer": 2,
+  "why": "The serum contains antibodies to proteins of one species."
+ },
+ {
+  "paper": 2,
+  "unit": 13,
+  "kind": "single",
+  "q": "A car of mass 1000 kg slows from 20 m/s to rest in 5 s. The average braking force is",
+  "options": [
+   "20000 N",
+   "4000 N",
+   "200 N",
+   "100 N"
+  ],
+  "answer": 2,
+  "why": "The change of momentum is 20,000 kg m/s, and 20,000 / 5 = 4000 N."
+ },
+ {
+  "paper": 2,
+  "unit": 9,
+  "kind": "single",
+  "q": "Pesticides with chlorine are best detected in gas chromatography by the",
+  "options": [
+   "Refractive index detector",
+   "Flame ionisation detector",
+   "Thermal conductivity detector",
+   "Electron capture detector"
+  ],
+  "answer": 4,
+  "why": "The detector responds strongly to atoms that attract electrons."
+ },
+ {
+  "paper": 2,
+  "unit": 12,
+  "kind": "single",
+  "q": "The most electronegative element is",
+  "options": [
+   "Fluorine",
+   "Oxygen",
+   "Chlorine",
+   "Nitrogen"
+  ],
+  "answer": 1,
+  "why": "Its value on the Pauling scale is about 4.0."
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "single",
+  "q": "The order of two crossing strokes is first examined with a",
+  "options": [
+   "Transmission electron microscope",
+   "Stereomicroscope",
+   "Gas chromatograph",
+   "Centrifuge"
+  ],
+  "answer": 2,
+  "why": "Low power and oblique light show which line lies above."
+ },
+ {
+  "paper": 2,
+  "unit": 9,
+  "kind": "statements",
+  "q": "Read the two statements.",
+  "options": [
+   "Both statements are correct",
+   "Neither statement is correct",
+   "Only Statement I is correct",
+   "Only Statement II is correct"
+  ],
+  "answer": 1,
+  "why": "The vapour is condensed on a cold surface.",
+  "list": [
+   "Statement I: Sublimation can purify a solid that passes straight into vapour.",
+   "Statement II: Camphor can be purified by sublimation."
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "single",
+  "q": "Marks that repeat on every photocopy because of dirt or damage on the drum or glass are called",
+  "options": [
+   "Trash marks",
+   "Watermarks",
+   "Burr marks",
+   "Kerning marks"
+  ],
+  "answer": 1,
+  "why": "They can link a copy to a machine."
+ },
+ {
+  "paper": 2,
+  "unit": 11,
+  "kind": "order",
+  "q": "Arrange these cannabis products by increasing strength.",
+  "options": [
+   "D, A, B, C",
+   "C, A, B, D",
+   "D, B, A, C",
+   "D, A, C, B"
+  ],
+  "answer": 1,
+  "why": "Leaves are the weakest and the extracted oil is the strongest.",
+  "list": [
+   "Ganja",
+   "Charas",
+   "Hashish oil",
+   "Bhang"
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 9,
+  "kind": "single",
+  "q": "The region of an infrared spectrum used to compare a compound with a known one, below about 1500 cm⁻¹, is the",
+  "options": [
+   "Vacuum region",
+   "Visible region",
+   "Fingerprint region",
+   "Functional group region"
+  ],
+  "answer": 3,
+  "why": "Its pattern is particular to each compound."
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "several",
+  "q": "Which are signs of forgery by simulation?",
+  "options": [
+   "B, C and D only",
+   "A, B and C only",
+   "A, C and D only",
+   "A, B and D only"
+  ],
+  "answer": 3,
+  "why": "The writer draws slowly, so the line loses its freedom.",
+  "list": [
+   "Tremor",
+   "Free, fast strokes",
+   "Unnatural pen lifts",
+   "Blunt starts and ends"
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 9,
+  "kind": "single",
+  "q": "Raman spectroscopy depends on",
+  "options": [
+   "Absorption of X-rays",
+   "Emission of electrons",
+   "Inelastic scattering of light",
+   "Radioactive decay"
+  ],
+  "answer": 3,
+  "why": "A small part of the light returns with a changed wavelength."
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "single",
+  "q": "An automated fingerprint system gives the examiner",
+  "options": [
+   "A list of likely candidates",
+   "A final proof of identity",
+   "A court order",
+   "A DNA profile"
+  ],
+  "answer": 1,
+  "why": "The examiner makes the comparison and gives the opinion."
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "single",
+  "q": "Handwriting standards written during the normal course of life are",
+  "options": [
+   "Dictated standards",
+   "Traced standards",
+   "Requested standards",
+   "Collected standards"
+  ],
+  "answer": 4,
+  "why": "They show natural writing and no attempt to disguise it."
+ },
+ {
+  "paper": 2,
+  "unit": 6,
+  "kind": "single",
+  "q": "An area without blood inside a stained area is called a",
+  "options": [
+   "Void",
+   "Drip trail",
+   "Cast-off",
+   "Swipe"
+  ],
+  "answer": 1,
+  "why": "Something or someone was in the way when the blood fell."
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "single",
+  "q": "A dusty shoe print on a tiled floor is best lifted with",
+  "options": [
+   "Silicone rubber",
+   "An electrostatic lifter",
+   "Plaster of Paris",
+   "Molten sulphur"
+  ],
+  "answer": 2,
+  "why": "The charge draws the dust on to a film."
+ },
+ {
+  "paper": 2,
+  "unit": 5,
+  "kind": "single",
+  "q": "A photograph of a footprint is taken with the camera",
+  "options": [
+   "Level with the ground",
+   "At 45° to the print",
+   "At right angles to the print",
+   "As far away as possible"
+  ],
+  "answer": 3,
+  "why": "Any tilt changes the shape and the measurements."
+ },
+ {
+  "paper": 2,
+  "unit": 10,
+  "kind": "match",
+  "q": "Match each term with its meaning.",
+  "options": [
+   "A-IV, B-III, C-I, D-II",
+   "A-II, B-I, C-IV, D-III",
+   "A-I, B-III, C-IV, D-II",
+   "A-III, B-IV, C-I, D-II"
+  ],
+  "answer": 4,
+  "why": "The four are used together to judge the time since death.",
+  "rows": [
+   [
+    "Algor mortis",
+    "Staining by settled blood"
+   ],
+   [
+    "Rigor mortis",
+    "Breakdown by the body’s own enzymes"
+   ],
+   [
+    "Livor mortis",
+    "Cooling"
+   ],
+   [
+    "Autolysis",
+    "Stiffening"
+   ]
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 4,
+  "kind": "single",
+  "q": "Which question is leading?",
+  "options": [
+   "“Where were you standing?”",
+   "“What did you see next?”",
+   "“Tell me about the car.”",
+   "“The car was red, wasn’t it?”"
+  ],
+  "answer": 4,
+  "why": "It suggests the answer to the witness."
+ },
+ {
+  "paper": 2,
+  "unit": 10,
+  "kind": "single",
+  "q": "A burn at the point where an electric current enters the body is a",
+  "options": [
+   "Friction burn",
+   "Scald",
+   "Joule burn",
+   "Sunburn"
+  ],
+  "answer": 3,
+  "why": "It is often a small crater with a raised edge."
+ },
+ {
+  "paper": 2,
+  "unit": 6,
+  "kind": "order",
+  "q": "Arrange the usual stages of reconstruction.",
+  "options": [
+   "E, A, D, B, C",
+   "E, D, C, A, B",
+   "E, C, B, A, D",
+   "E, C, D, B, A"
+  ],
+  "answer": 4,
+  "why": "The theory comes only after the testing.",
+  "list": [
+   "Formation of a theory",
+   "Testing",
+   "Conjecture",
+   "Formulation of a hypothesis",
+   "Collection of data"
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 5,
+  "kind": "several",
+  "q": "Which details must appear on a crime scene sketch?",
+  "options": [
+   "A, B and D only",
+   "A, C and D only",
+   "B, C and D only",
+   "A, B and C only"
+  ],
+  "answer": 2,
+  "why": "A sketch records the place and not opinions on guilt.",
+  "list": [
+   "Direction of north",
+   "Name of the suspect",
+   "Scale or “not to scale”",
+   "Date and name of the maker"
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 2,
+  "kind": "single",
+  "q": "The Becke line method compares",
+  "options": [
+   "The density of glass with that of water",
+   "The refractive index of glass with that of a liquid",
+   "The colour of glass with a chart",
+   "The hardness of glass with that of quartz"
+  ],
+  "answer": 2,
+  "why": "The bright line moves towards the medium of higher refractive index when the focus is raised."
+ },
+ {
+  "paper": 2,
+  "unit": 3,
+  "kind": "single",
+  "q": "The National Crime Records Bureau was set up in",
+  "options": [
+   "2008",
+   "1970",
+   "1948",
+   "1986"
+  ],
+  "answer": 4,
+  "why": "It works under the Ministry of Home Affairs."
+ },
+ {
+  "paper": 2,
+  "unit": 6,
+  "kind": "single",
+  "q": "A statement made by a person about the cause of his or her own death is relevant as",
+  "options": [
+   "Hearsay",
+   "A dying declaration",
+   "A confession",
+   "An alibi"
+  ],
+  "answer": 2,
+  "why": "It was covered by Section 32(1) of the Indian Evidence Act and now by Section 26 of the Bharatiya Sakshya Adhiniyam."
+ },
+ {
+  "paper": 2,
+  "unit": 7,
+  "kind": "match",
+  "q": "Match each person with the contribution.",
+  "options": [
+   "A-III, B-IV, C-I, D-II",
+   "A-I, B-IV, C-III, D-II",
+   "A-I, B-IV, C-II, D-III",
+   "A-III, B-IV, C-II, D-I"
+  ],
+  "answer": 4,
+  "why": "Chatterjee described the study of ridge edges in 1962.",
+  "rows": [
+   [
+    "Henry Faulds",
+    "Edgeoscopy"
+   ],
+   [
+    "Edward Henry",
+    "Classification used in Latin America"
+   ],
+   [
+    "Juan Vucetich",
+    "Prints left at a scene can identify an offender"
+   ],
+   [
+    "Salil Kumar Chatterjee",
+    "Classification used by the police of many countries"
+   ]
+  ]
+ },
+ {
+  "paper": 2,
+  "unit": 8,
+  "kind": "single",
+  "q": "Which cells of the blood are used as a source of nuclear DNA?",
+  "options": [
+   "White cells",
+   "Mature red cells",
+   "None of the cells",
+   "Platelets"
+  ],
+  "answer": 1,
+  "why": "Mature human red cells and platelets have no nucleus."
+ },
+ {
+  "paper": 3,
+  "unit": 11,
+  "kind": "single",
+  "q": "The cobalt thiocyanate, or Scott, test is used for",
+  "options": [
+   "LSD",
+   "Morphine",
+   "Cocaine",
+   "Alcohol"
+  ],
+  "answer": 3,
+  "why": "A blue colour is formed."
+ },
+ {
+  "paper": 3,
+  "unit": 8,
+  "kind": "match",
+  "q": "Match each fibre with its type.",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-I, B-II, C-IV, D-III",
+   "A-IV, B-III, C-I, D-II",
+   "A-III, B-II, C-I, D-IV"
+  ],
+  "answer": 4,
+  "why": "The type is found first, by microscope and burning or solubility tests.",
+  "rows": [
+   [
+    "Cotton",
+    "Synthetic"
+   ],
+   [
+    "Wool",
+    "Animal"
+   ],
+   [
+    "Nylon",
+    "Plant"
+   ],
+   [
+    "Asbestos",
+    "Mineral"
+   ]
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 12,
+  "kind": "single",
+  "q": "The spin-only magnetic moment of an ion with five unpaired electrons is about",
+  "options": [
+   "2.83 BM",
+   "5.92 BM",
+   "1.73 BM",
+   "3.87 BM"
+  ],
+  "answer": 2,
+  "why": "√(5 × 7) = √35 = 5.92."
+ },
+ {
+  "paper": 3,
+  "unit": 11,
+  "kind": "single",
+  "q": "Epidemic dropsy follows the use of mustard oil mixed with oil of",
+  "options": [
+   "Ricinus communis",
+   "Croton tiglium",
+   "Abrus precatorius",
+   "Argemone mexicana"
+  ],
+  "answer": 4,
+  "why": "The poison is sanguinarine."
+ },
+ {
+  "paper": 3,
+  "unit": 8,
+  "kind": "single",
+  "q": "Phadebas and starch-iodine tests both detect",
+  "options": [
+   "Amylase",
+   "Haemoglobin",
+   "Acid phosphatase",
+   "Spermine"
+  ],
+  "answer": 1,
+  "why": "Amylase is present in high amounts in saliva."
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "single",
+  "q": "A print pressed into soft wax or putty is a",
+  "options": [
+   "Patent print",
+   "Latent print",
+   "Plastic print",
+   "Rolled print"
+  ],
+  "answer": 3,
+  "why": "It is seen without development and is recorded by photography and casting."
+ },
+ {
+  "paper": 3,
+  "unit": 11,
+  "kind": "single",
+  "q": "A drug often reported in drug-facilitated sexual assault, belonging to the benzodiazepines, is",
+  "options": [
+   "Flunitrazepam",
+   "Caffeine",
+   "Naloxone",
+   "Nicotine"
+  ],
+  "answer": 1,
+  "why": "It causes sleep and loss of memory."
+ },
+ {
+  "paper": 3,
+  "unit": 12,
+  "kind": "single",
+  "q": "Tollens’ reagent gives a silver mirror with",
+  "options": [
+   "Alkanes",
+   "Tertiary alcohols",
+   "Ethers",
+   "Aldehydes"
+  ],
+  "answer": 4,
+  "why": "The aldehyde is oxidised and silver is deposited."
+ },
+ {
+  "paper": 3,
+  "unit": 3,
+  "kind": "match",
+  "q": "Match each organisation with its main work.",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-I, B-III, C-II, D-IV",
+   "A-IV, B-I, C-II, D-III",
+   "A-IV, B-III, C-I, D-II"
+  ],
+  "answer": 2,
+  "why": "The BPR&D was set up in 1970.",
+  "rows": [
+   [
+    "CBI",
+    "Investigation of major cases"
+   ],
+   [
+    "IB",
+    "External intelligence"
+   ],
+   [
+    "RAW",
+    "Internal intelligence"
+   ],
+   [
+    "BPR&D",
+    "Research and modernisation of the police"
+   ]
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "several",
+  "q": "Which are found by examining paper?",
+  "options": [
+   "B, C and D only",
+   "A, B and C only",
+   "A, C and D only",
+   "A, B and D only"
+  ],
+  "answer": 4,
+  "why": "These features help to tell the origin and sometimes the date.",
+  "list": [
+   "Watermark",
+   "Fibre content",
+   "Pen pressure of the writer’s parents",
+   "Thickness and opacity"
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 1,
+  "kind": "statements",
+  "q": "Read the two statements.",
+  "options": [
+   "Both statements are correct",
+   "Neither statement is correct",
+   "Only Statement I is correct",
+   "Only Statement II is correct"
+  ],
+  "answer": 4,
+  "why": "An expert speaks only within the field of competence.",
+  "list": [
+   "Statement I: A forensic scientist may give evidence outside his or her own field if the court is in a hurry.",
+   "Statement II: A forensic scientist should state the limits of the method used."
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "single",
+  "q": "A single ridge that divides and joins again to enclose a space is",
+  "options": [
+   "A dot",
+   "An enclosure or lake",
+   "A delta",
+   "A ridge ending"
+  ],
+  "answer": 2,
+  "why": "It is one of the ridge characteristics described by Galton."
+ },
+ {
+  "paper": 3,
+  "unit": 9,
+  "kind": "order",
+  "q": "Arrange these microscopes by increasing resolving power.",
+  "options": [
+   "B, C, A",
+   "C, B, A",
+   "B, A, C",
+   "A, C, B"
+  ],
+  "answer": 2,
+  "why": "Electrons have a much shorter wavelength than light.",
+  "list": [
+   "Transmission electron microscope",
+   "Scanning electron microscope",
+   "Compound light microscope"
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 1,
+  "kind": "single",
+  "q": "Voice recordings are normally examined in which division of an Indian forensic science laboratory?",
+  "options": [
+   "Physics",
+   "Serology",
+   "Ballistics",
+   "Toxicology"
+  ],
+  "answer": 1,
+  "why": "Speaker identification is commonly placed with physics, or in a separate unit."
+ },
+ {
+  "paper": 3,
+  "unit": 11,
+  "kind": "match",
+  "q": "Match each snake with the main action of its venom.",
+  "options": [
+   "A-III, B-II, C-IV, D-I",
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-I, C-II, D-III",
+   "A-I, B-IV, C-II, D-III"
+  ],
+  "answer": 2,
+  "why": "The python kills by constriction.",
+  "rows": [
+   [
+    "Cobra",
+    "Blood and vessels"
+   ],
+   [
+    "Russell’s viper",
+    "Nerves"
+   ],
+   [
+    "Sea snake",
+    "No venom"
+   ],
+   [
+    "Python",
+    "Muscles"
+   ]
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 8,
+  "kind": "single",
+  "q": "The number of hydrogen bonds between guanine and cytosine is",
+  "options": [
+   "One",
+   "Three",
+   "Four",
+   "Two"
+  ],
+  "answer": 2,
+  "why": "Adenine and thymine are joined by two."
+ },
+ {
+  "paper": 3,
+  "unit": 4,
+  "kind": "single",
+  "q": "A confession made to a police officer is",
+  "options": [
+   "Not admissible against the accused",
+   "Admissible if a relative is present",
+   "Admissible if written by hand",
+   "Always enough for conviction"
+  ],
+  "answer": 1,
+  "why": "The rule was in Section 25 of the Indian Evidence Act and is now in Section 23 of the Bharatiya Sakshya Adhiniyam."
+ },
+ {
+  "paper": 3,
+  "unit": 8,
+  "kind": "single",
+  "q": "If both parents are of blood group O, the child can be",
+  "options": [
+   "Group A or B",
+   "Any group",
+   "Group AB",
+   "Group O only"
+  ],
+  "answer": 4,
+  "why": "Both parents can give only the O gene."
+ },
+ {
+  "paper": 3,
+  "unit": 5,
+  "kind": "single",
+  "q": "A room is drawn with its four walls folded flat around the floor. The sketch is a",
+  "options": [
+   "Perspective sketch",
+   "Contour map",
+   "Cross projection sketch",
+   "Triangulation sketch"
+  ],
+  "answer": 3,
+  "why": "It shows marks on walls and floor in one drawing."
+ },
+ {
+  "paper": 3,
+  "unit": 9,
+  "kind": "single",
+  "q": "The efficiency of a chromatographic column increases with",
+  "options": [
+   "The size of the packing particles",
+   "The height of each plate",
+   "The number of theoretical plates",
+   "The volume injected"
+  ],
+  "answer": 3,
+  "why": "A smaller plate height gives more plates in the same length."
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "single",
+  "q": "DFO is preferred to ninhydrin for some prints on paper because the product",
+  "options": [
+   "Fluoresces strongly",
+   "Washes away",
+   "Is visible only in the dark without light",
+   "Is magnetic"
+  ],
+  "answer": 1,
+  "why": "It also reacts with amino acids."
+ },
+ {
+  "paper": 3,
+  "unit": 1,
+  "kind": "single",
+  "q": "The system of identification by eleven body measurements was the work of",
+  "options": [
+   "Paul Kirk",
+   "Alphonse Bertillon",
+   "Francis Galton",
+   "Cesare Lombroso"
+  ],
+  "answer": 2,
+  "why": "Anthropometry was used from the 1880s until fingerprints replaced it."
+ },
+ {
+  "paper": 3,
+  "unit": 12,
+  "kind": "single",
+  "q": "Lack of which element causes goitre?",
+  "options": [
+   "Copper",
+   "Zinc",
+   "Iodine",
+   "Selenium"
+  ],
+  "answer": 3,
+  "why": "The thyroid needs iodine to form its hormones."
+ },
+ {
+  "paper": 3,
+  "unit": 11,
+  "kind": "single",
+  "q": "The Marquis reagent gives a purple colour with",
+  "options": [
+   "Barbiturates",
+   "Opiates",
+   "Cannabis",
+   "Cyanide"
+  ],
+  "answer": 2,
+  "why": "It is a mixture of formaldehyde and concentrated sulphuric acid."
+ },
+ {
+  "paper": 3,
+  "unit": 13,
+  "kind": "single",
+  "q": "A microscope has an objective of 40× and an eyepiece of 10×. Its total magnification is",
+  "options": [
+   "4000",
+   "400",
+   "50",
+   "4"
+  ],
+  "answer": 2,
+  "why": "The two magnifications are multiplied."
+ },
+ {
+  "paper": 3,
+  "unit": 9,
+  "kind": "several",
+  "q": "Which are forms of planar chromatography?",
+  "options": [
+   "A, B and C only",
+   "A, B and D only",
+   "B, C and D only",
+   "A, C and D only"
+  ],
+  "answer": 2,
+  "why": "In gas chromatography the stationary phase is inside a column.",
+  "list": [
+   "Paper chromatography",
+   "Thin layer chromatography",
+   "Gas chromatography",
+   "HPTLC"
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 1,
+  "kind": "single",
+  "q": "Fibres of a car seat are found on the coat of a victim, and fibres of the coat on the seat. This shows the principle of",
+  "options": [
+   "Individuality",
+   "Progressive change",
+   "Exchange",
+   "Probability"
+  ],
+  "answer": 3,
+  "why": "Contact carried material both ways, as Locard described."
+ },
+ {
+  "paper": 3,
+  "unit": 5,
+  "kind": "assertion",
+  "q": "Read the assertion (A) and the reason (R).",
+  "options": [
+   "Both A and R are correct, and R explains A",
+   "Both A and R are correct, but R does not explain A",
+   "A is correct and R is not",
+   "A is not correct and R is"
+  ],
+  "answer": 1,
+  "why": "A first photograph without the scale is taken as well.",
+  "list": [
+   "Assertion: A scale is placed beside an exhibit in a close-up photograph.",
+   "Reason: The true size of an object cannot be judged from a photograph alone."
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 9,
+  "kind": "single",
+  "q": "Elements on a gunshot residue particle are identified in the electron microscope with",
+  "options": [
+   "A flame ionisation detector",
+   "A refractometer",
+   "Energy dispersive X-ray analysis",
+   "Infrared absorption"
+  ],
+  "answer": 3,
+  "why": "Lead, barium and antimony together in a round particle are typical of many primers."
+ },
+ {
+  "paper": 3,
+  "unit": 8,
+  "kind": "single",
+  "q": "A person with the Bombay phenotype lacks the",
+  "options": [
+   "A antigen only",
+   "White cells",
+   "H antigen",
+   "Rh antigen only"
+  ],
+  "answer": 3,
+  "why": "It was first described by Y. M. Bhende and others in 1952."
+ },
+ {
+  "paper": 3,
+  "unit": 9,
+  "kind": "single",
+  "q": "Metals in a sample of viscera are best measured by",
+  "options": [
+   "Thin layer chromatography",
+   "Atomic absorption spectroscopy",
+   "Fluorescence microscopy",
+   "Paper electrophoresis"
+  ],
+  "answer": 2,
+  "why": "Each element absorbs its own narrow lines."
+ },
+ {
+  "paper": 3,
+  "unit": 9,
+  "kind": "single",
+  "q": "Which source gives ultraviolet light in a spectrophotometer?",
+  "options": [
+   "Nernst glower",
+   "Globar",
+   "Deuterium lamp",
+   "Tungsten lamp"
+  ],
+  "answer": 3,
+  "why": "Tungsten is used for visible light; the other two give infrared."
+ },
+ {
+  "paper": 3,
+  "unit": 10,
+  "kind": "single",
+  "q": "Soot in the windpipe of a body found in a fire suggests that the person was",
+  "options": [
+   "Breathing during the fire",
+   "Struck by lightning",
+   "Dead before the fire",
+   "Poisoned by arsenic"
+  ],
+  "answer": 1,
+  "why": "Raised carboxyhaemoglobin supports the finding."
+ },
+ {
+  "paper": 3,
+  "unit": 2,
+  "kind": "single",
+  "q": "The search method best for a small outdoor scene without barriers, worked by one person from the outside inwards, is the",
+  "options": [
+   "Grid method",
+   "Wheel method",
+   "Zone method",
+   "Spiral method"
+  ],
+  "answer": 4,
+  "why": "The searcher follows a path that narrows towards the centre."
+ },
+ {
+  "paper": 3,
+  "unit": 11,
+  "kind": "single",
+  "q": "Itai-itai disease is linked with",
+  "options": [
+   "Lead",
+   "Thallium",
+   "Mercury",
+   "Cadmium"
+  ],
+  "answer": 4,
+  "why": "Minamata disease is linked with mercury."
+ },
+ {
+  "paper": 3,
+  "unit": 9,
+  "kind": "statements",
+  "q": "Read the two statements.",
+  "options": [
+   "Both statements are correct",
+   "Neither statement is correct",
+   "Only Statement I is correct",
+   "Only Statement II is correct"
+  ],
+  "answer": 3,
+  "why": "Compounds that break down on heating are better suited to LC-MS.",
+  "list": [
+   "Statement I: In LC-MS, compounds are separated before they reach the mass spectrometer.",
+   "Statement II: GC-MS is suitable for compounds that cannot be vaporised."
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 5,
+  "kind": "single",
+  "q": "The place where the body is found, when the attack took place elsewhere, is a",
+  "options": [
+   "Control scene",
+   "Secondary scene",
+   "Primary scene",
+   "Mobile laboratory"
+  ],
+  "answer": 2,
+  "why": "The primary scene is where the act took place."
+ },
+ {
+  "paper": 3,
+  "unit": 8,
+  "kind": "assertion",
+  "q": "Read the assertion (A) and the reason (R).",
+  "options": [
+   "Both A and R are correct, and R explains A",
+   "Both A and R are correct, but R does not explain A",
+   "A is correct and R is not",
+   "A is not correct and R is"
+  ],
+  "answer": 1,
+  "why": "It is a presumptive test and must be confirmed.",
+  "list": [
+   "Assertion: A positive Kastle-Meyer test does not prove that a stain is human blood.",
+   "Reason: Vegetable peroxidases and blood of animals can also react."
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 10,
+  "kind": "match",
+  "q": "Match each finding with the event.",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-I, B-III, C-IV, D-II",
+   "A-I, B-IV, C-III, D-II",
+   "A-III, B-I, C-IV, D-II"
+  ],
+  "answer": 3,
+  "why": "No single finding is read alone; each is taken with the others.",
+  "rows": [
+   [
+    "Muzzle imprint",
+    "Contact gunshot"
+   ],
+   [
+    "Fine white froth at the mouth",
+    "Throttling"
+   ],
+   [
+    "Joule burn",
+    "Electric current"
+   ],
+   [
+    "Crescent nail marks on the neck",
+    "Drowning"
+   ]
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "single",
+  "q": "A document said to be of 1985 is printed in a typeface first released in 2007. The error is",
+  "options": [
+   "A watermark",
+   "An anachronism",
+   "An erasure",
+   "An obliteration"
+  ],
+  "answer": 2,
+  "why": "Something in the document is later than its date."
+ },
+ {
+  "paper": 3,
+  "unit": 8,
+  "kind": "single",
+  "q": "The DNA database program begun by the FBI is",
+  "options": [
+   "ViCAP",
+   "AFIS",
+   "CODIS",
+   "IBIS"
+  ],
+  "answer": 3,
+  "why": "It stores STR profiles."
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "match",
+  "q": "Match each method with its use.",
+  "options": [
+   "A-I, B-III, C-II, D-IV",
+   "A-III, B-IV, C-I, D-II",
+   "A-I, B-IV, C-III, D-II",
+   "A-I, B-III, C-IV, D-II"
+  ],
+  "answer": 4,
+  "why": "Harmless methods are used before those that take a sample.",
+  "rows": [
+   [
+    "ESDA",
+    "Indented writing"
+   ],
+   [
+    "VSC",
+    "Dust prints"
+   ],
+   [
+    "Thin layer chromatography",
+    "Different inks"
+   ],
+   [
+    "Electrostatic lifter",
+    "Dyes in ink"
+   ]
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "statements",
+  "q": "Read the two statements.",
+  "options": [
+   "Both statements are correct",
+   "Neither statement is correct",
+   "Only Statement I is correct",
+   "Only Statement II is correct"
+  ],
+  "answer": 3,
+  "why": "A permanent change needs damage to the deeper layer of the skin.",
+  "list": [
+   "Statement I: Ridge patterns are formed before birth.",
+   "Statement II: A shallow cut in the outer skin changes the pattern for life."
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 2,
+  "kind": "match",
+  "q": "Match each exhibit with its packing.",
+  "options": [
+   "A-I, B-II, C-IV, D-III",
+   "A-I, B-II, C-III, D-IV",
+   "A-III, B-IV, C-II, D-I",
+   "A-I, B-III, C-II, D-IV"
+  ],
+  "answer": 1,
+  "why": "The packing keeps the exhibit unchanged and the handler safe.",
+  "rows": [
+   [
+    "Fire debris",
+    "Airtight metal can"
+   ],
+   [
+    "Blood-stained shirt, dried",
+    "Paper bag"
+   ],
+   [
+    "Loose hair",
+    "Rigid box with the blade fixed"
+   ],
+   [
+    "Sharp knife",
+    "Folded paper inside an envelope"
+   ]
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 6,
+  "kind": "single",
+  "q": "On the radial cracks of a pane, the stress lines meet at right angles",
+  "options": [
+   "The side that received the force",
+   "The side opposite to the force",
+   "Neither side",
+   "Both sides equally"
+  ],
+  "answer": 2,
+  "why": "This is the 3R rule: on radial cracks, right angles are on the reverse side. It does not apply to tempered glass."
+ },
+ {
+  "paper": 3,
+  "unit": 9,
+  "kind": "single",
+  "q": "Paint chips are often examined by heating them without air and passing the products to a gas chromatograph. This is",
+  "options": [
+   "Headspace gas chromatography",
+   "Gel filtration",
+   "Ion exchange",
+   "Pyrolysis gas chromatography"
+  ],
+  "answer": 4,
+  "why": "The binder breaks into fragments that form a characteristic chromatogram."
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "single",
+  "q": "The distance between the right heel mark and the next left heel mark is the",
+  "options": [
+   "Wheel base",
+   "Step length",
+   "Foot angle",
+   "Tread width"
+  ],
+  "answer": 2,
+  "why": "It is part of the walking picture and depends on speed and height."
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "single",
+  "q": "The slope of letters with respect to the baseline is called",
+  "options": [
+   "Alignment",
+   "Slant",
+   "Pen pressure",
+   "Rhythm"
+  ],
+  "answer": 2,
+  "why": "It is a class or an individual feature according to how unusual it is."
+ },
+ {
+  "paper": 3,
+  "unit": 13,
+  "kind": "single",
+  "q": "A piece of glass has a mass of 5 g and displaces 2 cm³ of water. Its density is",
+  "options": [
+   "0.4 g/cm³",
+   "10 g/cm³",
+   "2.5 g/cm³",
+   "7 g/cm³"
+  ],
+  "answer": 3,
+  "why": "Density is mass divided by volume."
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "order",
+  "q": "Arrange the working of a laser printer.",
+  "options": [
+   "C, A, E, D, B",
+   "D, C, E, A, B",
+   "C, E, B, D, A",
+   "E, A, C, D, B"
+  ],
+  "answer": 1,
+  "why": "The toner is fused last, by hot rollers.",
+  "list": [
+   "The laser writes the image",
+   "Heat fixes the toner",
+   "The drum is charged",
+   "Toner passes to the paper",
+   "Toner sticks to the image"
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 8,
+  "kind": "order",
+  "q": "Arrange the organic extraction of DNA.",
+  "options": [
+   "A, D, B, E, C",
+   "A, E, B, D, C",
+   "D, A, B, E, C",
+   "C, A, B, E, D"
+  ],
+  "answer": 1,
+  "why": "Protein passes out with the organic layer or at the interface.",
+  "list": [
+   "Breaking the cells and digesting protein",
+   "Precipitation with alcohol",
+   "Measuring its quantity",
+   "Extraction with phenol and chloroform",
+   "Dissolving the dried DNA"
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 10,
+  "kind": "single",
+  "q": "The wide subpubic angle and the round pelvic inlet are features of",
+  "options": [
+   "A female pelvis",
+   "A male pelvis",
+   "A child’s skull",
+   "A male sacrum only"
+  ],
+  "answer": 1,
+  "why": "The pelvis is the most reliable bone for finding sex."
+ },
+ {
+  "paper": 3,
+  "unit": 6,
+  "kind": "single",
+  "q": "Under the Bharatiya Nyaya Sanhita, 2023, punishment for murder, earlier in Section 302 of the Indian Penal Code, is in",
+  "options": [
+   "Section 318",
+   "Section 100",
+   "Section 103",
+   "Section 63"
+  ],
+  "answer": 3,
+  "why": "Murder is defined in Section 101 and punished under Section 103."
+ },
+ {
+  "paper": 3,
+  "unit": 13,
+  "kind": "single",
+  "q": "The normal body temperature of 37°C on the Kelvin scale is about",
+  "options": [
+   "236 K",
+   "337 K",
+   "273 K",
+   "310 K"
+  ],
+  "answer": 4,
+  "why": "273 is added to the Celsius value."
+ },
+ {
+  "paper": 3,
+  "unit": 2,
+  "kind": "single",
+  "q": "A sample taken from a known person or place for comparison with the exhibit is a",
+  "options": [
+   "Questioned sample",
+   "Latent sample",
+   "Blank only",
+   "Control or standard sample"
+  ],
+  "answer": 4,
+  "why": "A comparison needs both the unknown and the known."
+ },
+ {
+  "paper": 3,
+  "unit": 10,
+  "kind": "single",
+  "q": "An injury in which the skin is torn by a blunt force, leaving strands of tissue across the gap, is",
+  "options": [
+   "A stab wound",
+   "A laceration",
+   "An incised wound",
+   "An abrasion"
+  ],
+  "answer": 2,
+  "why": "A sharp edge would cut the strands."
+ },
+ {
+  "paper": 3,
+  "unit": 6,
+  "kind": "single",
+  "q": "The tail of an elongated bloodstain usually points",
+  "options": [
+   "Straight down",
+   "Towards the light",
+   "Towards the source",
+   "In the direction of travel"
+  ],
+  "answer": 4,
+  "why": "Lines drawn back through the long axes meet at the area of convergence."
+ },
+ {
+  "paper": 3,
+  "unit": 11,
+  "kind": "single",
+  "q": "The preservative generally used for viscera, except in poisoning by some acids and other listed cases, is",
+  "options": [
+   "Formalin",
+   "Kerosene",
+   "Saturated solution of common salt",
+   "Tap water"
+  ],
+  "answer": 3,
+  "why": "Formalin hardens the tissue and hinders the extraction of poisons."
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "single",
+  "q": "Ink components in two documents are commonly compared by",
+  "options": [
+   "The precipitin test",
+   "Paper electrophoresis of proteins",
+   "The Marsh test",
+   "Thin layer chromatography"
+  ],
+  "answer": 4,
+  "why": "A few tiny punches of the ink line give enough dye."
+ },
+ {
+  "paper": 3,
+  "unit": 10,
+  "kind": "order",
+  "q": "Arrange the usual colour changes of a bruise.",
+  "options": [
+   "B, C, A, D",
+   "A, D, C, B",
+   "B, D, A, C",
+   "B, C, D, A"
+  ],
+  "answer": 4,
+  "why": "The colours follow the breakdown of haemoglobin.",
+  "list": [
+   "Yellow",
+   "Red",
+   "Blue",
+   "Green"
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 6,
+  "kind": "single",
+  "q": "Marks left when the wheels are locked and slide along the road are",
+  "options": [
+   "Skid marks",
+   "Acceleration marks",
+   "Tread impressions",
+   "Track width"
+  ],
+  "answer": 1,
+  "why": "Their length is used to estimate speed."
+ },
+ {
+  "paper": 3,
+  "unit": 12,
+  "kind": "order",
+  "q": "Arrange by increasing acid strength.",
+  "options": [
+   "C, A, B, D",
+   "A, C, B, D",
+   "A, B, C, D",
+   "D, A, B, C"
+  ],
+  "answer": 1,
+  "why": "The strength rises with the electronegativity of the central atom.",
+  "list": [
+   "NH₃",
+   "H₂O",
+   "CH₄",
+   "HF"
+  ]
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "single",
+  "q": "In the Henry system, whorls on the first pair of fingers carry the value",
+  "options": [
+   "4",
+   "8",
+   "16",
+   "1"
+  ],
+  "answer": 3,
+  "why": "The values of the five pairs are 16, 8, 4, 2 and 1."
+ },
+ {
+  "paper": 3,
+  "unit": 8,
+  "kind": "single",
+  "q": "Hair that is actively growing and has a sheath with cells useful for DNA is in the",
+  "options": [
+   "Anagen phase",
+   "Catagen phase",
+   "Telogen phase",
+   "Resting phase"
+  ],
+  "answer": 1,
+  "why": "Hair in the telogen phase falls naturally and has little nuclear DNA."
+ },
+ {
+  "paper": 3,
+  "unit": 10,
+  "kind": "single",
+  "q": "Mummification is favoured by",
+  "options": [
+   "Damp soil",
+   "A sealed coffin with water",
+   "Cold, still water",
+   "Hot, dry and moving air"
+  ],
+  "answer": 4,
+  "why": "The body dries before it can decay."
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "single",
+  "q": "Writing hidden under a layer of another ink is often read in",
+  "options": [
+   "Candle light",
+   "Ultrasound",
+   "Infrared light",
+   "Red light only"
+  ],
+  "answer": 3,
+  "why": "The covering ink may become transparent while the lower ink stays dark."
+ },
+ {
+  "paper": 3,
+  "unit": 9,
+  "kind": "single",
+  "q": "A soft method of ionisation, suitable for large biological molecules, is",
+  "options": [
+   "MALDI",
+   "Spark ionisation",
+   "Electron impact",
+   "Flame ionisation"
+  ],
+  "answer": 1,
+  "why": "The matrix takes up the laser energy, so the molecule stays whole."
+ },
+ {
+  "paper": 3,
+  "unit": 13,
+  "kind": "single",
+  "q": "Polarised light passes a second polariser turned through 60°. The intensity that comes out is",
+  "options": [
+   "One quarter",
+   "One half",
+   "Three quarters",
+   "Zero"
+  ],
+  "answer": 1,
+  "why": "Malus’ law: cos²60° = 1/4."
+ },
+ {
+  "paper": 3,
+  "unit": 2,
+  "kind": "single",
+  "q": "Two samples of soil are compared by the spread of particles in a tube of liquids. The method is the",
+  "options": [
+   "Dry ashing method",
+   "Fuming method",
+   "Density gradient method",
+   "Precipitin method"
+  ],
+  "answer": 3,
+  "why": "Particles stop where their density equals that of the liquid."
+ },
+ {
+  "paper": 3,
+  "unit": 3,
+  "kind": "single",
+  "q": "The national police academy named after Sardar Vallabhbhai Patel, which trains officers of the Indian Police Service, is at",
+  "options": [
+   "New Delhi",
+   "Pune",
+   "Mount Abu",
+   "Hyderabad"
+  ],
+  "answer": 4,
+  "why": "It began at Mount Abu in 1948 and moved to Hyderabad."
+ },
+ {
+  "paper": 3,
+  "unit": 10,
+  "kind": "single",
+  "q": "The pugilistic attitude of a burnt body is due to",
+  "options": [
+   "Heat acting on the muscles",
+   "A fight before death",
+   "Rigor mortis alone",
+   "Cold stiffening"
+  ],
+  "answer": 1,
+  "why": "It is seen whether the person was alive or dead during the fire."
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "single",
+  "q": "Two separate loop formations with two deltas, turning round each other, form a",
+  "options": [
+   "Double loop whorl",
+   "Plain arch",
+   "Tented arch",
+   "Radial loop"
+  ],
+  "answer": 1,
+  "why": "It is also called a twinned loop."
+ },
+ {
+  "paper": 3,
+  "unit": 12,
+  "kind": "single",
+  "q": "Vitamin B₁₂ contains the metal",
+  "options": [
+   "Magnesium",
+   "Zinc",
+   "Cobalt",
+   "Iron"
+  ],
+  "answer": 3,
+  "why": "Magnesium is in chlorophyll and iron is in haemoglobin."
+ },
+ {
+  "paper": 3,
+  "unit": 12,
+  "kind": "single",
+  "q": "The change of an excited molecule from a singlet to a triplet state without emission is",
+  "options": [
+   "Intersystem crossing",
+   "Fluorescence",
+   "Vibrational relaxation",
+   "Internal conversion"
+  ],
+  "answer": 1,
+  "why": "The spin changes. In internal conversion it does not."
+ },
+ {
+  "paper": 3,
+  "unit": 7,
+  "kind": "single",
+  "q": "After superglue fuming, the print is seen as",
+  "options": [
+   "A brown stain that fades",
+   "A purple stain",
+   "A green glow",
+   "A white deposit"
+  ],
+  "answer": 4,
+  "why": "The vapour forms a polymer on the ridges. Dyes may be added."
+ }
+]

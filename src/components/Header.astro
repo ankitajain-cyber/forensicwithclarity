@@ -8,7 +8,7 @@ import { base } from '../lib/notes';
 import { getShelves } from '../lib/shelves';
 import { worldAt } from '../lib/worlds';
 const links = [['notes', 'Notes'], ['cuet-pg', 'CUET PG'], ['lab', 'Lab'], ['cases', 'Cases'], ['news', 'News'], ['exams', 'Exams'], ['desk', 'My desk']];
-const pages = [['cuet-pg', 'CUET PG course'], ['cuet-pg/test', 'CUET PG test'], ['lab', 'Lab'], ['cases', 'Case files'], ['daily', 'Question of the day'], ['practice', 'Quiz'], ['revise', 'Revision cards'], ['glossary', 'Glossary'], ['facts', 'Facts'], ['explore', 'Explore by topic'], ['desk', 'My desk'], ['news', 'News'], ['exams', 'Exams'], ['careers', 'Careers'], ['about', 'About'], ['contact', 'Contact'], ['contribute', 'Contribute'], ['policies', 'Policies']];
+const pages = [['cuet-pg', 'CUET PG course'], ['cuet-pg/test', 'CUET PG test'], ['cuet-pg/past-papers', 'CUET PG past papers'], ['lab', 'Lab'], ['cases', 'Case files'], ['daily', 'Question of the day'], ['practice', 'Quiz'], ['revise', 'Revision cards'], ['glossary', 'Glossary'], ['facts', 'Facts'], ['explore', 'Explore by topic'], ['desk', 'My desk'], ['news', 'News'], ['exams', 'Exams'], ['careers', 'Careers'], ['about', 'About'], ['contact', 'Contact'], ['contribute', 'Contribute'], ['policies', 'Policies']];
 const here = Astro.url.pathname.slice(base.length).split('/')[0];
 const world = await worldAt(Astro.url.pathname), shelves = await getShelves();
 ---

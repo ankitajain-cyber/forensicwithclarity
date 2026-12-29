@@ -13,7 +13,7 @@ const all = list.flatMap((u) => u.topics), has = all.filter((t) => t.notes.lengt
   <header>
     <h1 id="_top">CUET PG Forensic Science</h1>
     <p>Paper SCQP13. 75 compulsory questions in 90 minutes, in English and Hindi. Each correct answer earns 4 marks and each wrong answer loses 1.</p>
-    <p class="act"><a class="fwc-btn" href={`${base}cuet-pg/test/`}>Take a timed test</a><span data-count data-day={exam.dates[1]?.date}>{exam.dates[1] && `Exam dates begin ${day(exam.dates[1].date)}`}</span></p>
+    <p class="act"><a class="fwc-btn" href={`${base}cuet-pg/test/`}>Take a timed test</a><a class="fwc-btn" href={`${base}cuet-pg/past-papers/`}>Past papers</a><span data-count data-day={exam.dates[1]?.date}>{exam.dates[1] && `Exam dates begin ${day(exam.dates[1].date)}`}</span></p>
   </header>
   <ol class="units">
     {list.map((u, i) => <li>

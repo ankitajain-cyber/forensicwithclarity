@@ -1,0 +1,73 @@
+---
+/** Every question of the past papers as one bubble of an answer sheet, sorted by unit. */
+import past from '../data/cuet-past.json'; import units from '../data/cuet-units.json'; import practice from '../data/cuet-practice.json'; import { base } from '../lib/notes';
+const total = past.reduce((n, p) => n + p.units.reduce((a, b) => a + b), 0), sum = (i: number) => past.reduce((n, p) => n + p.units[i], 0), pc = (i: number) => Math.round((100 * sum(i)) / total);
+const rows = units.map((u, i) => ({ n: i + 1, name: u.name, all: sum(i + 1) })).sort((a, b) => b.all - a.all), top = rows[0].all;
+const kinds = [['single', 'One question, four options'], ['match', 'Match List I with List II'], ['order', 'Put in the correct order'], ['several', 'Which of A, B, C and D are correct'], ['assertion', 'Assertion and reason'], ['statements', 'Two statements']] as const;
+const late = 62; if (Math.abs([8, 9, 10, 11, 12, 13].reduce((n, i) => n + sum(i), 0) / total * 100 - late) > 1) throw new Error('Past papers: the share of Units 8 to 13 in the text is out of date');
+const years = ['2022', '2023', '2024', '2025'];
+/** Topics met in three years or more, counted by hand from the papers. */
+const again: [string, number, string[], string][] = [
+  ['Microscopes and what each is used for', 13, years, 'Comparison, polarising, stereo and electron microscopes, and resolving power'],
+  ['Plant and animal poisons', 11, years, 'Scientific name, common name and active principle'],
+  ['Presumptive and confirmatory tests', 8, ['2022', '2023', '2024'], 'Which reagent for blood, semen, saliva and urine'],
+  ['Pioneers of forensic science', 1, years, 'The person and the work'],
+  ['Class and individual characteristics', 2, years, 'Definitions, and examples from handwriting and footwear'],
+  ['Hair', 8, years, 'Layers, growth phases and keratin'],
+  ['Diatoms and drowning', 10, years, 'The femur and its marrow'],
+  ['Photography of the scene', 5, years, 'Sequence, scale and depth of field'],
+  ['Refractive index', 13, years, 'Of glass, water and air'],
+  ['Classification of fingerprints', 7, ['2022', '2023', '2025'], 'Henry, primary classification and ten-digit systems'],
+  ['Indented writing', 7, ['2022', '2023', '2024'], 'Electrostatic detection apparatus and oblique light'],
+  ['Marks of a ball pen', 7, ['2022', '2023', '2024'], 'Gooping, blobbing and burr striations'],
+  ['DNA databases and PCR', 8, ['2022', '2023', '2024'], 'CODIS, and what each step needs'],
+  ['Blood groups', 8, ['2023', '2024', '2025'], 'Antibodies, inheritance and secretors'],
+  ['Mass spectrometry', 9, ['2022', '2023', '2025'], 'Mass-to-charge ratio, ion source and analyser'],
+  ['Detectors for GC and HPLC', 9, ['2022', '2023', '2025'], 'Which detector suits which compound'],
+  ['Hanging and strangulation', 10, ['2023', '2024', '2025'], 'Signs that show hanging before death'],
+  ['Cannabis', 11, ['2023', '2024', '2025'], 'Products and the part of the plant'],
+];
+const nums = [...new Set(practice.map((q) => q.paper))];
+---
+<div class="past not-content" data-past={JSON.stringify(past.map((p) => p.units))}>
+  <header><h1 id="_top">Past papers</h1><p>{total} questions from six papers of 2022 to 2025. Each bubble is one question, placed in the unit it belongs to.</p></header>
+  <section aria-labelledby="omr">
+    <h2 id="omr">Where the marks are</h2>
+    <div class="years" role="group" aria-label="Paper"><button type="button" data-p="-1" aria-pressed="true">All six</button>{past.map((p, i) => <button type="button" data-p={i} aria-pressed="false">{p.name}</button>)}</div>
+    <ol class="omr" style={`--top:${top}`}>{rows.map((r) => <li data-row={r.n}><a href={`${base}cuet-pg/#unit-${r.n}`}><b>{r.n}</b> {r.name}</a><span class="dots" aria-hidden="true">{past.flatMap((p, i) => Array.from({ length: p.units[r.n] }, () => <i data-i={i} />))}</span><strong data-c>{r.all}</strong></li>)}</ol>
+    <p class="read" data-read role="status">Units 8 to 13 carry about {late} of every 100 marks. Unit 7 alone carries {pc(7)}. Units 3 and 4 together carry {Math.round((100 * (sum(3) + sum(4))) / total)}.</p>
+    <p class="fine">{sum(0)} more questions were on firearms and ammunition, which the syllabus does not list as a unit.</p>
+  </section>
+  <section aria-labelledby="kinds">
+    <h2 id="kinds">How they ask</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Forms of question in each paper"><table><thead><tr><th scope="col">Form</th>{past.map((p) => <th scope="col">{p.name}</th>)}</tr></thead><tbody>{kinds.map(([k, t]) => <tr><th scope="row">{t}</th>{past.map((p) => <td class={p.kinds[k] ? undefined : 'nil'}>{p.kinds[k]}</td>)}</tr>)}</tbody></table></div>
+    <p class="read">The papers of 2024 and 2025 had no assertion and reason questions and no pairs of statements. Those of 2022 and 2023 had many. Prepare for both.</p>
+  </section>
+  <section aria-labelledby="again">
+    <h2 id="again">Asked again and again</h2>
+    <ul class="again">{again.map(([t, u, y, d]) => <li><h3>{t}</h3><p>{d}</p><p class="yr">{years.map((x) => <span class={y.includes(x) ? 'on' : undefined}>{x}{!y.includes(x) && <span class="sr-only"> not asked</span>}</span>)}</p><a href={`${base}cuet-pg/#unit-${u}`}>Unit {u}</a></li>)}</ul>
+  </section>
+  <section aria-labelledby="sit">
+    <h2 id="sit">Sit a full paper</h2>
+    <p>Three papers of 75 new questions, written in the same balance of units as above. 90 minutes, 4 marks for a correct answer and 1 lost for a wrong one.</p>
+    <p class="sit">{nums.map((n) => <a href={`${base}cuet-pg/test/#paper-${n}`}><strong>Paper {n}</strong><span>75 questions</span></a>)}</p>
+  </section>
+  <section aria-labelledby="real">
+    <h2 id="real">The original papers</h2>
+    <p>Set by the National Testing Agency and kept by the National Digital Library of India.</p>
+    <ul class="real">{past.map((p) => <li><a href={p.link} rel="noopener">{p.date}</a></li>)}</ul>
+    <p class="fine">The papers of 2022 and 2023 had 100 questions. Their 25 general questions are not counted here, since the present paper has none. Many questions touch two units; each was placed in the closer one. One question of 15 June 2023 is missing from the count.</p>
+  </section>
+</div>
+<script>
+  const root = document.querySelector<HTMLElement>('[data-past]');
+  if (root) {
+    const data: number[][] = JSON.parse(root.dataset.past!), read = root.querySelector<HTMLElement>('[data-read]')!, all = read.textContent!, bs = [...root.querySelectorAll<HTMLButtonElement>('[data-p]')];
+    const names = new Map([...root.querySelectorAll<HTMLElement>('[data-row]')].map((r) => [+r.dataset.row!, r.querySelector('a')!.lastChild!.textContent!.trim()]));
+    bs.forEach((b) => b.addEventListener('click', () => {
+      const p = +b.dataset.p!; bs.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      root.querySelectorAll<HTMLElement>('[data-row]').forEach((r) => { const u = +r.dataset.row!; r.querySelectorAll<HTMLElement>('i').forEach((i) => i.classList.toggle('off', p >= 0 && +i.dataset.i! !== p)); r.querySelector('[data-c]')!.textContent = String(p < 0 ? data.reduce((n, x) => n + x[u], 0) : data[p][u]); });
+      if (p < 0) read.textContent = all; else { const best = data[p].map((n, u) => [n, u]).slice(1).sort((a, c) => c[0] - a[0]).slice(0, 3); read.textContent = `Most questions: ${best.map(([n, u]) => `${names.get(u)} (${n})`).join(', ')}.`; }
+    }));
+  }
+</script>
