@@ -1553,5 +1553,209 @@
     "answer": 2,
     "why": "A hash protects the content of the file, and nothing more.",
     "note": "forensic-photography/digital-photographs-as-evidence"
+  },
+  {
+    "q": "Which statement about a medico-legal autopsy is correct?",
+    "options": [
+      "It needs the consent of the next of kin",
+      "It may be limited to one organ",
+      "It is always complete",
+      "It is performed only on known persons"
+    ],
+    "answer": 3,
+    "why": "It is ordered by the police or a Magistrate and always covers every cavity.",
+    "note": "post-mortem-examination/what-is-an-autopsy"
+  },
+  {
+    "q": "Under the 2021 protocol, which examination is given priority after sunset?",
+    "options": [
+      "Homicide",
+      "Organ donation",
+      "Decomposed body",
+      "Rape"
+    ],
+    "answer": 2,
+    "why": "Organ donation is taken up on priority where facilities exist.",
+    "note": "post-mortem-examination/rules-and-authorisation"
+  },
+  {
+    "q": "In what order should the examiner proceed?",
+    "options": [
+      "Wash, photograph, collect trace evidence",
+      "Photograph, collect trace evidence, wash",
+      "Collect trace evidence, wash, photograph",
+      "Wash, collect trace evidence, photograph"
+    ],
+    "answer": 2,
+    "why": "Washing destroys trace evidence, so it comes after recording and collection.",
+    "note": "post-mortem-examination/external-examination"
+  },
+  {
+    "q": "In a suspected strangulation the neck is dissected",
+    "options": [
+      "First",
+      "After the skull and chest are opened",
+      "Only if a mark is seen",
+      "Before the clothing is removed"
+    ],
+    "answer": 2,
+    "why": "The blood drains away, which prevents artefactual haemorrhage in the neck.",
+    "note": "post-mortem-examination/incisions-and-cavities"
+  },
+  {
+    "q": "The en masse method of evisceration is that of",
+    "options": [
+      "Virchow",
+      "Ghon",
+      "Rokitansky",
+      "Letulle"
+    ],
+    "answer": 4,
+    "why": "Letulle removes the cervical, thoracic, abdominal and pelvic organs in one mass.",
+    "note": "post-mortem-examination/methods-of-removing-organs"
+  },
+  {
+    "q": "Rectified spirit is unsuitable for viscera in suspected poisoning by",
+    "options": [
+      "Arsenic",
+      "Alcohol",
+      "Organophosphate",
+      "Barbiturate"
+    ],
+    "answer": 2,
+    "why": "The preservative is itself alcohol and would mask the poison.",
+    "note": "post-mortem-examination/samples-and-preservatives"
+  },
+  {
+    "q": "An autopsy in which no cause is found after gross, microscopic and toxicological examination is called",
+    "options": [
+      "Obscure",
+      "Partial",
+      "Negative",
+      "Clinical"
+    ],
+    "answer": 3,
+    "why": "In an obscure autopsy there are findings, but they are indefinite.",
+    "note": "post-mortem-examination/report-and-negative-autopsy"
+  },
+  {
+    "q": "In a fetal autopsy the abdomen is opened first in order to",
+    "options": [
+      "Collect the stomach contents",
+      "Record the position of the diaphragm",
+      "Avoid injury to the skull",
+      "Weigh the liver"
+    ],
+    "answer": 2,
+    "why": "The diaphragm lies higher in a fetus that has not breathed.",
+    "note": "post-mortem-examination/fetal-autopsy"
+  },
+  {
+    "q": "What is the time limit for exhumation in India?",
+    "options": [
+      "1 year",
+      "10 years",
+      "30 years",
+      "No limit"
+    ],
+    "answer": 4,
+    "why": "France is given 10 years and Germany 30 in the textbooks.",
+    "note": "post-mortem-examination/exhumation"
+  },
+  {
+    "q": "Which blood constituent remains fairly stable after death?",
+    "options": [
+      "Potassium",
+      "Urea",
+      "Glucose in the limbs",
+      "pH"
+    ],
+    "answer": 2,
+    "why": "Urea and creatinine therefore reflect the function of the kidneys in life.",
+    "note": "post-mortem-examination/chemistry-after-death"
+  },
+  {
+    "q": "The vitreous potassium is 10 mmol/L. By Sturner’s equation the time since death is about",
+    "options": [
+      "17 hours",
+      "22 hours",
+      "32 hours",
+      "71 hours"
+    ],
+    "answer": 3,
+    "why": "7.14 × 10 − 39.1 = 32.3 hours.",
+    "note": "post-mortem-examination/vitreous-humour"
+  },
+  {
+    "q": "Which marker in pericardial fluid supports a diagnosis of heart attack?",
+    "options": [
+      "Amylase",
+      "Troponin",
+      "Hypoxanthine",
+      "Bilirubin"
+    ],
+    "answer": 2,
+    "why": "Troponin is released from dying heart muscle.",
+    "note": "post-mortem-examination/other-fluids-and-enzymes"
+  },
+  {
+    "q": "Under Section 63 of the BNS, consent is of no effect when the woman is under",
+    "options": [
+      "15 years",
+      "16 years",
+      "18 years",
+      "21 years"
+    ],
+    "answer": 3,
+    "why": "The sixth circumstance applies with or without consent under eighteen.",
+    "note": "sexual-offences/rape-and-consent"
+  },
+  {
+    "q": "Which section of the BNS has no separate counterpart in the IPC?",
+    "options": [
+      "Section 64",
+      "Section 66",
+      "Section 69",
+      "Section 70"
+    ],
+    "answer": 3,
+    "why": "Section 69 covers deceitful means and a false promise to marry.",
+    "note": "sexual-offences/punishments"
+  },
+  {
+    "q": "Disclosure of the identity of a victim is punishable under",
+    "options": [
+      "Section 63",
+      "Section 72",
+      "Section 77",
+      "Section 85"
+    ],
+    "answer": 2,
+    "why": "The punishment is up to two years, with fine.",
+    "note": "sexual-offences/identity-and-other-offences"
+  },
+  {
+    "q": "No semen is found on the swabs. The report should state that",
+    "options": [
+      "No offence took place",
+      "The survivor consented",
+      "No semen was detected, which does not exclude the offence",
+      "The examination was unnecessary"
+    ],
+    "answer": 3,
+    "why": "Absence of semen has many explanations and disproves nothing.",
+    "note": "sexual-offences/medical-examination"
+  },
+  {
+    "q": "A dowry death under Section 80 must occur within",
+    "options": [
+      "1 year of marriage",
+      "5 years of marriage",
+      "7 years of marriage",
+      "10 years of marriage"
+    ],
+    "answer": 3,
+    "why": "The cruelty must also have occurred soon before the death.",
+    "note": "sexual-offences/marriage-miscarriage-and-children"
   }
 ]

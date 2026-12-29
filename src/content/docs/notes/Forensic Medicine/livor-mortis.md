@@ -36,6 +36,18 @@ Areas in firm contact with a surface remain pale because their vessels are compr
 
 Colour raises a possibility and directs further testing. Toxicological analysis is required before any poison is named as the cause.
 
+## Conditions that resemble it
+
+| Feature | Livor mortis | Congestion | Bruise |
+|---|---|---|---|
+| **Nature** | Post-mortem | Ante-mortem | Ante-mortem |
+| **Cause** | Blood settles under gravity | Disease or obstruction holds blood in an organ | Vessels are ruptured by force |
+| **Site** | Dependent parts | The whole or a part of an organ | Anywhere |
+| **Swelling** | Absent | May be present | Often present |
+| **On cutting** | Blood oozes from the open vessels and can be wiped away | Blood mixed with fluid exudes | Clotted blood lies in the tissue and cannot be washed out |
+
+A stretched coil of intestine may show staining in alternate dark and pale bands. These bands are called **vibices**, and may be mistaken for bruises.
+
 ## Medico-legal significance
 
 Livor mortis is a sign of death. It permits a rough estimate of the time since death, indicates the position of the body after death, and may suggest the cause through its colour.

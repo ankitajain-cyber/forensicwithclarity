@@ -1,0 +1,18 @@
+---
+/** Post-mortem examination: sealed sample jars on a shelf. The reader sets the hours, and the fluid in the jars changes. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props;
+---
+<div class="jars not-content" data-jars style="--t:0">
+  <div class="bar">
+    <label><span><span>Kept for</span> <output>0 hours</output></span><input type="range" min="0" max="100" step="1" value="0" aria-label="Hours since the sample was sealed" /></label>
+    <p role="status" data-say>Freshly sealed. Potassium in the eye is about 6 mmol/L.</p>
+  </div>
+  <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><span class="lid" aria-hidden="true"></span><span class="pot"><i style={`--l:${[84, 77, 88, 74, 80, 86][(i * 5) % 6]}%;--d:${(i % 4) * 0.12}s`} aria-hidden="true"></i><span class="lab"><b>PM {String(i + 1).padStart(2, '0')}</b><strong>{n.title}</strong></span></span><span class="tx">{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-jars]').forEach((r) => {
+    const i = r.querySelector('input')!, o = r.querySelector('output')!, s = r.querySelector('[data-say]')!;
+    i.addEventListener('input', () => { const v = +i.value; r.style.setProperty('--t', String(v / 100)); o.textContent = `${v} hour${v === 1 ? '' : 's'}`; i.setAttribute('aria-valuetext', o.textContent); s.textContent = `${v < 2 ? 'Freshly sealed.' : v < 24 ? 'Red cells are breaking down.' : v < 60 ? 'Enzymes are leaking from the cells.' : 'Bacteria are at work.'} Potassium in the eye is about ${Math.round(5.9 + v * 0.19)} mmol/L.`; });
+  });
+</script>

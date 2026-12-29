@@ -3713,5 +3713,362 @@
         "a": "A faint fixed pattern of the sensor that can link a picture to one camera."
       }
     ]
+  },
+  {
+    "note": "post-mortem-examination/what-is-an-autopsy",
+    "cards": [
+      {
+        "q": "What does the word autopsy mean?",
+        "a": "To see for oneself."
+      },
+      {
+        "q": "Which term is most exact for the dissection of a dead body?",
+        "a": "Necropsy."
+      },
+      {
+        "q": "Is the consent of relatives needed for a medico-legal autopsy?",
+        "a": "No. It is performed on the order of the police or a Magistrate."
+      },
+      {
+        "q": "May a medico-legal autopsy be partial?",
+        "a": "No. It is always complete."
+      }
+    ]
+  },
+  {
+    "note": "post-mortem-examination/rules-and-authorisation",
+    "cards": [
+      {
+        "q": "What is a dead body challan?",
+        "a": "The requisition for post-mortem examination submitted to the doctor by the investigating officer."
+      },
+      {
+        "q": "Why was daylight required for an autopsy?",
+        "a": "Artificial light alters the colour of jaundice, bruises and staining."
+      },
+      {
+        "q": "What changed on 15 November 2021?",
+        "a": "Post-mortem examination after sunset was permitted in hospitals with adequate facilities."
+      },
+      {
+        "q": "Within what time must the body be sent for examination after a death in custody?",
+        "a": "Twenty-four hours."
+      }
+    ]
+  },
+  {
+    "note": "post-mortem-examination/external-examination",
+    "cards": [
+      {
+        "q": "Which comes first, washing the body or collecting trace evidence?",
+        "a": "Collecting trace evidence."
+      },
+      {
+        "q": "Why is a stab wound not probed blindly?",
+        "a": "The probe can create a false track."
+      },
+      {
+        "q": "Where are defence wounds found?",
+        "a": "On the palms, fingers and forearms."
+      },
+      {
+        "q": "How is the site of an injury fixed?",
+        "a": "By its distance from two fixed points."
+      }
+    ]
+  },
+  {
+    "note": "post-mortem-examination/incisions-and-cavities",
+    "cards": [
+      {
+        "q": "Describe the I-shaped incision.",
+        "a": "A straight line from the chin to the pubis, passing to one side of the umbilicus."
+      },
+      {
+        "q": "Which incision opens the neck most widely?",
+        "a": "The modified Y."
+      },
+      {
+        "q": "Which cavity is opened first in a fetus, and why?",
+        "a": "The abdomen, to record the position of the diaphragm."
+      },
+      {
+        "q": "What is the Prinsloo-Gordon artefact?",
+        "a": "Haemorrhage in the neck produced by dissection, which imitates a bruise."
+      }
+    ]
+  },
+  {
+    "note": "post-mortem-examination/methods-of-removing-organs",
+    "cards": [
+      {
+        "q": "Which method removes organs one by one?",
+        "a": "Virchow."
+      },
+      {
+        "q": "Which method removes organs in blocks?",
+        "a": "Ghon."
+      },
+      {
+        "q": "Which method removes all organs in one mass?",
+        "a": "Letulle."
+      },
+      {
+        "q": "Which method dissects organs in place?",
+        "a": "Rokitansky."
+      }
+    ]
+  },
+  {
+    "note": "post-mortem-examination/samples-and-preservatives",
+    "cards": [
+      {
+        "q": "State the usual preservative for viscera.",
+        "a": "Saturated solution of common salt."
+      },
+      {
+        "q": "When is rectified spirit not used?",
+        "a": "In alcohol, chloroform, ether, chloral hydrate, phosphorus, paraldehyde, acetic and carbolic acid poisoning."
+      },
+      {
+        "q": "Which preservative is used for blood?",
+        "a": "Sodium fluoride, with potassium oxalate as anticoagulant."
+      },
+      {
+        "q": "How full may a viscera bottle be?",
+        "a": "No more than two thirds."
+      }
+    ]
+  },
+  {
+    "note": "post-mortem-examination/report-and-negative-autopsy",
+    "cards": [
+      {
+        "q": "Name the three parts of an autopsy report.",
+        "a": "Introduction, examination and opinion."
+      },
+      {
+        "q": "What is a negative autopsy?",
+        "a": "One in which no cause of death is found after all examinations, including the laboratory."
+      },
+      {
+        "q": "What is an obscure autopsy?",
+        "a": "One in which the findings are minimal or indefinite and give no definite cause."
+      },
+      {
+        "q": "Give one cause of an obscure autopsy.",
+        "a": "Vagal inhibition."
+      }
+    ]
+  },
+  {
+    "note": "post-mortem-examination/fetal-autopsy",
+    "cards": [
+      {
+        "q": "What is lanugo?",
+        "a": "The fine hair that covers the body of a fetus."
+      },
+      {
+        "q": "What does maceration at birth indicate?",
+        "a": "That the fetus died in the uterus."
+      },
+      {
+        "q": "At what age is a fetus taken as viable in Indian textbooks?",
+        "a": "210 days."
+      },
+      {
+        "q": "Which method is used for a fetus of 12 to 22 weeks?",
+        "a": "Mini-necropsy, with the organs removed in one block."
+      }
+    ]
+  },
+  {
+    "note": "post-mortem-examination/exhumation",
+    "cards": [
+      {
+        "q": "Who may order an exhumation in India?",
+        "a": "A Magistrate."
+      },
+      {
+        "q": "What is the time limit for exhumation in India?",
+        "a": "There is none."
+      },
+      {
+        "q": "How much soil is collected, and from where?",
+        "a": "About 500 g from above, below and each side of the body, with a control from a distance."
+      },
+      {
+        "q": "Why is no disinfectant used?",
+        "a": "It may contain or destroy the poison being looked for."
+      }
+    ]
+  },
+  {
+    "note": "post-mortem-examination/chemistry-after-death",
+    "cards": [
+      {
+        "q": "What is thanatochemistry?",
+        "a": "The study of chemical changes in the body after death."
+      },
+      {
+        "q": "Why does potassium leave the cells after death?",
+        "a": "The ion pumps stop for want of ATP, and the membranes become permeable."
+      },
+      {
+        "q": "Why does blood pH fall after death?",
+        "a": "Glycolysis without oxygen produces lactic acid."
+      },
+      {
+        "q": "Where is blood glucose raised after death?",
+        "a": "In the right heart and inferior vena cava, from the breakdown of liver glycogen."
+      }
+    ]
+  },
+  {
+    "note": "post-mortem-examination/vitreous-humour",
+    "cards": [
+      {
+        "q": "State Sturner’s equation.",
+        "a": "Hours since death = 7.14 × K⁺ − 39.1."
+      },
+      {
+        "q": "State Madea’s equation.",
+        "a": "Hours since death = 5.26 × K⁺ − 30.9."
+      },
+      {
+        "q": "Why is the vitreous humour preferred to blood?",
+        "a": "It lies in a closed space, decomposes later and changes regularly."
+      },
+      {
+        "q": "What does a high vitreous glucose with ketones suggest?",
+        "a": "Uncontrolled diabetes before death."
+      }
+    ]
+  },
+  {
+    "note": "post-mortem-examination/other-fluids-and-enzymes",
+    "cards": [
+      {
+        "q": "Which fluid is taken from the knee for estimating time since death?",
+        "a": "Synovial fluid."
+      },
+      {
+        "q": "Which marker of heart damage is measured in pericardial fluid?",
+        "a": "Troponin."
+      },
+      {
+        "q": "When does lactate dehydrogenase reach its peak after death?",
+        "a": "On about the 4th day."
+      },
+      {
+        "q": "What releases myosin from actin in life?",
+        "a": "ATP."
+      }
+    ]
+  },
+  {
+    "note": "sexual-offences/rape-and-consent",
+    "cards": [
+      {
+        "q": "Which section of the BNS defines rape?",
+        "a": "Section 63."
+      },
+      {
+        "q": "Below what age is consent without legal effect?",
+        "a": "Eighteen years."
+      },
+      {
+        "q": "Does absence of physical resistance amount to consent?",
+        "a": "No. Section 63 says so expressly."
+      },
+      {
+        "q": "Which IPC section did Section 63 replace?",
+        "a": "Section 375."
+      }
+    ]
+  },
+  {
+    "note": "sexual-offences/punishments",
+    "cards": [
+      {
+        "q": "State the minimum sentence for rape under Section 64(1).",
+        "a": "Ten years of rigorous imprisonment."
+      },
+      {
+        "q": "State the minimum sentence where the victim is under sixteen.",
+        "a": "Twenty years of rigorous imprisonment."
+      },
+      {
+        "q": "What does Section 69 cover?",
+        "a": "Intercourse, not amounting to rape, by deceitful means or a false promise to marry."
+      },
+      {
+        "q": "Which section covers gang rape?",
+        "a": "Section 70."
+      }
+    ]
+  },
+  {
+    "note": "sexual-offences/identity-and-other-offences",
+    "cards": [
+      {
+        "q": "Which section forbids disclosure of the identity of the victim?",
+        "a": "Section 72."
+      },
+      {
+        "q": "Which section covers voyeurism?",
+        "a": "Section 77."
+      },
+      {
+        "q": "Which section covers stalking?",
+        "a": "Section 78."
+      },
+      {
+        "q": "May a judgment of the Supreme Court be published?",
+        "a": "Yes. It is excluded from the bar in Section 73."
+      }
+    ]
+  },
+  {
+    "note": "sexual-offences/medical-examination",
+    "cards": [
+      {
+        "q": "Which section of the BNSS governs examination of the survivor?",
+        "a": "Section 184."
+      },
+      {
+        "q": "Within what time must the survivor be sent to a doctor?",
+        "a": "Twenty-four hours of the information being received."
+      },
+      {
+        "q": "What did the Supreme Court hold about the two-finger test in 2022?",
+        "a": "Any person who conducts it is guilty of misconduct."
+      },
+      {
+        "q": "How are swabs treated before packing?",
+        "a": "They are air-dried."
+      }
+    ]
+  },
+  {
+    "note": "sexual-offences/marriage-miscarriage-and-children",
+    "cards": [
+      {
+        "q": "Which section of the BNS covers dowry death?",
+        "a": "Section 80."
+      },
+      {
+        "q": "Within how many years of marriage must a dowry death occur?",
+        "a": "Seven."
+      },
+      {
+        "q": "Which section covers cruelty by the husband or his relative?",
+        "a": "Section 85, with cruelty defined in Section 86."
+      },
+      {
+        "q": "Which section covers concealment of birth?",
+        "a": "Section 94."
+      }
+    ]
   }
 ]

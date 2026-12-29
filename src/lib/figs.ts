@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/', trk = 'footprints-and-tracks/', pho = 'forensic-photography/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/', trk = 'footprints-and-tracks/', pho = 'forensic-photography/', pme = 'post-mortem-examination/', sxo = 'sexual-offences/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -219,4 +219,22 @@ export const FIGS: Fig[] = [
   { id: 'ph-aerial', note: `${pho}aerial-photography`, after: 'classified-by-the-camera-axis', title: 'Tilt the camera from the air', text: 'Find the angle at which the horizon appears.' },
   { id: 'ph-relief', note: `${pho}photogrammetry`, after: 'relief-displacement', title: 'Measure a chimney from the air', text: 'Its top leans away from the centre of the photograph.' },
   { id: 'ph-proof', note: `${pho}digital-photographs-as-evidence`, after: 'detecting-manipulation', title: 'Does the conclusion follow?', text: 'Eight findings, as they might be put in a report.' },
+  { id: 'pm-kind', note: `${pme}what-is-an-autopsy`, after: 'two-kinds-of-autopsy', title: 'Clinical or medico-legal?', text: 'Decide which kind of autopsy each statement describes.' },
+  { id: 'pm-rule', note: `${pme}rules-and-authorisation`, after: 'the-rule-on-daylight', title: 'May the examination begin?', text: 'You are the doctor at the mortuary. Decide on each request.' },
+  { id: 'pm-look', note: `${pme}external-examination`, after: 'injuries', title: 'Where would you look?', text: 'Read the question, then select the part of the body that answers it.' },
+  { id: 'pm-cut', note: `${pme}incisions-and-cavities`, after: 'the-three-incisions', title: 'Choose the incision', text: 'Draw each incision and see how much of the neck it opens.' },
+  { id: 'pm-out', note: `${pme}methods-of-removing-organs`, after: 'the-four-methods', title: 'What comes out together?', text: 'Choose a method. Organs of one colour are removed as one piece.' },
+  { id: 'pm-jar', note: `${pme}samples-and-preservatives`, after: 'packing', title: 'Prepare the bottle', text: 'Choose the case, the preservative and the level, then seal the bottle.' },
+  { id: 'pm-report', note: `${pme}report-and-negative-autopsy`, after: 'obscure-autopsy', title: 'Fact, opinion or neither?', text: 'Place each sentence in the part of the report where it belongs.' },
+  { id: 'pm-weeks', note: `${pme}fetal-autopsy`, after: 'method-according-to-age', title: 'Which method at this age?', text: 'Move through the weeks of pregnancy.' },
+  { id: 'pm-dig', note: `${pme}exhumation`, after: 'procedure', title: 'Conduct the exhumation', text: 'Select the steps in the order in which they are taken.' },
+  { id: 'pm-pump', note: `${pme}chemistry-after-death`, after: 'why-the-fluids-change', title: 'When the pump stops', text: 'Move from life into the hours after death, and watch the ions.' },
+  { id: 'pm-eye', note: `${pme}vitreous-humour`, after: 'potassium-and-time', title: 'Two equations, one reading', text: 'Set the potassium. Both equations are applied to the same figure.' },
+  { id: 'pm-pattern', note: `${pme}vitreous-humour`, after: 'patterns-that-point-to-a-cause', title: 'Name the pattern', text: 'Read the laboratory result for the vitreous humour.' },
+  { id: 'pm-peak', note: `${pme}other-fluids-and-enzymes`, after: 'enzymes-after-death', title: 'Which enzyme is at its peak?', text: 'Move through the first five days.' },
+  { id: 'so-word', note: `${sxo}rape-and-consent`, after: 'consent', title: 'Is this consent in law?', text: 'Apply the definition in Section 63.' },
+  { id: 'so-section', note: `${sxo}punishments`, after: 'the-scale', title: 'Find the section', text: 'Match each description to its section.' },
+  { id: 'so-name', note: `${sxo}identity-and-other-offences`, after: 'in-the-laboratory', title: 'May this be published?', text: 'Consider whether the identity of the victim could become known.' },
+  { id: 'so-exam', note: `${sxo}medical-examination`, after: 'interpreting-the-findings', title: 'Proper or improper?', text: 'Judge each act of the examining doctor.' },
+  { id: 'so-years', note: `${sxo}marriage-miscarriage-and-children`, after: 'dowry-death-section-80', title: 'Does Section 80 apply?', text: 'Set the facts. All four elements are required.' },
 ];

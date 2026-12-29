@@ -188,3 +188,16 @@ html[data-theme='dark']:has([data-world='film']) { --field: #a7a8a4; --field-ink
 .filmart .rim, .contact .bar .rim { fill: #0d0d0d; } :is(.filmart, .contact .bar) .b0 { fill: #2b2b2b; } :is(.filmart, .contact .bar) .b1 { fill: #3a3a39; } :is(.filmart, .contact .bar) .b2 { fill: #1f1f1f; } :is(.filmart, .contact .bar) path { stroke: #0d0d0d; stroke-width: 2.5; } :is(.filmart, .contact .bar) .hole { fill: #f6f6f2; }
 .title-art.filmart { left: auto; right: 3%; top: 8%; bottom: auto; width: auto; height: 84%; } .title[data-world='film'] :is(h1, .lede, .meta) { max-width: 36rem; } .title[data-world='film'] h1 { font-size: clamp(2.1rem, 4.7vw, 4rem); hyphens: none; overflow-wrap: normal; }
 @media (max-width: 68rem) { .title-art.filmart { top: auto; bottom: 1.2rem; right: 1.2rem; height: 5.2rem; width: 5.2rem; } }
+
+/* Post-mortem examination: sea-green tile, steel and amber fluid */
+html:has([data-world='jars']) { --field: #8ecfc0; --field-ink: #062c27; --field-2: #062c27; --bg: #f3faf7; --ink: #0c2622; --accent: #0b6657; --soft: #d3ebe4; --title-width: 88%; --title-weight: 720; }
+html[data-theme='dark']:has([data-world='jars']) { --field: #8ecfc0; --field-ink: #062c27; --field-2: #041512; --bg: #0b1715; --sheet: #142421; --ink: #e2f2ee; --accent: #7fd8c5; --soft: #1b302c; }
+.title-art.jarart { left: auto; right: 5%; top: 7%; bottom: auto; width: auto; height: 86%; } .jarart .lq { fill: #d98a1c; opacity: 0.75; } .jarart .gl { fill: none; stroke: #062c27; stroke-width: 5; } .jarart .ld { fill: #062c27; } .jarart .lb { fill: #fffdf4; } .jarart text { fill: #062c27; font-weight: 700; } .jarart .s { font-size: 17px; } .jarart .n { font-size: 36px; }
+.title[data-world='jars'] :is(h1, .lede, .meta) { max-width: 38rem; } .title[data-world='jars'] h1 { hyphens: none; overflow-wrap: normal; }
+@media (max-width: 68rem) { .title-art.jarart { top: auto; bottom: 1.1rem; right: 1.2rem; height: 6.4rem; } }
+@media (max-width: 50rem) { .title[data-world='jars']:has(.title-art), .title[data-world='film']:has(.title-art) { padding-bottom: 7.6rem; } .title[data-world='gazette']:has(.title-art) { padding-bottom: 2rem; } }
+/* Sexual offences: the printed statute */
+html:has([data-world='gazette']) { --field: #e9e4d6; --field-ink: #1a1c2b; --field-2: #1a1c2b; --bg: #fbfaf6; --ink: #1a1c2b; --accent: #26356e; --soft: #e6e2d5; --title-width: 96%; --title-weight: 640; }
+html[data-theme='dark']:has([data-world='gazette']) { --field: #e9e4d6; --field-ink: #1a1c2b; --field-2: #0d0f19; --bg: #12131c; --sheet: #1d1f2b; --ink: #ecebe4; --accent: #aab9f5; --soft: #272a39; }
+.title-art.gazart { left: auto; right: 4%; top: auto; bottom: 0.4rem; width: auto; height: auto; margin: 0; font-size: clamp(5rem, 13vw, 12rem); font-weight: 300; line-height: 1; letter-spacing: -0.03em; color: #26356e; opacity: 0.2; font-variant-numeric: lining-nums; } .title[data-world='gazette'] :is(h1, .lede, .meta) { max-width: 38rem; } .title[data-world='gazette'] h1 { font-size: clamp(2.2rem, 4.8vw, 4rem); hyphens: none; }
+@media (max-width: 68rem) { .title-art.gazart { display: none; } }

@@ -1,0 +1,9 @@
+---
+/** Sexual offences: a page of the statute book, with the section numbers and marginal notes in the margin. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props;
+const S: Record<string, [string, string]> = { 'rape-and-consent': ['63', 'BNS'], punishments: ['64–71', 'BNS'], 'identity-and-other-offences': ['72–79', 'BNS'], 'medical-examination': ['184, 52', 'BNSS'], 'marriage-miscarriage-and-children': ['80–99', 'BNS'] };
+---
+<div class="gaz not-content"><p class="run"><span>Chapter V</span><span>Of offences against woman and child</span><span>Act 45 of 2023</span></p>
+  <ol>{notes.map((n: any) => { const [a, b] = S[n.id.split('/').pop()] ?? ['', '']; return <li><a href={`${base}${n.id}/`} data-note={n.id}><b>{a}</b><span class="act">{b}</span><strong>{n.title}</strong><span class="tx">{n.text}</span></a></li>; })}</ol>
+</div>

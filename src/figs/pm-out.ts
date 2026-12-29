@@ -1,0 +1,16 @@
+import { h, pick, say, svg } from '../lib/ui';
+// Name, path, and the block to which the Ghon method assigns it.
+const O: [string, string, number][] = [
+  ['Larynx and trachea', 'M190 30h20v14h-3v46l16 22-8 6-15-20-15 20-8-6 16-22V44h-3z', 0], ['Right lung', 'M172 98C140 96 118 140 116 196C116 214 130 218 150 212C172 206 178 190 178 160Z', 0], ['Left lung', 'M228 98C260 96 282 140 284 196C284 214 270 218 256 212C246 200 232 190 224 170Z', 0], ['Heart', 'M196 150C214 138 240 152 242 176C242 200 220 214 208 216C192 206 180 172 196 150Z', 0],
+  ['Liver', 'M118 232C150 222 210 224 232 236C222 262 190 280 150 286C124 288 112 262 118 232Z', 1], ['Stomach', 'M226 226C250 220 274 236 270 266C266 292 236 300 214 292C232 280 238 262 226 226Z', 1], ['Spleen', 'M280 232C296 232 300 256 290 270C280 268 276 248 280 232Z', 1], ['Pancreas', 'M176 300C200 290 240 296 268 282C266 298 230 312 180 312Z', 1],
+  ['Intestines', 'M150 330C150 318 250 318 252 330V396C250 414 216 408 204 420C190 410 152 412 150 396ZM166 340q12 14 24 0t24 0t24 0M166 362q12 14 24 0t24 0t24 0M166 384q12 14 24 0t24 0t24 0', 2],
+  ['Right kidney', 'M124 306C110 306 106 344 122 350C136 350 130 336 136 328C138 314 134 306 124 306Z', 3], ['Left kidney', 'M280 306C294 306 298 344 282 350C268 350 274 336 268 328C266 314 270 306 280 306Z', 3], ['Bladder', 'M186 432C186 422 218 422 218 432C222 452 210 462 202 462C194 462 182 452 186 432Z', 3],
+];
+const SHIFT = [[0, -26], [-24, 4], [0, 18], [0, 44]];
+const M: Record<string, [string, string, string]> = { v: ['Twelve pieces', 'Organs are taken out one at a time and examined. The links between them are cut.', 'Virchow'], r: ['Nothing is taken out whole', 'Each organ is opened where it lies. Little is removed, and infected tissue is handled least.', 'Rokitansky'], g: ['Four blocks', 'Neck and chest, upper abdomen, intestines, and the urogenital organs. Each system stays whole.', 'Ghon'], l: ['One mass', 'Everything from the tongue to the bladder comes out together, and is separated on the table.', 'Letulle'] };
+export default (el: HTMLElement) => {
+  const art = svg('60 0 280 520', 'The organs of the chest and abdomen, coloured by the piece in which they are removed', `<g>${O.map(([n, d], i) => `<path class="organ" data-i="${i}" d="${d}"><title>${n}</title></path>`).join('')}</g>`, 'bodymap organs');
+  const q = h('p', { class: 'big' }), s = say(), p = pick('Method', [['v', 'Virchow'], ['r', 'Rokitansky'], ['g', 'Ghon'], ['l', 'Letulle']], 'g', () => draw());
+  const draw = () => { const k = p.v; art.querySelectorAll<SVGElement>('.organ').forEach((e) => { const i = +e.dataset.i!, b = O[i][2], t = k === 'g' ? SHIFT[b] : k === 'v' ? [Math.round(Math.cos(i * 2.4) * 17), Math.round((i - 5) * 6)] : k === 'l' ? [0, 26] : [0, 0]; e.dataset.b = k === 'g' ? String(b) : k === 'v' ? String(i % 5) : k === 'l' ? '1' : 'in'; e.style.transform = `translate(${t[0]}px, ${t[1]}px)`; }); q.textContent = `${M[k][2]}: ${M[k][0].charAt(0).toLowerCase()}${M[k][0].slice(1)}`; s.textContent = M[k][1]; };
+  el.append(h('div', { class: 'two fig-body' }, art, h('div', { class: 'side' }, p.el, q, s, h('p', { class: 'note' }, 'The drawing is a simple diagram. The colours show the grouping only.')))); draw();
+};

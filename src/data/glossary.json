@@ -345,6 +345,11 @@
     "note": "police-science/qualities-of-an-investigator"
   },
   {
+    "term": "Consent (sexual offences)",
+    "text": "An unequivocal voluntary agreement, communicated by the woman, to the specific sexual act.",
+    "note": "sexual-offences/rape-and-consent"
+  },
+  {
     "term": "Contact pallor",
     "text": "Pale areas in staining where the body pressed against a surface.",
     "note": "forensic-medicine/livor-mortis"
@@ -460,6 +465,11 @@
     "note": "mass-spectrometry/apci-appi-and-thermospray"
   },
   {
+    "term": "Dowry death",
+    "text": "The unnatural death of a woman within seven years of marriage after cruelty connected with dowry. Section 80 BNS.",
+    "note": "sexual-offences/marriage-miscarriage-and-children"
+  },
+  {
     "term": "Dry-labbing",
     "text": "Reporting the result of a test that was never carried out.",
     "note": "introduction-to-forensic-science/ethics-and-responsibilities"
@@ -525,6 +535,16 @@
     "note": "questioned-documents/typewritten-documents"
   },
   {
+    "term": "En bloc",
+    "text": "Removal of related organs together as one block, as in the Ghon method.",
+    "note": "post-mortem-examination/methods-of-removing-organs"
+  },
+  {
+    "term": "En masse",
+    "text": "Removal of all the organs in one mass, as in the Letulle method.",
+    "note": "post-mortem-examination/methods-of-removing-organs"
+  },
+  {
     "term": "Entry log",
     "text": "The list of every person who enters and leaves a protected scene.",
     "note": "crime-scene-investigation/protecting-the-scene"
@@ -548,6 +568,11 @@
     "term": "Exemplar",
     "text": "A writing or sample of known origin, used for comparison. Also called a standard.",
     "note": "questioned-documents/standards-and-specimens"
+  },
+  {
+    "term": "Exhumation",
+    "text": "The lawful digging out of a buried body for examination.",
+    "note": "post-mortem-examination/exhumation"
   },
   {
     "term": "EXIF",
@@ -720,9 +745,19 @@
     "note": "atomic-absorption-spectroscopy/graphite-furnace-hydride-and-cold-vapour"
   },
   {
+    "term": "Hydrostatic test",
+    "text": "An old and inconclusive test in which the lungs of a newborn are placed in water.",
+    "note": "post-mortem-examination/fetal-autopsy"
+  },
+  {
     "term": "Hyperfocal distance",
     "text": "The focusing distance at which everything from half that distance to infinity is acceptably sharp.",
     "note": "forensic-photography/depth-of-field"
+  },
+  {
+    "term": "Hypoxanthine",
+    "text": "A substance that rises steadily in the vitreous humour after death.",
+    "note": "post-mortem-examination/vitreous-humour"
   },
   {
     "term": "Incendiary fire",
@@ -788,6 +823,11 @@
     "term": "Laminated glass",
     "text": "Two sheets of glass bonded to a plastic film.",
     "note": "glass/types-of-glass"
+  },
+  {
+    "term": "Lanugo",
+    "text": "The fine hair that covers the body of a fetus.",
+    "note": "post-mortem-examination/fetal-autopsy"
   },
   {
     "term": "Latent image",
@@ -905,6 +945,11 @@
     "note": "police-science/witnesses-and-memory"
   },
   {
+    "term": "Modified Y incision",
+    "text": "An incision extended along the collar bones and up to the ears, which opens the neck widely.",
+    "note": "post-mortem-examination/incisions-and-cavities"
+  },
+  {
     "term": "Molecular death",
     "text": "Death of individual cells, about 2 to 3 hours after somatic death.",
     "note": "forensic-medicine/death"
@@ -950,6 +995,16 @@
     "note": "atomic-absorption-spectroscopy/flame-atomisation"
   },
   {
+    "term": "Necropsy",
+    "text": "The dissection of a dead body to learn the cause of death.",
+    "note": "post-mortem-examination/what-is-an-autopsy"
+  },
+  {
+    "term": "Negative autopsy",
+    "text": "An autopsy in which no cause of death is found after all examinations.",
+    "note": "post-mortem-examination/report-and-negative-autopsy"
+  },
+  {
     "term": "Ninhydrin",
     "text": "A reagent that turns purple with the amino acids of a print.",
     "note": "fingerprints/chemical-development"
@@ -978,6 +1033,11 @@
     "term": "Obliteration",
     "text": "The covering of writing so that it cannot be read.",
     "note": "questioned-documents/alterations-and-erasures"
+  },
+  {
+    "term": "Obscure autopsy",
+    "text": "An autopsy with findings too slight or indefinite to give a definite cause.",
+    "note": "post-mortem-examination/report-and-negative-autopsy"
   },
   {
     "term": "Oscillator strength",
@@ -1095,6 +1155,11 @@
     "note": "fingerprints/scope-of-fingerprint-science"
   },
   {
+    "term": "Post-mortem redistribution",
+    "text": "Movement of a drug after death from the organs into the blood, which alters its concentration.",
+    "note": "post-mortem-examination/samples-and-preservatives"
+  },
+  {
     "term": "Postmortem caloricity",
     "text": "A rise in body temperature for a while after death.",
     "note": "forensic-medicine/algor-mortis"
@@ -1113,6 +1178,11 @@
     "term": "Primary scene",
     "text": "The place where the offence itself was committed.",
     "note": "crime-scene-investigation/types-of-crime-scenes"
+  },
+  {
+    "term": "Prinsloo-Gordon artefact",
+    "text": "Haemorrhage in the neck produced during dissection, which imitates a bruise.",
+    "note": "post-mortem-examination/incisions-and-cavities"
   },
   {
     "term": "PRNU",
@@ -1153,6 +1223,11 @@
     "term": "Questioned document",
     "text": "A document whose origin, authorship, age or content is disputed.",
     "note": "questioned-documents/questioned-documents"
+  },
+  {
+    "term": "Quick with child",
+    "text": "The stage of pregnancy at which the mother feels the movements of the fetus.",
+    "note": "sexual-offences/marriage-miscarriage-and-children"
   },
   {
     "term": "Radial fracture",
@@ -1228,6 +1303,11 @@
     "term": "Relief displacement",
     "text": "The outward shift of the top of a tall object in an aerial photograph.",
     "note": "forensic-photography/photogrammetry"
+  },
+  {
+    "term": "Requisition",
+    "text": "The written request of the investigating officer for a post-mortem examination, also called the dead body challan.",
+    "note": "post-mortem-examination/rules-and-authorisation"
   },
   {
     "term": "Resonance line",
@@ -1395,6 +1475,11 @@
     "note": "forensic-medicine/death"
   },
   {
+    "term": "Synovial fluid",
+    "text": "The fluid that lubricates the joints.",
+    "note": "post-mortem-examination/other-fluids-and-enzymes"
+  },
+  {
     "term": "T-stop",
     "text": "The f-stop of a lens corrected for the light lost inside it.",
     "note": "forensic-photography/depth-of-field"
@@ -1418,6 +1503,16 @@
     "term": "Tempered glass",
     "text": "Safety glass with compressed surfaces, which breaks into dice.",
     "note": "glass/types-of-glass"
+  },
+  {
+    "term": "Tendon reaction",
+    "text": "Movement of the kneecap when the thigh muscle is struck soon after death; Zsako’s phenomenon.",
+    "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Thanatochemistry",
+    "text": "The study of chemical changes in the body fluids after death.",
+    "note": "post-mortem-examination/chemistry-after-death"
   },
   {
     "term": "Tilt-shift lens",
@@ -1460,6 +1555,11 @@
     "note": "forensic-photography/aerial-photography"
   },
   {
+    "term": "Troponin",
+    "text": "A muscle protein released when heart muscle dies.",
+    "note": "post-mortem-examination/other-fluids-and-enzymes"
+  },
+  {
     "term": "Tropylium ion",
     "text": "The stable ion C₇H₇⁺ at m/z 91, formed by toluene and many related compounds.",
     "note": "mass-spectrometry/reading-a-mass-spectrum"
@@ -1475,9 +1575,19 @@
     "note": "police-science/children-and-vulnerable-witnesses"
   },
   {
+    "term": "Two-finger test",
+    "text": "An unscientific examination that the Supreme Court has declared to be misconduct.",
+    "note": "sexual-offences/medical-examination"
+  },
+  {
     "term": "Vacuum metal deposition",
     "text": "Development of prints by thin layers of gold and zinc in a vacuum.",
     "note": "fingerprints/powders-and-superglue"
+  },
+  {
+    "term": "Vagal inhibition",
+    "text": "Sudden stoppage of the heart by reflex through the vagus nerve.",
+    "note": "post-mortem-examination/report-and-negative-autopsy"
   },
   {
     "term": "Vermilion",
@@ -1485,9 +1595,29 @@
     "note": "lip-prints/anatomy-of-the-lips"
   },
   {
+    "term": "Viability",
+    "text": "The capacity of a fetus to live apart from its mother.",
+    "note": "post-mortem-examination/fetal-autopsy"
+  },
+  {
+    "term": "Vibices",
+    "text": "Alternate dark and pale bands of post-mortem staining, often seen in stretched intestine.",
+    "note": "forensic-medicine/livor-mortis"
+  },
+  {
     "term": "Victimology",
     "text": "The study of victims of crime and their needs.",
     "note": "police-science/what-is-police-science"
+  },
+  {
+    "term": "Viscera",
+    "text": "The internal organs, and in practice the portions preserved for chemical analysis.",
+    "note": "post-mortem-examination/samples-and-preservatives"
+  },
+  {
+    "term": "Vitreous humour",
+    "text": "The gel that fills the eyeball behind the lens, used for post-mortem chemistry.",
+    "note": "post-mortem-examination/vitreous-humour"
   },
   {
     "term": "Void",
@@ -1498,6 +1628,11 @@
     "term": "Volar pads",
     "text": "Swellings on the fingertips of a foetus that influence the type of ridge pattern.",
     "note": "fingerprints/how-an-afis-works"
+  },
+  {
+    "term": "Voyeurism",
+    "text": "Watching or capturing the image of a woman in a private act, or disseminating it. Section 77 BNS.",
+    "note": "sexual-offences/identity-and-other-offences"
   },
   {
     "term": "VSC",

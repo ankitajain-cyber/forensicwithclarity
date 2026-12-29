@@ -133,5 +133,15 @@
     "name": "Forensic Psychology",
     "text": "Behaviour, mental state and the law.",
     "art": "print"
+  },
+  {
+    "name": "Post-mortem Examination",
+    "text": "The autopsy from order to report: rules, incisions, samples, exhumation, and the chemistry of the body after death.",
+    "art": "jars"
+  },
+  {
+    "name": "Sexual Offences",
+    "text": "The law under the Bharatiya Nyaya Sanhita, the rights of the survivor, and what a medical examination can and cannot show.",
+    "art": "gazette"
   }
 ]

@@ -13,6 +13,17 @@ In living muscle, myosin binds to actin to produce contraction, and **adenosine 
 
 Rigor begins when ATP falls to about 85% of its normal level and is complete at about 15%. The muscle thus passes through three states: **primary flaccidity, rigor mortis and secondary flaccidity**.
 
+### The muscle in the first two hours
+
+During primary flaccidity the muscle cells are still alive, although the person is dead. A sharp tap on the muscle of the thigh about 10 cm above the kneecap draws the kneecap upwards. This is the **tendon reaction**, or Zsako's phenomenon, and it is one of the supravital reactions.
+
+| Feature | Primary flaccidity | Secondary flaccidity |
+|---|---|---|
+| Onset | At once | After rigor passes off |
+| Molecular death | Has not yet occurred | Complete |
+| Response to a stimulus | Present | Absent |
+| Decomposition | Absent | Present |
+
 ## Duration
 
 For hot climates the **12–12–12 rule** is widely quoted. Rigor takes about 12 hours to develop, persists for about 12 hours and passes off over a further 12 hours.

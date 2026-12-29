@@ -1,0 +1,11 @@
+import { h, range, say, svg } from '../lib/ui';
+const X = (t: number) => 70 + t * 5.5, Y = (k: number) => 300 - (k - 4) * 11.6, st = (k: number) => 7.14 * k - 39.1, ma = (k: number) => 5.26 * k - 30.9;
+const T = 'M', seg = (f: (k: number) => number, k0: number) => `${T}${X(0)} ${Y(k0)}L${X(120)} ${Y(k0 + 120 * ((f(10) - f(9)) ** -1))}`;
+export default (el: HTMLElement) => {
+  const art = svg('0 0 760 370', 'Vitreous potassium against hours since death, for two equations', `<g class="grid">${[5, 10, 15, 20, 25].map((k) => `<path d="M70 ${Y(k)}H740"/><text x="58" y="${Y(k) + 6}" text-anchor="end">${k}</text>`).join('')}${[0, 24, 48, 72, 96, 120].map((t) => `<text x="${X(t)}" y="332" text-anchor="middle">${t}</text>`).join('')}</g><text x="740" y="360" text-anchor="end">hours since death</text><text x="70" y="26">potassium, mmol/L</text><path class="l" d="${seg(st, 39.1 / 7.14)}"/><path class="l two" d="${seg(ma, 30.9 / 5.26)}"/><rect class="band" data-band y="36" height="264"/><path data-read class="read"/><circle data-a r="7" class="dot"/><circle data-b r="7" class="dot"/><text x="${X(97)}" y="${Y(17.6)}">Sturner</text><text x="${X(67)}" y="${Y(20.6)}">Madea</text>`, 'chart');
+  const $ = (k: string) => art.querySelector(`[data-${k}]`)!, q = h('p', { class: 'big', role: 'status' }), s = say();
+  const k = range('Potassium in the vitreous humour', 6, 20, 0.1, 9, (v) => `${v.toFixed(1)} mmol/L`, () => draw());
+  const draw = () => { const a = Math.max(0, st(k.v)), b = Math.max(0, ma(k.v)); $('read').setAttribute('d', `M70 ${Y(k.v)}H740`); ([['a', a], ['b', b]] as const).forEach(([n, v]) => { $(n).setAttribute('cx', String(X(v))); $(n).setAttribute('cy', String(Y(k.v))); }); $('band').setAttribute('x', String(X(b))); $('band').setAttribute('width', String(Math.max(2, X(a) - X(b))));
+    q.textContent = `${Math.round(b)} hours or ${Math.round(a)} hours`; s.textContent = `Madea: 5.26 × ${k.v.toFixed(1)} − 30.9 = ${b.toFixed(1)} h. Sturner: 7.14 × ${k.v.toFixed(1)} − 39.1 = ${a.toFixed(1)} h. The two differ by ${Math.round(a - b)} hours${a > 100 ? ', and beyond about 100 hours the straight line should not be relied on' : ''}.`; };
+  el.append(k.el, art, q, s, h('p', { class: 'note' }, 'Neither equation allows for temperature. Warm surroundings raise the potassium faster, and lead to an overestimate.')); draw();
+};

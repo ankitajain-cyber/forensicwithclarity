@@ -24,6 +24,9 @@ The police inquest is held under **Section 194 BNSS** (formerly Section 174 CrPC
 2. The officer proceeds to the scene and holds the inquest in the presence of two or more respectable inhabitants of the locality.
 3. The apparent cause of death is recorded in an inquest report.
 4. Where there is suspicion or doubt, the body is sent for postmortem examination with a copy of the report. In the absence of suspicion, it may be handed over to the relatives.
+5. The report is signed by the officer and the witnesses, and is forwarded to the District Magistrate or the Sub-divisional Magistrate within **twenty-four hours**.
+
+The deaths covered are suicide, killing by another person, by an animal, by machinery or by an accident, and death in circumstances that raise a reasonable suspicion of an offence. A death within **seven years of marriage** receives special treatment under sub-section (3), which is set out in the note on [rules and authorisation](../../post-mortem-examination/rules-and-authorisation/).
 
 ### Magistrate's inquest
 
@@ -35,7 +38,15 @@ The Magistrate's inquest is held under **Section 196 BNSS** (formerly Section 17
 - death in a psychiatric hospital
 - exhumation
 
-The Act determines which class of Magistrate is competent in each situation, so the current text of the section should be consulted.
+The class of Magistrate depends on the situation.
+
+| Situation | Inquiry held by |
+|---|---|
+| Suicide or suspicious death of a woman within seven years of marriage | The nearest Magistrate empowered to hold inquests, ordinarily an **Executive Magistrate** |
+| Death, disappearance or rape **in custody** | A **Judicial Magistrate**, in addition to the police investigation |
+| Any other case under Section 194(1) | Any Magistrate so empowered, instead of or in addition to the police |
+
+In a custody case the body is sent for examination within twenty-four hours of the death. The Magistrate informs the relatives and allows them to be present, and may order a buried body to be disinterred.
 
 ### Coroner's inquest
 
