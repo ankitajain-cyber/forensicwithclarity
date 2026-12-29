@@ -69,6 +69,7 @@ html .sl-container { max-width: 68rem; margin-inline: auto; } .main-pane main { 
 .title h1 { margin: 0; color: inherit; font-size: clamp(2.35rem, 6.6vw, 5rem); line-height: 0.98; max-width: 16ch; }
 .title .lede { margin: 1rem 0 0; font-size: 1.22rem; line-height: 1.45; max-width: 40rem; color: inherit; }
 .title .crumb { margin: 0 0 1rem; font-weight: 620; } .title .crumb a, .title .meta a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.25em; }
+.title.low { padding-block: clamp(1rem, 2.6vw, 1.7rem); } .title.low h1 { font-size: clamp(1.9rem, 3.6vw, 2.9rem); } .title.low .lede { margin-top: 0.4rem; font-size: 1.1rem; } .title.low .crumb { margin-bottom: 0.4rem; } .title.low .fwc-tools { margin-top: 0.3rem; } .content-panel:has(.low) + .content-panel { padding-top: 1.2rem; }
 .title .meta { margin: 1.4rem 0 0; font-size: 1rem; }
 .title-art { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; display: block; }
 [data-world='cctv'] .title { text-shadow: 0 0 14px #000, 0 1px 3px #000; }

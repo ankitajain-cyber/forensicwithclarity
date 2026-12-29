@@ -60,12 +60,6 @@
 .sl-markdown-content .fwc-lab { margin-inline: calc(50% - 50vw); }
 
 /* ---------- Lab ---------- */
-.fwc-tiles { display: flex; min-height: 25rem; } .fwc-tiles a { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 0.5rem; padding: 0 1.3rem 1.5rem; color: #0d1c24; text-decoration: none; background: #8fccc3; transition: flex-grow 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); overflow: hidden; }
-.fwc-tiles a:nth-child(1) { background: #e9e4f2; } .fwc-tiles a:nth-child(2) { background: #f7b9ae; } .fwc-tiles a:nth-child(3) { background: #9bd3c4; } .fwc-tiles a:nth-child(4) { background: #ffcd1a; } .fwc-tiles a:nth-child(5) { background: #12303f; color: #eef6f7; } .fwc-tiles a:is(:hover, :focus-visible) { flex-grow: 1.7; }
-.fwc-tiles .art { height: 14rem; margin-inline: -1.3rem; display: grid; place-items: center; overflow: hidden; } .fwc-tiles .art img { height: 19rem; width: auto; mix-blend-mode: multiply; } .fwc-tiles .art svg { width: 15rem; } .fwc-tiles .code { font: 700 1.6rem/1.5 ui-monospace, monospace; white-space: nowrap; } .fwc-tiles mark { background: var(--mark); color: #14110a; }
-.fwc-tiles strong { font-size: 1.6rem; font-weight: 740; font-stretch: 100%; line-height: 1.05; } .fwc-tiles span:not(.art) { line-height: 1.4; } .fwc-tiles em { margin-top: auto; font-style: normal; font-weight: 700; text-decoration: underline 2px; text-underline-offset: 0.25em; }
-@media (max-width: 62rem) { .fwc-tiles { flex-direction: column; min-height: 0; } .fwc-tiles a { display: grid; grid-template-columns: 6.6rem 1fr; gap: 0.3rem 1rem; padding: 1.1rem var(--sl-content-pad-x) 1.1rem 0; } .fwc-tiles .art { grid-row: 1 / 4; height: auto; min-height: 7rem; margin: -1.1rem 0; } .fwc-tiles .art img { height: 9rem; } .fwc-tiles .art svg { width: 7rem; } .fwc-tiles .code { font-size: 0.9rem; } }
-.sl-markdown-content .fwc-tiles { margin-inline: calc(50% - 50vw); }
 
 .fwc-bench { background: #12303f; color: #eef6f7; display: grid; gap: 0; margin-block: 0 2.4rem; scroll-margin-top: 5rem; } .fwc-bench > .side { padding: clamp(1.2rem, 3vw, 2.2rem); }
 @media (min-width: 52rem) { .fwc-bench:not(.wide) { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); } }
@@ -109,7 +103,6 @@
 .sl-markdown-content .world :is(h1, h2) a, .sl-markdown-content .world a { color: inherit; } .sl-markdown-content .world :is(h1, h2) a:not(:hover) { text-decoration: none; }
 .home .band + .band { padding-top: 0; } .sl-markdown-content .home .fwc-daily { padding-inline: var(--sl-content-pad-x); }
 .fwc-exam > p, .fwc-exam dl + * { margin-top: 0.9rem; }
-@media (max-width: 62rem) { .fwc-tiles a { flex: none; } }
 .wall small { grid-column: 1 / -1; padding: 0 0.95rem 1rem; font-size: 1.12rem; line-height: 1.4; max-width: 34rem; margin-top: -0.3rem; }
 .wall .big { font-size: 1rem; }
 .sl-markdown-content > .world:first-child, .sl-markdown-content .world { margin-top: 0; }
