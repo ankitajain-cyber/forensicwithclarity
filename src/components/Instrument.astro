@@ -1,0 +1,23 @@
+---
+/** The door to one instrument: a picture taken through it, the case in short, and the button that opens the bench. */
+import { base } from '../lib/notes';
+const { id, go, small } = Astro.props;
+---
+<section class="inst not-content" data-inst={id} data-base={base}>
+  <img src={`${base}lab/${id}.webp`} width="1600" height="900" alt="" />
+  <div><p class="lead"><slot /></p><button type="button" class="fwc-btn gold" data-go>{go}</button><p class="small">{small}</p><p class="small" role="status" data-err hidden></p></div>
+</section>
+<script>
+  const root = document.querySelector<HTMLElement>('[data-inst]')!, go = root.querySelector<HTMLButtonElement>('[data-go]')!, err = root.querySelector<HTMLElement>('[data-err]')!, name = go.textContent!;
+  const OPEN: Record<string, () => Promise<{ open: (b: string) => Promise<unknown> }>> = { 'comparison-microscope': () => import('../instruments/bullet'), 'document-bench': () => import('../instruments/sheet'), 'hot-stage': () => import('../instruments/stage') };
+  go.addEventListener('click', async () => {
+    go.disabled = true; go.textContent = 'Setting up'; err.hidden = true; await new Promise((r) => setTimeout(r, 30));
+    try { const c = document.createElement('canvas'); if (!c.getContext('webgl2')) throw new Error('gl'); const x = await (await OPEN[root.dataset.inst!]()).open(root.dataset.base!); (root as HTMLElement & { bench?: unknown }).bench = x; }
+    catch (e) { document.querySelector<HTMLElement>('.ix')?.remove(); document.documentElement.classList.remove('ix-on'); err.hidden = false; err.textContent = (e as Error).message === 'gl' ? 'This browser cannot draw the instrument. Try a recent version of Chrome, Edge, Safari or Firefox.' : 'The bench did not load. Check the connection and try again.'; if ((e as Error).message !== 'gl') console.error(e); }
+    go.disabled = false; go.textContent = name;
+  });
+</script>
+<style>
+  .inst { display: grid; background: #0b0c0d; margin-bottom: 2.4rem; } .inst > * { grid-area: 1 / 1; } .inst img { width: 100%; height: 100%; min-height: 32rem; max-height: 78vh; object-fit: cover; display: block; }
+  .inst > div { align-self: end; justify-self: start; margin: clamp(0.8rem, 3vw, 2.2rem); max-width: 28rem; padding: 1.2rem 1.3rem; background: #f7f5ec; color: #14110a; } .inst p { margin: 0; } .inst .lead { font-size: 1.28rem; line-height: 1.38; font-weight: 540; margin-bottom: 0.9rem; } .inst .small { margin-top: 0.7rem; font-size: 0.97rem; } .inst .fwc-btn:hover { background: #14110a; color: #fff; }
+</style>

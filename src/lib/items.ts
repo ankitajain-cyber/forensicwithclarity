@@ -1,4 +1,4 @@
-import { BENCHES } from './benches';
+import { BENCHES, INSTRUMENTS } from './benches';
 import { getNews } from './news';
 import { exams } from './exams';
 import jobs from '../data/jobs.json';
@@ -17,7 +17,7 @@ export async function getItems(): Promise<Item[]> {
   const notes = (await getSubjects()).flatMap((s) => s.notes.map((n) => ({ type: 'note', title: n.title, text: n.text ?? '', url: `${base}${n.id}/`, topics: n.topics.length ? n.topics : [...new Set([...(s.slug === 'forensic-medicine' ? ['medicine'] : s.slug === 'forensic-biology' ? ['dna'] : []), ...topicsOf(`${n.title} ${n.text}`)])] })));
   return [
     ...notes,
-    ...BENCHES.map((b) => ({ type: 'lab', title: b.name, text: b.text, url: `${base}lab/${b.id}/`, topics: b.topics })),
+    ...[...INSTRUMENTS, ...BENCHES].map((b) => ({ type: 'lab', title: b.name, text: b.text, url: `${base}lab/${b.id}/`, topics: b.topics })),
     ...cases.map((c) => ({ type: 'case', title: c.title, text: c.hook, url: `${base}cases/${c.slug}/`, topics: topicsOf(`${c.title} ${c.hook} ${c.steps.map((s) => s.clue + s.why).join(' ')}`) })),
     ...files.map((c) => ({ type: 'case', title: c.title, text: `${c.skills}. ${c.level}. ${c.hook}`, url: `${base}cases/${c.slug}/`, topics: c.topics?.length ? c.topics : topicsOf(`${c.title} ${c.skills} ${c.scenario}`) })),
     ...exams.map((e) => ({ type: 'exam', title: e.name, text: e.status, url: `${base}exams/#${e.id}`, topics: [] })),

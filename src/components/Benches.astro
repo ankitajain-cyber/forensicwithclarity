@@ -1,11 +1,18 @@
 ---
-import { BENCHES } from '../lib/benches';
+import { BENCHES, INSTRUMENTS } from '../lib/benches';
 import { base } from '../lib/notes';
 ---
 <a class="sceneCard not-content" href={`${base}lab/crime-scene/`} data-bench="crime-scene">
   <img src={`${base}scene/poster.webp`} width="1600" height="900" alt="" loading="lazy" />
   <span><strong>Work a crime scene</strong><span>Walk through a flat at night as the scene officer. Search it, record it, pack and seal what you find, then answer for it in court.</span><em>Open</em></span>
 </a>
+<section class="labs not-content" aria-labelledby="labs-h">
+  <header><h2 id="labs-h">Then go to the laboratory</h2><p>The packets have been opened, and the instrument is yours. Examine, sign an opinion, and answer for it in court.</p></header>
+  {INSTRUMENTS.map((b) => (
+    <a href={`${base}lab/${b.id}/`} data-bench={b.id} class={b.id}><img src={`${base}lab/${b.id}.webp`} width="1600" height="900" alt="" loading="lazy" /><span><strong>{b.name}</strong><span>{b.text}</span><em>Open</em></span></a>
+  ))}
+</section>
+<h2 class="short">Short exercises</h2>
 <div class="fwc-tiles not-content">
   {BENCHES.map((b) => (
     <a href={`${base}lab/${b.id}/`} data-bench={b.id}>
@@ -25,6 +32,14 @@ import { base } from '../lib/notes';
   const d = load<Record<string, 1>>('fwc-bench', {}); document.querySelectorAll<HTMLElement>('[data-bench]').forEach((a) => { if (d[a.dataset.bench!]) a.querySelector('em')!.textContent = 'Open again'; });
 </script>
 <style>
+  .labs { margin: 0 calc(50% - 50vw) 2.8rem; background: #050506; color: #f4f1e8; display: grid; gap: 4px; } .labs header { padding: clamp(1.8rem, 5vw, 3.4rem) var(--sl-content-pad-x) 1.2rem; } .labs h2 { margin: 0 0 0.5rem; color: inherit; font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.02; } .labs p { margin: 0; font-size: 1.15rem; max-width: 40rem; }
+  .labs a { display: grid; color: inherit; text-decoration: none; position: relative; overflow: hidden; } .labs a > * { grid-area: 1 / 1; } .labs img { width: 100%; height: clamp(19rem, 34vw, 29rem); object-fit: cover; display: block; transition: scale 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); } .labs a:hover img { scale: 1.035; }
+  .labs a > span { align-self: end; justify-self: start; display: grid; gap: 0.2rem; padding: 0.8rem 1.1rem 0.9rem; max-width: 24rem; line-height: 1.38; background: #17191b; color: #f2f1ec; position: relative; } .labs .document-bench > span { background: #d5dad7; color: #14191a; } .labs .hot-stage > span { background: #241a0d; color: #f7ead0; } .labs strong { font-size: 1.55rem; line-height: 1.1; color: inherit; } .labs em { font-style: normal; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+  .labs a:is(:hover, :focus-visible) > span { background: #ffcd1a; color: #14110a; } .labs a:focus-visible { outline: 4px solid #4da3ff; outline-offset: -4px; }
+  @media (min-width: 56rem) { .labs { grid-template-columns: 1fr 1fr; } .labs header, .labs .document-bench { grid-column: 1 / -1; } .labs .document-bench img { height: clamp(24rem, 40vw, 36rem); } }
+  @media (max-width: 40rem) { .labs a > span { max-width: none; width: 100%; } .labs a > * { grid-area: auto; } .labs img { height: 58vw; } }
+  @media (prefers-reduced-motion: reduce) { .labs img { transition: none; } }
+  .short { margin: 0 0 1rem; }
   .sceneCard { display: grid; position: relative; margin-bottom: 1.4rem; background: #0d0f10; color: #f7f5ec; text-decoration: none; overflow: hidden; }
   .sceneCard > * { grid-area: 1 / 1; }
   .sceneCard img { width: 100%; height: clamp(21rem, 44vw, 30rem); object-fit: cover; object-position: 50% 60%; display: block; }
