@@ -1,5 +1,10 @@
 [
   {
+    "term": "ABFO No. 2 scale",
+    "text": "A rigid L-shaped scale with three circles, used to photograph injuries and small evidence.",
+    "note": "forensic-photography/photography-kit"
+  },
+  {
     "term": "Ablation",
     "text": "Removal of material from a surface by a laser pulse.",
     "note": "mass-spectrometry/maldi"
@@ -85,6 +90,11 @@
     "note": "introduction-to-forensic-science/branches-of-forensic-science"
   },
   {
+    "term": "Antihalation backing",
+    "text": "A dyed layer on film that absorbs light and prevents a glow around bright objects.",
+    "note": "forensic-photography/film-and-sensors"
+  },
+  {
     "term": "Arcade",
     "text": "An arched connecting stroke, closed at the top.",
     "note": "questioned-documents/characteristics-of-handwriting"
@@ -130,6 +140,11 @@
     "note": "questioned-documents/computer-printed-documents"
   },
   {
+    "term": "Barrier filter",
+    "text": "A filter that stops the exciting light and passes the fluorescence.",
+    "note": "forensic-photography/filters"
+  },
+  {
     "term": "Base peak",
     "text": "The tallest peak in a mass spectrum, given the value 100%.",
     "note": "mass-spectrometry/reading-a-mass-spectrum"
@@ -155,6 +170,11 @@
     "note": "fingerprints/patterns-and-ridge-characteristics"
   },
   {
+    "term": "Bit depth",
+    "text": "The number of bits that record the tone of each pixel.",
+    "note": "forensic-photography/film-and-sensors"
+  },
+  {
     "term": "Blanching",
     "text": "Fading of staining when pressed, seen before livor is fixed.",
     "note": "forensic-medicine/livor-mortis"
@@ -178,6 +198,11 @@
     "term": "Cadaveric spasm",
     "text": "Muscles that stay contracted from the moment of death, with no loose stage first.",
     "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Camera obscura",
+    "text": "A dark box or room in which light from a small hole forms an inverted image.",
+    "note": "forensic-photography/what-is-forensic-photography"
   },
   {
     "term": "Candidate list",
@@ -233,6 +258,11 @@
     "term": "Chopper",
     "text": "A rotating shutter that breaks the light of the lamp into pulses.",
     "note": "atomic-absorption-spectroscopy/instrument-and-chopper"
+  },
+  {
+    "term": "Circle of confusion",
+    "text": "The largest disc in an image that the eye still accepts as a point.",
+    "note": "forensic-photography/depth-of-field"
   },
   {
     "term": "Circle reading",
@@ -500,6 +530,11 @@
     "note": "crime-scene-investigation/protecting-the-scene"
   },
   {
+    "term": "Error level analysis (ELA)",
+    "text": "A screening test that compares a picture with a copy saved again as JPEG.",
+    "note": "forensic-photography/digital-photographs-as-evidence"
+  },
+  {
     "term": "ESDA",
     "text": "Electrostatic Detection Apparatus, which reveals indented writing with charge and toner.",
     "note": "questioned-documents/indented-and-secret-writing"
@@ -513,6 +548,11 @@
     "term": "Exemplar",
     "text": "A writing or sample of known origin, used for comparison. Also called a standard.",
     "note": "questioned-documents/standards-and-specimens"
+  },
+  {
+    "term": "EXIF",
+    "text": "The metadata that a camera writes inside a picture file.",
+    "note": "forensic-photography/digital-photographs-as-evidence"
   },
   {
     "term": "Expert witness",
@@ -535,6 +575,11 @@
     "note": "forensic-biology/blood-and-its-components"
   },
   {
+    "term": "Filter factor",
+    "text": "The number by which the exposure is multiplied to allow for a filter.",
+    "note": "forensic-photography/filters"
+  },
+  {
     "term": "Flashback",
     "text": "Burning of premixed gases back into the burner chamber.",
     "note": "atomic-absorption-spectroscopy/burners"
@@ -548,6 +593,11 @@
     "term": "Float glass",
     "text": "Flat glass formed on a bath of molten tin.",
     "note": "glass/types-of-glass"
+  },
+  {
+    "term": "Focal length",
+    "text": "The distance from the optical centre of a lens to the sensor when it is focused on a very distant object.",
+    "note": "forensic-photography/lenses"
   },
   {
     "term": "Foot angle",
@@ -670,6 +720,11 @@
     "note": "atomic-absorption-spectroscopy/graphite-furnace-hydride-and-cold-vapour"
   },
   {
+    "term": "Hyperfocal distance",
+    "text": "The focusing distance at which everything from half that distance to infinity is acceptably sharp.",
+    "note": "forensic-photography/depth-of-field"
+  },
+  {
     "term": "Incendiary fire",
     "text": "A fire set on purpose where it should not be.",
     "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire"
@@ -688,6 +743,11 @@
     "term": "Individualisation",
     "text": "Showing that an item came from one particular source.",
     "note": "introduction-to-forensic-science/what-is-forensic-science"
+  },
+  {
+    "term": "Infrared photography",
+    "text": "Recording reflected near-infrared, at about 700 to 900 nm.",
+    "note": "forensic-photography/infrared-photography"
   },
   {
     "term": "Inquest",
@@ -728,6 +788,11 @@
     "term": "Laminated glass",
     "text": "Two sheets of glass bonded to a plastic film.",
     "note": "glass/types-of-glass"
+  },
+  {
+    "term": "Latent image",
+    "text": "The invisible change in film after exposure and before development.",
+    "note": "forensic-photography/film-and-sensors"
   },
   {
     "term": "Latent print",
@@ -820,6 +885,11 @@
     "note": "forensic-medicine/death"
   },
   {
+    "term": "Microphotography",
+    "text": "Strictly, the making of a very small photograph of a large object, as in microfilm.",
+    "note": "forensic-photography/macro-and-photomicrography"
+  },
+  {
     "term": "Minimisation",
     "text": "Offering excuses that make an offence seem less serious, in order to obtain a confession.",
     "note": "police-science/false-confessions-and-deception"
@@ -895,6 +965,11 @@
     "note": "forensic-medicine/rigor-mortis"
   },
   {
+    "term": "Oblique aerial photograph",
+    "text": "An aerial photograph taken with the camera tilted. The horizon is visible in a high oblique and not in a low oblique.",
+    "note": "forensic-photography/aerial-photography"
+  },
+  {
     "term": "Oblique light",
     "text": "Light held low from the side, which brings out relief by shadow.",
     "note": "physical-evidence/searching-people-vehicles-and-hidden-traces"
@@ -915,6 +990,11 @@
     "note": "footprints-and-tracks/the-shoe-and-its-sole"
   },
   {
+    "term": "Parallax error",
+    "text": "A difference between the view in a viewfinder and the picture taken, because the two openings are apart.",
+    "note": "forensic-photography/the-camera"
+  },
+  {
     "term": "PEACE model",
     "text": "A five-stage method of interviewing developed in England and Wales.",
     "note": "police-science/interview-of-witnesses"
@@ -930,6 +1010,11 @@
     "note": "police-science/what-is-police-science"
   },
   {
+    "term": "Pentaprism",
+    "text": "The five-sided prism that turns the image upright for the viewfinder of a reflex camera.",
+    "note": "forensic-photography/the-camera"
+  },
+  {
     "term": "Petechiae",
     "text": "Tiny pinpoint bleeding spots in the skin or eyes.",
     "note": "forensic-medicine/introduction"
@@ -938,6 +1023,16 @@
     "term": "Philtrum",
     "text": "The shallow vertical groove above the centre of the upper lip.",
     "note": "lip-prints/anatomy-of-the-lips"
+  },
+  {
+    "term": "Photogrammetry",
+    "text": "The science of obtaining reliable measurements from photographs.",
+    "note": "forensic-photography/photogrammetry"
+  },
+  {
+    "term": "Photomicrography",
+    "text": "Photography of a small object through a microscope.",
+    "note": "forensic-photography/macro-and-photomicrography"
   },
   {
     "term": "Photomultiplier tube",
@@ -1020,6 +1115,11 @@
     "note": "crime-scene-investigation/types-of-crime-scenes"
   },
   {
+    "term": "PRNU",
+    "text": "A faint fixed pattern of a sensor that can link a picture to one camera.",
+    "note": "forensic-photography/digital-photographs-as-evidence"
+  },
+  {
     "term": "Proficiency testing",
     "text": "Checking a laboratory with samples whose composition is known to the organiser.",
     "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
@@ -1043,6 +1143,11 @@
     "term": "Quadrupole",
     "text": "A mass analyser of four rods that passes ions of one m/z at a time.",
     "note": "mass-spectrometry/quadrupole-and-ion-trap"
+  },
+  {
+    "term": "Quantum efficiency",
+    "text": "The proportion of photons that release an electron in a sensor.",
+    "note": "forensic-photography/film-and-sensors"
   },
   {
     "term": "Questioned document",
@@ -1100,6 +1205,11 @@
     "note": "introduction-to-forensic-science/reconstruction-and-caution"
   },
   {
+    "term": "Reflected ultraviolet photography",
+    "text": "Recording the ultraviolet that a surface reflects, with a filter that passes only ultraviolet.",
+    "note": "forensic-photography/ultraviolet-photography"
+  },
+  {
     "term": "Reflectron",
     "text": "An ion mirror that improves the resolution of a time-of-flight analyser.",
     "note": "mass-spectrometry/time-of-flight-and-magnetic-sector"
@@ -1115,6 +1225,11 @@
     "note": "atomic-absorption-spectroscopy/interferences"
   },
   {
+    "term": "Relief displacement",
+    "text": "The outward shift of the top of a tall object in an aerial photograph.",
+    "note": "forensic-photography/photogrammetry"
+  },
+  {
     "term": "Resonance line",
     "text": "The wavelength that raises an atom from its ground state to an excited state.",
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
@@ -1123,6 +1238,11 @@
     "term": "Retention time",
     "text": "The time a compound takes to pass through a chromatographic column.",
     "note": "mass-spectrometry/mass-spectrometry-in-forensic-science"
+  },
+  {
+    "term": "Reverse projection",
+    "text": "Measuring a person or object in a recording by placing a measured rod in an identical camera view.",
+    "note": "forensic-photography/photogrammetry"
   },
   {
     "term": "Rib marks",
@@ -1275,6 +1395,11 @@
     "note": "forensic-medicine/death"
   },
   {
+    "term": "T-stop",
+    "text": "The f-stop of a lens corrected for the light lost inside it.",
+    "note": "forensic-photography/depth-of-field"
+  },
+  {
     "term": "Tache noire",
     "text": "Dark patches on the white of the eye when the eyes stay open after death.",
     "note": "forensic-medicine/signs-of-death"
@@ -1293,6 +1418,11 @@
     "term": "Tempered glass",
     "text": "Safety glass with compressed surfaces, which breaks into dice.",
     "note": "glass/types-of-glass"
+  },
+  {
+    "term": "Tilt-shift lens",
+    "text": "A lens that can be tilted or moved sideways to correct perspective or turn the plane of focus.",
+    "note": "forensic-photography/lenses"
   },
   {
     "term": "Trace elements",
@@ -1323,6 +1453,11 @@
     "term": "Triangulation",
     "text": "Fixing an object by its distances from two fixed points.",
     "note": "crime-scene-investigation/measuring-the-scene"
+  },
+  {
+    "term": "Trimetrogon",
+    "text": "One vertical and two high oblique aerial photographs taken together.",
+    "note": "forensic-photography/aerial-photography"
   },
   {
     "term": "Tropylium ion",
@@ -1388,6 +1523,11 @@
     "term": "Wheelbase",
     "text": "The distance between the centres of the front and rear axles.",
     "note": "crime-scene-reconstruction/tyre-marks"
+  },
+  {
+    "term": "White balance",
+    "text": "The removal of a colour cast, so that white objects are recorded as white.",
+    "note": "forensic-photography/depth-of-field"
   },
   {
     "term": "Xerography",

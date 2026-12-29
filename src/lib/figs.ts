@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/', trk = 'footprints-and-tracks/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/', trk = 'footprints-and-tracks/', pho = 'forensic-photography/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -206,4 +206,17 @@ export const FIGS: Fig[] = [
   { id: 'ft-level', note: `${trk}comparing-shoeprints`, after: 'the-scale-of-conclusions', title: 'What can the report say?', text: 'Choose the conclusion that the features support.' },
   { id: 'ft-track', note: `${trk}tracks-of-vehicles`, after: 'counting-the-lines', title: 'Which vehicle passed?', text: 'Count the lines before you look at the tread.' },
   { id: 'dq-repeat', note: `${que}computer-printed-documents`, after: 'linking-a-page-to-a-machine', title: 'Measure the repeated mark', text: 'The interval shows which part is damaged.' },
+  { id: 'ph-hole', note: `${pho}what-is-forensic-photography`, after: 'the-camera-obscura', title: 'Make a picture without a lens', text: 'Change the width of the hole and watch the far wall.' },
+  { id: 'ph-reflex', note: `${pho}the-camera`, after: 'how-a-dslr-takes-a-picture', title: 'Take one picture, slowly', text: 'Follow the light through the camera.' },
+  { id: 'ph-lens', note: `${pho}lenses`, after: 'types-of-lens', title: 'Change the lens, not the place', text: 'A car is parked at the end of the street. Can its number be read?' },
+  { id: 'ph-dof', note: `${pho}depth-of-field`, after: 'calculating-it', title: 'Bring all five markers into focus', text: 'The zone of sharpness is calculated from your settings.' },
+  { id: 'ph-pixel', note: `${pho}film-and-sensors`, after: 'pixels-megapixels-and-bits', title: 'How many pixels does a ridge need?', text: 'A piece of a print, 8 mm wide, is recorded again at each setting.' },
+  { id: 'ph-filter', note: `${pho}filters`, after: 'the-rule-for-coloured-filters', title: 'Make the mark stand out', text: 'Choose the filter that separates the mark from its background.' },
+  { id: 'ph-scale', note: `${pho}photography-kit`, after: 'two-kinds-of-angular-error', title: 'Tilt the camera', text: 'Read the error from the circles, then try to correct it.' },
+  { id: 'ph-uv', note: `${pho}ultraviolet-photography`, after: 'two-methods', title: 'Four marks on a dark cloth', text: 'Choose the lamp and the filter that show them.' },
+  { id: 'ph-ir', note: `${pho}infrared-photography`, after: 'why-it-works-on-inks', title: 'Read the crossed-out figure', text: 'Move from visible light into the infrared.' },
+  { id: 'ph-macro', note: `${pho}macro-and-photomicrography`, after: 'the-range', title: 'Fill the frame', text: 'The picture is drawn as it falls on a 36 × 24 mm sensor.' },
+  { id: 'ph-aerial', note: `${pho}aerial-photography`, after: 'classified-by-the-camera-axis', title: 'Tilt the camera from the air', text: 'Find the angle at which the horizon appears.' },
+  { id: 'ph-relief', note: `${pho}photogrammetry`, after: 'relief-displacement', title: 'Measure a chimney from the air', text: 'Its top leans away from the centre of the photograph.' },
+  { id: 'ph-proof', note: `${pho}digital-photographs-as-evidence`, after: 'detecting-manipulation', title: 'Does the conclusion follow?', text: 'Eight findings, as they might be put in a report.' },
 ];

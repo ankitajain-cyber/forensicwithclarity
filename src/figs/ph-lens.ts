@@ -1,0 +1,15 @@
+import { h, range, say, svg } from '../lib/ui';
+/** One street from one place. The part recorded is the true field of a 36 mm wide sensor. */
+const F = [14, 20, 24, 28, 35, 50, 70, 105, 135, 200, 300];
+const win = (x: number, y: number, w: number, k: number, r: number) => Array.from({ length: k * r }, (_, i) => `<rect x="${x + (i % k) * w * 1.7}" y="${y + Math.floor(i / k) * w * 2}" width="${w}" height="${w * 1.3}" fill="${(i * 7) % 5 === 0 ? '#ffd67a' : '#33434f'}"/>`).join('');
+const SCENE = `<rect width="1000" height="667" fill="#a9c2cf"/><path d="M0 372H1000V667H0Z" fill="#7d7b74"/><path d="M0 60H250V410H0Z" fill="#b98f6b"/>${win(20, 90, 30, 4, 4)}<path d="M250 170H380V390H250Z" fill="#d6cdb8"/>${win(266, 190, 14, 5, 6)}<path d="M640 130H1000V420H640Z" fill="#8d9aa0"/>${win(660, 160, 28, 7, 4)}<path d="M380 270H640V376H380Z" fill="#6c7f6a"/><path d="M430 667L494 372H510L590 667Z" fill="#8f8d85"/><path d="M462 667L500 380L545 667" fill="none" stroke="#e9e5da" stroke-width="3" stroke-dasharray="26 18"/><g transform="translate(500 366)"><path d="M-26 16V-2Q-24 -6 -20 -7L-14 -18Q-12 -21 -8 -21H8Q12 -21 14 -18L20 -7Q24 -6 26 -2V16Z" fill="#7d1f1a"/><path d="M-15 -8L-10 -17H10L15 -8Z" fill="#22303a"/><rect x="-24" y="14" width="9" height="7" rx="1.5" fill="#111"/><rect x="15" y="14" width="9" height="7" rx="1.5" fill="#111"/><rect x="-23" y="-3" width="8" height="4.5" rx="1" fill="#e8452f"/><rect x="15" y="-3" width="8" height="4.5" rx="1" fill="#e8452f"/><rect x="-11" y="2.5" width="22" height="6" fill="#fff"/><text x="0" y="7" text-anchor="middle" style="font-size:4px;fill:#111;font-weight:700;letter-spacing:.2px">TEST 0417</text></g><g transform="translate(330 470)"><circle cy="-92" r="13" fill="#3b2b20"/><path d="M-16 -76H16L20 -10H-20Z" fill="#27415c"/><path d="M-13 -10H-2V48H-13ZM2 -10H13V48H2Z" fill="#1c1c1f"/></g>`;
+export default (el: HTMLElement) => {
+  const q = h('p', { class: 'big' }), s = say(), d = svg('0 0 1000 667', 'A street with a parked car in the distance', SCENE, 'street9'), sv = d.querySelector('svg')!;
+  const a = range('Focal length', 0, F.length - 1, 1, 5, (v) => `${F[v]} mm`, () => draw());
+  const draw = () => {
+    const f = F[a.v], w = (1000 * 14) / f, hh = w * 0.667, ang = (2 * Math.atan(18 / f) * 180) / Math.PI; sv.setAttribute('viewBox', `${500 - w / 2} ${Math.max(0, Math.min(667 - hh, 366 - hh * 0.55))} ${w} ${hh}`);
+    q.textContent = `${f < 35 ? 'Wide-angle' : f === 35 ? 'Slightly wide' : f <= 60 ? 'Normal' : 'Telephoto'}, ${Math.round(ang)} degrees across`;
+    s.textContent = f < 35 ? 'The whole street is recorded, but the car is a few millimetres wide on a print. Its number cannot be read.' : f <= 60 ? 'Close to the view of the eye. The car is seen in its surroundings.' : f < 105 ? 'The car is larger and its surroundings are being lost. The position of the camera has not changed.' : 'The number can be read. Nothing in this picture shows where the car was standing, so a wider view is needed as well.';
+  };
+  el.append(d, h('div', { class: 'ctl' }, a.el), q, s); draw();
+};

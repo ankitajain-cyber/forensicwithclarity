@@ -3,7 +3,7 @@ import { getSubjects } from './notes';
 type Shelf = { name: string; slug: string; art: string; text?: string; topics: [string, string][] };
 const SHELVES: Shelf[] = [
   { name: 'Introduction to Forensic Science', slug: 'introduction-to-forensic-science', art: 'scope', topics: [['Introduction to Forensic Science', 'Foundations'], ['Indian Police', 'Indian Police'], ['Police Science', 'Police Science']] },
-  { name: 'Crime Scene Investigation', slug: 'crime-scene-investigation', art: 'plan', topics: [['Crime Scene Investigation', 'Recording the scene'], ['Crime Scene Reconstruction', 'Management and reconstruction']] },
+  { name: 'Crime Scene Investigation', slug: 'crime-scene-investigation', art: 'plan', topics: [['Crime Scene Investigation', 'Recording the scene'], ['Crime Scene Reconstruction', 'Management and reconstruction'], ['Forensic Photography', 'Forensic Photography']] },
   { name: 'Physical Evidence', slug: 'physical-evidence', art: 'field', topics: [['Physical Evidence', 'Principles and collection'], ['Glass', 'Glass'], ['Lip Prints', 'Lip Prints'], ['Footprints and Tracks', 'Footprints and Tracks']] },
   { name: 'Fingerprints', slug: 'fingerprints', art: 'prints', topics: [['Fingerprints', 'Fingerprints']] },
   { name: 'Questioned Documents', slug: 'questioned-documents', art: 'deed', topics: [['Questioned Documents', 'Questioned Documents']] },

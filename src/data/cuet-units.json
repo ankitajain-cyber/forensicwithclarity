@@ -198,7 +198,13 @@
     "notes": [
      "crime-scene-investigation/photographing-the-scene",
      "crime-scene-investigation/camera-settings-and-lighting",
-     "crime-scene-investigation/videography-of-the-scene"
+     "crime-scene-investigation/videography-of-the-scene",
+     "forensic-photography/what-is-forensic-photography",
+     "forensic-photography/the-camera",
+     "forensic-photography/lenses",
+     "forensic-photography/depth-of-field",
+     "forensic-photography/filters",
+     "forensic-photography/photography-kit"
     ]
    },
    {
@@ -623,7 +629,10 @@
    },
    {
     "name": "Basic optics and interference",
-    "notes": []
+    "notes": [
+     "forensic-photography/lenses",
+     "forensic-photography/depth-of-field"
+    ]
    },
    {
     "name": "Microscopy: numerical aperture and resolving power",

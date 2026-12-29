@@ -1,6 +1,7 @@
 ---
 import { rosette, waves } from '../lib/rosette';
 import { sole } from '../lib/tread';
+import { iris } from '../lib/iris';
 import { badge } from '../lib/badges';
 import { ROOM, lines, HOW } from '../lib/plan';
 import NoteTools from './NoteTools.astro';
@@ -44,6 +45,7 @@ const broken = isNote && world === 'glass' ? shatter(30 + at * 7, 640, 300, 1000
     {isNote && world === 'prints' && <i class="title-art printart" style={`--p:url(${base}prints/b-${at % 2 ? 'whorl' : 'loop'}.webp);rotate:${[0, 0, 24, -20, -32, 34, 52, -58, 12][at % 9]}deg`} aria-hidden="true" />}
     {isNote && world === 'deed' && <svg class="title-art deedart" viewBox="0 0 1000 420" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" set:html={`<path class="wv8" d="${waves(1000, 420, 12)}"/><g transform="translate(770 210) scale(2)">${rosette(at, 'ti')}</g><text x="770" y="234" text-anchor="middle">${at}</text>`} />}
     {isNote && world === 'earth' && <svg class="title-art trailart" viewBox="0 0 1000 420" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" set:html={Array.from({ length: 8 }, (_, i) => `<g transform="translate(${440 + i * 66} ${392 - i * 46 + (i % 2 ? 34 : -34)}) rotate(${62 + (i % 2 ? 7 : -7)}) scale(${i % 2 ? -0.62 : 0.62} .62)" class="${i === at - 1 ? 'now' : ''}">${sole((['bars', 'bare', 'studs', 'bars', 'waves', 'bars', 'studs', 'bars'] as const)[at - 1] ?? 'bars')}</g>`).join('')} />}
+    {isNote && world === 'film' && <svg class="title-art filmart" viewBox="-210 -210 420 420" aria-hidden="true" set:html={iris(28 + ((at * 5) % 13) * 9)} />}
     {subject && <p class="crumb">{shelf!.slug !== subject.slug && <><a href={`${base}notes/${shelf!.slug}/`}>{shelf!.name}</a> / </>}<a href={`${base}notes/${subject.slug}/`}>{subject.name}</a></p>}
     {isBench && <p class="crumb"><a href={`${base}lab/`}>Lab</a></p>}
     {isCase && <p class="crumb"><a href={`${base}cases/`}>Case files</a></p>}

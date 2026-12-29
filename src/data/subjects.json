@@ -95,6 +95,11 @@
     "art": "road"
   },
   {
+    "name": "Forensic Photography",
+    "text": "The camera as a scientific instrument: lenses, light, filters, invisible radiation, and pictures that can be measured and defended.",
+    "art": "film"
+  },
+  {
     "name": "Forensic Chemistry",
     "text": "Drugs, explosives, accelerants and unknown substances.",
     "art": "print"
