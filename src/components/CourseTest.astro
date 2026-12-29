@@ -11,7 +11,7 @@ const ready = units.map((u, i) => ({ n: i + 1, name: u.name, count: bank.filter(
     <p>The time and marks for each question are the same as in the examination: 72 seconds, 4 marks for a correct answer, and 1 mark lost for a wrong one.</p>
     <p class="go-on" data-saved hidden><button type="button" class="fwc-btn" data-resume></button></p>
     <h2>Full papers</h2>
-    <p class="say">75 questions in 90 minutes, in the same balance of units as the <a href={`${base}cuet-pg/past-papers/`}>past papers</a>. Your answers are kept on this device if you leave, but the clock runs on.</p>
+    <p class="say">75 questions in 90 minutes, in nearly the same balance of units as the <a href={`${base}cuet-pg/past-papers/`}>past papers</a>. Your answers are kept on this device if you leave, but the clock runs on.</p>
     <div class="go three">{nums.map((n) => <button type="button" data-paper={n}><strong>Paper {n}</strong><span data-got={n}>All 13 units</span></button>)}</div>
     <h2>One unit at a time</h2>
     <div class="which" role="group" aria-label="Unit">{ready.map((u, i) => <button type="button" data-unit={u.n} data-count={u.count} aria-pressed={String(i === 0)}><b>Unit {u.n}</b><span>{u.name}</span></button>)}{ready.length > 1 && <button type="button" data-unit="0" data-count={bank.length} aria-pressed="false"><b>Units {ready[0].n} to {ready.at(-1)!.n}</b><span>Mixed, as in the examination</span></button>}</div>
@@ -39,8 +39,8 @@ const ready = units.map((u, i) => ({ n: i + 1, name: u.name, count: bank.filter(
     const unsure = () => { sure = false; $('sure').textContent = ''; $('end').textContent = 'Submit test'; };
     type Best = { s: number; of: number }; const old = load<any>('fwc-cuet', null), scores: Record<string, Best> = old?.of ? { 1: old } : old ?? {}; // the first form of the test kept one score, for Unit 1
     const best = () => { const b = scores[unit]; $('best').hidden = !b; if (b) $('best').textContent = `Your best result here: ${b.s} of ${b.of} marks.`; };
-    const extra = (q: Q) => q.rows ? h('table', { class: 'lists' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'List I'), h('th', { scope: 'col' }, 'List II'))), h('tbody', {}, q.rows.map(([a, b], i) => h('tr', {}, h('td', {}, h('b', {}, 'ABCD'[i]), ' ', a), h('td', {}, h('b', {}, RO[i]), ' ', b)))))
-      : q.list ? h('ul', { class: 'lists' }, q.list.map((t, i) => h('li', {}, /^(Assertion|Reason|Statement)/.test(t) ? null : h('b', {}, `${'ABCDE'[i]} `), t))) : null;
+    const extra = (q: Q) => q.rows ? h('table', { class: 'qlist' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'List I'), h('th', { scope: 'col' }, 'List II'))), h('tbody', {}, q.rows.map(([a, b], i) => h('tr', {}, h('td', {}, h('b', {}, 'ABCD'[i]), ' ', a), h('td', {}, h('b', {}, RO[i]), ' ', b)))))
+      : q.list ? h('ul', { class: 'qlist' }, q.list.map((t, i) => h('li', {}, /^(Assertion|Reason|Statement)/.test(t) ? null : h('b', {}, `${'ABCDE'[i]} `), t))) : null;
     type Run = { paper: number; ans: (number | null)[]; seen: boolean[]; mark: boolean[]; at: number; end: number };
     const save = () => { if (paper && tick) keep('fwc-cuet-run', { paper, ans, seen, mark, at, end } as Run); };
     const begin = (qs: Q[], r?: Run) => { set = qs; ans = r?.ans ?? set.map(() => null); seen = r?.seen ?? set.map(() => false); mark = r?.mark ?? set.map(() => false); end = r?.end ?? Date.now() + set.length * 72000; clearInterval(tick); tick = window.setInterval(clock, 500); stage('run'); go(r?.at ?? 0); scrollTo(0, 0); clock(); };

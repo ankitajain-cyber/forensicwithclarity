@@ -225,17 +225,24 @@
  },
  {
   "paper": 1,
-  "unit": 7,
-  "kind": "single",
-  "q": "About how many of all fingerprint patterns are loops?",
+  "unit": 13,
+  "kind": "several",
+  "q": "Which of these quantities are vectors?",
   "options": [
-   "Nearly all",
-   "One third",
-   "One twentieth",
-   "Two thirds"
+   "A and B only",
+   "B, D and E only",
+   "A, C and E only",
+   "A, C and D only"
   ],
-  "answer": 4,
-  "why": "Whorls make up most of the rest, and arches about one in twenty."
+  "answer": 3,
+  "why": "Force, momentum and acceleration have both size and direction. Speed and energy have size alone.",
+  "list": [
+   "Force",
+   "Speed",
+   "Momentum",
+   "Energy",
+   "Acceleration"
+  ]
  },
  {
   "paper": 1,
@@ -448,17 +455,21 @@
  },
  {
   "paper": 1,
-  "unit": 7,
-  "kind": "single",
-  "q": "Ninhydrin develops latent prints on paper by reacting with",
+  "unit": 13,
+  "kind": "assertion",
+  "q": "Read the assertion (A) and the reason (R).",
   "options": [
-   "Sodium chloride",
-   "Water",
-   "Amino acids",
-   "Fatty acids"
+   "Both A and R are correct, and R explains A",
+   "Both A and R are correct, but R does not explain A",
+   "A is correct and R is not",
+   "A is not correct and R is"
   ],
-  "answer": 3,
-  "why": "The product is a purple dye called Ruhemann’s purple."
+  "answer": 1,
+  "why": "With no air to resist them, both fall with the same acceleration g, whatever their mass.",
+  "list": [
+   "Assertion: In a vacuum, a coin and a feather dropped together reach the floor together.",
+   "Reason: The acceleration due to gravity does not depend on the mass of the falling body."
+  ]
  },
  {
   "paper": 1,
@@ -486,7 +497,7 @@
    "A-I, B-IV, C-II, D-III"
   ],
   "answer": 1,
-  "why": "Pralidoxime is often given with atropine.",
+  "why": "Naloxone blocks opioid receptors, atropine blocks the effects of excess acetylcholine, fomepizole stops methanol turning into formic acid, and N-acetylcysteine restores glutathione in the liver.",
   "rows": [
    [
     "Opioids",
@@ -1686,17 +1697,21 @@
  },
  {
   "paper": 2,
-  "unit": 7,
-  "kind": "single",
-  "q": "The point on a ridge at or nearest to the place where two type lines divide is the",
+  "unit": 13,
+  "kind": "assertion",
+  "q": "Read the assertion (A) and the reason (R).",
   "options": [
-   "Bifurcation",
-   "Core",
-   "Delta",
-   "Island"
+   "Both A and R are correct, and R explains A",
+   "Both A and R are correct, but R does not explain A",
+   "A is correct and R is not",
+   "A is not correct and R is"
   ],
   "answer": 3,
-  "why": "Ridge counting is done between the delta and the core."
+  "why": "The ray bends towards the normal because light is slower in glass, which has the higher refractive index.",
+  "list": [
+   "Assertion: A ray of light passing from air into glass bends towards the normal.",
+   "Reason: Light travels faster in glass than in air."
+  ]
  },
  {
   "paper": 2,
@@ -2177,17 +2192,17 @@
  },
  {
   "paper": 2,
-  "unit": 7,
+  "unit": 13,
   "kind": "single",
-  "q": "An automated fingerprint system gives the examiner",
+  "q": "The gap between the front lens of the objective and a specimen in focus is the",
   "options": [
-   "A list of likely candidates",
-   "A final proof of identity",
-   "A court order",
-   "A DNA profile"
+   "Focal depth",
+   "Working distance",
+   "Field of view",
+   "Tube length"
   ],
-  "answer": 1,
-  "why": "The examiner makes the comparison and gives the opinion."
+  "answer": 2,
+  "why": "Working distance is long in a stereomicroscope, which leaves room to handle the exhibit."
  },
  {
   "paper": 2,
@@ -2308,23 +2323,16 @@
  {
   "paper": 2,
   "unit": 6,
-  "kind": "order",
-  "q": "Arrange the usual stages of reconstruction.",
+  "kind": "single",
+  "q": "In reconstructing a crime, a hypothesis is accepted as a theory only after",
   "options": [
-   "E, A, D, B, C",
-   "E, D, C, A, B",
-   "E, C, B, A, D",
-   "E, C, D, B, A"
+   "The suspect has confessed",
+   "The final report has been signed",
+   "It has been tested against the evidence",
+   "Every witness agrees with it"
   ],
-  "answer": 4,
-  "why": "The theory comes only after the testing.",
-  "list": [
-   "Formation of a theory",
-   "Testing",
-   "Conjecture",
-   "Formulation of a hypothesis",
-   "Collection of data"
-  ]
+  "answer": 3,
+  "why": "A hypothesis that the evidence contradicts is changed or dropped, however likely it seemed."
  },
  {
   "paper": 2,
@@ -2524,17 +2532,21 @@
  },
  {
   "paper": 3,
-  "unit": 7,
-  "kind": "single",
-  "q": "A print pressed into soft wax or putty is a",
+  "unit": 13,
+  "kind": "assertion",
+  "q": "Read the assertion (A) and the reason (R).",
   "options": [
-   "Patent print",
-   "Latent print",
-   "Plastic print",
-   "Rolled print"
+   "Both A and R are correct, and R explains A",
+   "Both A and R are correct, but R does not explain A",
+   "A is correct and R is not",
+   "A is not correct and R is"
   ],
-  "answer": 3,
-  "why": "It is seen without development and is recorded by photography and casting."
+  "answer": 1,
+  "why": "A stop in the condenser keeps the direct beam out of the objective, so the empty field stays dark and the particles shine.",
+  "list": [
+   "Assertion: In dark field microscopy, fine transparent particles appear bright on a dark background.",
+   "Reason: Only light scattered by the specimen enters the objective."
+  ]
  },
  {
   "paper": 3,
@@ -2612,7 +2624,7 @@
   "list": [
    "Watermark",
    "Fibre content",
-   "Pen pressure of the writer’s parents",
+   "Age of the writer",
    "Thickness and opacity"
   ]
  },
@@ -2630,7 +2642,7 @@
   "answer": 4,
   "why": "An expert speaks only within the field of competence.",
   "list": [
-   "Statement I: A forensic scientist may give evidence outside his or her own field if the court is in a hurry.",
+   "Statement I: A forensic scientist may give an expert opinion on any exhibit, whatever his or her field.",
    "Statement II: A forensic scientist should state the limits of the method used."
   ]
  },
@@ -3496,7 +3508,7 @@
    "Anagen phase",
    "Catagen phase",
    "Telogen phase",
-   "Resting phase"
+   "Exogen phase"
   ],
   "answer": 1,
   "why": "Hair in the telogen phase falls naturally and has little nuclear DNA."
@@ -3643,16 +3655,16 @@
  },
  {
   "paper": 3,
-  "unit": 7,
+  "unit": 13,
   "kind": "single",
-  "q": "After superglue fuming, the print is seen as",
+  "q": "A bullet of mass 10 g leaves the muzzle at 400 m/s. Its kinetic energy is",
   "options": [
-   "A brown stain that fades",
-   "A purple stain",
-   "A green glow",
-   "A white deposit"
+   "4 J",
+   "400 J",
+   "1600 J",
+   "800 J"
   ],
   "answer": 4,
-  "why": "The vapour forms a polymer on the ridges. Dyes may be added."
+  "why": "Kinetic energy is ½mv². Here ½ × 0.01 kg × (400 m/s)² = 800 J."
  }
 ]
