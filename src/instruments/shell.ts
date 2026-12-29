@@ -1,8 +1,8 @@
 /** The room around an instrument: the full screen, the task line, the worksheet, and the paper at the end. */
 import '../styles/instruments.css';
 import { tried } from '../lib/bench';
-type Kid = Node | string | false | undefined | null;
-export function h<K extends keyof HTMLElementTagNameMap>(tag: K, props: Record<string, unknown> = {}, ...kids: Kid[]): HTMLElementTagNameMap[K] { const e = document.createElement(tag); for (const [k, v] of Object.entries(props)) { if (k.startsWith('on')) e.addEventListener(k.slice(2), v as EventListener); else if (v === true) e.setAttribute(k, ''); else if (v !== false && v != null) e.setAttribute(k, String(v)); } e.append(...kids.filter((x): x is Node | string => x != null && x !== false)); return e; }
+export type Kid = Node | string | false | undefined | null;
+export function h<K extends keyof HTMLElementTagNameMap>(tag: K, props: Record<string, unknown> = {}, ...kids: Kid[]): HTMLElementTagNameMap[K] { const e = document.createElement(tag); for (const [k, v] of Object.entries(props)) { if (k.startsWith('on')) e.addEventListener(k.slice(2), v as EventListener); else if (v === true) e.setAttribute(k, k.startsWith('aria') ? 'true' : ''); else if (v !== false && v != null) e.setAttribute(k, String(v)); } e.append(...kids.filter((x): x is Node | string => x != null && x !== false)); return e; }
 export const btn = (t: string, f: () => void, cls = '') => h('button', { type: 'button', class: cls || null, onclick: f }, t);
 
 /** A knurled wheel. The metal moves under the finger. `turn` is given the travel in pixels. */
@@ -31,6 +31,8 @@ export function hold(el: HTMLElement, o: { drag?: (dx: number, dy: number, x: nu
 }
 export type Link = [string, string];
 export type Ask = { q: string; a: string; link?: Link };
+/** An instrument used inside a case: what is on it, and who receives the readings. */
+export type Job<T> = { intro: Kid[]; done: (result: T) => void };
 export type Shell = ReturnType<typeof shell>;
 export function shell(id: string, name: string, base: string, label: string) {
   const back = document.activeElement as HTMLElement | null, off: (() => void)[] = [];
@@ -38,7 +40,7 @@ export function shell(id: string, name: string, base: string, label: string) {
   const tools = h('div', { class: 'ix-tools' }), top = h('header', { class: 'ix-top' }, h('p', {}, name), tools), root = h('div', { class: `ix ix-${id}`, role: 'dialog', 'aria-modal': 'true', 'aria-label': name }, h('div', { class: 'ix-view' }, canvas, side, flash), top, h('div', { class: 'ix-foot' }, h('div', { class: 'ix-now' }, task, act), panel), over);
   let shutPaper: (() => void) | null = null;
   const hide = () => { over.hidden = true; over.replaceChildren(); shutPaper = null; canvas.focus({ preventScroll: true }); };
-  const key = (e: KeyboardEvent) => { if (e.key === 'Escape') { e.preventDefault(); if (!over.hidden) shutPaper?.(); else leave(); } if (e.key === 'Tab') { const f = [...(over.hidden ? root : over).querySelectorAll<HTMLElement>('button:not([disabled]), a[href], [tabindex="0"], input')].filter((x) => x.getClientRects().length), i = f.indexOf(document.activeElement as HTMLElement); if (!f.length) return; if (e.shiftKey && i <= 0) { f.at(-1)!.focus(); e.preventDefault(); } else if (!e.shiftKey && (i === f.length - 1 || i < 0)) { f[0].focus(); e.preventDefault(); } } };
+  const key = (e: KeyboardEvent) => { if ([...document.querySelectorAll('.ix')].at(-1) !== root) return; if (e.key === 'Escape') { e.preventDefault(); if (!over.hidden) shutPaper?.(); else leave(); } if (e.key === 'Tab') { const f = [...(over.hidden ? root : over).querySelectorAll<HTMLElement>('button:not([disabled]), a[href], [tabindex="0"], input')].filter((x) => x.getClientRects().length), i = f.indexOf(document.activeElement as HTMLElement); if (!f.length) return; if (e.shiftKey && i <= 0) { f.at(-1)!.focus(); e.preventDefault(); } else if (!e.shiftKey && (i === f.length - 1 || i < 0)) { f[0].focus(); e.preventDefault(); } } };
   const s = {
     root, canvas, panel, side, tools, off, hide,
     /** One line that says what to do next, and the button that does it. */
@@ -54,7 +56,7 @@ export function shell(id: string, name: string, base: string, label: string) {
       if (asks.length) ask(); else done();
     },
   };
-  function leave() { removeEventListener('keydown', key); off.forEach((f) => f()); root.remove(); document.documentElement.classList.remove('ix-on'); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); back?.focus?.(); }
+  function leave() { removeEventListener('keydown', key); off.forEach((f) => f()); root.remove(); const more = document.querySelector('.ix'); if (!more) document.documentElement.classList.remove('ix-on'); if (!more && document.fullscreenElement) document.exitFullscreen().catch(() => {}); back?.focus?.(); }
   document.body.append(root); document.documentElement.classList.add('ix-on'); addEventListener('keydown', key); if (matchMedia('(pointer: coarse)').matches) root.requestFullscreen?.().catch(() => {});
   return s;
 }

@@ -1,10 +1,11 @@
 ---
 /** The board: every activity in the Lab as a small picture, so that a visitor can see them all and choose. */
-import { BOARD } from '../lib/benches';
+import { BOARD, CASE } from '../lib/benches';
 import { base } from '../lib/notes';
 const { here = '' } = Astro.props;
 const PHOTO = ['crime-scene', 'document-bench', 'hot-stage', 'comparison-microscope', 'time-since-death'];
 ---
+{here !== CASE.id && <a class="trial not-content" href={`${base}lab/${CASE.id}/`} data-bench={CASE.id}><img src={`${base}lab/board/${CASE.id}.webp`} alt="" width="720" height="280" /><span><strong>{CASE.name}</strong><span class="long">{CASE.text}</span><span class="brief">{CASE.line}</span></span></a>}
 <ul class="board not-content" role="list">
   {BOARD.map((b) => (
     <li class:list={[b.id, b.full && 'full']}><a href={`${base}lab/${b.id}/`} data-bench={b.id} aria-current={b.id === here ? 'page' : undefined}>
@@ -25,7 +26,8 @@ const PHOTO = ['crime-scene', 'document-bench', 'hot-stage', 'comparison-microsc
   const d = load<Record<string, 1>>('fwc-bench', {}); document.querySelectorAll<HTMLElement>('.board [data-bench]:not([aria-current])').forEach((a) => { if (d[a.dataset.bench!]) a.querySelector('em')!.textContent = 'Done. Play again'; });
 </script>
 <style>
-  .board { list-style: none; margin: 0; padding: 0; width: 100%; max-width: none !important; display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: clamp(9.4rem, 21.5vh, 12.5rem); gap: 5px; }
+  .trial .brief { display: none; } .trial { display: grid; grid-template: 100% / 1fr 1fr; background: #1a120c; color: #f6ecdc; text-decoration: none; height: clamp(6.2rem, 14vh, 9rem); margin-bottom: 5px; overflow: hidden; } .trial img { width: 100%; height: 100%; object-fit: cover; display: block; } .trial > span { display: grid; align-content: center; gap: 0.25rem; padding: 0.5rem 1.1rem; line-height: 1.35; } .trial strong { font-size: clamp(1.2rem, 2.4vw, 1.7rem); line-height: 1.1; color: #f0c14b; } .trial:hover { background: #f0c14b; color: #14110a; } .trial:hover strong { color: inherit; } .trial:focus-visible { outline: 4px solid #2f86d6; outline-offset: -4px; } @media (max-width: 40rem) { .trial { grid-template-columns: 1fr 1fr; height: 5.4rem; margin-bottom: 4px; } .trial > span { padding: 0.4rem 0.7rem; font-size: 0.9rem; line-height: 1.25; } .trial .long { display: none; } .trial .brief { display: block; } }
+  .board { list-style: none; margin: 0; padding: 0; width: 100%; max-width: none !important; display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: clamp(8.2rem, 17.4vh, 12rem); gap: 5px; }
   .board li { margin: 0; min-width: 0; background: var(--t); color: var(--k, #14110a); } .crime-scene, .time-since-death { grid-column: span 2; }
   .board a { height: 100%; display: flex; flex-direction: column; color: inherit; text-decoration: none; overflow: hidden; }
   .art { flex: 1; min-height: 0; display: grid; place-items: center; overflow: hidden; position: relative; } .art :is(img, svg) { position: absolute; inset: 0; width: 100%; height: 100%; } .art .photo { object-fit: cover; transition: scale 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); } .art .print { object-fit: cover; mix-blend-mode: multiply; } .art svg { padding: 0.5rem; }
@@ -35,8 +37,8 @@ const PHOTO = ['crime-scene', 'document-bench', 'hot-stage', 'comparison-microsc
   .full em { text-decoration: underline 2px; text-underline-offset: 0.2em; }
   .board a:hover .say { background: #14110a; color: #fff; } .board a:hover .photo { scale: 1.05; } .board a:focus-visible { outline: 4px solid #2f86d6; outline-offset: -4px; } .board a[aria-current] .art { opacity: 0.45; }
   @media (max-width: 62rem) { .say { grid-template-columns: 1fr; } .say em { grid-area: auto; } .say > span { display: none; } }
-  @media (max-width: 40rem) { .board { grid-template-columns: 1fr 1fr; grid-auto-rows: 6.35rem; gap: 4px; } .say { padding: 0.3rem 0.6rem 0.4rem; } .say strong { font-size: 1rem; } .say em { font-size: 0.85rem; } .code { font-size: 0.78rem; line-height: 1.25; }
+  @media (max-width: 40rem) { .board { grid-template-columns: 1fr 1fr; grid-auto-rows: 5.5rem; gap: 4px; } .say { padding: 0.2rem 0.6rem 0.3rem; line-height: 1.2; } .say strong { font-size: 1rem; } .say em { font-size: 0.85rem; } .code { font-size: 0.78rem; line-height: 1.25; }
     :is(.crime-scene, .time-since-death) a { flex-direction: row; } :is(.crime-scene, .time-since-death) :is(.art, .say) { flex: 1 1 50%; } :is(.crime-scene, .time-since-death) .say { align-content: center; gap: 0.2rem; } :is(.crime-scene, .time-since-death) .say > span { display: block; font-size: 0.9rem; line-height: 1.25; } }
-  @media (max-width: 22rem) { .board :is(.crime-scene, .time-since-death) .say > span { display: none; } .say strong { font-size: 0.95rem; } }
+  @media (max-width: 22rem) { .trial .brief { display: none; } .board :is(.crime-scene, .time-since-death) .say > span { display: none; } .say strong { font-size: 0.95rem; } }
   @media (prefers-reduced-motion: reduce) { .art .photo { transition: none; } }
 </style>

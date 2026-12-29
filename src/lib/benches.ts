@@ -12,6 +12,7 @@ export const BENCHES = [
   { id: 'time-since-death', line: 'Read the body, give the hour', name: 'Time since death', text: 'Read temperature, staining and stiffness, then estimate how long ago the person died.', topics: ['medicine'] },
 ];
 /** Everything a visitor can play, in the order of the board. `full` is a whole case that ends in court. */
+export const CASE = { id: 'locked-shop', name: 'The locked shop', line: 'Choose the tests, then defend your report', text: 'A shopkeeper is dead and the police have their man. Five items, 12 hours, and you decide what to test.', topics: ['labs', 'documents', 'dna', 'medicine'] };
 export const BOARD = [
   { id: 'crime-scene', name: 'Work a crime scene', line: 'Search a flat, seal the evidence, answer in court', full: true },
   ...INSTRUMENTS.map((b) => ({ ...b, full: true })),

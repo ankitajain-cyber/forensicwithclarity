@@ -12,3 +12,5 @@ The folder holds `la-belle-aurore.woff2` and `nothing-you-could-do.woff2` (SIL O
 - `relief.webp`: red is the height of the paper, green the trace of the erased figure, blue the watermark.
 
 The places that the bench checks are listed in `src/instruments/sheet.ts`. Change them together.
+
+`pad.mjs` paints the day book page and `packets.mjs` the sealed packets of the case "The locked shop" into `public/case/`. Both take the same font folder.

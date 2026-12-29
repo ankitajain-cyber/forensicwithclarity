@@ -49,7 +49,7 @@ const broken = isNote && world === 'glass' ? shatter(30 + at * 7, 640, 300, 1000
     {isNote && world === 'gazette' && <p class="title-art gazart" aria-hidden="true">{['63', '64–71', '72–79', '184', '80–99'][at - 1]}</p>}
     {isNote && world === 'film' && <svg class="title-art filmart" viewBox="-210 -210 420 420" aria-hidden="true" set:html={iris(28 + ((at * 5) % 13) * 9)} />}
     {subject && <p class="crumb">{shelf!.slug !== subject.slug && <><a href={`${base}notes/${shelf!.slug}/`}>{shelf!.name}</a> / </>}<a href={`${base}notes/${subject.slug}/`}>{subject.name}</a></p>}
-    {isBench && <p class="crumb"><a href={`${base}lab/`}>All ten in the Lab</a></p>}
+    {isBench && <p class="crumb"><a href={`${base}lab/`}>Everything in the Lab</a></p>}
     {isCase && <p class="crumb"><a href={`${base}cases/`}>Case files</a></p>}
     <h1 id="_top">{entry.data.title}</h1>
     {entry.data.description && <p class="lede">{entry.data.description}</p>}

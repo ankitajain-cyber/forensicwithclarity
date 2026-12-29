@@ -9,7 +9,7 @@ const { id, go, small } = Astro.props;
 </section>
 <script>
   const root = document.querySelector<HTMLElement>('[data-inst]')!, go = root.querySelector<HTMLButtonElement>('[data-go]')!, err = root.querySelector<HTMLElement>('[data-err]')!, name = go.textContent!;
-  const OPEN: Record<string, () => Promise<{ open: (b: string) => Promise<unknown> }>> = { 'comparison-microscope': () => import('../instruments/bullet'), 'document-bench': () => import('../instruments/sheet'), 'hot-stage': () => import('../instruments/stage') };
+  const OPEN: Record<string, () => Promise<{ open: (b: string) => Promise<unknown> }>> = { 'comparison-microscope': () => import('../instruments/bullet'), 'document-bench': () => import('../instruments/sheet'), 'hot-stage': () => import('../instruments/stage'), 'locked-shop': () => import('../case/shop') };
   go.addEventListener('click', async () => {
     go.disabled = true; go.textContent = 'Setting up'; err.hidden = true; await new Promise((r) => setTimeout(r, 30));
     try { const c = document.createElement('canvas'); if (!c.getContext('webgl2')) throw new Error('gl'); const x = await (await OPEN[root.dataset.inst!]()).open(root.dataset.base!); (root as HTMLElement & { bench?: unknown }).bench = x; }
