@@ -1397,5 +1397,161 @@
     "answer": 4,
     "why": "One front wheel runs between two rear wheels.",
     "note": "footprints-and-tracks/tracks-of-vehicles"
+  },
+  {
+    "q": "Which year is usually given for the earliest surviving camera photograph?",
+    "options": [
+      "1800",
+      "1826",
+      "1858",
+      "1888"
+    ],
+    "answer": 2,
+    "why": "Niépce made it in 1826 or 1827.",
+    "note": "forensic-photography/what-is-forensic-photography"
+  },
+  {
+    "q": "In a DSLR, the image reaches the viewfinder by way of the mirror and the",
+    "options": [
+      "Shutter",
+      "Sensor",
+      "Pentaprism",
+      "Aperture"
+    ],
+    "answer": 3,
+    "why": "The mirror reflects the light up, and the pentaprism turns the image upright.",
+    "note": "forensic-photography/the-camera"
+  },
+  {
+    "q": "Which lens has the widest angle of view?",
+    "options": [
+      "24 mm",
+      "50 mm",
+      "105 mm",
+      "300 mm"
+    ],
+    "answer": 1,
+    "why": "The shorter the focal length, the wider the angle.",
+    "note": "forensic-photography/lenses"
+  },
+  {
+    "q": "Which change makes the depth of field deeper?",
+    "options": [
+      "Moving closer",
+      "Changing from f/11 to f/4",
+      "Changing from f/4 to f/11",
+      "Using a longer lens"
+    ],
+    "answer": 3,
+    "why": "A smaller opening, with a larger f-number, gives a deeper field.",
+    "note": "forensic-photography/depth-of-field"
+  },
+  {
+    "q": "The dyed layer that prevents a glow around bright objects on film is the",
+    "options": [
+      "Emulsion",
+      "Antihalation backing",
+      "Protective coating",
+      "Base"
+    ],
+    "answer": 2,
+    "why": "It absorbs light that has passed through the emulsion.",
+    "note": "forensic-photography/film-and-sensors"
+  },
+  {
+    "q": "To make a red stain darker in black and white, the best filter is",
+    "options": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green"
+    ],
+    "answer": 4,
+    "why": "A filter darkens the colour opposite to its own.",
+    "note": "forensic-photography/filters"
+  },
+  {
+    "q": "The three circles on the ABFO No. 2 scale are used to",
+    "options": [
+      "Measure colour",
+      "Detect a tilted camera",
+      "Test the flash",
+      "Find the focal length"
+    ],
+    "answer": 2,
+    "why": "If the camera is tilted, the circles appear as ellipses.",
+    "note": "forensic-photography/photography-kit"
+  },
+  {
+    "q": "For ultraviolet fluorescence, the filter on the camera should",
+    "options": [
+      "Pass only ultraviolet",
+      "Pass only infrared",
+      "Stop ultraviolet and pass visible light",
+      "Reduce all colours equally"
+    ],
+    "answer": 3,
+    "why": "The glow is visible light. Stray ultraviolet would veil it.",
+    "note": "forensic-photography/ultraviolet-photography"
+  },
+  {
+    "q": "Which writing can still be read under infrared at 900 nm?",
+    "options": [
+      "Blue dye ink",
+      "Red dye ink",
+      "Carbon ink",
+      "Ink from a gel pen that contains only dye"
+    ],
+    "answer": 3,
+    "why": "Carbon absorbs infrared, and most dyes do not.",
+    "note": "forensic-photography/infrared-photography"
+  },
+  {
+    "q": "Photography of a specimen through a microscope is called",
+    "options": [
+      "Microphotography",
+      "Photomicrography",
+      "Macrophotography",
+      "Photogrammetry"
+    ],
+    "answer": 2,
+    "why": "Microphotography strictly means making very small photographs.",
+    "note": "forensic-photography/macro-and-photomicrography"
+  },
+  {
+    "q": "An aerial photograph in which the horizon is visible is",
+    "options": [
+      "Vertical",
+      "Low oblique",
+      "High oblique",
+      "Panchromatic"
+    ],
+    "answer": 3,
+    "why": "The camera is tilted far enough to include the horizon.",
+    "note": "forensic-photography/aerial-photography"
+  },
+  {
+    "q": "The image of a tower is 4 mm long and its top is 80 mm from the centre. The flying height is 1000 m. How tall is the tower?",
+    "options": [
+      "20 m",
+      "32 m",
+      "50 m",
+      "80 m"
+    ],
+    "answer": 3,
+    "why": "h = d × H ÷ r = 4 × 1000 ÷ 80 = 50 m.",
+    "note": "forensic-photography/photogrammetry"
+  },
+  {
+    "q": "Two hash values of a photograph match. This proves that",
+    "options": [
+      "The scene was not staged",
+      "The file has not changed between the two times",
+      "The date in the file is correct",
+      "The photographer is qualified"
+    ],
+    "answer": 2,
+    "why": "A hash protects the content of the file, and nothing more.",
+    "note": "forensic-photography/digital-photographs-as-evidence"
   }
 ]

@@ -3440,5 +3440,278 @@
         "a": "Many colour laser printers and copiers."
       }
     ]
+  },
+  {
+    "note": "forensic-photography/what-is-forensic-photography",
+    "cards": [
+      {
+        "q": "What does the word photography mean?",
+        "a": "Drawing with light, from the Greek photos and graphe."
+      },
+      {
+        "q": "Who made the earliest camera photograph that survives, and when?",
+        "a": "Nicéphore Niépce, in 1826 or 1827."
+      },
+      {
+        "q": "Why is the image in a camera obscura inverted?",
+        "a": "Light travels in straight lines, and the rays cross at the hole."
+      },
+      {
+        "q": "Why does a photograph not replace the sketch?",
+        "a": "It gives no reliable distance without a scale and shows only one view."
+      }
+    ]
+  },
+  {
+    "note": "forensic-photography/the-camera",
+    "cards": [
+      {
+        "q": "What does DSLR stand for?",
+        "a": "Digital single-lens reflex."
+      },
+      {
+        "q": "At what angle is the reflex mirror set?",
+        "a": "45 degrees."
+      },
+      {
+        "q": "What does the pentaprism do?",
+        "a": "It turns the image upright and directs it to the viewfinder."
+      },
+      {
+        "q": "What is parallax error?",
+        "a": "A difference between the view in the viewfinder and the picture, because the two openings are apart."
+      }
+    ]
+  },
+  {
+    "note": "forensic-photography/lenses",
+    "cards": [
+      {
+        "q": "Define focal length.",
+        "a": "The distance from the optical centre of the lens to the sensor when it is focused on a very distant object."
+      },
+      {
+        "q": "What is the effect of a shorter focal length?",
+        "a": "A wider angle of view."
+      },
+      {
+        "q": "Which lens is normal for a full-frame camera?",
+        "a": "About 50 mm."
+      },
+      {
+        "q": "What does the shift movement of a lens correct?",
+        "a": "Converging vertical lines."
+      }
+    ]
+  },
+  {
+    "note": "forensic-photography/depth-of-field",
+    "cards": [
+      {
+        "q": "Define depth of field.",
+        "a": "The distance between the nearest and farthest objects that appear acceptably sharp."
+      },
+      {
+        "q": "Name the three factors that control depth of field.",
+        "a": "Aperture, focal length and distance to the subject."
+      },
+      {
+        "q": "What is the circle of confusion?",
+        "a": "The largest disc that the eye still accepts as a point."
+      },
+      {
+        "q": "How does a T-stop differ from an f-stop?",
+        "a": "It allows for the light lost inside the lens."
+      }
+    ]
+  },
+  {
+    "note": "forensic-photography/film-and-sensors",
+    "cards": [
+      {
+        "q": "What is the purpose of antihalation backing?",
+        "a": "It absorbs light that would reflect from the base and cause a glow."
+      },
+      {
+        "q": "Expand CCD and CMOS.",
+        "a": "Charge-coupled device, and complementary metal-oxide-semiconductor."
+      },
+      {
+        "q": "Who invented the CCD?",
+        "a": "Willard Boyle and George Smith, in 1969."
+      },
+      {
+        "q": "What is quantum efficiency?",
+        "a": "The proportion of photons that release an electron in the sensor."
+      }
+    ]
+  },
+  {
+    "note": "forensic-photography/filters",
+    "cards": [
+      {
+        "q": "What does a coloured filter do in black-and-white work?",
+        "a": "It lightens its own colour and darkens the complementary colour."
+      },
+      {
+        "q": "Which filter darkens a blood-stained print?",
+        "a": "Green."
+      },
+      {
+        "q": "What is a polarising filter used for?",
+        "a": "Removing glare from glass, water and polish."
+      },
+      {
+        "q": "What does a haze filter do with ultraviolet?",
+        "a": "It blocks it."
+      }
+    ]
+  },
+  {
+    "note": "forensic-photography/photography-kit",
+    "cards": [
+      {
+        "q": "What is the ABFO No. 2 scale?",
+        "a": "A rigid L-shaped scale with three circles, designed for bite marks."
+      },
+      {
+        "q": "What do the circles show?",
+        "a": "Whether the camera was tilted. A circle then appears as an ellipse."
+      },
+      {
+        "q": "What is a Type II angular error?",
+        "a": "The scale and the evidence lie in different planes."
+      },
+      {
+        "q": "How does flash weaken with distance?",
+        "a": "With the square of the distance."
+      }
+    ]
+  },
+  {
+    "note": "forensic-photography/ultraviolet-photography",
+    "cards": [
+      {
+        "q": "Which ultraviolet band is most useful in photography?",
+        "a": "Long-wave, 320 to 400 nm."
+      },
+      {
+        "q": "Which filter is needed on the camera for fluorescence?",
+        "a": "A barrier filter that stops ultraviolet and passes visible light."
+      },
+      {
+        "q": "How does blood look under ultraviolet?",
+        "a": "Dark, because it absorbs the radiation."
+      },
+      {
+        "q": "Why is the lamp used briefly on biological stains?",
+        "a": "Ultraviolet may damage DNA."
+      }
+    ]
+  },
+  {
+    "note": "forensic-photography/infrared-photography",
+    "cards": [
+      {
+        "q": "Who discovered infrared, and when?",
+        "a": "William Herschel, in 1800."
+      },
+      {
+        "q": "Which band is used in infrared photography?",
+        "a": "About 700 to 900 nm."
+      },
+      {
+        "q": "Does an infrared photograph show body heat?",
+        "a": "No. Heat is recorded by a thermal camera, at about 8 to 14 µm."
+      },
+      {
+        "q": "Which ink stays dark in infrared?",
+        "a": "Ink that contains carbon."
+      }
+    ]
+  },
+  {
+    "note": "forensic-photography/macro-and-photomicrography",
+    "cards": [
+      {
+        "q": "How is magnification calculated?",
+        "a": "Size of the image on the sensor divided by the actual size."
+      },
+      {
+        "q": "A 3 cm object gives a 1 cm image. What is the magnification?",
+        "a": "1:3."
+      },
+      {
+        "q": "What is photomicrography?",
+        "a": "Photography through a microscope."
+      },
+      {
+        "q": "What is microphotography, strictly?",
+        "a": "Making a very small photograph of a large object, as in microfilm."
+      }
+    ]
+  },
+  {
+    "note": "forensic-photography/aerial-photography",
+    "cards": [
+      {
+        "q": "Who took the first aerial photograph?",
+        "a": "Nadar, from a balloon near Paris in 1858."
+      },
+      {
+        "q": "How is a high oblique photograph recognised?",
+        "a": "The horizon is visible."
+      },
+      {
+        "q": "Which institute began in 1966 as the Indian Photo-interpretation Institute?",
+        "a": "The Indian Institute of Remote Sensing, Dehradun."
+      },
+      {
+        "q": "How do healthy leaves look in a colour infrared picture?",
+        "a": "Red."
+      }
+    ]
+  },
+  {
+    "note": "forensic-photography/photogrammetry",
+    "cards": [
+      {
+        "q": "Define photogrammetry.",
+        "a": "The science of obtaining reliable measurements from photographs."
+      },
+      {
+        "q": "State the formula for relief displacement.",
+        "a": "d = r × h ÷ H."
+      },
+      {
+        "q": "Where is relief displacement zero?",
+        "a": "At the centre of the photograph."
+      },
+      {
+        "q": "Why must a scale bar be included in a 3D model?",
+        "a": "Without a known distance the model has shape but no size."
+      }
+    ]
+  },
+  {
+    "note": "forensic-photography/digital-photographs-as-evidence",
+    "cards": [
+      {
+        "q": "What is EXIF?",
+        "a": "The metadata that a camera writes inside the file."
+      },
+      {
+        "q": "What does a matching hash prove?",
+        "a": "That the file has not changed since the first hash was taken."
+      },
+      {
+        "q": "What does error level analysis compare?",
+        "a": "A picture with a copy of itself saved again as JPEG."
+      },
+      {
+        "q": "What is PRNU?",
+        "a": "A faint fixed pattern of the sensor that can link a picture to one camera."
+      }
+    ]
   }
 ]
