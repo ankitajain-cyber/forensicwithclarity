@@ -1,0 +1,2 @@
+import { order } from '../lib/games';
+export default (el: HTMLElement) => order(el, [['Run the gel', 'The proteins separate by mass.'], ['Transfer to a membrane', 'An electric field carries them on to nitrocellulose.'], ['Block', 'Milk protein fills the empty places.'], ['Add the primary antibody', 'It binds the one protein that is wanted.'], ['Add the secondary antibody', 'It carries an enzyme and binds the first antibody.'], ['Add the substrate', 'The enzyme turns it into colour or light.']]);

@@ -1,0 +1,14 @@
+---
+/** Electrophoresis: each note is a protein between two electrodes. The pH decides which way it travels. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props, PI = [4.7, 9.6, 6.8, 5.8];
+---
+<div class="tank not-content" data-tank>
+  <label><span>pH of the buffer <output>8.6</output></span><input type="range" min="2" max="12" step="0.1" value="8.6" /></label>
+  <div class="bath"><b class="el neg" aria-hidden="true"><i>−</i><span>Cathode</span></b>
+    <ol>{notes.map((n: any, i: number) => <li data-pi={PI[i % 4]}><a href={`${base}${n.id}/`} data-note={n.id}><strong>{n.title}</strong><span>{n.text}</span><em>pI {PI[i % 4]} <u></u></em></a></li>)}</ol>
+    <b class="el pos" aria-hidden="true"><i>+</i><span>Anode</span></b></div>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-tank]').forEach((b) => { const i = b.querySelector('input')!, o = b.querySelector('output')!, draw = () => { const v = +i.value; o.textContent = v.toFixed(1); i.setAttribute('aria-valuetext', v.toFixed(1)); b.querySelectorAll<HTMLElement>('li').forEach((l) => { const d = v - +l.dataset.pi!, q = Math.max(-1, Math.min(1, d / 3.4)); l.style.setProperty('--x', String((q + 1) / 2)); l.querySelector('u')!.textContent = Math.abs(d) < 0.15 ? 'no net charge' : d > 0 ? 'negative' : 'positive'; }); }; i.addEventListener('input', draw); draw(); });
+</script>

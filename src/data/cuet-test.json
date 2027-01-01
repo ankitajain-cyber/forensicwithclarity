@@ -5598,5 +5598,705 @@
   ],
   "answer": 2,
   "why": "It confuses the chance of the evidence with the chance of innocence."
+ },
+ {
+  "unit": 9,
+  "topic": "Distillation, sublimation, crystallisation and solvent extraction",
+  "note": "separation-techniques/distillation-and-sublimation",
+  "q": "Two miscible liquids boil at 78 °C and 82 °C. They are best separated by",
+  "options": [
+   "Filtration",
+   "Fractional distillation",
+   "Simple distillation",
+   "Sublimation"
+  ],
+  "answer": 2,
+  "why": "The boiling points are less than about 25 °C apart, so a fractionating column is needed."
+ },
+ {
+  "unit": 9,
+  "topic": "Distillation, sublimation, crystallisation and solvent extraction",
+  "note": "separation-techniques/distillation-and-sublimation",
+  "q": "Steam distillation suits a substance that is",
+  "options": [
+   "Volatile in steam and does not mix with water",
+   "Soluble in water and not volatile",
+   "A permanent gas",
+   "An ionic solid"
+  ],
+  "answer": 1,
+  "why": "The two vapours add together, so the mixture boils below 100 °C."
+ },
+ {
+  "unit": 9,
+  "topic": "Distillation, sublimation, crystallisation and solvent extraction",
+  "note": "separation-techniques/distillation-and-sublimation",
+  "q": "Ethanol of more than about 95.6 per cent cannot be obtained by ordinary distillation because",
+  "options": [
+   "It reacts with glass",
+   "It sublimes",
+   "It forms an azeotrope with water",
+   "It breaks down at 78 °C"
+  ],
+  "answer": 3,
+  "why": "The vapour and the liquid then have the same composition."
+ },
+ {
+  "unit": 9,
+  "topic": "Distillation, sublimation, crystallisation and solvent extraction",
+  "note": "separation-techniques/distillation-and-sublimation",
+  "q": "Which group contains only substances that sublime?",
+  "options": [
+   "Urea, glucose, common salt",
+   "Camphor, sand, alum",
+   "Iodine, camphor, naphthalene",
+   "Common salt, iodine, sugar"
+  ],
+  "answer": 3,
+  "why": "All three pass from solid to vapour on gentle heating."
+ },
+ {
+  "unit": 9,
+  "topic": "Distillation, sublimation, crystallisation and solvent extraction",
+  "note": "separation-techniques/crystallisation-and-solvent-extraction",
+  "q": "100 mL of water holds a drug with K = 4. How much is left after two extractions, each with 50 mL of solvent?",
+  "options": [
+   "About 33 per cent",
+   "20 per cent",
+   "About 11 per cent",
+   "50 per cent"
+  ],
+  "answer": 3,
+  "why": "Each step leaves 100 ÷ (100 + 4 × 50) = one third, and one third of one third is about 11 per cent."
+ },
+ {
+  "unit": 9,
+  "topic": "Distillation, sublimation, crystallisation and solvent extraction",
+  "note": "separation-techniques/crystallisation-and-solvent-extraction",
+  "q": "A basic drug is moved from urine into an organic solvent after the urine has been made",
+  "options": [
+   "Saturated with sugar",
+   "Alkaline",
+   "Strongly acid",
+   "Colder than 4 °C"
+  ],
+  "answer": 2,
+  "why": "In alkali the base has no charge, so it leaves the water."
+ },
+ {
+  "unit": 9,
+  "topic": "Distillation, sublimation, crystallisation and solvent extraction",
+  "note": "separation-techniques/crystallisation-and-solvent-extraction",
+  "q": "The Stas-Otto process was developed to extract",
+  "options": [
+   "Volatile poisons such as cyanide",
+   "Corrosive acids",
+   "Metallic poisons",
+   "Alkaloids and other non-volatile organic poisons"
+  ],
+  "answer": 4,
+  "why": "Stas used it in 1850 and 1851 to show nicotine in the organs of a victim."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/principles-of-chromatography",
+  "q": "Arrange these methods in the order in which they were introduced: (A) gas-liquid, (B) paper, (C) HPLC, (D) Tswett’s column",
+  "options": [
+   "D, B, A, C",
+   "A, B, D, C",
+   "D, A, B, C",
+   "B, D, C, A"
+  ],
+  "answer": 1,
+  "why": "About 1903 to 1906, 1944, 1952 and the late 1960s."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/principles-of-chromatography",
+  "q": "In the van Deemter equation, the term that becomes important when the flow is very slow is",
+  "options": [
+   "C, resistance to mass transfer",
+   "None of them",
+   "A, eddy diffusion",
+   "B, longitudinal diffusion"
+  ],
+  "answer": 4,
+  "why": "B is divided by the speed of the mobile phase."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/principles-of-chromatography",
+  "q": "Smaller particles in a liquid chromatography column reduce mainly",
+  "options": [
+   "The dead volume of the detector",
+   "The wavelength of detection",
+   "Mass transfer resistance and eddy diffusion",
+   "Longitudinal diffusion only"
+  ],
+  "answer": 3,
+  "why": "The first falls with the square of the particle size and the second in proportion. Longitudinal diffusion does not depend on it."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/principles-of-chromatography",
+  "q": "A compound leaves at 9 minutes and the dead time is 1.5 minutes. The retention factor k is",
+  "options": [
+   "7.5",
+   "5",
+   "6",
+   "13.5"
+  ],
+  "answer": 2,
+  "why": "k = (9 − 1.5) ÷ 1.5 = 5."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/paper-and-thin-layer-chromatography",
+  "q": "The solvent front is at 12 cm and a spot has Rf 0.75. How far has the spot moved?",
+  "options": [
+   "6 cm",
+   "8 cm",
+   "16 cm",
+   "9 cm"
+  ],
+  "answer": 4,
+  "why": "Distance = 0.75 × 12 cm."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/paper-and-thin-layer-chromatography",
+  "q": "Paper chromatography separates mainly by",
+  "options": [
+   "Partition between the solvent and water held by cellulose",
+   "Exchange of ions",
+   "Adsorption on silica",
+   "Size of the molecules"
+  ],
+  "answer": 1,
+  "why": "The water in the paper is the stationary phase."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/paper-and-thin-layer-chromatography",
+  "q": "Assertion (A): A pencil is used for the starting line on a thin-layer plate. Reason (R): Graphite does not dissolve in the solvent.",
+  "options": [
+   "A is false and R is true",
+   "Both are true, but R does not explain A",
+   "Both are true, and R explains A",
+   "A is true and R is false"
+  ],
+  "answer": 3,
+  "why": "Ink would dissolve and run with the sample."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/column-chromatography",
+  "q": "In a size exclusion column, small molecules leave late because they",
+  "options": [
+   "Enter the pores of the beads",
+   "Are more volatile",
+   "Carry more charge",
+   "Bind to an antibody"
+  ],
+  "answer": 1,
+  "why": "They travel a longer path than large molecules, which pass between the beads."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/column-chromatography",
+  "q": "A cation exchanger holds ions that are",
+  "options": [
+   "Neutral",
+   "Negative",
+   "Positive",
+   "Both positive and negative"
+  ],
+  "answer": 3,
+  "why": "Its own fixed groups are negative."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/gas-chromatography",
+  "q": "In gas chromatography, temperature programming is used to",
+  "options": [
+   "Change the carrier gas",
+   "Separate a mixture with a wide range of boiling points",
+   "Cool the detector",
+   "Remove the need for a column"
+  ],
+  "answer": 2,
+  "why": "A cool start parts the light compounds, and the rise brings out the heavy ones."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/gas-chromatography",
+  "q": "Match the detector with what it finds: (A) ECD, (B) NPD, (C) FID, (D) TCD; (I) hydrocarbons, (II) halogens, (III) all gases, (IV) nitrogen and phosphorus",
+  "options": [
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-II, C-I, D-III",
+   "A-II, B-I, C-IV, D-III",
+   "A-I, B-II, C-III, D-IV"
+  ],
+  "answer": 1,
+  "why": "Halogens capture electrons, and the thermal conductivity detector is universal."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/gas-chromatography",
+  "q": "A substance that is polar and not volatile is made ready for gas chromatography by",
+  "options": [
+   "Derivatisation, as with BSTFA",
+   "Using a guard column",
+   "Lowering the oven to 40 °C",
+   "Adding water"
+  ],
+  "answer": 1,
+  "why": "Silylation replaces active hydrogen and makes the molecule volatile."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/high-performance-liquid-chromatography",
+  "q": "In reversed phase HPLC, which compound leaves first?",
+  "options": [
+   "The heaviest",
+   "The least polar",
+   "The most polar",
+   "The most volatile"
+  ],
+  "answer": 3,
+  "why": "The stationary phase is non-polar and holds non-polar molecules."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/high-performance-liquid-chromatography",
+  "q": "Which HPLC detector suits sugars, and cannot be used with a gradient?",
+  "options": [
+   "Ultraviolet",
+   "Fluorescence",
+   "Refractive index",
+   "Electron capture"
+  ],
+  "answer": 3,
+  "why": "Sugars hardly absorb ultraviolet light. Any change of solvent alters the refractive index."
+ },
+ {
+  "unit": 9,
+  "topic": "Chromatography",
+  "note": "separation-techniques/high-performance-liquid-chromatography",
+  "q": "Arrange in the order in which the liquid meets them: (A) injector, (B) column, (C) pump, (D) detector",
+  "options": [
+   "C, A, B, D",
+   "C, B, A, D",
+   "A, C, B, D",
+   "B, A, C, D"
+  ],
+  "answer": 1,
+  "why": "The pump drives the mobile phase past the injector, through the column and into the detector."
+ },
+ {
+  "unit": 9,
+  "topic": "Hyphenated techniques: LC-MS and GC-MS",
+  "note": "separation-techniques/hyphenated-techniques",
+  "q": "In GC-MS a separator or a narrow column with strong pumping is needed because",
+  "options": [
+   "The column works near atmospheric pressure, and the mass spectrometer in a vacuum",
+   "The carrier gas is radioactive",
+   "The detector is destroyed by heat",
+   "The sample is a solid"
+  ],
+  "answer": 1,
+  "why": "Most of the carrier gas has to be removed."
+ },
+ {
+  "unit": 9,
+  "topic": "Hyphenated techniques: LC-MS and GC-MS",
+  "note": "separation-techniques/hyphenated-techniques",
+  "q": "The interface most used to join a liquid chromatograph with a mass spectrometer is",
+  "options": [
+   "A hollow cathode lamp",
+   "A potassium bromide disc",
+   "A flame",
+   "Electrospray ionisation"
+  ],
+  "answer": 4,
+  "why": "It makes ions directly from the liquid at atmospheric pressure."
+ },
+ {
+  "unit": 9,
+  "topic": "Hyphenated techniques: LC-MS and GC-MS",
+  "note": "separation-techniques/hyphenated-techniques",
+  "q": "In selected ion monitoring the instrument",
+  "options": [
+   "Measures infrared light",
+   "Watches a few chosen masses and gains sensitivity",
+   "Records every mass in turn",
+   "Works without a vacuum"
+  ],
+  "answer": 2,
+  "why": "More time is spent on each ion, but a full spectrum is not obtained."
+ },
+ {
+  "unit": 9,
+  "topic": "Hyphenated techniques: LC-MS and GC-MS",
+  "note": "separation-techniques/hyphenated-techniques",
+  "q": "Assertion (A): GC-MS is preferred for insulin. Reason (R): Insulin is a volatile substance that stands heat.",
+  "options": [
+   "Both are true, and R explains A",
+   "A is true and R is false",
+   "A is false and R is true",
+   "Both are false"
+  ],
+  "answer": 4,
+  "why": "Insulin is a protein. It is neither volatile nor stable to heat, so LC-MS is used."
+ },
+ {
+  "unit": 9,
+  "topic": "Electromagnetic spectrum and emission spectroscopy",
+  "note": "spectroscopy/electromagnetic-spectrum",
+  "q": "Radiation of 300 nm has how many times the photon energy of radiation of 900 nm?",
+  "options": [
+   "9",
+   "One third",
+   "1.5",
+   "3"
+  ],
+  "answer": 4,
+  "why": "Energy is inversely proportional to wavelength."
+ },
+ {
+  "unit": 9,
+  "topic": "Electromagnetic spectrum and emission spectroscopy",
+  "note": "spectroscopy/electromagnetic-spectrum",
+  "q": "The law that each molecule taking part in the primary photochemical step absorbs one photon is the",
+  "options": [
+   "Bragg law",
+   "Stark-Einstein law",
+   "Grotthuss-Draper law",
+   "Beer-Lambert law"
+  ],
+  "answer": 2,
+  "why": "It is also called the law of photochemical equivalence."
+ },
+ {
+  "unit": 9,
+  "topic": "Electromagnetic spectrum and emission spectroscopy",
+  "note": "spectroscopy/electromagnetic-spectrum",
+  "q": "Light from the change T₁ to S₀ is called",
+  "options": [
+   "Fluorescence",
+   "Phosphorescence",
+   "Internal conversion",
+   "Rayleigh scattering"
+  ],
+  "answer": 2,
+  "why": "The spin has to change, so the light is slow and lasts after the lamp is off."
+ },
+ {
+  "unit": 9,
+  "topic": "Electromagnetic spectrum and emission spectroscopy",
+  "note": "spectroscopy/emission-spectroscopy",
+  "q": "Assertion (A): Flame photometry needs no hollow cathode lamp. Reason (R): It measures light that the excited atoms themselves give out.",
+  "options": [
+   "A is false and R is true",
+   "Both are true, but R does not explain A",
+   "A is true and R is false",
+   "Both are true, and R explains A"
+  ],
+  "answer": 4,
+  "why": "In emission the sample is the source of light."
+ },
+ {
+  "unit": 9,
+  "topic": "Electromagnetic spectrum and emission spectroscopy",
+  "note": "spectroscopy/emission-spectroscopy",
+  "q": "A salt colours the flame apple green. The metal is most likely",
+  "options": [
+   "Calcium",
+   "Strontium",
+   "Barium",
+   "Potassium"
+  ],
+  "answer": 3,
+  "why": "Strontium gives scarlet, potassium lilac and calcium brick red."
+ },
+ {
+  "unit": 9,
+  "topic": "Atomic absorption spectroscopy",
+  "note": "atomic-absorption-spectroscopy/principle-of-aas",
+  "q": "Atomic absorption spectroscopy depends on absorption by atoms that are",
+  "options": [
+   "Free and in the ground state",
+   "Joined in molecules",
+   "Ionised",
+   "In the excited state"
+  ],
+  "answer": 1,
+  "why": "The lamp gives the exact line of the element, and ground-state atoms absorb it."
+ },
+ {
+  "unit": 9,
+  "topic": "Atomic absorption spectroscopy",
+  "note": "atomic-absorption-spectroscopy/interferences",
+  "q": "Lanthanum chloride is added when calcium is measured in a sample that contains phosphate. It acts as a",
+  "options": [
+   "Fuel",
+   "Derivatising agent",
+   "Releasing agent",
+   "Matrix for MALDI"
+  ],
+  "answer": 3,
+  "why": "Lanthanum binds the phosphate and sets the calcium free."
+ },
+ {
+  "unit": 9,
+  "topic": "Atomic absorption spectroscopy",
+  "note": "atomic-absorption-spectroscopy/instrument-and-chopper",
+  "q": "The chopper in an atomic absorption instrument serves to",
+  "options": [
+   "Separate the signal of the lamp from the light of the flame",
+   "Mix the fuel with air",
+   "Cool the burner",
+   "Cut the sample into pieces"
+  ],
+  "answer": 1,
+  "why": "Only the pulsed light of the lamp is amplified."
+ },
+ {
+  "unit": 9,
+  "topic": "UV, IR, FTIR, Raman and electron spectroscopy",
+  "note": "spectroscopy/ultraviolet-and-visible-spectroscopy",
+  "q": "A solution transmits 1 per cent of the light. Its absorbance is",
+  "options": [
+   "1",
+   "0.99",
+   "2",
+   "0.01"
+  ],
+  "answer": 3,
+  "why": "A = 2 − log 1 = 2."
+ },
+ {
+  "unit": 9,
+  "topic": "UV, IR, FTIR, Raman and electron spectroscopy",
+  "note": "spectroscopy/ultraviolet-and-visible-spectroscopy",
+  "q": "When an OH or NH₂ group is added to a ring and λmax moves to a longer wavelength, the shift is",
+  "options": [
+   "Hypsometric",
+   "Hypochromic",
+   "Hypsochromic",
+   "Bathochromic"
+  ],
+  "answer": 4,
+  "why": "It is also called a red shift. Such a group is an auxochrome."
+ },
+ {
+  "unit": 9,
+  "topic": "UV, IR, FTIR, Raman and electron spectroscopy",
+  "note": "spectroscopy/ultraviolet-and-visible-spectroscopy",
+  "q": "Which electronic transition needs the most energy?",
+  "options": [
+   "n → π*",
+   "σ → σ*",
+   "n → σ*",
+   "π → π*"
+  ],
+  "answer": 2,
+  "why": "Electrons of single bonds are held most firmly, so the absorption is below 150 nm."
+ },
+ {
+  "unit": 9,
+  "topic": "UV, IR, FTIR, Raman and electron spectroscopy",
+  "note": "spectroscopy/infrared-spectroscopy",
+  "q": "The number of fundamental vibrations of carbon dioxide is",
+  "options": [
+   "6",
+   "4",
+   "5",
+   "3"
+  ],
+  "answer": 2,
+  "why": "The molecule is linear, so the number is 3n − 5 = 4."
+ },
+ {
+  "unit": 9,
+  "topic": "UV, IR, FTIR, Raman and electron spectroscopy",
+  "note": "spectroscopy/infrared-spectroscopy",
+  "q": "Match: (A) C=O, (B) C≡N, (C) O−H of an alcohol, (D) C−O; (I) about 2,250, (II) about 1,715, (III) about 1,050, (IV) about 3,350 cm⁻¹",
+  "options": [
+   "A-I, B-II, C-IV, D-III",
+   "A-II, B-III, C-I, D-IV",
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-I, C-II, D-III"
+  ],
+  "answer": 3,
+  "why": "Triple bonds lie above double bonds, and bonds to light hydrogen lie highest."
+ },
+ {
+  "unit": 9,
+  "topic": "UV, IR, FTIR, Raman and electron spectroscopy",
+  "note": "spectroscopy/infrared-spectroscopy",
+  "q": "The Michelson interferometer is a part of the",
+  "options": [
+   "Mass spectrometer",
+   "FTIR spectrometer",
+   "Dispersive ultraviolet instrument",
+   "Flame photometer"
+  ],
+  "answer": 2,
+  "why": "The moving mirror gives an interferogram, and a Fourier transform turns it into a spectrum."
+ },
+ {
+  "unit": 9,
+  "topic": "UV, IR, FTIR, Raman and electron spectroscopy",
+  "note": "spectroscopy/raman-spectroscopy",
+  "q": "Scattered light that has a higher energy than the laser forms the",
+  "options": [
+   "Anti-Stokes lines",
+   "Fraunhofer lines",
+   "Rayleigh line",
+   "Stokes lines"
+  ],
+  "answer": 1,
+  "why": "The molecule was already vibrating, and it gave energy to the light."
+ },
+ {
+  "unit": 9,
+  "topic": "UV, IR, FTIR, Raman and electron spectroscopy",
+  "note": "spectroscopy/raman-spectroscopy",
+  "q": "Which vibration is seen in Raman but not in the infrared?",
+  "options": [
+   "Stretch of HCl",
+   "Stretch of N₂",
+   "Bending of CO₂",
+   "Asymmetric stretch of CO₂"
+  ],
+  "answer": 2,
+  "why": "The polarisability changes, but the dipole moment stays zero."
+ },
+ {
+  "unit": 9,
+  "topic": "UV, IR, FTIR, Raman and electron spectroscopy",
+  "note": "spectroscopy/electron-spectroscopy",
+  "q": "X-ray photoelectron spectroscopy measures the",
+  "options": [
+   "Kinetic energy of electrons that leave the surface",
+   "Wavelength of emitted X-rays",
+   "Angle of a diffracted beam",
+   "Mass of ions"
+  ],
+  "answer": 1,
+  "why": "The binding energy follows from it. The method is also called ESCA."
+ },
+ {
+  "unit": 9,
+  "topic": "Neutron activation analysis",
+  "note": "spectroscopy/neutron-activation-analysis",
+  "q": "A sample contains a product with a half-life of 15 hours. What part remains after 60 hours?",
+  "options": [
+   "1/8",
+   "1/4",
+   "1/32",
+   "1/16"
+  ],
+  "answer": 4,
+  "why": "Sixty hours are four half-lives."
+ },
+ {
+  "unit": 9,
+  "topic": "Neutron activation analysis",
+  "note": "spectroscopy/neutron-activation-analysis",
+  "q": "In the symbol (n, γ), which stands for the usual reaction in neutron activation,",
+  "options": [
+   "A nucleus is split in two",
+   "A gamma ray is captured and a neutron is given out",
+   "An electron is removed from the outer shell",
+   "A neutron is captured and a gamma ray is given out"
+  ],
+  "answer": 4,
+  "why": "The product is a heavier isotope of the same element."
+ },
+ {
+  "unit": 9,
+  "topic": "Mass spectrometry",
+  "note": "mass-spectrometry/reading-a-mass-spectrum",
+  "q": "In a mass spectrum, a compound with one chlorine atom shows peaks M and M + 2 in the ratio of about",
+  "options": [
+   "3 : 1",
+   "9 : 1",
+   "1 : 1",
+   "1 : 3"
+  ],
+  "answer": 1,
+  "why": "Chlorine-35 and chlorine-37 occur in about this ratio. For bromine it is 1 : 1."
+ },
+ {
+  "unit": 9,
+  "topic": "Electrophoresis",
+  "note": "electrophoresis/principle-of-electrophoresis",
+  "q": "A protein of pI 5.5 is placed in a buffer of pH 8.5. During electrophoresis it moves to the",
+  "options": [
+   "Neither electrode",
+   "Anode, because it is negative",
+   "Cathode, because it is negative",
+   "Cathode, because it is positive"
+  ],
+  "answer": 2,
+  "why": "Above its pI a protein carries a net negative charge."
+ },
+ {
+  "unit": 9,
+  "topic": "Electrophoresis",
+  "note": "electrophoresis/types-and-supports",
+  "q": "Arrange by increasing size of the DNA they suit: (A) pulsed field, (B) agarose, (C) polyacrylamide",
+  "options": [
+   "A, B, C",
+   "B, C, A",
+   "C, A, B",
+   "C, B, A"
+  ],
+  "answer": 4,
+  "why": "Polyacrylamide separates short pieces, and pulsed field separates millions of base pairs."
+ },
+ {
+  "unit": 9,
+  "topic": "Electrophoresis",
+  "note": "electrophoresis/electrophoresis-of-proteins",
+  "q": "Large protein complexes are separated in their active form by",
+  "options": [
+   "SDS-PAGE",
+   "Isoelectric focusing in urea",
+   "A DNA sequencing gel",
+   "Blue native PAGE"
+  ],
+  "answer": 4,
+  "why": "Coomassie dye gives the charge without unfolding the protein."
+ },
+ {
+  "unit": 9,
+  "topic": "Electrophoresis",
+  "note": "electrophoresis/immunoelectrophoresis",
+  "q": "In counter-current immunoelectrophoresis at pH 8.6, the antigen is placed",
+  "options": [
+   "In the buffer tank",
+   "On the cathode side, so that it moves towards the antibody",
+   "In the same well as the antibody",
+   "On the anode side, so that it moves away from the antibody"
+  ],
+  "answer": 2,
+  "why": "The antigen goes to the anode, and electro-osmosis carries the antibody to the cathode."
  }
 ]

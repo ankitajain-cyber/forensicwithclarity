@@ -1,0 +1,7 @@
+import { h, range, say, svg } from '../lib/ui';
+export default (el: HTMLElement) => {
+  const d = svg('0 0 600 300', 'What is left in the water after each portion', '', 'gr11'), s = say();
+  const draw = () => { const n = r.v, K = k.v, q = 100 / (100 + (K * 100) / n), L = Array.from({ length: n + 1 }, (_, i) => 100 * q ** i); el.dataset.a = L[n].toFixed(1); d.querySelector('svg')!.innerHTML = `<rect class="pa" width="600" height="300"/>${L.map((v, i) => { const w = 560 / (n + 1), x = 20 + i * w; return `<rect class="em11" x="${x + 4}" y="40" width="${w - 8}" height="200"/><rect class="ba11" x="${x + 4}" y="${240 - v * 2}" width="${w - 8}" height="${v * 2}"/><text x="${x + w / 2}" y="30" text-anchor="middle">${v < 10 ? v.toFixed(1) : Math.round(v)}%</text><text x="${x + w / 2}" y="270" text-anchor="middle">${i ? i : 'Start'}</text>`; }).join('')}`; s.replaceChildren(h('strong', {}, `${(100 - L[n]).toFixed(1)} per cent removed. `), n === 1 ? 'All 100 mL of solvent was used at once.' : `The same 100 mL of solvent was used in ${n} portions of ${Math.round(100 / n)} mL. One portion would remove ${(100 - 10000 / (100 + K * 100)).toFixed(1)} per cent.`); };
+  const r = range('Number of portions', 1, 5, 1, 1, (v) => String(v), draw), k = range('Partition coefficient, K', 1, 10, 1, 4, (v) => String(v), draw);
+  el.append(h('div', { class: 'two fig-body' }, d, h('div', { class: 'side' }, r.el, k.el, s))); draw();
+};

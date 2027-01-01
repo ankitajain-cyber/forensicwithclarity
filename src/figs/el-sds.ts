@@ -1,0 +1,10 @@
+import { btn, h, range, say, svg } from '../lib/ui';
+const L = [250, 100, 75, 50, 37, 25, 15], U: [string, number][] = [['Serum albumin', 66], ['Ovalbumin', 45], ['Carbonic anhydrase', 29], ['Trypsin inhibitor of soya', 20], ['Phosphorylase b', 97]];
+const Y = (m: number) => 60 + ((Math.log10(250) - Math.log10(m)) / (Math.log10(250) - 1)) * 330;
+export default (el: HTMLElement) => {
+  let i = 0; const d = svg('0 0 420 420', 'A stained gel with a marker and one unknown band', '', 'sds11'), s = say(), n = h('span', { class: 'left' });
+  const draw = () => { d.querySelector('svg')!.innerHTML = `<rect class="ge" x="80" y="20" width="330" height="390"/>${[140, 300].map((x) => `<rect class="we" x="${x - 42}" y="20" width="84" height="20"/>`).join('')}${L.map((m) => `<rect class="bd" x="98" y="${Y(m) - 5}" width="84" height="10" rx="4"/><text x="70" y="${Y(m) + 8}" text-anchor="end">${m}</text>`).join('')}<rect class="bd un" x="256" y="${Y(U[i][1]) - 8}" width="88" height="16" rx="7"/><path class="me" d="M80 ${Y(r.v)}H410"/>`; };
+  const r = range('Mass at the line', 10, 250, 1, 150, (v) => `${v} kDa`, draw), set = () => { n.textContent = `Band ${i + 1} of ${U.length}`; el.dataset.a = String(U[i][1]); again.hidden = true; go.hidden = false; r.v = 150; draw(); };
+  const go = btn('Check', () => { const m = U[i][1]; if (Math.abs(r.v / m - 1) > 0.09) { s.textContent = r.v > m ? 'The band has travelled further than your line, so the protein is lighter.' : 'The band is higher than your line, so the protein is heavier.'; return; } s.replaceChildren(h('strong', {}, `About ${m} kDa. `), `This agrees with ${U[i][0][0].toLowerCase()}${U[i][0].slice(1)}. Distance follows the logarithm of the mass, so the steps of the marker are not even.`); go.hidden = true; again.hidden = false; }), again = btn('Next band', () => { i = (i + 1) % U.length; s.textContent = 'Lay the line on the band.'; set(); });
+  el.append(h('div', { class: 'two fig-body' }, d, h('div', { class: 'side' }, n, r.el, s, go, again))); s.textContent = 'Lay the line on the unknown band, and read its mass between the bands of the marker.'; set();
+};

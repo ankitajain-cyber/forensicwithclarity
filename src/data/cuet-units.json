@@ -465,19 +465,33 @@
   "topics": [
    {
     "name": "Distillation, sublimation, crystallisation and solvent extraction",
-    "notes": []
+    "notes": [
+     "separation-techniques/distillation-and-sublimation",
+     "separation-techniques/crystallisation-and-solvent-extraction"
+    ]
    },
    {
     "name": "Chromatography",
-    "notes": []
+    "notes": [
+     "separation-techniques/principles-of-chromatography",
+     "separation-techniques/paper-and-thin-layer-chromatography",
+     "separation-techniques/column-chromatography",
+     "separation-techniques/gas-chromatography",
+     "separation-techniques/high-performance-liquid-chromatography"
+    ]
    },
    {
     "name": "Hyphenated techniques: LC-MS and GC-MS",
-    "notes": []
+    "notes": [
+     "separation-techniques/hyphenated-techniques"
+    ]
    },
    {
     "name": "Electromagnetic spectrum and emission spectroscopy",
-    "notes": []
+    "notes": [
+     "spectroscopy/electromagnetic-spectrum",
+     "spectroscopy/emission-spectroscopy"
+    ]
    },
    {
     "name": "Atomic absorption spectroscopy",
@@ -490,11 +504,18 @@
    },
    {
     "name": "UV, IR, FTIR, Raman and electron spectroscopy",
-    "notes": []
+    "notes": [
+     "spectroscopy/ultraviolet-and-visible-spectroscopy",
+     "spectroscopy/infrared-spectroscopy",
+     "spectroscopy/raman-spectroscopy",
+     "spectroscopy/electron-spectroscopy"
+    ]
    },
    {
     "name": "Neutron activation analysis",
-    "notes": []
+    "notes": [
+     "spectroscopy/neutron-activation-analysis"
+    ]
    },
    {
     "name": "Mass spectrometry",
@@ -507,7 +528,12 @@
    },
    {
     "name": "Electrophoresis",
-    "notes": []
+    "notes": [
+     "electrophoresis/principle-of-electrophoresis",
+     "electrophoresis/types-and-supports",
+     "electrophoresis/electrophoresis-of-proteins",
+     "electrophoresis/immunoelectrophoresis"
+    ]
    }
   ]
  },

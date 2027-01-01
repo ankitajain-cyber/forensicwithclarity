@@ -1,0 +1,2 @@
+import { pairs } from '../lib/games';
+export default (el: HTMLElement) => pairs(el, [['Gas chromatography', 'Volatility and partition'], ['Thin-layer chromatography', 'Adsorption on a plate'], ['Paper chromatography', 'Partition with water held by cellulose'], ['Ion exchange', 'Charge'], ['Size exclusion', 'Size of the molecule'], ['Affinity', 'A lock-and-key fit with a ligand']], 'Select a method, then the property by which it separates.');

@@ -1,0 +1,9 @@
+import { btn, h, range, say, svg } from '../lib/ui'; import { rnd } from '../lib/bench';
+export default (el: HTMLElement) => {
+  let c = 0; const S = [50, 100, 150, 200], H = (v: number) => 20 + v * 1.15, d = svg('0 0 600 380', 'Five rockets in a gel that contains antibody', '', 'roc11'), s = say();
+  const rocket = (x: number, v: number, t: string, k = '') => `<path class="ro ${k}" d="M${x - 24} 320C${x - 24} ${320 - H(v) * 0.6} ${x - 9} ${320 - H(v) * 0.86} ${x} ${320 - H(v)}C${x + 9} ${320 - H(v) * 0.86} ${x + 24} ${320 - H(v) * 0.6} ${x + 24} 320"/><circle class="we" cx="${x}" cy="320" r="13"/><text x="${x}" y="364" text-anchor="middle">${t}</text>`;
+  const draw = () => { d.querySelector('svg')!.innerHTML = `<rect class="ge" width="600" height="380"/>${S.map((v, k) => rocket(64 + k * 108, v, String(v))).join('')}${rocket(530, c, 'Stain', 'un')}<path class="me" d="M10 ${320 - H(r.v)}H590"/>`; };
+  const r = range('Amount at the line', 20, 240, 5, 30, (v) => `${v} mg/L`, draw), go = btn('Check', () => { if (Math.abs(r.v - c) > 8) { s.textContent = r.v > c ? 'The line is above the tip of the rocket.' : 'The line is below the tip of the rocket.'; return; } s.replaceChildren(h('strong', {}, `About ${c} mg/L. `), 'The height of the rocket is proportional to the amount of antigen in the well.'); go.hidden = true; again.hidden = false; }), again = btn('New sample', () => start());
+  const start = () => { c = Math.round(rnd(60, 190) / 5) * 5; if (S.includes(c)) c += 10; el.dataset.a = String(c); r.v = 30; go.hidden = false; again.hidden = true; s.textContent = 'The first four wells hold known amounts. Lay the line on the tip of the fifth rocket, and check it against the others.'; draw(); };
+  el.append(h('div', { class: 'two fig-body' }, d, h('div', { class: 'side' }, r.el, s, go, again))); start();
+};

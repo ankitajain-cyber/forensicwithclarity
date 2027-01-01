@@ -4637,5 +4637,404 @@
         "a": "Lalji Singh and his colleagues at the CCMB."
       }
     ]
+  },
+  {
+    "note": "separation-techniques/distillation-and-sublimation",
+    "cards": [
+      {
+        "q": "When is fractional distillation used?",
+        "a": "When the boiling points differ by less than about 25 °C."
+      },
+      {
+        "q": "What is an azeotrope?",
+        "a": "A mixture that boils without a change in composition."
+      },
+      {
+        "q": "Why is vacuum used?",
+        "a": "It lowers the boiling point, so that the substance is not broken down by heat."
+      },
+      {
+        "q": "Name three substances that sublime.",
+        "a": "Iodine, camphor and naphthalene."
+      }
+    ]
+  },
+  {
+    "note": "separation-techniques/crystallisation-and-solvent-extraction",
+    "cards": [
+      {
+        "q": "What does the partition coefficient compare?",
+        "a": "The concentration in the organic solvent and in water."
+      },
+      {
+        "q": "Why are several small portions better?",
+        "a": "They remove more than one large portion of the same total volume."
+      },
+      {
+        "q": "At which pH is an acidic drug extracted?",
+        "a": "In acid, where it has no charge."
+      },
+      {
+        "q": "What does the Stas-Otto process extract?",
+        "a": "Alkaloids and other non-volatile organic poisons."
+      }
+    ]
+  },
+  {
+    "note": "separation-techniques/principles-of-chromatography",
+    "cards": [
+      {
+        "q": "Who introduced chromatography?",
+        "a": "Mikhail Tswett."
+      },
+      {
+        "q": "What is Rf?",
+        "a": "The distance moved by the substance divided by the distance moved by the solvent."
+      },
+      {
+        "q": "Write the van Deemter equation.",
+        "a": "H = A + B ÷ u + C × u."
+      },
+      {
+        "q": "Which molecules leave a size exclusion column first?",
+        "a": "The largest."
+      }
+    ]
+  },
+  {
+    "note": "separation-techniques/paper-and-thin-layer-chromatography",
+    "cards": [
+      {
+        "q": "What is the stationary phase in paper chromatography?",
+        "a": "Water held by the cellulose."
+      },
+      {
+        "q": "Why is pencil used for the base line?",
+        "a": "Graphite does not dissolve in the solvent."
+      },
+      {
+        "q": "Which spray shows amino acids?",
+        "a": "Ninhydrin."
+      },
+      {
+        "q": "Why must the spot be above the solvent?",
+        "a": "Otherwise it dissolves into the tank."
+      }
+    ]
+  },
+  {
+    "note": "separation-techniques/column-chromatography",
+    "cards": [
+      {
+        "q": "Which bands leave an alumina column first?",
+        "a": "The least polar."
+      },
+      {
+        "q": "What does a cation exchanger hold?",
+        "a": "Positive ions."
+      },
+      {
+        "q": "How does affinity chromatography work?",
+        "a": "A fixed ligand binds one substance only."
+      },
+      {
+        "q": "What harms a packed column most?",
+        "a": "Cracks and air, which come when it runs dry."
+      }
+    ]
+  },
+  {
+    "note": "separation-techniques/gas-chromatography",
+    "cards": [
+      {
+        "q": "Which detector is universal?",
+        "a": "Thermal conductivity, TCD."
+      },
+      {
+        "q": "Which detector finds organochlorine pesticides?",
+        "a": "Electron capture, ECD."
+      },
+      {
+        "q": "What is headspace analysis?",
+        "a": "The vapour above the sample is injected."
+      },
+      {
+        "q": "Why is a compound derivatised?",
+        "a": "To make it more volatile and stable."
+      }
+    ]
+  },
+  {
+    "note": "separation-techniques/high-performance-liquid-chromatography",
+    "cards": [
+      {
+        "q": "What is reversed phase?",
+        "a": "A non-polar stationary phase with a polar mobile phase."
+      },
+      {
+        "q": "What is gradient elution?",
+        "a": "The composition of the mobile phase changes during the run."
+      },
+      {
+        "q": "What does the guard column do?",
+        "a": "It catches dirt before the main column."
+      },
+      {
+        "q": "Which detector suits sugars?",
+        "a": "Refractive index."
+      }
+    ]
+  },
+  {
+    "note": "separation-techniques/hyphenated-techniques",
+    "cards": [
+      {
+        "q": "What does a hyphenated technique join?",
+        "a": "A separation with a method of identification."
+      },
+      {
+        "q": "Which ionisation is used in GC-MS?",
+        "a": "Mostly electron ionisation at 70 eV."
+      },
+      {
+        "q": "Which interface is common in LC-MS?",
+        "a": "Electrospray."
+      },
+      {
+        "q": "What is selected ion monitoring?",
+        "a": "The instrument watches only a few chosen masses."
+      }
+    ]
+  },
+  {
+    "note": "spectroscopy/electromagnetic-spectrum",
+    "cards": [
+      {
+        "q": "How are energy and wavelength related?",
+        "a": "E = hc ÷ λ. Short waves have high energy."
+      },
+      {
+        "q": "What does infrared radiation change?",
+        "a": "The vibration of bonds."
+      },
+      {
+        "q": "What is fluorescence?",
+        "a": "Light from S₁ to S₀, which stops when the lamp is off."
+      },
+      {
+        "q": "State the Stark-Einstein law.",
+        "a": "Each molecule in the first step absorbs one photon."
+      }
+    ]
+  },
+  {
+    "note": "spectroscopy/emission-spectroscopy",
+    "cards": [
+      {
+        "q": "At which wavelength is the sodium line?",
+        "a": "589 nm."
+      },
+      {
+        "q": "Who founded flame analysis?",
+        "a": "Bunsen and Kirchhoff."
+      },
+      {
+        "q": "Which gas is used in ICP?",
+        "a": "Argon."
+      },
+      {
+        "q": "What is self-absorption?",
+        "a": "Cool atoms at the edge absorb light from the hot centre."
+      }
+    ]
+  },
+  {
+    "note": "spectroscopy/ultraviolet-and-visible-spectroscopy",
+    "cards": [
+      {
+        "q": "State the Beer-Lambert law.",
+        "a": "A = ε × c × l."
+      },
+      {
+        "q": "What is the absorbance at 10 per cent transmittance?",
+        "a": "1."
+      },
+      {
+        "q": "What is a bathochromic shift?",
+        "a": "A shift to longer wavelength."
+      },
+      {
+        "q": "Why are quartz cells used?",
+        "a": "Glass absorbs ultraviolet light."
+      }
+    ]
+  },
+  {
+    "note": "spectroscopy/infrared-spectroscopy",
+    "cards": [
+      {
+        "q": "Which vibrations absorb infrared?",
+        "a": "Those that change the dipole moment."
+      },
+      {
+        "q": "Where is the C=O band?",
+        "a": "About 1,700 cm⁻¹."
+      },
+      {
+        "q": "Where is the fingerprint region?",
+        "a": "1,500 to 400 cm⁻¹."
+      },
+      {
+        "q": "What does ATR need in the way of preparation?",
+        "a": "Very little. The sample is pressed on a crystal."
+      }
+    ]
+  },
+  {
+    "note": "spectroscopy/raman-spectroscopy",
+    "cards": [
+      {
+        "q": "What must change in a Raman active vibration?",
+        "a": "The polarisability."
+      },
+      {
+        "q": "Which lines have lower energy than the laser?",
+        "a": "Stokes lines."
+      },
+      {
+        "q": "Why is water no problem in Raman?",
+        "a": "It scatters very weakly."
+      },
+      {
+        "q": "What is SERS?",
+        "a": "Surface-enhanced Raman on rough silver or gold."
+      }
+    ]
+  },
+  {
+    "note": "spectroscopy/electron-spectroscopy",
+    "cards": [
+      {
+        "q": "What does XPS measure?",
+        "a": "The kinetic energy of photoelectrons."
+      },
+      {
+        "q": "How many electrons take part in the Auger process?",
+        "a": "Three."
+      },
+      {
+        "q": "Which elements are missed by XPS?",
+        "a": "Hydrogen and helium."
+      },
+      {
+        "q": "State Bragg’s law.",
+        "a": "nλ = 2d sin θ."
+      }
+    ]
+  },
+  {
+    "note": "spectroscopy/neutron-activation-analysis",
+    "cards": [
+      {
+        "q": "Who introduced neutron activation?",
+        "a": "Hevesy and Levi, in 1936."
+      },
+      {
+        "q": "What is measured?",
+        "a": "The energy and number of gamma rays."
+      },
+      {
+        "q": "What is the half-life of arsenic-76?",
+        "a": "About 26 hours."
+      },
+      {
+        "q": "Why has SEM-EDX replaced it for gunshot residue?",
+        "a": "It also shows the particle and its lead."
+      }
+    ]
+  },
+  {
+    "note": "electrophoresis/principle-of-electrophoresis",
+    "cards": [
+      {
+        "q": "Towards which electrode does DNA move?",
+        "a": "The anode, because it is negative."
+      },
+      {
+        "q": "What is the isoelectric point?",
+        "a": "The pH at which a protein has no net charge."
+      },
+      {
+        "q": "Why is glycerol in the loading dye?",
+        "a": "It makes the sample sink into the well."
+      },
+      {
+        "q": "Who received the Nobel Prize for electrophoresis?",
+        "a": "Arne Tiselius, in 1948."
+      }
+    ]
+  },
+  {
+    "note": "electrophoresis/types-and-supports",
+    "cards": [
+      {
+        "q": "Which gel separates DNA to one base?",
+        "a": "Polyacrylamide."
+      },
+      {
+        "q": "What sets polyacrylamide?",
+        "a": "Ammonium persulphate and TEMED."
+      },
+      {
+        "q": "What is pulsed field used for?",
+        "a": "Very long DNA."
+      },
+      {
+        "q": "Why may a capillary use 30 kilovolts?",
+        "a": "It is thin and loses heat quickly."
+      }
+    ]
+  },
+  {
+    "note": "electrophoresis/electrophoresis-of-proteins",
+    "cards": [
+      {
+        "q": "What does SDS do?",
+        "a": "It unfolds the protein and gives it a uniform negative charge."
+      },
+      {
+        "q": "What is the pH of the two gels?",
+        "a": "Stacking 6.8, separating 8.8."
+      },
+      {
+        "q": "What are the two dimensions of a 2D gel?",
+        "a": "Isoelectric point, then mass."
+      },
+      {
+        "q": "What does a Western blot detect?",
+        "a": "One chosen protein, by an antibody."
+      }
+    ]
+  },
+  {
+    "note": "electrophoresis/immunoelectrophoresis",
+    "cards": [
+      {
+        "q": "What does the height of a rocket show?",
+        "a": "The amount of antigen."
+      },
+      {
+        "q": "Who described immunoelectrophoresis?",
+        "a": "Grabar and Williams, in 1953."
+      },
+      {
+        "q": "What moves the antibody in the counter-current method?",
+        "a": "Electro-osmosis."
+      },
+      {
+        "q": "Why is agarose used?",
+        "a": "Its large pores let proteins diffuse."
+      }
+    ]
   }
 ]

@@ -1925,5 +1925,149 @@
     "answer": 3,
     "why": "This is the product rule.",
     "note": "dna-profiling/interpreting-a-profile"
+  },
+  {
+    "q": "Camphor is separated from common salt by",
+    "options": [
+      "Sublimation",
+      "Chromatography",
+      "Steam distillation",
+      "Simple distillation"
+    ],
+    "answer": 1,
+    "why": "Camphor passes straight into vapour, and salt does not.",
+    "note": "separation-techniques/distillation-and-sublimation"
+  },
+  {
+    "q": "Emulsions during extraction are avoided by",
+    "options": [
+      "Boiling the mixture",
+      "Adding detergent",
+      "Shaking as hard as possible",
+      "Turning the funnel gently"
+    ],
+    "answer": 4,
+    "why": "Hard shaking and detergents make emulsions.",
+    "note": "separation-techniques/crystallisation-and-solvent-extraction"
+  },
+  {
+    "q": "Alkaloids on a plate turn orange with",
+    "options": [
+      "Coomassie blue",
+      "Silver nitrate",
+      "Dragendorff reagent",
+      "Ninhydrin"
+    ],
+    "answer": 3,
+    "why": "It contains potassium bismuth iodide.",
+    "note": "separation-techniques/paper-and-thin-layer-chromatography"
+  },
+  {
+    "q": "Nitrogen or helium in a gas chromatograph is the",
+    "options": [
+      "Sample",
+      "Mobile phase",
+      "Detector",
+      "Stationary phase"
+    ],
+    "answer": 2,
+    "why": "The carrier gas moves the vapour along the column.",
+    "note": "separation-techniques/gas-chromatography"
+  },
+  {
+    "q": "A mobile phase that stays the same throughout is called",
+    "options": [
+      "Isocratic",
+      "Isobaric",
+      "Gradient",
+      "Isotonic"
+    ],
+    "answer": 1,
+    "why": "Its composition does not change.",
+    "note": "separation-techniques/high-performance-liquid-chromatography"
+  },
+  {
+    "q": "GC-MS cannot be used directly for",
+    "options": [
+      "Ethanol",
+      "DDT",
+      "Petrol",
+      "A large protein"
+    ],
+    "answer": 4,
+    "why": "A protein is not volatile.",
+    "note": "separation-techniques/hyphenated-techniques"
+  },
+  {
+    "q": "Lilac in a flame points to",
+    "options": [
+      "Copper",
+      "Barium",
+      "Potassium",
+      "Lithium"
+    ],
+    "answer": 3,
+    "why": "A cobalt glass hides the yellow of sodium.",
+    "note": "spectroscopy/emission-spectroscopy"
+  },
+  {
+    "q": "A solid is pressed for infrared work with dry",
+    "options": [
+      "Sugar",
+      "Potassium bromide",
+      "Alumina",
+      "Silica gel"
+    ],
+    "answer": 2,
+    "why": "It does not absorb in the mid-infrared.",
+    "note": "spectroscopy/infrared-spectroscopy"
+  },
+  {
+    "q": "The source of light in Raman spectroscopy is a",
+    "options": [
+      "Laser",
+      "Deuterium lamp",
+      "Hollow cathode lamp",
+      "Globar"
+    ],
+    "answer": 1,
+    "why": "The effect is so weak that strong light of one wavelength is needed.",
+    "note": "spectroscopy/raman-spectroscopy"
+  },
+  {
+    "q": "The particle used to activate the sample is the",
+    "options": [
+      "Electron",
+      "Alpha particle",
+      "Proton",
+      "Neutron"
+    ],
+    "answer": 4,
+    "why": "It has no charge, so the nucleus does not repel it.",
+    "note": "spectroscopy/neutron-activation-analysis"
+  },
+  {
+    "q": "The smallest protein in SDS-PAGE is found",
+    "options": [
+      "In the stacking gel",
+      "In the middle",
+      "Nearest the bottom",
+      "Nearest the wells"
+    ],
+    "answer": 3,
+    "why": "Small proteins pass through the pores more easily.",
+    "note": "electrophoresis/electrophoresis-of-proteins"
+  },
+  {
+    "q": "In rocket immunoelectrophoresis the antibody is",
+    "options": [
+      "In a trough",
+      "In the whole gel",
+      "In the opposite well",
+      "On the electrode"
+    ],
+    "answer": 2,
+    "why": "The antigen is precipitated as it moves through the gel.",
+    "note": "electrophoresis/immunoelectrophoresis"
   }
 ]

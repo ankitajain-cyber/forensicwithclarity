@@ -153,5 +153,20 @@
     "name": "DNA Profiling",
     "text": "From the double helix to the courtroom: extraction, copying, reading a profile, and saying correctly what it means.",
     "art": "gel"
+  },
+  {
+    "name": "Separation Techniques",
+    "text": "Getting one substance out of many: distillation, extraction, and chromatography from a strip of paper to GC-MS.",
+    "art": "ink"
+  },
+  {
+    "name": "Spectroscopy",
+    "text": "What light, X-rays and neutrons reveal about a sample, from the colour of a flame to the spectrum of a drug.",
+    "art": "prism"
+  },
+  {
+    "name": "Electrophoresis",
+    "text": "Sorting DNA and proteins by charge and size in an electric field, and finding one of them with an antibody.",
+    "art": "tank"
   }
 ]

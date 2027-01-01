@@ -1,0 +1,15 @@
+---
+/** Spectroscopy: white light enters a prism, and each note is one colour of the fan that leaves it. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props;
+const C: [string, string][] = [['#d3161f', '#fff'], ['#f5821f', '#17131f'], ['#ffd400', '#17131f'], ['#35b554', '#17131f'], ['#2aa6e6', '#17131f'], ['#3546c4', '#fff'], ['#7a2bbd', '#fff']];
+const W = 1300, H = 560, X = 214, Y = 262, n = notes.length, y = (i: number) => (H / n) * i;
+---
+<div class="prism not-content">
+  <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label="Notes in spectroscopy">
+    <path class="ray" d="M0 404L150 286L156 300L0 420Z" />
+    {notes.map((m: any, i: number) => { const a = (Math.atan2(y(i + 0.5) - Y, W - X) * 180) / Math.PI, long = m.title.length > 30; return <a href={`${base}${m.id}/`} data-note={m.id} style={`--c:${C[i % 7][0]};--k:${C[i % 7][1]}`}><path d={`M${X} ${Y - 12 + (24 / n) * i}L${W} ${y(i)}V${y(i + 1) + 0.6}L${X} ${Y - 12 + (24 / n) * (i + 1)}Z`} /><text x={W - 34} y={y(i + 0.5)} dy=".34em" text-anchor="end" transform={`rotate(${a.toFixed(2)} ${W - 34} ${y(i + 0.5).toFixed(1)})`} class={long ? 'lg' : undefined}>{m.title}</text></a>; })}
+    <path class="in" d="M150 286L156 300L220 275V250Z" /><path class="gl" d="M186 140L306 352H66Z" /><path class="ed" d="M186 140L306 352H66Z" />
+  </svg>
+  <ol>{notes.map((m: any, i: number) => <li><a href={`${base}${m.id}/`} data-note={m.id} style={`--c:${C[i % 7][0]};--k:${C[i % 7][1]}`}><strong>{m.title}</strong></a></li>)}</ol>
+</div>

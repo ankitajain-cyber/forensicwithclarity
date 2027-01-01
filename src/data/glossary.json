@@ -160,9 +160,29 @@
     "note": "atomic-absorption-spectroscopy/flame-atomisation"
   },
   {
+    "term": "Attenuated total reflectance",
+    "text": "An infrared method in which the sample is pressed on a crystal and little preparation is needed.",
+    "note": "spectroscopy/infrared-spectroscopy"
+  },
+  {
+    "term": "Auger electron",
+    "text": "An electron thrown out by the energy set free when another electron fills an inner gap.",
+    "note": "spectroscopy/electron-spectroscopy"
+  },
+  {
     "term": "Autolysis",
     "text": "Breakdown of tissues by the body's own enzymes, without bacteria.",
     "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Auxochrome",
+    "text": "A group that changes the absorption of a chromophore beside it.",
+    "note": "spectroscopy/ultraviolet-and-visible-spectroscopy"
+  },
+  {
+    "term": "Azeotrope",
+    "text": "A liquid mixture that boils at one temperature without a change in composition.",
+    "note": "separation-techniques/distillation-and-sublimation"
   },
   {
     "term": "Azoospermia",
@@ -308,6 +328,11 @@
     "term": "Chopper",
     "text": "A rotating shutter that breaks the light of the lamp into pulses.",
     "note": "atomic-absorption-spectroscopy/instrument-and-chopper"
+  },
+  {
+    "term": "Chromophore",
+    "text": "The group in a molecule that absorbs ultraviolet or visible light.",
+    "note": "spectroscopy/ultraviolet-and-visible-spectroscopy"
   },
   {
     "term": "Circle of confusion",
@@ -500,6 +525,11 @@
     "note": "crime-scene-investigation/camera-settings-and-lighting"
   },
   {
+    "term": "Derivatisation",
+    "text": "A chemical change that makes a substance easier to separate or detect.",
+    "note": "separation-techniques/gas-chromatography"
+  },
+  {
     "term": "Desolvation",
     "text": "Evaporation of the solvent, which leaves dry particles.",
     "note": "atomic-absorption-spectroscopy/flame-atomisation"
@@ -573,6 +603,11 @@
     "term": "Edgeoscopy",
     "text": "The study of the shapes along the edges of friction ridges.",
     "note": "fingerprints/people-behind-fingerprints"
+  },
+  {
+    "term": "Electro-osmosis",
+    "text": "The movement of the buffer itself along a charged surface in an electric field.",
+    "note": "electrophoresis/principle-of-electrophoresis"
   },
   {
     "term": "Electrodeless discharge lamp",
@@ -765,6 +800,11 @@
     "note": "questioned-documents/terms-used-in-handwriting"
   },
   {
+    "term": "Gradient elution",
+    "text": "A run in which the composition of the mobile phase is changed.",
+    "note": "separation-techniques/high-performance-liquid-chromatography"
+  },
+  {
     "term": "Graphite furnace",
     "text": "A small graphite tube, heated by a current, in which a sample is atomised.",
     "note": "atomic-absorption-spectroscopy/graphite-furnace-hydride-and-cold-vapour"
@@ -813,6 +853,11 @@
     "term": "HbF",
     "text": "Fetal haemoglobin, with two alpha and two gamma chains.",
     "note": "forensic-biology/haemoglobin"
+  },
+  {
+    "term": "Headspace analysis",
+    "text": "The injection of the vapour that stands above a sample in a closed vial.",
+    "note": "separation-techniques/gas-chromatography"
   },
   {
     "term": "Heat stiffening",
@@ -865,6 +910,11 @@
     "note": "forensic-photography/depth-of-field"
   },
   {
+    "term": "Hyphenated technique",
+    "text": "A separation method joined directly to a method of identification, such as GC-MS.",
+    "note": "separation-techniques/hyphenated-techniques"
+  },
+  {
     "term": "Hypoxanthine",
     "text": "A substance that rises steadily in the vitreous humour after death.",
     "note": "post-mortem-examination/vitreous-humour"
@@ -895,6 +945,11 @@
     "note": "introduction-to-forensic-science/what-is-forensic-science"
   },
   {
+    "term": "Inductively coupled plasma",
+    "text": "Argon heated by a radio-frequency current to 6,000 to 10,000 K, used to excite or ionise a sample.",
+    "note": "spectroscopy/emission-spectroscopy"
+  },
+  {
     "term": "Infrared photography",
     "text": "Recording reflected near-infrared, at about 700 to 900 nm.",
     "note": "forensic-photography/infrared-photography"
@@ -910,6 +965,11 @@
     "note": "questioned-documents/indian-currency"
   },
   {
+    "term": "Interferogram",
+    "text": "The signal of an FTIR instrument before the Fourier transform.",
+    "note": "spectroscopy/infrared-spectroscopy"
+  },
+  {
     "term": "Internalised confession",
     "text": "A false confession by a person who has come to believe in the guilt.",
     "note": "police-science/false-confessions-and-deception"
@@ -920,9 +980,19 @@
     "note": "police-science/interrogation-of-suspects"
   },
   {
+    "term": "Ion exchange chromatography",
+    "text": "Separation of ions by their attraction to fixed charges of the opposite sign.",
+    "note": "separation-techniques/column-chromatography"
+  },
+  {
     "term": "Ion suppression",
     "text": "Loss of signal when other substances compete with the analyte for ionisation.",
     "note": "mass-spectrometry/electrospray-ionisation"
+  },
+  {
+    "term": "Isoelectric point",
+    "text": "The pH at which a protein has no net charge.",
+    "note": "electrophoresis/principle-of-electrophoresis"
   },
   {
     "term": "Isotropic",
@@ -1085,6 +1155,11 @@
     "note": "police-science/witnesses-and-memory"
   },
   {
+    "term": "Mobile phase",
+    "text": "The liquid or gas that carries a mixture over the stationary phase.",
+    "note": "separation-techniques/principles-of-chromatography"
+  },
+  {
     "term": "Modified Y incision",
     "text": "An incision extended along the collar bones and up to the ears, which opens the neck widely.",
     "note": "post-mortem-examination/incisions-and-cavities"
@@ -1145,6 +1220,11 @@
     "note": "post-mortem-examination/report-and-negative-autopsy"
   },
   {
+    "term": "Neutron activation analysis",
+    "text": "Measurement of elements from the gamma rays they give out after capture of neutrons.",
+    "note": "spectroscopy/neutron-activation-analysis"
+  },
+  {
     "term": "Ninhydrin",
     "text": "A reagent that turns purple with the amino acids of a print.",
     "note": "fingerprints/chemical-development"
@@ -1200,6 +1280,11 @@
     "note": "forensic-photography/the-camera"
   },
   {
+    "term": "Partition coefficient",
+    "text": "The ratio of the concentrations of a substance in two liquids that do not mix.",
+    "note": "separation-techniques/crystallisation-and-solvent-extraction"
+  },
+  {
     "term": "PCR inhibitor",
     "text": "A substance such as haem or humic acid that stops the copying of DNA.",
     "note": "dna-profiling/extraction-and-quantification"
@@ -1238,6 +1323,11 @@
     "term": "Philtrum",
     "text": "The shallow vertical groove above the centre of the upper lip.",
     "note": "lip-prints/anatomy-of-the-lips"
+  },
+  {
+    "term": "Phosphorescence",
+    "text": "Slow light given out when an electron returns from a triplet state. It lasts after the lamp is off.",
+    "note": "spectroscopy/electromagnetic-spectrum"
   },
   {
     "term": "Photogrammetry",
@@ -1298,6 +1388,11 @@
     "term": "Police range",
     "text": "A group of districts under one senior officer, usually a DIG.",
     "note": "indian-police/ranks-and-the-police-range"
+  },
+  {
+    "term": "Polyacrylamide gel",
+    "text": "A gel with small, chosen pores, used for proteins and short DNA.",
+    "note": "electrophoresis/types-and-supports"
   },
   {
     "term": "Polygraph",
@@ -1390,6 +1485,11 @@
     "note": "forensic-photography/film-and-sensors"
   },
   {
+    "term": "Quantum yield",
+    "text": "The number of molecules that react, or photons given out, for each photon absorbed.",
+    "note": "spectroscopy/electromagnetic-spectrum"
+  },
+  {
     "term": "Questioned document",
     "text": "A document whose origin, authorship, age or content is disputed.",
     "note": "questioned-documents/questioned-documents"
@@ -1403,6 +1503,11 @@
     "term": "Radial fracture",
     "text": "A crack that runs outward from the point of impact.",
     "note": "glass/fractures"
+  },
+  {
+    "term": "Raman shift",
+    "text": "The difference in wavenumber between the laser light and the scattered light.",
+    "note": "spectroscopy/raman-spectroscopy"
   },
   {
     "term": "Random match probability",
@@ -1505,6 +1610,16 @@
     "note": "forensic-photography/photogrammetry"
   },
   {
+    "term": "Reversed phase",
+    "text": "Liquid chromatography with a non-polar stationary phase and a polar mobile phase.",
+    "note": "separation-techniques/high-performance-liquid-chromatography"
+  },
+  {
+    "term": "Rf value",
+    "text": "The distance moved by a substance on a plate divided by the distance moved by the solvent.",
+    "note": "separation-techniques/principles-of-chromatography"
+  },
+  {
     "term": "Rib marks",
     "text": "Curved ridges on a broken glass edge, which meet one face at a right angle.",
     "note": "glass/rib-and-hackle-marks"
@@ -1525,6 +1640,11 @@
     "note": "forensic-medicine/rigor-mortis"
   },
   {
+    "term": "Rocket immunoelectrophoresis",
+    "text": "Electrophoresis into a gel with antibody, in which the height of the line shows the amount of antigen.",
+    "note": "electrophoresis/immunoelectrophoresis"
+  },
+  {
     "term": "Rough sketch",
     "text": "The measured drawing made by hand at the scene.",
     "note": "crime-scene-investigation/sketching-the-scene"
@@ -1543,6 +1663,11 @@
     "term": "Schallamach pattern",
     "text": "A fine, feathered wear pattern on rubber.",
     "note": "footprints-and-tracks/the-shoe-and-its-sole"
+  },
+  {
+    "term": "SDS-PAGE",
+    "text": "Electrophoresis that separates proteins by mass after treatment with a detergent.",
+    "note": "electrophoresis/electrophoresis-of-proteins"
   },
   {
     "term": "Secondary scene",
@@ -1605,6 +1730,11 @@
     "note": "mass-spectrometry/choosing-an-ionisation-method"
   },
   {
+    "term": "Solid-phase extraction",
+    "text": "Extraction in which a small packed cartridge holds the drug while impurities are washed away.",
+    "note": "separation-techniques/crystallisation-and-solvent-extraction"
+  },
+  {
     "term": "Somatic death",
     "text": "Death of the person as a whole, when brain, heart and lungs stop for good.",
     "note": "forensic-medicine/death"
@@ -1643,6 +1773,11 @@
     "term": "Standard addition",
     "text": "Calibration in which known amounts of the analyte are added to the sample itself.",
     "note": "atomic-absorption-spectroscopy/measurement-and-calibration"
+  },
+  {
+    "term": "Stationary phase",
+    "text": "The part of a chromatographic system that stays in place and holds back the substances.",
+    "note": "separation-techniques/principles-of-chromatography"
   },
   {
     "term": "Stride length",
@@ -1728,6 +1863,11 @@
     "term": "Thanatochemistry",
     "text": "The study of chemical changes in the body fluids after death.",
     "note": "post-mortem-examination/chemistry-after-death"
+  },
+  {
+    "term": "Theoretical plate",
+    "text": "An imaginary layer of a column in which a substance is balanced once between the two phases.",
+    "note": "separation-techniques/principles-of-chromatography"
   },
   {
     "term": "Tilt-shift lens",
@@ -1880,9 +2020,19 @@
     "note": "questioned-documents/paper"
   },
   {
+    "term": "Wavenumber",
+    "text": "The number of waves in one centimetre, written cm⁻¹.",
+    "note": "spectroscopy/electromagnetic-spectrum"
+  },
+  {
     "term": "Weapon focus",
     "text": "The drawing of attention to a weapon and away from the face of the person who holds it.",
     "note": "police-science/witnesses-and-memory"
+  },
+  {
+    "term": "Western blot",
+    "text": "Transfer of proteins from a gel to a membrane, where an antibody shows one of them.",
+    "note": "electrophoresis/electrophoresis-of-proteins"
   },
   {
     "term": "Wheelbase",
@@ -1908,5 +2058,10 @@
     "term": "Zero FIR",
     "text": "An FIR registered irrespective of the area where the offence took place.",
     "note": "indian-police/objectives-of-the-police"
+  },
+  {
+    "term": "Zymogram",
+    "text": "A gel that contains a substrate, so that an enzyme shows itself as a clear band.",
+    "note": "electrophoresis/electrophoresis-of-proteins"
   }
 ]

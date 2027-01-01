@@ -81,3 +81,4 @@
 }
 @media screen { html[data-view='cards'] .deckhead + dialog + * { margin-top: 0.6rem; } }
 @media (max-width: 50rem) { html[data-view='cards'] .title-art.flameart { height: 3.4rem; } html[data-view='cards'] :is(.title:has(~ .flameart), .title:has(.flameart)) { padding-bottom: 5rem; } }
+@media (max-width: 50rem) { html[data-view='cards'] .title-art.inkart { height: 11rem; bottom: -4.6rem; } html[data-view='cards'] .title-art.prismart { height: 4.2rem; } html[data-view='cards'] .title:has(.prismart) { padding-bottom: 5.2rem; } }

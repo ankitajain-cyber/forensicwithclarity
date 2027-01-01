@@ -1,0 +1,12 @@
+---
+/** Separation techniques: round papers with a drop of ink at the centre. The reader adds solvent, and each ink parts into its colours. */
+import { base } from '../lib/notes'; import { disc } from '../lib/inkrings';
+const { notes } = Astro.props;
+---
+<div class="inkr not-content" data-inkr>
+  <label><span>Solvent added <output>1.5 mL</output></span><input type="range" min="0" max="2" step="0.05" value="1.5" /></label>
+  <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><svg viewBox="-180 -180 360 360" aria-hidden="true" set:html={disc(i)} /><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-inkr]').forEach((b) => { const i = b.querySelector('input')!, o = b.querySelector('output')!, draw = () => { const v = +i.value; o.textContent = `${v} mL`; i.setAttribute('aria-valuetext', `${v} millilitres`); b.style.setProperty('--s', String(0.07 + Math.sqrt(v / 2) * 0.99)); }; i.addEventListener('input', draw); draw(); });
+</script>

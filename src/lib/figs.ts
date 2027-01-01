@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/', trk = 'footprints-and-tracks/', pho = 'forensic-photography/', pme = 'post-mortem-examination/', sxo = 'sexual-offences/', hai = 'hair-and-fibre/', bot = 'forensic-botany/', dna = 'dna-profiling/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/', trk = 'footprints-and-tracks/', pho = 'forensic-photography/', pme = 'post-mortem-examination/', sxo = 'sexual-offences/', hai = 'hair-and-fibre/', bot = 'forensic-botany/', dna = 'dna-profiling/', sep = 'separation-techniques/', spe = 'spectroscopy/', ele = 'electrophoresis/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -268,4 +268,27 @@ export const FIGS: Fig[] = [
   { id: 'so-name', note: `${sxo}identity-and-other-offences`, after: 'in-the-laboratory', title: 'May this be published?', text: 'Consider whether the identity of the victim could become known.' },
   { id: 'so-exam', note: `${sxo}medical-examination`, after: 'interpreting-the-findings', title: 'Proper or improper?', text: 'Judge each act of the examining doctor.' },
   { id: 'so-years', note: `${sxo}marriage-miscarriage-and-children`, after: 'dowry-death-section-80', title: 'Does Section 80 apply?', text: 'Set the facts. All four elements are required.' },
+  { id: 'se-boil', note: `${sep}distillation-and-sublimation`, after: 'simple-and-fractional', title: 'Change the receiver', text: 'Ten portions come over. Each belongs in one flask.' },
+  { id: 'se-which', note: `${sep}distillation-and-sublimation`, after: 'sublimation', title: 'Which method?', text: 'Choose the way to separate each mixture.' },
+  { id: 'se-funnel', note: `${sep}crystallisation-and-solvent-extraction`, after: 'the-effect-of-ph', title: 'Move the drug across', text: 'Use pH to send each drug up into the solvent, and back again.' },
+  { id: 'se-times', note: `${sep}crystallisation-and-solvent-extraction`, after: 'solvent-extraction', title: 'One large portion or several small?', text: 'Divide the same 100 mL of solvent and compare.' },
+  { id: 'se-family', note: `${sep}principles-of-chromatography`, after: 'classification-by-principle', title: 'What decides the separation?', text: 'Link each method with the property it uses.' },
+  { id: 'se-rf', note: `${sep}paper-and-thin-layer-chromatography`, after: 'reading-the-result', title: 'Read the plate', text: 'Measure the spot, work out Rf and name the substance.' },
+  { id: 'se-column', note: `${sep}column-chromatography`, after: 'what-affects-the-separation', title: 'Three pigments on alumina', text: 'Choose a solvent and collect each band by itself.' },
+  { id: 'se-gc', note: `${sep}gas-chromatography`, after: 'temperature', title: 'Set the oven', text: 'Six hydrocarbons, from C₈ to C₁₈. Separate all of them in 20 minutes.' },
+  { id: 'se-detector', note: `${sep}gas-chromatography`, after: 'detectors', title: 'Choose the detector', text: 'Which detector suits each sample best?' },
+  { id: 'se-hplc', note: `${sep}high-performance-liquid-chromatography`, after: 'isocratic-and-gradient', title: 'Mix the mobile phase', text: 'Four drugs on a C₁₈ column. Find the share of methanol that separates them.' },
+  { id: 'se-match', note: `${sep}hyphenated-techniques`, after: 'gc-ms-or-lc-ms', title: 'Gas or liquid?', text: 'Send each sample to the right instrument.' },
+  { id: 'sp-scale', note: `${spe}electromagnetic-spectrum`, after: 'the-regions', title: 'Across the spectrum', text: 'Change the wavelength, and see what the radiation does to matter.' },
+  { id: 'sp-flame', note: `${spe}emission-spectroscopy`, after: 'flame-colours', title: 'Name the element', text: 'Every element has lines of its own.' },
+  { id: 'sp-beer', note: `${spe}ultraviolet-and-visible-spectroscopy`, after: 'the-beer-lambert-law', title: 'Measure a drug', text: 'Find λmax, then read an unknown from the line of the standards.' },
+  { id: 'sp-groups', note: `${spe}infrared-spectroscopy`, after: 'group-frequencies', title: 'Read the spectrum', text: 'Five simple liquids. The groups give them away.' },
+  { id: 'sp-active', note: `${spe}raman-spectroscopy`, after: 'the-selection-rule', title: 'Infrared, Raman or both?', text: 'Decide where each vibration can be seen.' },
+  { id: 'sp-xps', note: `${spe}electron-spectroscopy`, after: 'when-the-energy-leaves-as-x-rays', title: 'What goes in, and what comes out?', text: 'Six methods that are easily confused.' },
+  { id: 'sp-naa', note: `${spe}neutron-activation-analysis`, after: 'half-life', title: 'When should the hair be counted?', text: 'Wait for the sodium to fade, but not too long.' },
+  { id: 'el-move', note: `${ele}principle-of-electrophoresis`, after: 'which-way-do-they-move', title: 'Towards which electrode?', text: 'Compare the pH of the buffer with the isoelectric point.' },
+  { id: 'el-support', note: `${ele}types-and-supports`, after: 'choosing-the-method', title: 'Choose the method', text: 'Eight tasks for the laboratory.' },
+  { id: 'el-sds', note: `${ele}electrophoresis-of-proteins`, after: 'sds-page', title: 'Weigh a protein on a gel', text: 'Compare the unknown band with the marker.' },
+  { id: 'el-blot', note: `${ele}electrophoresis-of-proteins`, after: 'western-blotting', title: 'Carry out a Western blot', text: 'Put the six steps in sequence.' },
+  { id: 'el-rocket', note: `${ele}immunoelectrophoresis`, after: 'rocket-immunoelectrophoresis', title: 'Measure a rocket', text: 'Use the four standards to find the amount in the stain.' },
 ];
