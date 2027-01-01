@@ -1,0 +1,11 @@
+import { btn, h, range, say, svg } from '../lib/ui'; import { int, rnd } from '../lib/bench';
+export default (el: HTMLElement) => {
+  let W: number[] = [], at = 0, Y0 = 0; const N = 46, M = 14, d = svg('0 0 600 300', 'A dated strip of rings above, and a beam below it', '', 'ring10'), s = say(), q = h('p', { class: 'big' }), next = btn('Next beam', () => open());
+  const strip = (from: number, k: number, x0: number, y: number, hh: number) => { let x = x0, o = ''; for (let i = 0; i < k; i++) { const w = W[from + i]; o += `<rect class="ew" x="${x.toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="${hh}"/><rect class="lw" x="${(x + w - 2.6).toFixed(1)}" y="${y}" width="2.6" height="${hh}"/>`; x += w; } return o; };
+  const X = (i: number) => 8 + W.slice(0, i).reduce((a, b) => a + b, 0);
+  const draw = () => { const v = r.v; d.querySelector('svg')!.innerHTML = `<rect class="bg" width="600" height="300"/>${strip(0, N, 8, 52, 92)}${[0, 10, 20, 30, 40].map((i) => `<path class="yr" d="M${X(i)} 34V52"/><text x="${X(i) + 3}" y="34">${Y0 + i}</text>`).join('')}<g>${strip(at, M, X(v), 150, 92)}</g><text x="${Math.min(X(v), 380)}" y="272">Beam, with bark on its last ring</text>`; q.textContent = `Last ring: ${Y0 + v + M - 1}`; };
+  const r = range('Slide the beam', 0, N - M, 1, 0, (v) => `ring ${v + 1}`, () => draw());
+  const check = btn('Check the match', () => { const ok = r.v === at; s.replaceChildren(h('strong', {}, ok ? 'Correct. ' : 'The rings do not agree. '), ok ? `Every wide and narrow ring agrees. The tree was felled after the growth of ${Y0 + at + M - 1}.` : 'Compare the order of wide and narrow rings, and slide again.'); next.hidden = !ok; check.hidden = ok; });
+  const open = () => { do { W = Array.from({ length: N }, () => (Math.random() < 0.3 ? rnd(5, 7.5) : rnd(10, 18))); const k = 584 / W.reduce((a, b) => a + b, 0); W = W.map((w) => w * k); at = int(4, N - M - 2); } while (false); Y0 = int(188, 194) * 10; el.dataset.a = String(at); r.v = 0; next.hidden = true; check.hidden = false; s.textContent = 'The upper strip is dated. Slide the beam until its rings continue the same pattern, then check.'; draw(); };
+  el.append(h('div', { class: 'stack10' }, d, r.el, q, s, check, next)); open();
+};

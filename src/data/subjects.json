@@ -6,7 +6,7 @@
   },
   {
     "name": "Forensic Biology",
-    "text": "Blood as evidence: its composition, its cells, and the genetics of haemoglobin.",
+    "text": "The body and its fluids: how blood, semen, saliva and other stains are found, confirmed, and kept for the laboratory.",
     "art": "biology"
   },
   {
@@ -110,11 +110,6 @@
     "art": "print"
   },
   {
-    "name": "Serology and DNA",
-    "text": "Body fluids and the identification of individuals.",
-    "art": "print"
-  },
-  {
     "name": "Forensic Anthropology",
     "text": "Identification from skeletal remains.",
     "art": "print"
@@ -143,5 +138,20 @@
     "name": "Sexual Offences",
     "text": "The law under the Bharatiya Nyaya Sanhita, the rights of the survivor, and what a medical examination can and cannot show.",
     "art": "gazette"
+  },
+  {
+    "name": "Hair and Fibre",
+    "text": "What a single strand can tell: human or animal, root or shaft, cotton or nylon, and how far it can be tied to a source.",
+    "art": "strand"
+  },
+  {
+    "name": "Forensic Botany",
+    "text": "Wood, diatoms and pollen: how plants place a person, date a grave and help to prove drowning.",
+    "art": "leaf"
+  },
+  {
+    "name": "DNA Profiling",
+    "text": "From the double helix to the courtroom: extraction, copying, reading a profile, and saying correctly what it means.",
+    "art": "gel"
   }
 ]

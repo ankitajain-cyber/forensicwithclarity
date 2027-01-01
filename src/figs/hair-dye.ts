@@ -1,0 +1,8 @@
+import { btn, h, range, say, svg } from '../lib/ui'; import { int } from '../lib/bench';
+export default (el: HTMLElement) => {
+  let n = 4, last = 0; const d = svg('0 0 600 250', 'A dyed hair beside a ruler in centimetres', '', 'dye10'), s = say(), r = range('The hair was dyed about', 1, 12, 1, 1, (v) => `${v} ${v === 1 ? 'month' : 'months'} ago`, () => {});
+  const check = btn('Check', () => { const ok = r.v === n; s.replaceChildren(h('strong', {}, ok ? 'Correct. ' : `About ${n} ${n === 1 ? 'month' : 'months'}. `), `${n} cm of natural hair has grown since. Scalp hair grows about 1 cm a month, so this is an estimate and not a date.`); check.hidden = true; next.hidden = false; }), next = btn('Next hair', () => open());
+  const open = () => { do n = int(2, 11); while (n === last); last = n; el.dataset.a = String(n); r.v = 1; check.hidden = false; next.hidden = true; s.textContent = 'Read the length of natural growth between the root and the change of colour.'; const X = (c: number) => 46 + c * 43;
+    d.querySelector('svg')!.innerHTML = `<rect class="pp" width="600" height="250"/><path class="dy" d="M${X(n)} 76H600V96H${X(n)}Z"/><path class="na" d="M${X(0) + 10} 78Q${X(0) - 18} 66 ${X(0) - 22} 86T${X(0) + 10} 95L${X(n)} 96V76Z"/><rect class="ru" x="30" y="136" width="570" height="76"/>${Array.from({ length: 13 }, (_, c) => `<path class="tk" d="M${X(c)} 136V166"/><text x="${X(c)}" y="196" text-anchor="middle">${c}</text>`).join('')}<path class="tk" d="${Array.from({ length: 120 }, (_, c) => (c % 10 ? `M${(X(0) + c * 4.3).toFixed(1)} 136V${c % 5 ? 148 : 156}` : '')).join('')}" style="stroke-width:1"/>`; };
+  el.append(h('div', { class: 'stack10' }, d, r.el, s, check, next)); open();
+};

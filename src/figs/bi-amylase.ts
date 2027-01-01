@@ -1,0 +1,11 @@
+import { btn, h, range, say, svg } from '../lib/ui'; import { mix } from '../lib/bench';
+const S: [string, number][] = [['Saliva', 1], ['Saliva, diluted', 0.3], ['Sweat', 0.03], ['Semen', 0.05], ['Saliva, boiled', 0], ['Water', 0]];
+export default (el: HTMLElement) => {
+  let list = mix(S), done = false; const P = Array.from({ length: 6 }, (_, k) => [150 + (k % 3) * 150, 110 + Math.floor(k / 3) * 150]);
+  const d = svg('0 0 600 380', 'A plate of starch stained with iodine, with six samples', '', 'starch10'), s = say(), row = h('div', { class: 'opts10 six' });
+  const draw = () => { d.querySelector('svg')!.innerHTML = `<rect class="tr" width="600" height="380"/><rect class="ag" x="30" y="16" width="540" height="348" rx="26"/>${P.map(([x, y], k) => { const q = Math.sqrt(list[k][1] * r.v) * 8.8; return `<circle class="cl" cx="${x}" cy="${y}" r="${(13 + q).toFixed(1)}"/><circle class="wl" cx="${x}" cy="${y}" r="13"/><text x="${x}" y="${y + 6}" text-anchor="middle">${'ABCDEF'[k]}</text>${done ? `<text class="nm" x="${x}" y="${y + 74}" text-anchor="middle">${list[k][0]}</text>` : ''}`; }).join('')}`; };
+  const r = range('Time at 37 °C', 0, 60, 5, 0, (v) => `${v} min`, draw), again = btn('New plate', () => open());
+  const open = () => { list = mix(S); done = false; again.hidden = true; r.v = 0; el.dataset.a = 'ABCDEF'[list.findIndex((x) => x[0] === 'Saliva')]; s.textContent = 'Let the plate stand, then select the sample that is undiluted saliva.'; draw();
+    row.replaceChildren(...[...'ABCDEF'].map((o, k) => h('button', { type: 'button', onclick: (e: Event) => { if (r.v < 20) { s.textContent = 'The zones have not had time to form. Wait longer.'; return; } const ok = o === el.dataset.a; done = true; row.querySelectorAll('button').forEach((b) => { b.disabled = true; if (b.textContent === el.dataset.a) b.classList.add('yes'); }); if (!ok) (e.currentTarget as HTMLElement).classList.add('no'); draw(); s.replaceChildren(h('strong', {}, ok ? 'Correct. ' : `It was ${el.dataset.a}. `), 'The widest clear zone has the most amylase. Other fluids give small zones, and boiling destroys the enzyme.'); again.hidden = false; } }, o))); };
+  el.append(h('div', { class: 'two fig-body' }, d, h('div', { class: 'side' }, r.el, s, row, again))); open();
+};

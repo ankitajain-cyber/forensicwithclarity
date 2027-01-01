@@ -1,0 +1,2 @@
+import { pairs } from '../lib/games';
+export default (el: HTMLElement) => pairs(el, [['Section 51, BNSS', 'Medical examination of an accused, with DNA profiling'], ['Section 52, BNSS', 'Examination of a person accused of rape'], ['Section 39, BSA', 'Opinion of experts'], ['Section 116, BSA', 'Birth during marriage, as proof of legitimacy'], ['Article 20(3)', 'No accused person compelled to be a witness against himself'], ['Goutam Kundu, 1993', 'Blood tests for paternity are not ordered as a matter of course']], 'Select a provision or case, then its subject.');

@@ -390,38 +390,73 @@
   "topics": [
    {
     "name": "Human body systems",
-    "notes": []
+    "notes": [
+     "forensic-biology/digestion-breathing-and-circulation",
+     "forensic-biology/nervous-and-reproductive-systems"
+    ]
    },
    {
     "name": "Blood: structure and composition",
     "notes": [
      "forensic-biology/blood-and-its-components",
-     "forensic-biology/haemoglobin"
+     "forensic-biology/haemoglobin",
+     "forensic-biology/blood-groups"
     ]
    },
    {
     "name": "Examination of blood and bloodstains",
-    "notes": []
+    "notes": [
+     "forensic-biology/presumptive-tests-for-blood",
+     "forensic-biology/confirming-blood-and-its-species",
+     "forensic-biology/collecting-biological-evidence",
+     "crime-scene-reconstruction/bloodstain-patterns"
+    ]
    },
    {
     "name": "Semen, saliva, urine, pus and faeces",
-    "notes": []
+    "notes": [
+     "forensic-biology/semen",
+     "forensic-biology/saliva-and-urine",
+     "forensic-biology/faeces-pus-vomit-and-sweat"
+    ]
    },
    {
     "name": "Hair and fibre",
-    "notes": []
+    "notes": [
+     "hair-and-fibre/anatomy-and-growth-of-hair",
+     "hair-and-fibre/human-or-animal-hair",
+     "hair-and-fibre/examining-human-hair",
+     "hair-and-fibre/types-of-fibre",
+     "hair-and-fibre/examining-fibres"
+    ]
    },
    {
     "name": "Forensic botany: wood, diatoms and pollen",
-    "notes": []
+    "notes": [
+     "forensic-botany/plants-as-evidence",
+     "forensic-botany/wood",
+     "forensic-botany/diatoms-and-drowning",
+     "forensic-botany/pollen-and-spores"
+    ]
    },
    {
     "name": "DNA: structure and polymorphism",
-    "notes": []
+    "notes": [
+     "dna-profiling/structure-of-dna",
+     "dna-profiling/polymorphism"
+    ]
    },
    {
     "name": "RFLP, PCR and advanced methods",
-    "notes": []
+    "notes": [
+     "dna-profiling/extraction-and-quantification",
+     "dna-profiling/rflp",
+     "dna-profiling/polymerase-chain-reaction",
+     "dna-profiling/str-profiling",
+     "dna-profiling/y-mitochondrial-and-newer-methods",
+     "dna-profiling/interpreting-a-profile",
+     "dna-profiling/dna-in-court"
+    ]
    }
   ]
  },

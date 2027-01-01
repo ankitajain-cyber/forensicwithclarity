@@ -4070,5 +4070,572 @@
         "a": "Section 94."
       }
     ]
+  },
+  {
+    "note": "forensic-biology/digestion-breathing-and-circulation",
+    "cards": [
+      {
+        "q": "Which enzyme begins the digestion of protein?",
+        "a": "Pepsin, in the stomach."
+      },
+      {
+        "q": "Which artery carries blood poor in oxygen?",
+        "a": "The pulmonary artery."
+      },
+      {
+        "q": "What does soot below the vocal cords show?",
+        "a": "That the person was breathing during the fire."
+      },
+      {
+        "q": "What is the tidal volume?",
+        "a": "The air moved in one quiet breath, about 500 mL."
+      }
+    ]
+  },
+  {
+    "note": "forensic-biology/nervous-and-reproductive-systems",
+    "cards": [
+      {
+        "q": "Which part of the brain controls breathing?",
+        "a": "The medulla oblongata."
+      },
+      {
+        "q": "How do organophosphates act?",
+        "a": "They block acetylcholinesterase."
+      },
+      {
+        "q": "Which gland gives most of the volume of semen?",
+        "a": "The seminal vesicles."
+      },
+      {
+        "q": "Name the meninges from outside to inside.",
+        "a": "Dura mater, arachnoid mater, pia mater."
+      }
+    ]
+  },
+  {
+    "note": "forensic-biology/blood-groups",
+    "cards": [
+      {
+        "q": "State Landsteiner’s rule.",
+        "a": "Plasma contains antibodies to the A and B antigens that are absent from the person’s own cells."
+      },
+      {
+        "q": "What does a person with the Bombay phenotype lack?",
+        "a": "H substance."
+      },
+      {
+        "q": "What is a secretor?",
+        "a": "A person with ABO substances in saliva, semen and other fluids."
+      },
+      {
+        "q": "Which method is most sensitive for grouping a dried stain?",
+        "a": "Absorption-elution."
+      }
+    ]
+  },
+  {
+    "note": "forensic-biology/presumptive-tests-for-blood",
+    "cards": [
+      {
+        "q": "What does haem imitate in a presumptive test?",
+        "a": "The enzyme peroxidase."
+      },
+      {
+        "q": "What colour is a positive Kastle-Meyer test?",
+        "a": "Pink."
+      },
+      {
+        "q": "How is a plant peroxidase recognised?",
+        "a": "It no longer reacts after heating to 100 °C."
+      },
+      {
+        "q": "What does colour before peroxide mean?",
+        "a": "An oxidising substance is present."
+      }
+    ]
+  },
+  {
+    "note": "forensic-biology/confirming-blood-and-its-species",
+    "cards": [
+      {
+        "q": "What are Teichmann crystals?",
+        "a": "Brown rhombs of haemin."
+      },
+      {
+        "q": "What are Takayama crystals?",
+        "a": "Pink to red needles of haemochromogen."
+      },
+      {
+        "q": "Who described the precipitin test?",
+        "a": "Paul Uhlenhuth, in 1901."
+      },
+      {
+        "q": "What is the hook effect?",
+        "a": "A strong sample gives no line because there is too much antigen."
+      }
+    ]
+  },
+  {
+    "note": "forensic-biology/semen",
+    "cards": [
+      {
+        "q": "What does the Florence test detect?",
+        "a": "Choline."
+      },
+      {
+        "q": "What does the Barberio test detect?",
+        "a": "Spermine."
+      },
+      {
+        "q": "What are the colours of the Christmas tree stain?",
+        "a": "Red nuclei and green tails."
+      },
+      {
+        "q": "What confirms semen without sperm?",
+        "a": "PSA or semenogelin."
+      }
+    ]
+  },
+  {
+    "note": "forensic-biology/saliva-and-urine",
+    "cards": [
+      {
+        "q": "Which enzyme is the marker for saliva?",
+        "a": "Alpha-amylase."
+      },
+      {
+        "q": "What does the Jaffe test detect?",
+        "a": "Creatinine."
+      },
+      {
+        "q": "What is the double swab method?",
+        "a": "A wet swab followed by a dry one, for saliva on skin."
+      },
+      {
+        "q": "Why does urine often give no DNA profile?",
+        "a": "It has few cells, and they decay quickly."
+      }
+    ]
+  },
+  {
+    "note": "forensic-biology/faeces-pus-vomit-and-sweat",
+    "cards": [
+      {
+        "q": "What does Edelman’s test detect?",
+        "a": "Urobilinogen in faeces."
+      },
+      {
+        "q": "Which cells are typical of pus?",
+        "a": "Dead neutrophils."
+      },
+      {
+        "q": "Which enzyme points to vomit?",
+        "a": "Pepsin."
+      },
+      {
+        "q": "What is meconium?",
+        "a": "The first stool of a newborn."
+      }
+    ]
+  },
+  {
+    "note": "forensic-biology/collecting-biological-evidence",
+    "cards": [
+      {
+        "q": "Why is a wet garment not packed in plastic?",
+        "a": "Moisture is trapped, and bacteria destroy the DNA."
+      },
+      {
+        "q": "Which anticoagulant is used for blood meant for DNA?",
+        "a": "EDTA."
+      },
+      {
+        "q": "Within what time should a DNA sample reach the laboratory?",
+        "a": "48 hours, under the directions of 2025."
+      },
+      {
+        "q": "Why is formalin avoided?",
+        "a": "It breaks DNA and ties protein to it."
+      }
+    ]
+  },
+  {
+    "note": "hair-and-fibre/anatomy-and-growth-of-hair",
+    "cards": [
+      {
+        "q": "Name the three layers of a hair.",
+        "a": "Cuticle, cortex and medulla."
+      },
+      {
+        "q": "Name the three phases of growth.",
+        "a": "Anagen, catagen and telogen."
+      },
+      {
+        "q": "Which bonds strengthen keratin?",
+        "a": "Disulphide bonds."
+      },
+      {
+        "q": "How fast does scalp hair grow?",
+        "a": "About 1 cm a month."
+      }
+    ]
+  },
+  {
+    "note": "hair-and-fibre/human-or-animal-hair",
+    "cards": [
+      {
+        "q": "Define the medullary index.",
+        "a": "Diameter of the medulla divided by diameter of the shaft."
+      },
+      {
+        "q": "What is the index in human hair?",
+        "a": "Usually below one third."
+      },
+      {
+        "q": "In which animal are spinous scales typical?",
+        "a": "The cat."
+      },
+      {
+        "q": "Which pattern of medulla is typical of deer?",
+        "a": "Lattice."
+      }
+    ]
+  },
+  {
+    "note": "hair-and-fibre/examining-human-hair",
+    "cards": [
+      {
+        "q": "Which hair is often triangular in section?",
+        "a": "Beard hair."
+      },
+      {
+        "q": "How many scalp hairs form a known sample?",
+        "a": "About 50, from several areas."
+      },
+      {
+        "q": "Can the microscope name the person?",
+        "a": "No. It can exclude, or show similarity."
+      },
+      {
+        "q": "What does a square tip show?",
+        "a": "A recent cut."
+      }
+    ]
+  },
+  {
+    "note": "hair-and-fibre/types-of-fibre",
+    "cards": [
+      {
+        "q": "What does cotton look like?",
+        "a": "A flat, twisted ribbon."
+      },
+      {
+        "q": "Is rayon synthetic?",
+        "a": "No. It is regenerated cellulose."
+      },
+      {
+        "q": "What is nylon?",
+        "a": "A polyamide."
+      },
+      {
+        "q": "What is a spinneret?",
+        "a": "A plate with fine holes through which fibres are formed."
+      }
+    ]
+  },
+  {
+    "note": "hair-and-fibre/examining-fibres",
+    "cards": [
+      {
+        "q": "What is birefringence?",
+        "a": "The difference between the two refractive indices of a fibre."
+      },
+      {
+        "q": "Which instrument identifies the polymer without harm?",
+        "a": "The infrared microscope."
+      },
+      {
+        "q": "What does burning wool smell of?",
+        "a": "Burning hair."
+      },
+      {
+        "q": "Which solvent dissolves acetate?",
+        "a": "Acetone."
+      }
+    ]
+  },
+  {
+    "note": "forensic-botany/plants-as-evidence",
+    "cards": [
+      {
+        "q": "Who gave the wood evidence in the Lindbergh case?",
+        "a": "Arthur Koehler."
+      },
+      {
+        "q": "Why do plant cells survive digestion?",
+        "a": "Human enzymes cannot digest cellulose."
+      },
+      {
+        "q": "What is a voucher specimen?",
+        "a": "A pressed, dried and labelled plant that can be produced in court."
+      },
+      {
+        "q": "What is palynology?",
+        "a": "The study of pollen and spores."
+      }
+    ]
+  },
+  {
+    "note": "forensic-botany/wood",
+    "cards": [
+      {
+        "q": "Which wood has vessels?",
+        "a": "Hardwood."
+      },
+      {
+        "q": "What makes up one annual ring?",
+        "a": "Early wood and late wood."
+      },
+      {
+        "q": "What is cross-dating?",
+        "a": "Matching a ring pattern with a dated chronology."
+      },
+      {
+        "q": "Which section shows rays end on?",
+        "a": "The tangential section."
+      }
+    ]
+  },
+  {
+    "note": "forensic-botany/diatoms-and-drowning",
+    "cards": [
+      {
+        "q": "What is the wall of a diatom made of?",
+        "a": "Silica."
+      },
+      {
+        "q": "Which sample is best for the diatom test?",
+        "a": "Marrow of the femur."
+      },
+      {
+        "q": "Which pigment gives diatoms their colour?",
+        "a": "Fucoxanthin."
+      },
+      {
+        "q": "Does a negative test exclude drowning?",
+        "a": "No."
+      }
+    ]
+  },
+  {
+    "note": "forensic-botany/pollen-and-spores",
+    "cards": [
+      {
+        "q": "What does the exine contain?",
+        "a": "Sporopollenin."
+      },
+      {
+        "q": "What is the intine made of?",
+        "a": "Cellulose and pectin."
+      },
+      {
+        "q": "Which pollen has two air sacs?",
+        "a": "Pine."
+      },
+      {
+        "q": "What does acetolysis remove?",
+        "a": "Cellulose and the contents of the grain."
+      }
+    ]
+  },
+  {
+    "note": "dna-profiling/structure-of-dna",
+    "cards": [
+      {
+        "q": "Name the purines.",
+        "a": "Adenine and guanine."
+      },
+      {
+        "q": "How many hydrogen bonds join G and C?",
+        "a": "Three."
+      },
+      {
+        "q": "How many base pairs are in one turn of B-DNA?",
+        "a": "About ten."
+      },
+      {
+        "q": "From whom is mitochondrial DNA inherited?",
+        "a": "The mother."
+      }
+    ]
+  },
+  {
+    "note": "dna-profiling/polymorphism",
+    "cards": [
+      {
+        "q": "How long is the unit of an STR?",
+        "a": "2 to 6 base pairs."
+      },
+      {
+        "q": "What is an SNP?",
+        "a": "A difference in a single base."
+      },
+      {
+        "q": "What is amelogenin used for?",
+        "a": "To find the sex."
+      },
+      {
+        "q": "Who developed DNA fingerprinting?",
+        "a": "Alec Jeffreys, in 1984."
+      }
+    ]
+  },
+  {
+    "note": "dna-profiling/extraction-and-quantification",
+    "cards": [
+      {
+        "q": "What does proteinase K do?",
+        "a": "It digests protein."
+      },
+      {
+        "q": "Why is DTT added for sperm?",
+        "a": "It breaks the disulphide bonds that protect the head."
+      },
+      {
+        "q": "What A260/A280 ratio shows clean DNA?",
+        "a": "About 1.8."
+      },
+      {
+        "q": "What is the standard method of measuring DNA?",
+        "a": "Real-time PCR."
+      }
+    ]
+  },
+  {
+    "note": "dna-profiling/rflp",
+    "cards": [
+      {
+        "q": "What does Southern blotting transfer?",
+        "a": "DNA."
+      },
+      {
+        "q": "What is a restriction enzyme?",
+        "a": "An enzyme that cuts DNA at one short sequence."
+      },
+      {
+        "q": "How many bands does a single-locus probe give?",
+        "a": "One or two."
+      },
+      {
+        "q": "Who was convicted in the first murder case with DNA?",
+        "a": "Colin Pitchfork, in 1988."
+      }
+    ]
+  },
+  {
+    "note": "dna-profiling/polymerase-chain-reaction",
+    "cards": [
+      {
+        "q": "Who conceived PCR?",
+        "a": "Kary Mullis, in 1983."
+      },
+      {
+        "q": "Name the three steps.",
+        "a": "Denaturation, annealing and extension."
+      },
+      {
+        "q": "What is the source of Taq polymerase?",
+        "a": "Thermus aquaticus."
+      },
+      {
+        "q": "How many copies come from one molecule after n cycles?",
+        "a": "2ⁿ, if every cycle is perfect."
+      }
+    ]
+  },
+  {
+    "note": "dna-profiling/str-profiling",
+    "cards": [
+      {
+        "q": "How many core loci does CODIS have?",
+        "a": "Twenty, since 1 January 2017."
+      },
+      {
+        "q": "What is stutter?",
+        "a": "A small peak one repeat shorter than the true allele."
+      },
+      {
+        "q": "What do three peaks at several loci suggest?",
+        "a": "A mixture."
+      },
+      {
+        "q": "What does the 21 in D21S11 mean?",
+        "a": "Chromosome 21."
+      }
+    ]
+  },
+  {
+    "note": "dna-profiling/y-mitochondrial-and-newer-methods",
+    "cards": [
+      {
+        "q": "Who shares a man’s Y profile?",
+        "a": "His father, sons, brothers and paternal uncles."
+      },
+      {
+        "q": "Which sample is best suited to mitochondrial DNA?",
+        "a": "A hair shaft, or old bone."
+      },
+      {
+        "q": "What are HV1 and HV2?",
+        "a": "Parts of the control region of mitochondrial DNA."
+      },
+      {
+        "q": "What is heteroplasmy?",
+        "a": "Two types of mitochondrial DNA in one person."
+      }
+    ]
+  },
+  {
+    "note": "dna-profiling/interpreting-a-profile",
+    "cards": [
+      {
+        "q": "How common is a heterozygote?",
+        "a": "2pq."
+      },
+      {
+        "q": "What is the product rule?",
+        "a": "Frequencies at independent loci are multiplied."
+      },
+      {
+        "q": "What does a likelihood ratio of 1 mean?",
+        "a": "The evidence supports neither side."
+      },
+      {
+        "q": "What can a DNA expert say about the offence itself?",
+        "a": "Nothing. The expert speaks on the source."
+      }
+    ]
+  },
+  {
+    "note": "dna-profiling/dna-in-court",
+    "cards": [
+      {
+        "q": "Which section allows DNA profiling of an accused?",
+        "a": "Section 51 of the BNSS."
+      },
+      {
+        "q": "Which section makes expert opinion relevant?",
+        "a": "Section 39 of the BSA."
+      },
+      {
+        "q": "What was decided in Goutam Kundu?",
+        "a": "Blood tests for paternity are not ordered as a matter of course."
+      },
+      {
+        "q": "Who developed DNA fingerprinting in India?",
+        "a": "Lalji Singh and his colleagues at the CCMB."
+      }
+    ]
   }
 ]

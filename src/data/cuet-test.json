@@ -4898,5 +4898,705 @@
   ],
   "answer": 3,
   "why": "The judgment is reported in AIR 1956 SC 415."
+ },
+ {
+  "unit": 8,
+  "topic": "Human body systems",
+  "note": "forensic-biology/digestion-breathing-and-circulation",
+  "q": "Blood that returns from the lungs enters the heart at the",
+  "options": [
+   "Right atrium",
+   "Left ventricle",
+   "Left atrium",
+   "Right ventricle"
+  ],
+  "answer": 3,
+  "why": "The pulmonary veins open into the left atrium."
+ },
+ {
+  "unit": 8,
+  "topic": "Human body systems",
+  "note": "forensic-biology/digestion-breathing-and-circulation",
+  "q": "The volume of air that remains in the lungs after the fullest breath out is the",
+  "options": [
+   "Residual volume",
+   "Tidal volume",
+   "Vital capacity",
+   "Inspiratory reserve"
+  ],
+  "answer": 1,
+  "why": "It is about 1,200 mL in an adult, and cannot be breathed out."
+ },
+ {
+  "unit": 8,
+  "topic": "Human body systems",
+  "note": "forensic-biology/digestion-breathing-and-circulation",
+  "q": "Bile helps the digestion of fat because it",
+  "options": [
+   "Contains lipase",
+   "Lowers the pH",
+   "Dissolves cellulose",
+   "Breaks fat into small droplets"
+  ],
+  "answer": 4,
+  "why": "Bile has no enzyme. Its salts emulsify fat, so that lipase can act."
+ },
+ {
+  "unit": 8,
+  "topic": "Human body systems",
+  "note": "forensic-biology/nervous-and-reproductive-systems",
+  "q": "Which poison blocks glycine in the spinal cord?",
+  "options": [
+   "Curare",
+   "Strychnine",
+   "Botulinum toxin",
+   "Parathion"
+  ],
+  "answer": 2,
+  "why": "Without glycine, muscles contract without control, and convulsions follow."
+ },
+ {
+  "unit": 8,
+  "topic": "Human body systems",
+  "note": "forensic-biology/nervous-and-reproductive-systems",
+  "q": "Sperm become mature in the",
+  "options": [
+   "Prostate",
+   "Epididymis",
+   "Seminal vesicle",
+   "Urethra"
+  ],
+  "answer": 2,
+  "why": "They form in the seminiferous tubules and mature in the epididymis."
+ },
+ {
+  "unit": 8,
+  "topic": "Human body systems",
+  "note": "forensic-biology/nervous-and-reproductive-systems",
+  "q": "A head injury bleeds between the skull and the dura mater. This haemorrhage is",
+  "options": [
+   "Subdural",
+   "Subarachnoid",
+   "Intracerebral",
+   "Extradural"
+  ],
+  "answer": 4,
+  "why": "Extradural means outside the dura."
+ },
+ {
+  "unit": 8,
+  "topic": "Blood: structure and composition",
+  "note": "forensic-biology/blood-groups",
+  "q": "A person whose plasma has neither anti-A nor anti-B is of group",
+  "options": [
+   "AB",
+   "O",
+   "A",
+   "B"
+  ],
+  "answer": 1,
+  "why": "Both antigens are on the cells, so by Landsteiner’s rule neither antibody is present."
+ },
+ {
+  "unit": 8,
+  "topic": "Blood: structure and composition",
+  "note": "forensic-biology/blood-groups",
+  "q": "The Bombay phenotype lacks",
+  "options": [
+   "D antigen",
+   "Plasma proteins",
+   "H substance",
+   "Haemoglobin"
+  ],
+  "answer": 3,
+  "why": "Without H, neither A nor B can be built on the cell."
+ },
+ {
+  "unit": 8,
+  "topic": "Blood: structure and composition",
+  "note": "forensic-biology/blood-groups",
+  "q": "A child is of group O. Which man is excluded as the father?",
+  "options": [
+   "Group A",
+   "Group B",
+   "Group O",
+   "Group AB"
+  ],
+  "answer": 4,
+  "why": "A man of group AB always passes on A or B, and never O."
+ },
+ {
+  "unit": 8,
+  "topic": "Blood: structure and composition",
+  "note": "forensic-biology/blood-groups",
+  "q": "Haemolytic disease of the newborn may occur when the",
+  "options": [
+   "Mother is Rh positive and the child is Rh negative",
+   "Mother is Rh negative and the child is Rh positive",
+   "Mother and child are both Rh negative",
+   "Father is Rh negative"
+  ],
+  "answer": 2,
+  "why": "Antibodies of the mother cross the placenta and attack the cells of the child."
+ },
+ {
+  "unit": 8,
+  "topic": "Blood: structure and composition",
+  "note": "forensic-biology/blood-and-its-components",
+  "q": "The white blood cells that are most numerous in healthy adult blood are",
+  "options": [
+   "Neutrophils",
+   "Lymphocytes",
+   "Monocytes",
+   "Basophils"
+  ],
+  "answer": 1,
+  "why": "They make up well over half of all white cells."
+ },
+ {
+  "unit": 8,
+  "topic": "Blood: structure and composition",
+  "note": "forensic-biology/haemoglobin",
+  "q": "Each molecule of adult haemoglobin can carry at most",
+  "options": [
+   "1 molecule of oxygen",
+   "4 molecules of oxygen",
+   "2 molecules of oxygen",
+   "8 molecules of oxygen"
+  ],
+  "answer": 2,
+  "why": "There are four haem groups, and each binds one molecule."
+ },
+ {
+  "unit": 8,
+  "topic": "Examination of blood and bloodstains",
+  "note": "forensic-biology/presumptive-tests-for-blood",
+  "q": "In the Kastle-Meyer test, ethanol is used to",
+  "options": [
+   "Supply oxygen",
+   "Stop the reaction",
+   "Clean the sample and expose the haem",
+   "Dissolve the phenolphthalein on the swab"
+  ],
+  "answer": 3,
+  "why": "It is added first, before the reagent and the peroxide."
+ },
+ {
+  "unit": 8,
+  "topic": "Examination of blood and bloodstains",
+  "note": "forensic-biology/presumptive-tests-for-blood",
+  "q": "A stain reacts in a peroxidase test when fresh, but not after it has been boiled. The stain probably contains",
+  "options": [
+   "Human blood",
+   "Blood of an animal",
+   "A salt of copper",
+   "A plant enzyme"
+  ],
+  "answer": 4,
+  "why": "Plant peroxidase is destroyed at 100 °C, but haem is not."
+ },
+ {
+  "unit": 8,
+  "topic": "Examination of blood and bloodstains",
+  "note": "forensic-biology/presumptive-tests-for-blood",
+  "q": "The main use of luminol is to",
+  "options": [
+   "Prove that a stain is human",
+   "Find the blood group",
+   "Measure the age of a stain",
+   "Show where washed or hidden blood may be present"
+  ],
+  "answer": 4,
+  "why": "It is a sensitive search method. It does not confirm blood."
+ },
+ {
+  "unit": 8,
+  "topic": "Examination of blood and bloodstains",
+  "note": "forensic-biology/confirming-blood-and-its-species",
+  "q": "The reagent for the Takayama test contains",
+  "options": [
+   "Pyridine and glucose",
+   "Picric acid",
+   "Iodine and potassium iodide",
+   "Glacial acetic acid and salt"
+  ],
+  "answer": 1,
+  "why": "Glucose reduces the haem, and pyridine combines with it."
+ },
+ {
+  "unit": 8,
+  "topic": "Examination of blood and bloodstains",
+  "note": "forensic-biology/confirming-blood-and-its-species",
+  "q": "The precipitin test was described by",
+  "options": [
+   "Teichmann",
+   "Lattes",
+   "Uhlenhuth",
+   "Florence"
+  ],
+  "answer": 3,
+  "why": "Paul Uhlenhuth published it in 1901."
+ },
+ {
+  "unit": 8,
+  "topic": "Examination of blood and bloodstains",
+  "note": "forensic-biology/confirming-blood-and-its-species",
+  "q": "The strong absorption of haem near 400 to 430 nm is called the",
+  "options": [
+   "Raman band",
+   "Soret band",
+   "Amide band",
+   "Lyman band"
+  ],
+  "answer": 2,
+  "why": "It is present in all forms of haem."
+ },
+ {
+  "unit": 8,
+  "topic": "Examination of blood and bloodstains",
+  "note": "forensic-biology/confirming-blood-and-its-species",
+  "q": "Oval red cells without a nucleus are found in the",
+  "options": [
+   "Fowl",
+   "Frog",
+   "Camel",
+   "Dog"
+  ],
+  "answer": 3,
+  "why": "Mammalian red cells are round and without a nucleus, but those of the camel family are oval."
+ },
+ {
+  "unit": 8,
+  "topic": "Examination of blood and bloodstains",
+  "note": "forensic-biology/collecting-biological-evidence",
+  "q": "DNA is wanted from a piece of muscle. It should not be placed in",
+  "options": [
+   "Formalin",
+   "A freezer",
+   "A sterile tube",
+   "Dry ice"
+  ],
+  "answer": 1,
+  "why": "Formalin breaks the DNA strands and ties protein to them."
+ },
+ {
+  "unit": 8,
+  "topic": "Semen, saliva, urine, pus and faeces",
+  "note": "forensic-biology/semen",
+  "q": "In the Florence test the crystals are made of",
+  "options": [
+   "Spermine picrate",
+   "Haemin",
+   "Choline periodide",
+   "Ammonium magnesium phosphate"
+  ],
+  "answer": 3,
+  "why": "Choline in semen reacts with iodine and gives dark brown crystals."
+ },
+ {
+  "unit": 8,
+  "topic": "Semen, saliva, urine, pus and faeces",
+  "note": "forensic-biology/semen",
+  "q": "PSA in a stain shows that semen may be present even when",
+  "options": [
+   "The man has had a vasectomy",
+   "The stain is from a woman who is pregnant",
+   "The stain is only saliva",
+   "The cloth has been dyed"
+  ],
+  "answer": 1,
+  "why": "PSA comes from the prostate, so it does not depend on sperm."
+ },
+ {
+  "unit": 8,
+  "topic": "Semen, saliva, urine, pus and faeces",
+  "note": "forensic-biology/semen",
+  "q": "The colour expected with Brentamine reagent and semen is",
+  "options": [
+   "Green",
+   "Orange",
+   "Yellow",
+   "Purple"
+  ],
+  "answer": 4,
+  "why": "Acid phosphatase sets free naphthol, which joins the dye."
+ },
+ {
+  "unit": 8,
+  "topic": "Semen, saliva, urine, pus and faeces",
+  "note": "forensic-biology/saliva-and-urine",
+  "q": "Which messenger RNA marker points to saliva?",
+  "options": [
+   "Protamine",
+   "Statherin",
+   "Semenogelin",
+   "Haemoglobin beta"
+  ],
+  "answer": 2,
+  "why": "Statherin and histatin 3 are active in the salivary glands."
+ },
+ {
+  "unit": 8,
+  "topic": "Semen, saliva, urine, pus and faeces",
+  "note": "forensic-biology/saliva-and-urine",
+  "q": "Creatinine in a stain gives an orange-red colour with",
+  "options": [
+   "Iodine",
+   "Alkaline picrate",
+   "Starch",
+   "Zinc chloride"
+  ],
+  "answer": 2,
+  "why": "This is the Jaffe test for urine."
+ },
+ {
+  "unit": 8,
+  "topic": "Semen, saliva, urine, pus and faeces",
+  "note": "forensic-biology/faeces-pus-vomit-and-sweat",
+  "q": "The brown pigment of faeces is",
+  "options": [
+   "Bilirubin",
+   "Melanin",
+   "Urochrome",
+   "Stercobilin"
+  ],
+  "answer": 4,
+  "why": "Bacteria form it from bile pigment."
+ },
+ {
+  "unit": 8,
+  "topic": "Hair and fibre",
+  "note": "hair-and-fibre/anatomy-and-growth-of-hair",
+  "q": "The scales of the cuticle point towards the",
+  "options": [
+   "Tip of the hair",
+   "Root of the hair",
+   "Medulla",
+   "Papilla"
+  ],
+  "answer": 1,
+  "why": "They overlap like tiles, with the free edge towards the tip."
+ },
+ {
+  "unit": 8,
+  "topic": "Hair and fibre",
+  "note": "hair-and-fibre/anatomy-and-growth-of-hair",
+  "q": "A hair has a club-shaped root without a sheath. It was probably in",
+  "options": [
+   "Anagen",
+   "Catagen",
+   "Telogen",
+   "Early growth"
+  ],
+  "answer": 3,
+  "why": "A resting hair is shed naturally, and has little nuclear DNA."
+ },
+ {
+  "unit": 8,
+  "topic": "Hair and fibre",
+  "note": "hair-and-fibre/human-or-animal-hair",
+  "q": "A lattice medulla that fills almost the whole hair is typical of the",
+  "options": [
+   "Human scalp",
+   "Dog",
+   "Horse",
+   "Deer"
+  ],
+  "answer": 4,
+  "why": "The cells form a honeycomb across the shaft."
+ },
+ {
+  "unit": 8,
+  "topic": "Hair and fibre",
+  "note": "hair-and-fibre/human-or-animal-hair",
+  "q": "The pattern of scales usually found on human hair is",
+  "options": [
+   "Spinous",
+   "Imbricate",
+   "Coronal",
+   "Ladder"
+  ],
+  "answer": 2,
+  "why": "Imbricate scales are flat and close to the shaft. Ladder is a pattern of the medulla."
+ },
+ {
+  "unit": 8,
+  "topic": "Hair and fibre",
+  "note": "hair-and-fibre/examining-human-hair",
+  "q": "Coarse, buckled hair with marked changes in width is most likely to be",
+  "options": [
+   "Pubic",
+   "Scalp",
+   "Eyebrow",
+   "Limb"
+  ],
+  "answer": 1,
+  "why": "Pubic hair varies in width along the shaft and looks twisted."
+ },
+ {
+  "unit": 8,
+  "topic": "Hair and fibre",
+  "note": "hair-and-fibre/types-of-fibre",
+  "q": "Nodes that look like the joints of bamboo are seen in",
+  "options": [
+   "Cotton",
+   "Flax",
+   "Silk",
+   "Wool"
+  ],
+  "answer": 2,
+  "why": "Flax is a straight tube with cross marks."
+ },
+ {
+  "unit": 8,
+  "topic": "Hair and fibre",
+  "note": "hair-and-fibre/types-of-fibre",
+  "q": "The metal plate with fine holes through which synthetic fibres are formed is the",
+  "options": [
+   "Bobbin",
+   "Shuttle",
+   "Spinneret",
+   "Loom"
+  ],
+  "answer": 3,
+  "why": "The shape of the hole gives the section of the fibre."
+ },
+ {
+  "unit": 8,
+  "topic": "Hair and fibre",
+  "note": "hair-and-fibre/examining-fibres",
+  "q": "A fibre melts to a hard bead and dissolves in 90 per cent formic acid, but not in acetone. It is",
+  "options": [
+   "Polyester",
+   "Acetate",
+   "Cotton",
+   "Nylon"
+  ],
+  "answer": 4,
+  "why": "Polyester does not dissolve in formic acid, and acetate also dissolves in acetone."
+ },
+ {
+  "unit": 8,
+  "topic": "Forensic botany: wood, diatoms and pollen",
+  "note": "forensic-botany/plants-as-evidence",
+  "q": "The timber expert whose evidence was used in the Lindbergh case was",
+  "options": [
+   "A. E. Douglass",
+   "Wilhelm Klaus",
+   "Edmond Locard",
+   "Arthur Koehler"
+  ],
+  "answer": 4,
+  "why": "He traced the wood of the ladder and matched one rail with a board in the attic."
+ },
+ {
+  "unit": 8,
+  "topic": "Forensic botany: wood, diatoms and pollen",
+  "note": "forensic-botany/wood",
+  "q": "In a section of wood, the presence of vessels shows that it is from",
+  "options": [
+   "An angiosperm",
+   "A gymnosperm",
+   "A fern",
+   "An alga"
+  ],
+  "answer": 1,
+  "why": "Softwoods such as pine have tracheids, but no vessels."
+ },
+ {
+  "unit": 8,
+  "topic": "Forensic botany: wood, diatoms and pollen",
+  "note": "forensic-botany/wood",
+  "q": "One annual ring consists of",
+  "options": [
+   "Sapwood and heartwood",
+   "Bark and cambium",
+   "Early wood and late wood",
+   "Two layers of bark"
+  ],
+  "answer": 3,
+  "why": "Wide cells form early in the season and narrow cells form later."
+ },
+ {
+  "unit": 8,
+  "topic": "Forensic botany: wood, diatoms and pollen",
+  "note": "forensic-botany/diatoms-and-drowning",
+  "q": "Nitric acid is used in the diatom test because it",
+  "options": [
+   "Stains the frustule",
+   "Destroys tissue but leaves the silica wall",
+   "Makes the diatoms grow",
+   "Dissolves silica"
+  ],
+  "answer": 2,
+  "why": "The glass wall survives, and can then be seen under the microscope."
+ },
+ {
+  "unit": 8,
+  "topic": "Forensic botany: wood, diatoms and pollen",
+  "note": "forensic-botany/diatoms-and-drowning",
+  "q": "The outer layer of a pollen grain survives for a very long time. Which part of a diatom is equally resistant?",
+  "options": [
+   "Chloroplast",
+   "Nucleus",
+   "Frustule",
+   "Oil droplet"
+  ],
+  "answer": 3,
+  "why": "The frustule is made of silica."
+ },
+ {
+  "unit": 8,
+  "topic": "Forensic botany: wood, diatoms and pollen",
+  "note": "forensic-botany/diatoms-and-drowning",
+  "q": "Diatoms can reach the bone marrow only if",
+  "options": [
+   "The heart was beating when water entered the lungs",
+   "The body lay in water for a week",
+   "The body had decomposed",
+   "The water was salty"
+  ],
+  "answer": 1,
+  "why": "They are carried there by the circulation."
+ },
+ {
+  "unit": 8,
+  "topic": "Forensic botany: wood, diatoms and pollen",
+  "note": "forensic-botany/pollen-and-spores",
+  "q": "Acetolysis of pollen removes the",
+  "options": [
+   "Exine",
+   "Sporopollenin",
+   "Cellulose and contents of the grain",
+   "Sand and clay"
+  ],
+  "answer": 3,
+  "why": "Only the exine remains, with its pattern clear."
+ },
+ {
+  "unit": 8,
+  "topic": "DNA: structure and polymorphism",
+  "note": "dna-profiling/structure-of-dna",
+  "q": "In a double-stranded DNA sample, 35 per cent of the bases are thymine. The share of cytosine is",
+  "options": [
+   "15 per cent",
+   "35 per cent",
+   "30 per cent",
+   "65 per cent"
+  ],
+  "answer": 1,
+  "why": "A equals T, which makes 70 per cent. The remaining 30 per cent is shared by G and C."
+ },
+ {
+  "unit": 8,
+  "topic": "DNA: structure and polymorphism",
+  "note": "dna-profiling/structure-of-dna",
+  "q": "The two strands of DNA are described as antiparallel because they",
+  "options": [
+   "Carry opposite charges",
+   "Have the same sequence",
+   "Turn in opposite senses",
+   "Run in opposite directions"
+  ],
+  "answer": 4,
+  "why": "One runs from 5′ to 3′ and the other from 3′ to 5′."
+ },
+ {
+  "unit": 8,
+  "topic": "DNA: structure and polymorphism",
+  "note": "dna-profiling/polymorphism",
+  "q": "A difference between people in a single base is called",
+  "options": [
+   "A VNTR",
+   "An SNP",
+   "An STR",
+   "A plasmid"
+  ],
+  "answer": 2,
+  "why": "SNP stands for single nucleotide polymorphism."
+ },
+ {
+  "unit": 8,
+  "topic": "DNA: structure and polymorphism",
+  "note": "dna-profiling/polymorphism",
+  "q": "At an STR locus a man has the alleles 7 and 9.3. He is",
+  "options": [
+   "Homozygous",
+   "Heterozygous",
+   "Haploid",
+   "Excluded"
+  ],
+  "answer": 2,
+  "why": "The two alleles differ, so he inherited a different one from each parent."
+ },
+ {
+  "unit": 8,
+  "topic": "RFLP, PCR and advanced methods",
+  "note": "dna-profiling/rflp",
+  "q": "The correct order of steps in RFLP is",
+  "options": [
+   "Blot, cut, hybridise, separate",
+   "Hybridise, cut, separate, blot",
+   "Separate, hybridise, cut, blot",
+   "Cut, separate, blot, hybridise"
+  ],
+  "answer": 4,
+  "why": "The enzyme cuts first. The pieces are separated, transferred to a membrane and then probed."
+ },
+ {
+  "unit": 8,
+  "topic": "RFLP, PCR and advanced methods",
+  "note": "dna-profiling/polymerase-chain-reaction",
+  "q": "Four molecules of DNA pass through 10 perfect cycles of PCR. The number of copies is",
+  "options": [
+   "4,096",
+   "40",
+   "1,024",
+   "400"
+  ],
+  "answer": 1,
+  "why": "4 × 2¹⁰ = 4 × 1,024."
+ },
+ {
+  "unit": 8,
+  "topic": "RFLP, PCR and advanced methods",
+  "note": "dna-profiling/str-profiling",
+  "q": "Which of these is a CODIS core locus?",
+  "options": [
+   "HLA-DQ alpha",
+   "Cytochrome b",
+   "D18S51",
+   "HV1"
+  ],
+  "answer": 3,
+  "why": "D18S51 is one of the original thirteen. HV1 and cytochrome b belong to the mitochondria."
+ },
+ {
+  "unit": 8,
+  "topic": "RFLP, PCR and advanced methods",
+  "note": "dna-profiling/y-mitochondrial-and-newer-methods",
+  "q": "A skeleton is thought to be that of a missing woman. Her mother is dead. For mitochondrial DNA the best reference is her",
+  "options": [
+   "Father",
+   "Husband",
+   "Father’s sister",
+   "Mother’s sister"
+  ],
+  "answer": 4,
+  "why": "A sister of the mother has the same maternal line."
+ },
+ {
+  "unit": 8,
+  "topic": "RFLP, PCR and advanced methods",
+  "note": "dna-profiling/interpreting-a-profile",
+  "q": "“There is 1 chance in a million that the accused is innocent, because the profile matches.” This statement is",
+  "options": [
+   "A correct random match probability",
+   "The prosecutor’s fallacy",
+   "The defence fallacy",
+   "The product rule"
+  ],
+  "answer": 2,
+  "why": "It confuses the chance of the evidence with the chance of innocence."
  }
 ]

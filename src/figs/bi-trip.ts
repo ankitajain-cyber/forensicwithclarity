@@ -1,0 +1,4 @@
+import { order } from '../lib/games';
+export default (el: HTMLElement) => order(el, [
+  ['Inferior vena cava', 'Blood poor in oxygen returns from the lower half of the body.'], ['Right atrium', 'The upper chamber on the right receives it.'], ['Right ventricle', 'It passes through the tricuspid valve.'], ['Pulmonary artery', 'The only artery that carries blood poor in oxygen.'], ['Alveolar capillaries', 'Carbon dioxide leaves and oxygen enters, by diffusion.'], ['Pulmonary vein', 'The only vein that carries blood rich in oxygen.'], ['Left atrium', 'The blood is back in the heart for the second time.'], ['Left ventricle', 'It passes through the mitral valve. This wall is the thickest.'], ['Aorta', 'The blood leaves for the brain and the rest of the body.'],
+], 'A drop of blood is in a vein of the leg. Where does it go first?');

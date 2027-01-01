@@ -1757,5 +1757,173 @@
     "answer": 3,
     "why": "The cruelty must also have occurred soon before the death.",
     "note": "sexual-offences/marriage-miscarriage-and-children"
+  },
+  {
+    "q": "Which antibody is found in the plasma of a person of group A?",
+    "options": [
+      "Anti-A",
+      "Anti-B",
+      "Anti-D",
+      "Anti-H"
+    ],
+    "answer": 2,
+    "why": "The antibody is always to the antigen that is absent.",
+    "note": "forensic-biology/blood-groups"
+  },
+  {
+    "q": "A positive Kastle-Meyer test means that the stain",
+    "options": [
+      "Is human blood",
+      "Is blood",
+      "May be blood",
+      "Is fresh"
+    ],
+    "answer": 3,
+    "why": "It is a presumptive test. Confirmation and a species test must follow.",
+    "note": "forensic-biology/presumptive-tests-for-blood"
+  },
+  {
+    "q": "Which test confirms blood?",
+    "options": [
+      "Takayama",
+      "Luminol",
+      "Benzidine",
+      "Phadebas"
+    ],
+    "answer": 1,
+    "why": "Haemochromogen crystals are formed only from haem.",
+    "note": "forensic-biology/confirming-blood-and-its-species"
+  },
+  {
+    "q": "Semen without sperm is best shown by",
+    "options": [
+      "Acid phosphatase",
+      "Ultraviolet light",
+      "PSA",
+      "Amylase"
+    ],
+    "answer": 3,
+    "why": "PSA comes from the prostate and remains after vasectomy.",
+    "note": "forensic-biology/semen"
+  },
+  {
+    "q": "On a starch plate with iodine, amylase leaves",
+    "options": [
+      "A clear zone",
+      "A red zone",
+      "A blue-black zone",
+      "Crystals"
+    ],
+    "answer": 1,
+    "why": "The starch has been digested, so iodine has nothing to colour.",
+    "note": "forensic-biology/saliva-and-urine"
+  },
+  {
+    "q": "A medullary index of 0.7 suggests",
+    "options": [
+      "Human scalp hair",
+      "Animal hair",
+      "A synthetic fibre",
+      "Dyed hair"
+    ],
+    "answer": 2,
+    "why": "In man the index is usually below one third.",
+    "note": "hair-and-fibre/human-or-animal-hair"
+  },
+  {
+    "q": "Most scalp hairs on a living person are in",
+    "options": [
+      "Anagen",
+      "Catagen",
+      "Telogen",
+      "None of these"
+    ],
+    "answer": 1,
+    "why": "About 80 to 90 per cent are growing at any time.",
+    "note": "hair-and-fibre/anatomy-and-growth-of-hair"
+  },
+  {
+    "q": "Glass fibre between crossed polars is",
+    "options": [
+      "Bright at every angle",
+      "Dark at every angle",
+      "Bright only at 45°",
+      "Blue"
+    ],
+    "answer": 2,
+    "why": "It has the same refractive index in every direction.",
+    "note": "hair-and-fibre/examining-fibres"
+  },
+  {
+    "q": "Diatoms in the lungs but not in the marrow mean that drowning is",
+    "options": [
+      "Proved",
+      "Excluded",
+      "Not shown",
+      "Certain in the sea"
+    ],
+    "answer": 3,
+    "why": "Water can enter the lungs after death.",
+    "note": "forensic-botany/diatoms-and-drowning"
+  },
+  {
+    "q": "Sporopollenin is found in the",
+    "options": [
+      "Exine",
+      "Intine",
+      "Pollen tube",
+      "Nucleus"
+    ],
+    "answer": 1,
+    "why": "It is among the most resistant of natural materials.",
+    "note": "forensic-botany/pollen-and-spores"
+  },
+  {
+    "q": "If guanine is 20 per cent, adenine is",
+    "options": [
+      "20 per cent",
+      "30 per cent",
+      "40 per cent",
+      "60 per cent"
+    ],
+    "answer": 2,
+    "why": "G and C make 40 per cent, and A and T share the other 60.",
+    "note": "dna-profiling/structure-of-dna"
+  },
+  {
+    "q": "Primers join the template at about",
+    "options": [
+      "4 °C",
+      "37 °C",
+      "60 °C",
+      "95 °C"
+    ],
+    "answer": 3,
+    "why": "Annealing takes place at 50 to 65 °C.",
+    "note": "dna-profiling/polymerase-chain-reaction"
+  },
+  {
+    "q": "The CODIS core set now has",
+    "options": [
+      "10 loci",
+      "13 loci",
+      "16 loci",
+      "20 loci"
+    ],
+    "answer": 4,
+    "why": "Seven loci were added to the original thirteen in 2017.",
+    "note": "dna-profiling/str-profiling"
+  },
+  {
+    "q": "Genotype frequencies at independent loci are",
+    "options": [
+      "Added",
+      "Averaged",
+      "Multiplied",
+      "Ignored"
+    ],
+    "answer": 3,
+    "why": "This is the product rule.",
+    "note": "dna-profiling/interpreting-a-profile"
   }
 ]

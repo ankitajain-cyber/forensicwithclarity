@@ -1,0 +1,6 @@
+---
+/** Forensic botany: a cyanotype. Plants laid on the paper stay white, and the rest turns to Prussian blue. */
+import { base } from '../lib/notes'; import { SHEET } from '../lib/plants';
+const { notes } = Astro.props;
+---
+<div class="cyan not-content"><ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><svg viewBox="-150 -185 300 370" aria-hidden="true" set:html={SHEET[i % 4]()} /><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol></div>

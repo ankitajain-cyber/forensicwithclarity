@@ -1,6 +1,8 @@
 ---
 title: Haemoglobin
 description: The structure and genetics of haemoglobin, its developmental forms, and its variants.
+sidebar:
+  order: 4
 ---
 
 Haemoglobin (Hb or Hgb) is an iron-containing protein that transports oxygen. In vertebrates it is found inside the red blood cells, and some invertebrates carry it in their tissues. It binds oxygen at the lungs or gills and releases it in the tissues, where it is used by the cells.

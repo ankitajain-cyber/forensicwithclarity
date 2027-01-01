@@ -8,6 +8,7 @@ import { worldOf } from '../lib/worlds';
 import { shatter } from '../lib/glass';
 import { groove, region, rng, type Type } from '../lib/lips';
 import { band } from '../lib/lines';
+import { strand } from '../lib/strands'; import { fern } from '../lib/plants'; import { lane } from '../lib/gel';
 import { stria } from '../lib/stria';
 const { page = true } = Astro.props, H = page ? 'h1' : 'h2', hid = page ? '_top' : 'subjects';
 const shelves = await getShelves(), done = shelves.flatMap((s) => s.topics), next = subjects.filter((s) => !done.some((r) => r.name === s.name)), total = shelves.reduce((n, s) => n + s.count, 0);
@@ -15,6 +16,9 @@ const g = shatter(12, 180, 170, 400, 400, 9), r = rng(4), ts: Type[] = ['I', 'II
 const lips = (['u', 'l'] as const).map((l) => region(l) + Array.from({ length: 34 }, (_, i) => groove(ts[i % 4], l, -0.9 + i * 0.0545, r)).join('')).join('');
 const cells = Array.from({ length: 26 }, (_, i) => [((i * 97) % 400) + r() * 30, ((i * 61) % 400) + r() * 30, 26 + r() * 22]);
 const art: Record<string, [string, string]> = {
+  strand: ['0 0 400 400', `<g class="y1" transform="translate(-20 330) rotate(-38)">${strand('human', 620, 36, 8)}</g><g class="y2" transform="translate(20 60) rotate(34)">${strand('cotton', 560, 26, 6)}</g>`],
+  leaf: ['-130 -180 260 330', `<g transform="rotate(16)">${fern()}</g>`],
+  gel: ['0 0 400 400', [0, 1, 2, 3, 4].map((i) => lane(i + 1).map(([p, a]) => `<rect x="${24 + i * 74}" y="${(p * 390).toFixed(0)}" width="56" height="13" rx="3" opacity="${a.toFixed(2)}"/>`).join('')).join('')],
   earth: ['0 0 400 400', [[90, 330, -1], [190, 262, 1], [220, 150, -1], [320, 82, 1]].map(([x, y, s]) => `<g transform="translate(${x} ${y}) rotate(38) scale(${s * -0.72} .72)">${sole('bars')}</g>`).join('')],
   deed: ['0 0 400 400', `<path class="wv8" d="${waves(420, 400, 12)}"/><g transform="translate(210 200) scale(1.75)">${rosette(4, 'ha')}</g>`],
   prints: ['0 0 400 400', `<image href="${base}prints/b-whorl.webp" x="30" y="6" width="400" height="488"/>`],

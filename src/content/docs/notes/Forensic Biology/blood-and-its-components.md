@@ -1,6 +1,8 @@
 ---
 title: Blood and its components
 description: The physical properties of blood, the composition of plasma, and the formed elements.
+sidebar:
+  order: 3
 ---
 
 Blood is a liquid connective tissue with a pH of about 7.4. Its functions are of three kinds. It transports oxygen from the lungs, nutrients from the digestive system and hormones from the endocrine glands to every part of the body. It carries unwanted substances away for removal. It also protects the body against disease.

@@ -1,0 +1,16 @@
+import { btn, h, say, svg } from '../lib/ui'; import { mix } from '../lib/bench'; import { DIATOM, diatom } from '../lib/plants'; import { seed } from '../lib/marks';
+const A = [['Drowned at this place', 'here'], ['Drowned somewhere else', 'else'], ['Drowning is not shown', 'not'], ['No conclusion', 'none']] as const;
+type C = [string, number[], number[], number[], string, string]; // water, lung, marrow as species lists
+const CASES: C[] = [
+  ['A body is found in a river.', [0, 0, 0, 1, 1, 3, 3, 3, 4], [0, 0, 1, 3, 3, 4], [0, 0, 3, 1], 'here', 'The marrow holds the same species as the river. The blood was moving when the water entered.'],
+  ['A body is found in a pond.', [3, 3, 3, 4, 4, 4, 0, 4, 3], [2, 2, 1, 1, 2, 1], [2, 1, 2, 1], 'else', 'The marrow holds species that the pond does not. The person probably drowned elsewhere and was moved.'],
+  ['A body is found in a canal.', [1, 1, 2, 2, 0, 1, 2, 0, 1], [1, 2, 0], [], 'not', 'Water can enter the lungs after death. With no circulation, nothing reaches the marrow.'],
+  ['A body is found in a clean tank.', [], [], [], 'none', 'The water itself has hardly any diatoms, so a negative test says nothing.'],
+];
+export default (el: HTMLElement) => {
+  let list = mix(CASES), i = 0, good = 0; const d = svg('0 0 600 250', 'Three fields of the microscope: water, lung and marrow', '', 'dia10'), q = h('p', { class: 'big' }), s = say(), n = h('span', { class: 'left' }), row = h('div', { class: 'opts10 two2' }), key = h('ul', { class: 'key10', html: DIATOM.map((t, k) => `<li><svg viewBox="-84 -40 168 80" aria-hidden="true">${diatom(k)}</svg>${t}</li>`).join('') }), next = btn('Next case', () => { i++; if (i === CASES.length) { i = good = 0; list = mix(CASES); } open(); });
+  const field = (x: number, L: number[], t: string, sd: number) => { const R = seed(sd * 71 + 3); return `<circle class="fd" cx="${x}" cy="104" r="94"/>${L.map((k, j) => { const a = j * 2.4 + R(), q = L.length === 1 ? 0 : 22 + (j / L.length) * 46; return `<g transform="translate(${(x + Math.cos(a) * q).toFixed(0)} ${(104 + Math.sin(a) * q).toFixed(0)}) rotate(${(R() * 180).toFixed(0)}) scale(.33)">${diatom(k)}</g>`; }).join('')}<text x="${x}" y="230" text-anchor="middle">${t}</text>`; };
+  const open = () => { const [t, w, l, m, a, why] = list[i]; el.dataset.a = A.find((x) => x[1] === a)![0]; n.textContent = `Case ${i + 1} of ${CASES.length}`; q.textContent = t; next.hidden = true; s.textContent = 'Compare the species in the three samples.'; d.querySelector('svg')!.innerHTML = field(102, w, 'Water', i + 1) + field(300, l, 'Lung', i + 11) + field(498, m, 'Marrow of femur', i + 31);
+    row.replaceChildren(...A.map(([o, k]) => h('button', { type: 'button', onclick: (e: Event) => { const ok = k === a; if (ok) good++; row.querySelectorAll('button').forEach((b) => { b.disabled = true; if (b.textContent === el.dataset.a) b.classList.add('yes'); }); if (!ok) (e.currentTarget as HTMLElement).classList.add('no'); const end = i === CASES.length - 1; s.replaceChildren(h('strong', {}, ok ? 'Correct. ' : `${el.dataset.a}. `), why, end ? ` ${good} of ${CASES.length} correct.` : ''); next.textContent = end ? 'Start again' : 'Next case'; next.hidden = false; } }, o))); };
+  el.append(h('div', { class: 'stack10' }, h('div', { class: 'side' }, n, q), d, key, s, row, next)); open();
+};

@@ -1,0 +1,12 @@
+---
+/** DNA profiling: a gel under ultraviolet light, with a lane for each note. The bands can be run again from the wells. */
+import { base } from '../lib/notes'; import { lane } from '../lib/gel';
+const { notes } = Astro.props;
+---
+<div class="gel not-content" data-gel>
+  <ol>{notes.map((n: any, i: number) => <li><a href={`${base}${n.id}/`} data-note={n.id}><strong>{n.title}</strong><i class="lane" aria-hidden="true">{lane(i + 1).map(([p, a]) => <u style={`--p:${p.toFixed(3)};--a:${a.toFixed(2)}`} />)}</i></a></li>)}</ol>
+  <p><button type="button">Run the gel again</button><span>Short pieces of DNA travel furthest.</span></p>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-gel]').forEach((g) => { const run = () => { g.classList.add('start'); void g.offsetWidth; requestAnimationFrame(() => requestAnimationFrame(() => g.classList.remove('start'))); }; g.querySelector('button')!.addEventListener('click', run); });
+</script>

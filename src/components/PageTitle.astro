@@ -11,6 +11,7 @@ import { shatter } from '../lib/glass';
 import { stria, P } from '../lib/stria';
 import { titleSticks } from '../lib/spectra';
 import { band } from '../lib/lines';
+import { strand } from '../lib/strands'; import { SHEET } from '../lib/plants'; import { lane } from '../lib/gel';
 import { worldAt } from '../lib/worlds';
 import { shelfOf } from '../lib/shelves';
 const { entry, lastUpdated } = Astro.locals.starlightRoute;
@@ -47,6 +48,9 @@ const broken = isNote && world === 'glass' ? shatter(30 + at * 7, 640, 300, 1000
     {isNote && world === 'earth' && <svg class="title-art trailart" viewBox="0 0 1000 420" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" set:html={Array.from({ length: 8 }, (_, i) => `<g transform="translate(${440 + i * 66} ${392 - i * 46 + (i % 2 ? 34 : -34)}) rotate(${62 + (i % 2 ? 7 : -7)}) scale(${i % 2 ? -0.62 : 0.62} .62)" class="${i === at - 1 ? 'now' : ''}">${sole((['bars', 'bare', 'studs', 'bars', 'waves', 'bars', 'studs', 'bars'] as const)[at - 1] ?? 'bars')}</g>`).join('')} />}
     {isNote && world === 'jars' && <svg class="title-art jarart" viewBox="0 0 200 290" aria-hidden="true"><Fragment set:html={`<path class="lq" d="M30 150H170V262Q170 276 156 276H44Q30 276 30 262Z"/><path class="gl" d="M60 40V54Q30 62 30 84V262Q30 276 44 276H156Q170 276 170 262V84Q170 62 140 54V40"/><rect class="ld" x="52" y="18" width="96" height="24" rx="3"/><rect class="lb" x="48" y="168" width="104" height="74"/>`} /><text x="100" y="196" text-anchor="middle" class="s">PM</text><text x="100" y="230" text-anchor="middle" class="n">{String(at).padStart(2, '0')}</text></svg>}
     {isNote && world === 'gazette' && <p class="title-art gazart" aria-hidden="true">{['63', '64–71', '72–79', '184', '80–99'][at - 1]}</p>}
+    {isNote && world === 'strand' && <svg class="title-art strandart" viewBox="0 0 1000 420" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" set:html={`<g transform="translate(560 470) rotate(-56)">${strand((['root', 'deer', 'human', 'cotton', 'nylon'] as const)[(at - 1) % 5], 900, 62, 16, at + 2)}</g>`} />}
+    {isNote && world === 'leaf' && <svg class="title-art leafart" viewBox="-150 -185 300 370" aria-hidden="true" set:html={SHEET[(at - 1) % 4]()} />}
+    {isNote && world === 'gel' && <span class="title-art gelart" aria-hidden="true">{subject!.notes.map((_, i) => <i class={i === at - 1 ? 'now' : undefined}>{lane(i + 1).map(([p, a]) => <u style={`--p:${p.toFixed(3)};--a:${a.toFixed(2)}`} />)}</i>)}</span>}
     {isNote && world === 'film' && <svg class="title-art filmart" viewBox="-210 -210 420 420" aria-hidden="true" set:html={iris(28 + ((at * 5) % 13) * 9)} />}
     {subject && <p class="crumb">{shelf!.slug !== subject.slug && <><a href={`${base}notes/${shelf!.slug}/`}>{shelf!.name}</a> / </>}<a href={`${base}notes/${subject.slug}/`}>{subject.name}</a></p>}
     {isBench && <p class="crumb"><a href={`${base}lab/`}>Everything in the Lab</a></p>}

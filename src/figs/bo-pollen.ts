@@ -1,0 +1,5 @@
+import { name } from '../lib/marks'; import { grain, type Grain } from '../lib/plants';
+const art = (k: Grain, s = 1.35) => `<rect width="600" height="380" fill="#0c3560"/><g transform="translate(300 190) scale(${s})">${grain(k)}</g>`;
+export default (el: HTMLElement) => name(el, 'A pollen grain', 'pollen10', [
+  { name: 'Grass', art: art('grass'), why: 'Round and smooth, with one pore. Carried by wind, and found nearly everywhere.' }, { name: 'Pine', art: art('pine'), why: 'Two air sacs help it to float on the wind.' }, { name: 'Hibiscus', art: art('hibiscus', 1.2), why: 'Very large, with long spines. Carried by insects, so it suggests direct contact.' }, { name: 'Sunflower family', art: art('sunflower'), why: 'Small, with short sharp spines and three openings.' }, { name: 'Mustard', art: art('mustard', 1.5), why: 'A fine net on the surface, with three furrows.' }, { name: 'Acacia', art: art('acacia', 1.25), why: 'Many grains joined in one body, called a polyad.' },
+], 'Which plant produced this pollen?');

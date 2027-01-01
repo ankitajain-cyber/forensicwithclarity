@@ -30,6 +30,11 @@
     "note": "fingerprints/scope-of-fingerprint-science"
   },
   {
+    "term": "Acetolysis",
+    "text": "Treatment of pollen with acetic anhydride and sulphuric acid, which leaves only the exine.",
+    "note": "forensic-botany/pollen-and-spores"
+  },
+  {
     "term": "Actin and myosin",
     "text": "The muscle proteins that slide past each other to make a muscle contract.",
     "note": "forensic-medicine/rigor-mortis"
@@ -48,6 +53,11 @@
     "term": "AFIS",
     "text": "Automated Fingerprint Identification System: a computer system that stores and searches fingerprints.",
     "note": "fingerprints/facts-and-nafis"
+  },
+  {
+    "term": "Agglutination",
+    "text": "The clumping of red cells when an antibody meets its antigen.",
+    "note": "forensic-biology/blood-groups"
   },
   {
     "term": "AGMUT cadre",
@@ -70,9 +80,34 @@
     "note": "police-science/interrogation-of-suspects"
   },
   {
+    "term": "Allele",
+    "text": "One of the forms of DNA that may be found at a locus.",
+    "note": "dna-profiling/structure-of-dna"
+  },
+  {
+    "term": "Allele drop-out",
+    "text": "The failure of one allele to appear in a profile from very little DNA.",
+    "note": "dna-profiling/polymerase-chain-reaction"
+  },
+  {
     "term": "Allograph",
     "text": "One of the forms in which a letter can be written.",
     "note": "questioned-documents/terms-used-in-handwriting"
+  },
+  {
+    "term": "Alpha-amylase",
+    "text": "The enzyme that digests starch and serves as the marker for saliva.",
+    "note": "forensic-biology/saliva-and-urine"
+  },
+  {
+    "term": "Amelogenin",
+    "text": "A gene on both sex chromosomes that is used to find the sex.",
+    "note": "dna-profiling/polymorphism"
+  },
+  {
+    "term": "Anagen",
+    "text": "The phase in which a hair grows.",
+    "note": "hair-and-fibre/anatomy-and-growth-of-hair"
   },
   {
     "term": "Angle of impact",
@@ -130,6 +165,11 @@
     "note": "forensic-medicine/decomposition"
   },
   {
+    "term": "Azoospermia",
+    "text": "The absence of sperm from semen.",
+    "note": "forensic-biology/semen"
+  },
+  {
     "term": "Backward fragmentation",
     "text": "The flight of glass fragments back towards the person who strikes the pane.",
     "note": "glass/collecting-glass"
@@ -170,6 +210,11 @@
     "note": "fingerprints/patterns-and-ridge-characteristics"
   },
   {
+    "term": "Birefringence",
+    "text": "The difference between the two refractive indices of a fibre or crystal.",
+    "note": "hair-and-fibre/examining-fibres"
+  },
+  {
     "term": "Bit depth",
     "text": "The number of bits that record the tone of each pixel.",
     "note": "forensic-photography/film-and-sensors"
@@ -183,6 +228,11 @@
     "term": "Bleed lines",
     "text": "Raised angular lines at the edges of higher-value Indian banknotes.",
     "note": "questioned-documents/indian-currency"
+  },
+  {
+    "term": "Bombay phenotype",
+    "text": "A rare blood type without H substance, so that neither A nor B can be formed.",
+    "note": "forensic-biology/blood-groups"
   },
   {
     "term": "Brain writing",
@@ -290,6 +340,11 @@
     "note": "questioned-documents/terms-used-in-handwriting"
   },
   {
+    "term": "CODIS",
+    "text": "The Combined DNA Index System, the database of the FBI.",
+    "note": "dna-profiling/str-profiling"
+  },
+  {
     "term": "Coefficient of friction",
     "text": "A number that shows the grip between two surfaces, such as a tyre and a road.",
     "note": "crime-scene-reconstruction/skid-marks-and-speed"
@@ -380,6 +435,11 @@
     "note": "introduction-to-forensic-science/role-in-the-justice-system"
   },
   {
+    "term": "Cortical fusi",
+    "text": "Small air spaces in the cortex of a hair.",
+    "note": "hair-and-fibre/anatomy-and-growth-of-hair"
+  },
+  {
     "term": "Coulomb fission",
     "text": "The division of a droplet that has passed the Rayleigh limit.",
     "note": "mass-spectrometry/electrospray-ionisation"
@@ -420,6 +480,11 @@
     "note": "fingerprints/patterns-and-ridge-characteristics"
   },
   {
+    "term": "Dendrochronology",
+    "text": "The dating of wood by its annual rings.",
+    "note": "forensic-botany/wood"
+  },
+  {
     "term": "Density gradient column",
     "text": "A tube of liquid whose density increases from top to bottom, used to compare small fragments.",
     "note": "glass/density"
@@ -448,6 +513,11 @@
     "term": "DFSS",
     "text": "Directorate of Forensic Science Services, under the Ministry of Home Affairs.",
     "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
+  },
+  {
+    "term": "Differential extraction",
+    "text": "A method that separates the DNA of sperm from that of other cells.",
+    "note": "dna-profiling/extraction-and-quantification"
   },
   {
     "term": "Discovery rule",
@@ -515,6 +585,11 @@
     "note": "mass-spectrometry/electron-ionisation"
   },
   {
+    "term": "Electropherogram",
+    "text": "The graph of peaks produced by capillary electrophoresis.",
+    "note": "dna-profiling/str-profiling"
+  },
+  {
     "term": "Electrostatic dust lifter",
     "text": "A device that uses a high voltage to draw a print in dust onto a film.",
     "note": "footprints-and-tracks/lifting-and-enhancing-shoeprints"
@@ -578,6 +653,11 @@
     "term": "EXIF",
     "text": "The metadata that a camera writes inside a picture file.",
     "note": "forensic-photography/digital-photographs-as-evidence"
+  },
+  {
+    "term": "Exine",
+    "text": "The resistant outer wall of a pollen grain.",
+    "note": "forensic-botany/pollen-and-spores"
   },
   {
     "term": "Expert witness",
@@ -645,6 +725,16 @@
     "note": "fingerprints/history-of-fingerprints"
   },
   {
+    "term": "Frustule",
+    "text": "The silica box that encloses a diatom.",
+    "note": "forensic-botany/diatoms-and-drowning"
+  },
+  {
+    "term": "Fucoxanthin",
+    "text": "The brown pigment of diatoms.",
+    "note": "forensic-botany/diatoms-and-drowning"
+  },
+  {
     "term": "Fugitive ink",
     "text": "A security ink that runs when it is touched by water or a solvent.",
     "note": "questioned-documents/passports"
@@ -700,9 +790,19 @@
     "note": "glass/rib-and-hackle-marks"
   },
   {
+    "term": "Haemochromogen",
+    "text": "The compound of reduced haem and pyridine that forms the Takayama crystals.",
+    "note": "forensic-biology/confirming-blood-and-its-species"
+  },
+  {
     "term": "Haemoglobin",
     "text": "The iron-containing protein in red cells that carries oxygen.",
     "note": "forensic-biology/haemoglobin"
+  },
+  {
+    "term": "Haplotype",
+    "text": "A set of markers inherited together, as on the Y chromosome.",
+    "note": "dna-profiling/y-mitochondrial-and-newer-methods"
   },
   {
     "term": "HbA",
@@ -720,6 +820,11 @@
     "note": "forensic-medicine/rigor-mortis"
   },
   {
+    "term": "Heteroplasmy",
+    "text": "The presence of two types of mitochondrial DNA in one person.",
+    "note": "dna-profiling/y-mitochondrial-and-newer-methods"
+  },
+  {
     "term": "Hiatus",
     "text": "A gap in a written line that should be continuous.",
     "note": "questioned-documents/terms-used-in-handwriting"
@@ -733,6 +838,11 @@
     "term": "Holograph",
     "text": "A document written entirely in the hand of the person who signs it.",
     "note": "questioned-documents/terms-used-in-handwriting"
+  },
+  {
+    "term": "Hook effect",
+    "text": "A false negative caused by too much antigen in an antibody test.",
+    "note": "forensic-biology/confirming-blood-and-its-species"
   },
   {
     "term": "Hostile witness",
@@ -758,6 +868,11 @@
     "term": "Hypoxanthine",
     "text": "A substance that rises steadily in the vitreous humour after death.",
     "note": "post-mortem-examination/vitreous-humour"
+  },
+  {
+    "term": "Imbricate scales",
+    "text": "Flat, overlapping scales with wavy edges, usual in human hair.",
+    "note": "hair-and-fibre/human-or-animal-hair"
   },
   {
     "term": "Incendiary fire",
@@ -815,6 +930,11 @@
     "note": "glass/examining-glass"
   },
   {
+    "term": "Keratin",
+    "text": "The sulphur-rich protein of hair, nails and skin.",
+    "note": "hair-and-fibre/anatomy-and-growth-of-hair"
+  },
+  {
     "term": "Kotwal",
     "text": "The chief police officer of a town under the Sultanate and the Mughals.",
     "note": "indian-police/police-in-early-india"
@@ -845,6 +965,11 @@
     "note": "police-science/interview-of-witnesses"
   },
   {
+    "term": "Likelihood ratio",
+    "text": "The probability of the evidence under one explanation divided by that under another.",
+    "note": "dna-profiling/interpreting-a-profile"
+  },
+  {
     "term": "Limit of detection",
     "text": "The smallest amount that can be told apart from a blank.",
     "note": "atomic-absorption-spectroscopy/measurement-and-calibration"
@@ -863,6 +988,11 @@
     "term": "Livor mortis",
     "text": "The purple staining that appears on the lowest parts of the body after death.",
     "note": "forensic-medicine/livor-mortis"
+  },
+  {
+    "term": "Locus",
+    "text": "A place on a chromosome.",
+    "note": "dna-profiling/structure-of-dna"
   },
   {
     "term": "Lysochrome",
@@ -923,6 +1053,16 @@
     "term": "Mechanism of death",
     "text": "What went wrong in the body, such as sepsis.",
     "note": "forensic-medicine/death"
+  },
+  {
+    "term": "Meconium",
+    "text": "The first stool of a newborn.",
+    "note": "forensic-biology/faeces-pus-vomit-and-sweat"
+  },
+  {
+    "term": "Medullary index",
+    "text": "The width of the medulla divided by the width of the hair.",
+    "note": "hair-and-fibre/human-or-animal-hair"
   },
   {
     "term": "Microphotography",
@@ -1050,9 +1190,19 @@
     "note": "footprints-and-tracks/the-shoe-and-its-sole"
   },
   {
+    "term": "Palynology",
+    "text": "The study of pollen and spores.",
+    "note": "forensic-botany/pollen-and-spores"
+  },
+  {
     "term": "Parallax error",
     "text": "A difference between the view in a viewfinder and the picture taken, because the two openings are apart.",
     "note": "forensic-photography/the-camera"
+  },
+  {
+    "term": "PCR inhibitor",
+    "text": "A substance such as haem or humic acid that stops the copying of DNA.",
+    "note": "dna-profiling/extraction-and-quantification"
   },
   {
     "term": "PEACE model",
@@ -1073,6 +1223,11 @@
     "term": "Pentaprism",
     "text": "The five-sided prism that turns the image upright for the viewfinder of a reflex camera.",
     "note": "forensic-photography/the-camera"
+  },
+  {
+    "term": "Peroxidase",
+    "text": "An enzyme that releases oxygen from hydrogen peroxide. Haem acts in the same way.",
+    "note": "forensic-biology/presumptive-tests-for-blood"
   },
   {
     "term": "Petechiae",
@@ -1165,6 +1320,11 @@
     "note": "forensic-medicine/algor-mortis"
   },
   {
+    "term": "Precipitin test",
+    "text": "A test that finds the species of a stain with antiserum to its protein.",
+    "note": "forensic-biology/confirming-blood-and-its-species"
+  },
+  {
     "term": "Presumptive test",
     "text": "A quick test that shows a substance may be present and needs confirmation.",
     "note": "physical-evidence/searching-people-vehicles-and-hidden-traces"
@@ -1178,6 +1338,11 @@
     "term": "Primary scene",
     "text": "The place where the offence itself was committed.",
     "note": "crime-scene-investigation/types-of-crime-scenes"
+  },
+  {
+    "term": "Primer",
+    "text": "A short single strand of DNA at which copying begins.",
+    "note": "dna-profiling/polymerase-chain-reaction"
   },
   {
     "term": "Prinsloo-Gordon artefact",
@@ -1198,6 +1363,11 @@
     "term": "Prosecutor's fallacy",
     "text": "Treating the chance of a random agreement as the chance of innocence.",
     "note": "introduction-to-forensic-science/principles-comparison-analysis-probability"
+  },
+  {
+    "term": "PSA (p30)",
+    "text": "A protein of the prostate that shows semen even without sperm.",
+    "note": "forensic-biology/semen"
   },
   {
     "term": "Pugilistic attitude",
@@ -1233,6 +1403,11 @@
     "term": "Radial fracture",
     "text": "A crack that runs outward from the point of impact.",
     "note": "glass/fractures"
+  },
+  {
+    "term": "Random match probability",
+    "text": "The chance that an unrelated person taken at random has the same profile.",
+    "note": "dna-profiling/interpreting-a-profile"
   },
   {
     "term": "Randomly acquired characteristic",
@@ -1315,6 +1490,11 @@
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
   },
   {
+    "term": "Restriction enzyme",
+    "text": "An enzyme that cuts DNA at a fixed short sequence.",
+    "note": "dna-profiling/rflp"
+  },
+  {
     "term": "Retention time",
     "text": "The time a compound takes to pass through a chromatographic column.",
     "note": "mass-spectrometry/mass-spectrometry-in-forensic-science"
@@ -1375,9 +1555,19 @@
     "note": "introduction-to-forensic-science/principles-individuality-exchange-change"
   },
   {
+    "term": "Secretor",
+    "text": "A person whose saliva, semen and other fluids contain ABO blood group substances.",
+    "note": "forensic-biology/blood-groups"
+  },
+  {
     "term": "Seventh Schedule",
     "text": "The part of the Constitution that divides subjects of legislation into three lists.",
     "note": "indian-police/police-in-the-constitution"
+  },
+  {
+    "term": "Short tandem repeat (STR)",
+    "text": "A unit of 2 to 6 base pairs, repeated one after another.",
+    "note": "dna-profiling/polymorphism"
   },
   {
     "term": "Simulated forgery",
@@ -1405,6 +1595,11 @@
     "note": "fingerprints/powders-and-superglue"
   },
   {
+    "term": "SNP",
+    "text": "A difference in a single base between people.",
+    "note": "dna-profiling/polymorphism"
+  },
+  {
     "term": "Soft ionisation",
     "text": "Ionisation that leaves most molecules unbroken.",
     "note": "mass-spectrometry/choosing-an-ionisation-method"
@@ -1415,9 +1610,19 @@
     "note": "forensic-medicine/death"
   },
   {
+    "term": "Southern blotting",
+    "text": "The transfer of DNA from a gel to a membrane.",
+    "note": "dna-profiling/rflp"
+  },
+  {
     "term": "Spalling",
     "text": "The chipping or pitting of concrete by heat, moisture or rapid cooling.",
     "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire"
+  },
+  {
+    "term": "Spinneret",
+    "text": "A plate with fine holes through which man-made fibres are formed.",
+    "note": "hair-and-fibre/types-of-fibre"
   },
   {
     "term": "Sputtering",
@@ -1443,6 +1648,11 @@
     "term": "Stride length",
     "text": "The distance between two successive prints of the same foot.",
     "note": "footprints-and-tracks/the-walking-picture"
+  },
+  {
+    "term": "Stutter",
+    "text": "A small false peak, usually one repeat shorter than the true allele.",
+    "note": "dna-profiling/str-profiling"
   },
   {
     "term": "Subclass characteristics",
@@ -1500,6 +1710,11 @@
     "note": "mass-spectrometry/electrospray-ionisation"
   },
   {
+    "term": "Telogen",
+    "text": "The resting phase, in which the root becomes a club and the hair is shed.",
+    "note": "hair-and-fibre/anatomy-and-growth-of-hair"
+  },
+  {
     "term": "Tempered glass",
     "text": "Safety glass with compressed surfaces, which breaks into dice.",
     "note": "glass/types-of-glass"
@@ -1520,6 +1735,11 @@
     "note": "forensic-photography/lenses"
   },
   {
+    "term": "Touch DNA",
+    "text": "DNA from skin cells left by contact.",
+    "note": "forensic-biology/faeces-pus-vomit-and-sweat"
+  },
+  {
     "term": "Trace elements",
     "text": "Elements present in very small amounts, usually not controlled by the maker.",
     "note": "glass/elemental-analysis"
@@ -1528,6 +1748,11 @@
     "term": "Traced forgery",
     "text": "A signature made by following the outline of a genuine one.",
     "note": "questioned-documents/forgery-of-signatures"
+  },
+  {
+    "term": "Tracheid",
+    "text": "The long, water-carrying cell that forms most of a softwood.",
+    "note": "forensic-botany/wood"
   },
   {
     "term": "Track width",
@@ -1618,6 +1843,11 @@
     "term": "Vitreous humour",
     "text": "The gel that fills the eyeball behind the lens, used for post-mortem chemistry.",
     "note": "post-mortem-examination/vitreous-humour"
+  },
+  {
+    "term": "VNTR",
+    "text": "Variable number of tandem repeats, with a longer unit than an STR.",
+    "note": "dna-profiling/polymorphism"
   },
   {
     "term": "Void",

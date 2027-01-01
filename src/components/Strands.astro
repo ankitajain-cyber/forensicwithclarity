@@ -1,0 +1,16 @@
+---
+/** Hair and fibre: five strands on the stage of a polarising microscope with the red plate in. Turning the stage changes their colour. */
+import { base } from '../lib/notes'; import { strand, type Strand } from '../lib/strands';
+const { notes } = Astro.props, K: Strand[] = ['root', 'deer', 'human', 'cotton', 'nylon'], T = [-2.2, 1.6, -1.2, 2.1, -1.7];
+---
+<div class="strands not-content" data-strands>
+  <ol>{notes.map((n: any, i: number) => <li style={`--t:${T[i % 5]}deg`}><a href={`${base}${n.id}/`} data-note={n.id}><svg viewBox="0 -40 1400 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true" set:html={strand(K[i % 5], 1400, 29, i % 2 ? 7 : -7, i + 3)} /><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+  <label><span>Turn the stage <output>45°</output></span><input type="range" min="0" max="180" step="1" value="45" /></label>
+</div>
+<script>
+  import { tint } from '../lib/strands';
+  document.querySelectorAll<HTMLElement>('[data-strands]').forEach((b) => {
+    const i = b.querySelector('input')!, o = b.querySelector('output')!, li = [...b.querySelectorAll('li')];
+    const draw = () => { o.textContent = `${i.value}°`; i.setAttribute('aria-valuetext', `${i.value} degrees`); li.forEach((l, k) => l.style.setProperty('--f', tint(+i.value + k * 90 + (k % 2 ? 0 : -6)))); }; i.addEventListener('input', draw); draw();
+  });
+</script>
