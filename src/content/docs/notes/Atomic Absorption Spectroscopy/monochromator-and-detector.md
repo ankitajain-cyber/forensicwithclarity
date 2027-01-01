@@ -1,6 +1,6 @@
 ---
 title: "Monochromator and detector"
-description: "Selecting one line and turning it into a signal."
+description: "How atomic absorption spectroscopy selects one line with a monochromator and turns it into a signal."
 sidebar:
   order: 8
 ---

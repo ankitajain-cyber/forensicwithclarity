@@ -1,6 +1,6 @@
 ---
 title: "BPR&D, NCRB, NICFS and NPA"
-description: "The bodies for research, records and training."
+description: "The central police bodies for research, crime records and training: BPR&D, NCRB, NICFS and NPA."
 sidebar:
   order: 11
 ---

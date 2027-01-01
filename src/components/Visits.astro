@@ -1,0 +1,24 @@
+---
+/** Visit counting with Google Analytics. Nothing is loaded until the visitor agrees, and nothing at all while no measurement ID is set in site.json. */
+import site from '../data/site.json'; import { base } from '../lib/notes';
+---
+{site.analytics && <aside class="visits not-content print:hidden" data-ga={site.analytics} aria-label="Visit counting" hidden>
+  <p>May we count your visit with Google Analytics? It shows which notes are used. <a href={`${base}policies/#privacy`}>Privacy</a></p>
+  <div><button type="button" data-yes>Allow</button><button type="button" data-no>No</button></div>
+</aside>}
+<script>
+  const box = document.querySelector<HTMLElement>('[data-ga]'), KEY = 'fwc-visits';
+  if (box) {
+    const id = box.dataset.ga!, w = window as any, read = () => { try { return localStorage.getItem(KEY); } catch { return null; } }, keep = (v: string) => { try { localStorage.setItem(KEY, v); } catch { /* private window */ } };
+    const count = () => { if (w.gtag) return; w.dataLayer = w.dataLayer || []; w.gtag = function () { w.dataLayer.push(arguments); }; w.gtag('js', new Date()); w.gtag('config', id, { allow_google_signals: false, allow_ad_personalization_signals: false }); const s = document.createElement('script'); s.async = true; s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`; document.head.append(s); };
+    const was = read(); if (was === 'yes') count(); else if (was !== 'no') box.hidden = false;
+    box.querySelector('[data-yes]')!.addEventListener('click', () => { keep('yes'); box.hidden = true; count(); });
+    box.querySelector('[data-no]')!.addEventListener('click', () => { keep('no'); box.hidden = true; });
+    document.querySelector('[data-visits-again]')?.addEventListener('click', () => { try { localStorage.removeItem(KEY); } catch { /* private window */ } document.cookie.split('; ').map((c) => c.split('=')[0]).filter((n) => n.startsWith('_ga')).forEach((n) => { for (const d of ['', `; domain=${location.hostname}`]) document.cookie = `${n}=; path=/; max-age=0${d}`; }); location.reload(); });
+  }
+</script>
+<style>
+  .visits { position: fixed; inset: auto 0 0 0; z-index: 30; background: #20130a; color: #fff; padding: 0.8rem var(--sl-content-pad-x); display: flex; flex-wrap: wrap; gap: 0.6rem 1.5rem; align-items: center; justify-content: space-between; } .visits[hidden] { display: none; }
+  .visits p { margin: 0; font-size: 1rem; line-height: 1.35; } .visits a { color: inherit; } .visits div { display: flex; gap: 0.5rem; }
+  .visits button { font: inherit; font-weight: 640; min-height: 2.75rem; min-width: 5.5rem; padding: 0 1rem; margin: 0; border: 2px solid #fff; background: none; color: #fff; cursor: pointer; } .visits button:hover { background: #fff; color: #20130a; }
+</style>

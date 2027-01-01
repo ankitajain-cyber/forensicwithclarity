@@ -3,6 +3,7 @@ import Default from '@astrojs/starlight/components/Footer.astro';
 import Cards from './Cards.astro';
 import Reader from './Reader.astro';
 import Benches from './Benches.astro';
+import Visits from './Visits.astro';
 import { base } from '../lib/notes';
 const id = Astro.locals.starlightRoute.entry.id, isNote = id.startsWith('notes/') && id.split('/').length === 3;
 const own = id === "index" || id === "" || id === "notes" || (id.startsWith("notes/") && id.split("/").length === 2);
@@ -18,4 +19,5 @@ const links = [['notes', 'Notes'], ['lab', 'Lab'], ['cases', 'Case files'], ['da
   <p>Forensic with Clarity is written and maintained by Ankita Jain, MSc Cyber Forensics student. It is study material and does not constitute legal advice.</p>
 </div>
 
+<Visits />
 <style>.nextbench { margin-top: 3rem; } .nextbench h2 { margin: 0 0 0.9rem; font-size: 1.7rem; }</style>

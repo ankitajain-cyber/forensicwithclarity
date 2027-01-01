@@ -1,0 +1,7 @@
+---
+import site from '../data/site.json';
+---
+<ul>{site.analytics
+  ? <li>This site has no accounts and no advertising. Visits are counted with Google Analytics only if you agree. It then sets cookies and sends Google the pages you open, your approximate location and your type of device. <button type="button" class="again" data-visits-again>Change my choice</button></li>
+  : <li>This site has no accounts, no advertising and no visitor tracking.</li>}</ul>
+<style>.again { font: inherit; background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; }</style>

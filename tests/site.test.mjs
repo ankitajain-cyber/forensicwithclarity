@@ -98,3 +98,11 @@ test('the crime scene has all its files and its notes exist', () => {
   const all = readdirSync(at('src/content/docs/notes/'), { recursive: true }).map((f) => f.toLowerCase().replace(/&/g, '').replace(/[^a-z0-9/.]+/g, '-'));
   for (const l of links) assert.ok(all.some((f) => f.endsWith(`${l.split('/').pop()}.md`)), l);
 });
+
+test('no page is hidden from search engines and every page has a description', () => {
+  const root = new URL('../src/content/docs/', import.meta.url), seen = new Map();
+  for (const f of readdirSync(root, { recursive: true }).filter((n) => /\.mdx?$/.test(n))) {
+    const head = readFileSync(new URL(encodeURI(f.replaceAll('\\', '/')), root), 'utf8').split('---')[1], d = head.match(/^description:\s*(.+)$/m)?.[1];
+    assert.ok(d && d.length > 25, `${f} needs a description`); assert.ok(!seen.has(d), `${f} repeats the description of ${seen.get(d)}`); seen.set(d, f); assert.ok(!/noindex/.test(head), f);
+  }
+});
