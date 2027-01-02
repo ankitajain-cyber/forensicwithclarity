@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/', trk = 'footprints-and-tracks/', pho = 'forensic-photography/', pme = 'post-mortem-examination/', sxo = 'sexual-offences/', hai = 'hair-and-fibre/', bot = 'forensic-botany/', dna = 'dna-profiling/', sep = 'separation-techniques/', spe = 'spectroscopy/', ele = 'electrophoresis/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/', trk = 'footprints-and-tracks/', pho = 'forensic-photography/', pme = 'post-mortem-examination/', sxo = 'sexual-offences/', hai = 'hair-and-fibre/', bot = 'forensic-botany/', dna = 'dna-profiling/', sep = 'separation-techniques/', spe = 'spectroscopy/', ele = 'electrophoresis/', ide = 'identification-of-a-person/', asp = 'asphyxial-deaths/', wou = 'wounds-and-injuries/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -291,4 +291,29 @@ export const FIGS: Fig[] = [
   { id: 'el-sds', note: `${ele}electrophoresis-of-proteins`, after: 'sds-page', title: 'Weigh a protein on a gel', text: 'Compare the unknown band with the marker.' },
   { id: 'el-blot', note: `${ele}electrophoresis-of-proteins`, after: 'western-blotting', title: 'Carry out a Western blot', text: 'Put the six steps in sequence.' },
   { id: 'el-rocket', note: `${ele}immunoelectrophoresis`, after: 'rocket-immunoelectrophoresis', title: 'Measure a rocket', text: 'Use the four standards to find the amount in the stain.' },
+  { id: 'id-pelvis', note: `${ide}sex-from-the-skeleton`, after: 'the-pelvis', title: 'Male or female pelvis?', text: 'Six pelves. Read the inlet, the angle and the openings.' },
+  { id: 'id-skull', note: `${ide}sex-from-the-skeleton`, after: 'long-bones', title: 'What does the bone suggest?', text: 'Eight findings. Two of them allow no opinion.' },
+  { id: 'id-teeth', note: `${ide}age-from-teeth`, after: 'eruption-of-permanent-teeth', title: 'Read the age from a mouth', text: 'See which teeth have come, and set the age.' },
+  { id: 'id-bones', note: `${ide}age-from-bones`, after: 'union-of-the-epiphyses', title: 'Read the age from the joints', text: 'Seven joints, some united and some open.' },
+  { id: 'id-stature', note: `${ide}stature-marks-and-anthropometry`, after: 'from-long-bones', title: 'Measure a bone and find the height', text: 'Use the osteometric board, then multiply.' },
+  { id: 'id-dvi', note: `${ide}remains-and-disaster-victims`, after: 'primary-and-secondary-identifiers', title: 'Which evidence is enough?', text: 'Seven items from a disaster.' },
+  { id: 'as-type', note: `${asp}what-is-asphyxia`, after: 'four-types-of-hypoxia', title: 'Match the type with the cause', text: 'Four ways in which oxygen fails.' },
+  { id: 'as-load', note: `${asp}what-is-asphyxia`, after: 'pressure-needed-on-the-neck', title: 'Load on the neck', text: 'See which vessel closes first.' },
+  { id: 'as-mark', note: `${asp}strangulation`, after: 'hanging-and-strangulation-compared', title: 'Read the mark on the neck', text: 'Five diagrams: hanging, ligature or hands.' },
+  { id: 'as-kind', note: `${asp}suffocation`, after: 'burking', title: 'Name the form of suffocation', text: 'Match six events with their names.' },
+  { id: 'as-water', note: `${asp}drowning`, after: 'did-the-person-enter-alive', title: 'Drowned, or only found in water?', text: 'Decide which findings help.' },
+  { id: 'wo-law', note: `${wou}classification-and-law-of-injuries`, after: 'the-eight-kinds-of-grievous-hurt', title: 'Simple or grievous?', text: 'Eight injuries under the Bharatiya Nyaya Sanhita.' },
+  { id: 'wo-colour', note: `${wou}abrasions-and-bruises`, after: 'the-colours', title: 'How old is the bruise?', text: 'Five colours, five ages.' },
+  { id: 'wo-name', note: `${wou}lacerations-and-incised-wounds`, after: 'the-two-compared', title: 'Name the wound', text: 'Six diagrams of wounds on skin.' },
+  { id: 'wo-skull', note: `${wou}head-injuries`, after: 'fractures-of-the-skull', title: 'Name the fracture', text: 'Six skulls, seen from above or below.' },
+  { id: 'wo-puppe', note: `${wou}head-injuries`, after: 'puppes-rule', title: 'Which blow came first?', text: 'Follow the cracks. Every skull is different.' },
+  { id: 'wo-layers', note: `${wou}head-injuries`, after: 'bleeding-inside-the-skull', title: 'Match the bleeding with its source', text: 'Five kinds of bleeding inside the skull.' },
+  { id: 'wo-alive', note: `${wou}ante-mortem-and-post-mortem-wounds`, after: 'three-periods', title: 'Before or after death?', text: 'Eight findings to sort.' },
+  { id: 'wo-range', note: `${wou}wounds-by-rifled-firearms`, after: 'entry-wound-by-range', title: 'From what distance was it fired?', text: 'Fire test shots and compare them with the wound.' },
+  { id: 'wo-entry', note: `${wou}wounds-by-rifled-firearms`, after: 'in-the-skull', title: 'Entry or exit?', text: 'Eight findings, with one exception among them.' },
+  { id: 'wo-spread', note: `${wou}wounds-by-shotguns-and-explosions`, after: 'spread-and-choke', title: 'Measure the spread of a shotgun', text: 'Match the pattern with a test shot.' },
+  { id: 'wo-nine', note: `${wou}heat-and-cold`, after: 'extent-the-rule-of-nines', title: 'How much is burnt?', text: 'Six patients and the rule of nines.' },
+  { id: 'wo-fire', note: `${wou}heat-and-cold`, after: 'three-effects-of-heat-that-mislead', title: 'Alive or dead in the fire?', text: 'Seven findings. Some prove neither.' },
+  { id: 'wo-current', note: `${wou}electricity-lightning-and-radiation`, after: 'current-and-its-effect', title: 'What does the current do?', text: 'Change the voltage, the skin and the time.' },
+  { id: 'wo-sky', note: `${wou}electricity-lightning-and-radiation`, after: 'lightning', title: 'House current, high voltage or lightning?', text: 'Seven findings to sort.' },
 ];

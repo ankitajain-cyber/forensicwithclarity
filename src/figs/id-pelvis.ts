@@ -1,0 +1,11 @@
+import { h, svg } from '../lib/ui'; import { rounds } from '../lib/rounds'; import { rnd } from '../lib/bench';
+type P = { k: 'Male' | 'Female' };
+const draw = (f: boolean, a: number) => { const y0 = 292, L = 92, dx = L * Math.tan((a * Math.PI) / 360), X = f ? 52 : 92, top = f ? 66 : 40, o = f ? 148 : 176;
+  const side = (s: number) => { const x = (v: number) => 300 + s * (v - 300); return `<path class="bo" d="M300 88H${x(236)}Q${x(200)} ${top - 8} ${x(146)} ${top}Q${x(X + 6)} ${top + 14} ${x(X)} ${top + 74}Q${x(X + 30)} 190 ${x(o - 14)} 212Q${x(o - 24)} 250 ${x(o)} 276L${x(300 - dx - 52)} ${y0 + L - 8}Q${x(300 - dx - 30)} ${y0 + L + 12} ${x(300 - dx)} ${y0 + L}L300 ${y0}Z"/>${f ? `<path class="ho" d="M${x(244)} 280L${x(176)} 284L${x(192)} 332Z"/>` : `<ellipse class="ho" cx="${x(228)}" cy="302" rx="21" ry="32"/>`}<path class="jo" d="M${x(236)} 90Q${x(250)} 120 ${x(f ? 232 : 244)} 146"/>`; };
+  return `<rect class="pa" width="600" height="430"/>${side(1)}${side(-1)}${f ? '<ellipse class="in" cx="300" cy="192" rx="98" ry="56"/>' : '<path class="in" d="M300 168Q262 122 230 152Q206 186 250 228Q280 252 300 254Q320 252 350 228Q394 186 370 152Q338 122 300 168Z"/>'}<path class="jo" d="M300 ${f ? 250 : 256}V${y0}"/>
+<path class="an" d="M${300 - dx * 1.2} ${y0 + L * 1.2}L300 ${y0}L${300 + dx * 1.2} ${y0 + L * 1.2}"/><text x="300" y="390" text-anchor="middle">${Math.round(a)}°</text>`; };
+export default (el: HTMLElement) => {
+  const d = svg('0 0 600 430', 'A pelvis from the front, with the subpubic angle marked', '', 'pel13'), A: P[] = [{ k: 'Male' }, { k: 'Female' }, { k: 'Male' }, { k: 'Female' }, { k: 'Male' }, { k: 'Female' }]; let a = 0;
+  const g = rounds(el, A, { word: 'pelvis', ask: 'Look at the inlet, the angle below the pubis and the two openings beside it.', opts: ['Male', 'Female'], cls: 'two2', ans: (x) => x.k, show: (x, done) => { if (!done) { a = x.k === 'Male' ? rnd(66, 77) : rnd(89, 102); d.querySelector('svg')!.innerHTML = draw(x.k === 'Female', a); } }, why: (x) => (x.k === 'Male' ? 'The inlet is heart-shaped, the angle is narrow, and the obturator foramen is large and oval.' : 'The inlet is oval, the angle is wide, and the obturator foramen is small and triangular.') });
+  el.append(h('div', { class: 'two fig-body' }, d, h('div', { class: 'side' }, g.n, g.s, g.row, g.next))); g.open();
+};

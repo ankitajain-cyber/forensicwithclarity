@@ -168,5 +168,20 @@
     "name": "Electrophoresis",
     "text": "Sorting DNA and proteins by charge and size in an electric field, and finding one of them with an antibody.",
     "art": "tank"
+  },
+  {
+    "name": "Identification of a Person",
+    "text": "Who was this? Sex, age and height from bones and teeth, and the methods that give a body its name.",
+    "art": "parade"
+  },
+  {
+    "name": "Wounds and Injuries",
+    "text": "What a wound says about the weapon, the distance, the order of the blows, and whether the person was alive.",
+    "art": "chart"
+  },
+  {
+    "name": "Asphyxial Deaths",
+    "text": "Hanging, strangulation, suffocation and drowning, and how each is told from the others.",
+    "art": "breath"
   }
 ]

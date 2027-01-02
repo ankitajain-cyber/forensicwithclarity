@@ -6298,5 +6298,705 @@
   ],
   "answer": 2,
   "why": "The antigen goes to the anode, and electro-osmosis carries the antibody to the cathode."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/identity-and-its-data",
+  "q": "Corpus delicti in a case of murder means",
+  "options": [
+   "The essential facts which show that the crime was committed",
+   "The statement of the accused",
+   "The weapon used",
+   "The dead body and nothing else"
+  ],
+  "answer": 1,
+  "why": "It includes the identity of the victim and proof that the death was caused by an unlawful act."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/identity-and-its-data",
+  "q": "A skull is 175 mm long and 145 mm broad. Its cephalic index and type are",
+  "options": [
+   "82.9, brachycephalic",
+   "82.9, dolichocephalic",
+   "120.7, mesaticephalic",
+   "75.0, mesaticephalic"
+  ],
+  "answer": 1,
+  "why": "145 ÷ 175 × 100 = 82.9. The range from 80 to 85 is short-headed."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/sex-from-the-skeleton",
+  "q": "Arrange by accuracy in finding sex, from the highest: (A) skull alone, (B) pelvis alone, (C) long bones alone, (D) entire skeleton",
+  "options": [
+   "D, A, B, C",
+   "D, B, A, C",
+   "A, B, D, C",
+   "B, D, A, C"
+  ],
+  "answer": 2,
+  "why": "Krogman gave about 100, 95, 90 and 80 per cent."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/sex-from-the-skeleton",
+  "q": "Which set of features belongs to a male pelvis?",
+  "options": [
+   "Shallow bowl and small acetabulum",
+   "Large oval obturator foramen and narrow sciatic notch",
+   "Square body of the pubis and broad preauricular sulcus",
+   "Small triangular obturator foramen and wide sciatic notch"
+  ],
+  "answer": 2,
+  "why": "The other three sets describe the female pelvis."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/sex-from-the-skeleton",
+  "q": "Match: (A) Barr body, (B) Davidson body, (C) Amelogenin, (D) Quinacrine; (I) drumstick of a neutrophil, (II) inactive X chromosome, (III) gene in STR kits, (IV) fluorescence of the Y chromosome",
+  "options": [
+   "A-II, B-III, C-I, D-IV",
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-I, C-III, D-IV",
+   "A-IV, B-I, C-III, D-II"
+  ],
+  "answer": 3,
+  "why": "The Barr body lies at the edge of the nucleus, and the Davidson body hangs from it like a drumstick."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/age-from-teeth",
+  "q": "Arrange in the order of eruption of the milk teeth: (A) canine, (B) central incisor, (C) second molar, (D) first molar",
+  "options": [
+   "B, D, C, A",
+   "D, B, A, C",
+   "B, A, D, C",
+   "B, D, A, C"
+  ],
+  "answer": 4,
+  "why": "The first molar comes at 12 to 14 months, before the canine at 17 to 18 months."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/age-from-teeth",
+  "q": "How many permanent teeth have no forerunner among the milk teeth?",
+  "options": [
+   "20",
+   "12",
+   "4",
+   "8"
+  ],
+  "answer": 2,
+  "why": "They are the twelve molars, called superadded teeth."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/age-from-teeth",
+  "q": "Assertion (A): Gustafson’s method is not suited to living persons. Reason (R): The tooth has to be taken out and ground to a thin section.",
+  "options": [
+   "A is false and R is true",
+   "A is true and R is false",
+   "Both are true, and R explains A",
+   "Both are true, but R does not explain A"
+  ],
+  "answer": 3,
+  "why": "The tooth is destroyed, so the method is kept for the dead."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/age-from-bones",
+  "q": "In a fetus, the centre of ossification at the lower end of the femur is present and that of the cuboid is absent. Its age is about",
+  "options": [
+   "36 to 40 weeks",
+   "12 to 16 weeks",
+   "20 to 24 weeks",
+   "28 to 30 weeks"
+  ],
+  "answer": 1,
+  "why": "The femoral centre appears at about 36 weeks and the cuboid at about 40."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/age-from-bones",
+  "q": "To decide whether a person is above 21 years, the most useful X-ray is that of the",
+  "options": [
+   "Ankle",
+   "Elbow",
+   "Inner end of the clavicle",
+   "Skull sutures"
+  ],
+  "answer": 3,
+  "why": "This epiphysis is the last to unite, at about 21 to 22 years."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/age-from-bones",
+  "q": "The face of the symphysis pubis shows ridges and furrows. The age is most likely",
+  "options": [
+   "70 years",
+   "55 years",
+   "Below 20 years",
+   "40 years"
+  ],
+  "answer": 3,
+  "why": "The ridges fill during the twenties, and a raised rim forms later."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/stature-marks-and-anthropometry",
+  "q": "A dry tibia measures 38 cm. With the factor 4.5, the stature is about",
+  "options": [
+   "141 cm",
+   "152 cm",
+   "190 cm",
+   "171 cm"
+  ],
+  "answer": 4,
+  "why": "38 × 4.5 = 171 cm. A range should be reported."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/stature-marks-and-anthropometry",
+  "q": "Pigment from a tattoo that was removed years ago may still be found in the",
+  "options": [
+   "Nails",
+   "Liver only",
+   "Bone marrow of the femur",
+   "Lymph nodes nearby"
+  ],
+  "answer": 4,
+  "why": "The lymph carries particles of pigment to the nodes."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/stature-marks-and-anthropometry",
+  "q": "Assertion (A): Bertillon’s system could not be used for a boy of fifteen. Reason (R): It depends on measurements that stay constant only in adults.",
+  "options": [
+   "Both are true, and R explains A",
+   "A is true and R is false",
+   "A is false and R is true",
+   "Both are true, but R does not explain A"
+  ],
+  "answer": 1,
+  "why": "Bones still grow until about 21 years."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/remains-and-disaster-victims",
+  "q": "Arrange the phases of disaster victim identification: (A) reconciliation, (B) scene, (C) ante-mortem, (D) post-mortem",
+  "options": [
+   "C, B, D, A",
+   "B, D, C, A",
+   "D, B, C, A",
+   "B, A, D, C"
+  ],
+  "answer": 2,
+  "why": "INTERPOL numbers them as scene, post-mortem, ante-mortem and reconciliation."
+ },
+ {
+  "unit": 10,
+  "topic": "Identification of a person",
+  "note": "identification-of-a-person/remains-and-disaster-victims",
+  "q": "Bones from a pit include three left femurs, two right femurs and two skulls. The minimum number of persons is",
+  "options": [
+   "Seven",
+   "Five",
+   "Two",
+   "Three"
+  ],
+  "answer": 4,
+  "why": "The bone that is repeated most often decides, here the left femur."
+ },
+ {
+  "unit": 10,
+  "topic": "Post-mortem examination",
+  "note": "post-mortem-examination/incisions-and-cavities",
+  "q": "In a suspected death by pressure on the neck, the neck is opened",
+  "options": [
+   "Last, after the brain and the chest",
+   "First of all",
+   "Only if the hyoid is broken on X-ray",
+   "Before the photographs"
+  ],
+  "answer": 1,
+  "why": "Blood drains away first, so that stains are not mistaken for bruises."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/what-is-asphyxia",
+  "q": "Match the hypoxia with its example: (A) Anaemic, (B) Histotoxic, (C) Stagnant, (D) Hypoxic; (I) cyanide, (II) drowning, (III) carbon monoxide, (IV) heart failure",
+  "options": [
+   "A-IV, B-I, C-III, D-II",
+   "A-I, B-III, C-IV, D-II",
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-II, C-I, D-IV"
+  ],
+  "answer": 3,
+  "why": "Carbon monoxide occupies haemoglobin, and cyanide stops the use of oxygen in the cell."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/what-is-asphyxia",
+  "q": "Arrange by the load needed to close them, lowest first: (A) trachea, (B) jugular vein, (C) vertebral artery, (D) carotid artery",
+  "options": [
+   "B, D, A, C",
+   "D, B, A, C",
+   "B, A, D, C",
+   "A, B, D, C"
+  ],
+  "answer": 1,
+  "why": "About 2, 4 to 5, 15 and 20 to 30 kg."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/what-is-asphyxia",
+  "q": "Tardieu spots are best described as",
+  "options": [
+   "Ulcers of the duodenum after burns",
+   "Small bleeding points from burst veins",
+   "Spots of soot on the skin",
+   "Patches of red cells in the lung after drowning"
+  ],
+  "answer": 2,
+  "why": "They are seen in the conjunctiva and beneath the pleura, and they are not specific."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/hanging",
+  "q": "A body is found hanging with the knees on the floor and the knot over the occiput. The hanging is",
+  "options": [
+   "Complete and atypical",
+   "Partial and atypical",
+   "Partial and typical",
+   "Complete and typical"
+  ],
+  "answer": 3,
+  "why": "The body touches the ground, and the knot is at the back."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/hanging",
+  "q": "Assertion (A): A parchment-like ligature mark proves that hanging took place in life. Reason (R): Such a mark forms when compressed skin dries.",
+  "options": [
+   "A is false and R is true",
+   "Both are true, and R explains A",
+   "A is true and R is false",
+   "Both are true, but R does not explain A"
+  ],
+  "answer": 1,
+  "why": "The mark can also be made on a dead body."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/hanging",
+  "q": "In judicial hanging, death follows most often from",
+  "options": [
+   "Rupture of the spleen",
+   "Fracture of the neck between the second and third vertebrae",
+   "Loss of blood",
+   "Smothering"
+  ],
+  "answer": 2,
+  "why": "The drop and the sudden stop break the neck and tear the cord."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/strangulation",
+  "q": "A ligature mark that runs horizontally and completely round the neck, below the thyroid cartilage, suggests",
+  "options": [
+   "Choking",
+   "Ligature strangulation",
+   "Throttling",
+   "Typical hanging"
+  ],
+  "answer": 2,
+  "why": "The force came from outside, and not from the weight of the body."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/strangulation",
+  "q": "Match: (A) Bansdola, (B) Mugging, (C) Garrotting, (D) Throttling; (I) hands, (II) sticks, (III) cord from behind, (IV) bend of the elbow",
+  "options": [
+   "A-I, B-IV, C-III, D-II",
+   "A-IV, B-II, C-III, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-III, C-IV, D-I"
+  ],
+  "answer": 3,
+  "why": "All four are forms of strangulation."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/suffocation",
+  "q": "The crimes of 1828 in Edinburgh gave a name to death by",
+  "options": [
+   "Smothering with pressure on the chest",
+   "Immersion in cold water",
+   "A cord tightened from behind",
+   "Food in the larynx"
+  ],
+  "answer": 1,
+  "why": "The word burking comes from William Burke."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/suffocation",
+  "q": "Hydrogen sulphide and methane are the usual danger in",
+  "options": [
+   "High mountains",
+   "Locked refrigerators",
+   "Closed rooms with a coal fire",
+   "Sewers and septic tanks"
+  ],
+  "answer": 4,
+  "why": "A coal fire gives carbon monoxide."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/drowning",
+  "q": "According to the older experiments, drowning in fresh water leads to",
+  "options": [
+   "Concentrated blood and heavy, wet lungs",
+   "No passage of water across the lung",
+   "A rise of chloride in the left heart",
+   "Dilution of the blood and a rise of potassium"
+  ],
+  "answer": 4,
+  "why": "Fresh water is hypotonic, so it enters the blood and bursts red cells."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/drowning",
+  "q": "Paltauf’s spots are found",
+  "options": [
+   "On the skin after lightning",
+   "In the duodenum after burns",
+   "Beneath the pleura of a drowned person",
+   "In the lining of the stomach in hypothermia"
+  ],
+  "answer": 3,
+  "why": "The stomach shows Wischnewski spots, and the duodenum Curling’s ulcer."
+ },
+ {
+  "unit": 10,
+  "topic": "Meaning and modes of death",
+  "note": "asphyxial-deaths/drowning",
+  "q": "Gettler’s test in a case of drowning in the sea is expected to show",
+  "options": [
+   "More chloride in the right side of the heart",
+   "Diatoms in the femur",
+   "No chloride in the blood",
+   "More chloride in the left side of the heart"
+  ],
+  "answer": 4,
+  "why": "Sea water is rich in salt and reaches the left side from the lungs."
+ },
+ {
+  "unit": 10,
+  "topic": "Signs of death and post-mortem changes",
+  "note": "forensic-medicine/algor-mortis",
+  "q": "After death by heat stroke the body may stay warm or become warmer. This is",
+  "options": [
+   "Adipocere formation",
+   "Cutis anserina",
+   "Cadaveric spasm",
+   "Post-mortem caloricity"
+  ],
+  "answer": 4,
+  "why": "Heat is still formed after death, or cannot leave the body."
+ },
+ {
+  "unit": 10,
+  "topic": "Wounds and their characteristics",
+  "note": "wounds-and-injuries/classification-and-law-of-injuries",
+  "q": "Which of these is grievous hurt under Section 116 of the BNS?",
+  "options": [
+   "A bruise of 10 cm on the back",
+   "A swollen lip",
+   "Permanent loss of hearing in one ear",
+   "A cut that heals in six days"
+  ],
+  "answer": 3,
+  "why": "Loss of the hearing of either ear is the third of the eight kinds."
+ },
+ {
+  "unit": 10,
+  "topic": "Wounds and their characteristics",
+  "note": "wounds-and-injuries/classification-and-law-of-injuries",
+  "q": "A bullet keeps its mass and its speed is trebled. Its kinetic energy becomes",
+  "options": [
+   "Six times as great",
+   "Three times as great",
+   "Twice as great",
+   "Nine times as great"
+  ],
+  "answer": 4,
+  "why": "Energy depends on the square of the velocity."
+ },
+ {
+  "unit": 10,
+  "topic": "Wounds and their characteristics",
+  "note": "wounds-and-injuries/abrasions-and-bruises",
+  "q": "In a graze, the heaped tags of epidermis lie",
+  "options": [
+   "At the end where it began",
+   "Evenly on all sides",
+   "Only on a dead body",
+   "At the end where the movement stopped"
+  ],
+  "answer": 4,
+  "why": "They show the direction of the movement."
+ },
+ {
+  "unit": 10,
+  "topic": "Wounds and their characteristics",
+  "note": "wounds-and-injuries/abrasions-and-bruises",
+  "q": "Arrange the pigments in the order in which a bruise shows them: (A) bilirubin, (B) oxyhaemoglobin, (C) biliverdin, (D) haemosiderin",
+  "options": [
+   "B, D, C, A",
+   "B, C, D, A",
+   "D, B, A, C",
+   "A, C, D, B"
+  ],
+  "answer": 1,
+  "why": "The colours pass from red through blue and brown to green and yellow."
+ },
+ {
+  "unit": 10,
+  "topic": "Wounds and their characteristics",
+  "note": "wounds-and-injuries/lacerations-and-incised-wounds",
+  "q": "Cuts on the palm of a victim who seized the knife are",
+  "options": [
+   "Active defence wounds",
+   "Passive defence wounds",
+   "Hesitation marks",
+   "Chop wounds"
+  ],
+  "answer": 1,
+  "why": "Passive ones lie on the back of the forearm and hand."
+ },
+ {
+  "unit": 10,
+  "topic": "Wounds and their characteristics",
+  "note": "wounds-and-injuries/stab-and-chop-wounds",
+  "q": "A stab wound with two sharp ends was most likely made by",
+  "options": [
+   "An ice pick",
+   "A double-edged dagger",
+   "A cross-headed screwdriver",
+   "A kitchen knife with one edge"
+  ],
+  "answer": 2,
+  "why": "A single edge leaves one sharp and one blunt end."
+ },
+ {
+  "unit": 10,
+  "topic": "Wounds and their characteristics",
+  "note": "wounds-and-injuries/stab-and-chop-wounds",
+  "q": "A stab wound that lies across Langer’s lines",
+  "options": [
+   "Stays narrow",
+   "Gapes widely",
+   "Is always post-mortem",
+   "Cannot bleed"
+  ],
+  "answer": 2,
+  "why": "The fibres that were cut pull the edges apart."
+ },
+ {
+  "unit": 10,
+  "topic": "Wounds and their characteristics",
+  "note": "wounds-and-injuries/head-injuries",
+  "q": "Match: (A) ring fracture, (B) pond fracture, (C) gutter fracture, (D) depressed fracture; (I) infant skull, (II) slanting bullet, (III) hammer, (IV) fall on the feet",
+  "options": [
+   "A-IV, B-I, C-II, D-III",
+   "A-III, B-I, C-II, D-IV",
+   "A-I, B-IV, C-II, D-III",
+   "A-IV, B-II, C-I, D-III"
+  ],
+  "answer": 1,
+  "why": "The depressed fracture carries the shape of the weapon."
+ },
+ {
+  "unit": 10,
+  "topic": "Wounds and their characteristics",
+  "note": "wounds-and-injuries/head-injuries",
+  "q": "A worker is struck on the temple, recovers, talks for two hours and then becomes unconscious. The most likely injury is",
+  "options": [
+   "Diffuse axonal injury",
+   "Concussion alone",
+   "Extradural haemorrhage",
+   "Ring fracture"
+  ],
+  "answer": 3,
+  "why": "The lucid interval is typical of bleeding from the middle meningeal artery."
+ },
+ {
+  "unit": 10,
+  "topic": "Heat, lightning, electricity and radiation",
+  "note": "wounds-and-injuries/heat-and-cold",
+  "q": "An adult is burnt on the whole of both arms and the back of the trunk. The area is about",
+  "options": [
+   "27 per cent",
+   "36 per cent",
+   "45 per cent",
+   "18 per cent"
+  ],
+  "answer": 2,
+  "why": "9 + 9 + 18 = 36."
+ },
+ {
+  "unit": 10,
+  "topic": "Heat, lightning, electricity and radiation",
+  "note": "wounds-and-injuries/heat-and-cold",
+  "q": "Which finding separates a scald from a burn by flame?",
+  "options": [
+   "Pain",
+   "Blisters",
+   "Redness",
+   "Hair that is not singed"
+  ],
+  "answer": 4,
+  "why": "Hot water does not singe hair, and it leaves no soot."
+ },
+ {
+  "unit": 10,
+  "topic": "Heat, lightning, electricity and radiation",
+  "note": "wounds-and-injuries/heat-and-cold",
+  "q": "In a burnt skull, a brown, honeycombed clot that holds carboxyhaemoglobin is a",
+  "options": [
+   "Chronic subdural bleed",
+   "Heat haematoma",
+   "Ruptured aneurysm",
+   "Bruise from a hammer"
+  ],
+  "answer": 2,
+  "why": "It is made by the fire, and lies close to the charred bone."
+ },
+ {
+  "unit": 10,
+  "topic": "Heat, lightning, electricity and radiation",
+  "note": "wounds-and-injuries/electricity-lightning-and-radiation",
+  "q": "At 230 V and a resistance of 2,000 ohms, the current is",
+  "options": [
+   "460 mA",
+   "115 mA",
+   "46 mA",
+   "11.5 mA"
+  ],
+  "answer": 2,
+  "why": "Current = 230 ÷ 2,000 = 0.115 A, which can cause fibrillation."
+ },
+ {
+  "unit": 10,
+  "topic": "Heat, lightning, electricity and radiation",
+  "note": "wounds-and-injuries/electricity-lightning-and-radiation",
+  "q": "A whole-body dose of about 4 Gy mainly harms the",
+  "options": [
+   "Bone marrow",
+   "Lens of the eye only",
+   "Nails",
+   "Nervous system"
+  ],
+  "answer": 1,
+  "why": "It lies within the range from 2 to 6 Gy, where infection and bleeding follow."
+ },
+ {
+  "unit": 10,
+  "topic": "Firearm injuries",
+  "note": "wounds-and-injuries/wounds-by-rifled-firearms",
+  "q": "A wound shows tattooing but no blackening or scorching. The shot from a pistol was fired from about",
+  "options": [
+   "3 m",
+   "45 cm",
+   "Contact",
+   "3 cm"
+  ],
+  "answer": 2,
+  "why": "Powder reaches about 60 cm, and smoke only 15 to 30 cm."
+ },
+ {
+  "unit": 10,
+  "topic": "Firearm injuries",
+  "note": "wounds-and-injuries/wounds-by-rifled-firearms",
+  "q": "In a skull, hole X is wider on the inner table and hole Y is wider on the outer table. Then",
+  "options": [
+   "Both are exits",
+   "Both are entries",
+   "X is the entry and Y is the exit",
+   "X is the exit and Y is the entry"
+  ],
+  "answer": 3,
+  "why": "The wider side shows the direction in which the bullet travelled."
+ },
+ {
+  "unit": 10,
+  "topic": "Firearm injuries",
+  "note": "wounds-and-injuries/wounds-by-shotguns-and-explosions",
+  "q": "Shotgun pellets have spread over about 30 cm on a door. The distance is roughly",
+  "options": [
+   "25 to 30 m",
+   "3 to 4 m",
+   "1 to 2 m",
+   "10 to 12 m"
+  ],
+  "answer": 4,
+  "why": "The spread is about 2.5 to 3 cm for each metre."
+ },
+ {
+  "unit": 10,
+  "topic": "Ante-mortem and post-mortem wounds",
+  "note": "wounds-and-injuries/ante-mortem-and-post-mortem-wounds",
+  "q": "Arrange by the time at which the enzyme rises in Raekallio’s work: (A) alkaline phosphatase, (B) ATPase, (C) acid phosphatase, (D) aminopeptidase",
+  "options": [
+   "D, B, A, C",
+   "B, C, D, A",
+   "B, D, C, A",
+   "A, C, D, B"
+  ],
+  "answer": 3,
+  "why": "About 1, 2, 4 and 8 hours."
+ },
+ {
+  "unit": 10,
+  "topic": "Ante-mortem and post-mortem wounds",
+  "note": "wounds-and-injuries/ante-mortem-and-post-mortem-wounds",
+  "q": "A broken rib in a skeleton has a rough break at a right angle, and the fresh surface is paler than the rest. The break is",
+  "options": [
+   "Post-mortem",
+   "Made by a bullet",
+   "Ante-mortem by some weeks",
+   "Perimortem"
+  ],
+  "answer": 1,
+  "why": "Dry bone breaks in this way, and the surface has not been stained by the soil."
  }
 ]

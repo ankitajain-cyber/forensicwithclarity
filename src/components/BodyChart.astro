@@ -1,0 +1,12 @@
+---
+/** Wounds and injuries: the body chart of an injury report. Each numbered mark is a note. */
+import { base } from '../lib/notes'; import { person } from '../lib/person';
+const { notes } = Astro.props, AT: [number, number, number][] = [[0, 100, 110], [0, 25, 200], [1, 172, 130], [0, 122, 170], [0, 100, 26], [1, 82, 300], [0, 78, 128], [1, 104, 130], [1, 116, 380], [0, 177, 236]];
+---
+<div class="bchart not-content">
+  <div class="sheet" aria-hidden="true">{[0, 1].map((s) => <figure><svg viewBox="-6 -4 212 470"><g set:html={person()} />{notes.map((n: any, i: number) => AT[i % 10][0] === s && <g class="pin" data-n={i}><circle cx={AT[i % 10][1]} cy={AT[i % 10][2]} r="15" /><text x={AT[i % 10][1]} y={AT[i % 10][2] + 6.5} text-anchor="middle">{i + 1}</text></g>)}</svg><figcaption>{s ? 'Back' : 'Front'}</figcaption></figure>)}</div>
+  <ol>{notes.map((n: any, i: number) => <li data-n={i}><a href={`${base}${n.id}/`} data-note={n.id}><b>{i + 1}</b><strong>{n.title}</strong><span>{n.text}</span></a></li>)}</ol>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('.bchart').forEach((b) => { const on = (n?: string) => b.querySelectorAll<HTMLElement>('[data-n]').forEach((e) => e.classList.toggle('on', e.dataset.n === n)); b.querySelectorAll<HTMLElement>('li').forEach((l) => { l.addEventListener('pointerenter', () => on(l.dataset.n)); l.addEventListener('focusin', () => on(l.dataset.n)); }); b.addEventListener('pointerleave', () => on()); b.querySelectorAll<SVGGElement>('.pin').forEach((p) => p.addEventListener('click', () => b.querySelector<HTMLAnchorElement>(`li[data-n="${(p as any).dataset.n}"] a`)!.click())); });
+</script>

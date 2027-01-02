@@ -548,7 +548,14 @@
    },
    {
     "name": "Identification of a person",
-    "notes": []
+    "notes": [
+     "identification-of-a-person/identity-and-its-data",
+     "identification-of-a-person/sex-from-the-skeleton",
+     "identification-of-a-person/age-from-teeth",
+     "identification-of-a-person/age-from-bones",
+     "identification-of-a-person/stature-marks-and-anthropometry",
+     "identification-of-a-person/remains-and-disaster-victims"
+    ]
    },
    {
     "name": "Post-mortem examination",
@@ -570,7 +577,12 @@
    {
     "name": "Meaning and modes of death",
     "notes": [
-     "forensic-medicine/death"
+     "forensic-medicine/death",
+     "asphyxial-deaths/what-is-asphyxia",
+     "asphyxial-deaths/hanging",
+     "asphyxial-deaths/strangulation",
+     "asphyxial-deaths/suffocation",
+     "asphyxial-deaths/drowning"
     ]
    },
    {
@@ -586,19 +598,33 @@
    },
    {
     "name": "Wounds and their characteristics",
-    "notes": []
+    "notes": [
+     "wounds-and-injuries/classification-and-law-of-injuries",
+     "wounds-and-injuries/abrasions-and-bruises",
+     "wounds-and-injuries/lacerations-and-incised-wounds",
+     "wounds-and-injuries/stab-and-chop-wounds",
+     "wounds-and-injuries/head-injuries"
+    ]
    },
    {
     "name": "Heat, lightning, electricity and radiation",
-    "notes": []
+    "notes": [
+     "wounds-and-injuries/heat-and-cold",
+     "wounds-and-injuries/electricity-lightning-and-radiation"
+    ]
    },
    {
     "name": "Firearm injuries",
-    "notes": []
+    "notes": [
+     "wounds-and-injuries/wounds-by-rifled-firearms",
+     "wounds-and-injuries/wounds-by-shotguns-and-explosions"
+    ]
    },
    {
     "name": "Ante-mortem and post-mortem wounds",
-    "notes": []
+    "notes": [
+     "wounds-and-injuries/ante-mortem-and-post-mortem-wounds"
+    ]
    }
   ]
  },

@@ -1,0 +1,2 @@
+import { pairs } from '../lib/games';
+export default (el: HTMLElement) => pairs(el, [['Extradural', 'Middle meningeal artery, lucid interval'], ['Subdural', 'Bridging veins, crescent shape'], ['Subarachnoid', 'Burst berry aneurysm'], ['Intracerebral', 'High blood pressure, deep in the brain'], ['Heat haematoma', 'Brown, honeycombed, near charred bone']], 'Select a kind of bleeding, then what goes with it.');

@@ -2069,5 +2069,257 @@
     "answer": 2,
     "why": "The antigen is precipitated as it moves through the gel.",
     "note": "electrophoresis/immunoelectrophoresis"
+  },
+  {
+    "q": "Which gives complete identity?",
+    "options": [
+      "Fingerprints",
+      "Stature",
+      "Age",
+      "Sex"
+    ],
+    "answer": 1,
+    "why": "The other three only narrow the search.",
+    "note": "identification-of-a-person/identity-and-its-data"
+  },
+  {
+    "q": "The greater sciatic notch of a female pelvis is",
+    "options": [
+      "Narrow and deep",
+      "Absent",
+      "Closed",
+      "Wide and shallow"
+    ],
+    "answer": 4,
+    "why": "The female pelvis is shaped for childbirth.",
+    "note": "identification-of-a-person/sex-from-the-skeleton"
+  },
+  {
+    "q": "The wisdom tooth appears at about",
+    "options": [
+      "6 to 7 years",
+      "12 to 14 years",
+      "17 to 25 years",
+      "9 to 11 years"
+    ],
+    "answer": 3,
+    "why": "It is the third molar.",
+    "note": "identification-of-a-person/age-from-teeth"
+  },
+  {
+    "q": "The anterior fontanelle closes at about",
+    "options": [
+      "Birth",
+      "18 to 24 months",
+      "6 weeks",
+      "5 years"
+    ],
+    "answer": 2,
+    "why": "The posterior one closes earlier.",
+    "note": "identification-of-a-person/age-from-bones"
+  },
+  {
+    "q": "Trotter and Gleser are known for formulae of",
+    "options": [
+      "Stature",
+      "Age",
+      "Time since death",
+      "Sex"
+    ],
+    "answer": 1,
+    "why": "They published them in 1952.",
+    "note": "identification-of-a-person/stature-marks-and-anthropometry"
+  },
+  {
+    "q": "In the DVI system, pink forms hold",
+    "options": [
+      "Weather records",
+      "Ante-mortem data",
+      "Names of the rescuers",
+      "Post-mortem data"
+    ],
+    "answer": 4,
+    "why": "Yellow forms hold ante-mortem data.",
+    "note": "identification-of-a-person/remains-and-disaster-victims"
+  },
+  {
+    "q": "Cyanosis is a",
+    "options": [
+      "White line of a scar",
+      "Yellow colour of the eyes",
+      "Blue colour of skin and lips",
+      "Brown colour of a bruise"
+    ],
+    "answer": 3,
+    "why": "It appears when much haemoglobin has lost its oxygen.",
+    "note": "asphyxial-deaths/what-is-asphyxia"
+  },
+  {
+    "q": "Le facies sympathique means",
+    "options": [
+      "A pale chest",
+      "One eye open with a wide pupil",
+      "A smile",
+      "A swollen tongue"
+    ],
+    "answer": 2,
+    "why": "The sympathetic nerve in the neck was pressed.",
+    "note": "asphyxial-deaths/hanging"
+  },
+  {
+    "q": "Crescent-shaped scratches on the neck suggest",
+    "options": [
+      "Throttling",
+      "Burns",
+      "Drowning",
+      "Frostbite"
+    ],
+    "answer": 1,
+    "why": "They are made by nails.",
+    "note": "asphyxial-deaths/strangulation"
+  },
+  {
+    "q": "First aid for an adult who chokes on food is",
+    "options": [
+      "Cold water",
+      "Sleep",
+      "A tight collar",
+      "Back blows and abdominal thrusts"
+    ],
+    "answer": 4,
+    "why": "The abdominal thrust is the Heimlich manoeuvre.",
+    "note": "asphyxial-deaths/suffocation"
+  },
+  {
+    "q": "Emphysema aquosum describes",
+    "options": [
+      "Air in the skin",
+      "Water in the stomach",
+      "Swollen lungs after drowning",
+      "Gas in a decomposed body"
+    ],
+    "answer": 3,
+    "why": "The lungs keep the mark of a finger.",
+    "note": "asphyxial-deaths/drowning"
+  },
+  {
+    "q": "Section 124 of the BNS deals with",
+    "options": [
+      "Theft",
+      "Acid attack",
+      "Forgery",
+      "Kidnapping"
+    ],
+    "answer": 2,
+    "why": "It sets at least ten years of imprisonment.",
+    "note": "wounds-and-injuries/classification-and-law-of-injuries"
+  },
+  {
+    "q": "A fresh bruise is red because of",
+    "options": [
+      "Oxyhaemoglobin",
+      "Melanin",
+      "Biliverdin",
+      "Bilirubin"
+    ],
+    "answer": 1,
+    "why": "The colour turns blue as oxygen is lost.",
+    "note": "wounds-and-injuries/abrasions-and-bruises"
+  },
+  {
+    "q": "Two parallel edges, clean and without bridges, suggest",
+    "options": [
+      "A bruise",
+      "A burn",
+      "A laceration",
+      "An incised wound"
+    ],
+    "answer": 4,
+    "why": "A sharp edge cuts every strand.",
+    "note": "wounds-and-injuries/lacerations-and-incised-wounds"
+  },
+  {
+    "q": "A weapon that enters a body cavity makes a wound called",
+    "options": [
+      "Superficial",
+      "Puncture",
+      "Penetrating",
+      "Grazing"
+    ],
+    "answer": 3,
+    "why": "If it comes out again, the wound is perforating.",
+    "note": "wounds-and-injuries/stab-and-chop-wounds"
+  },
+  {
+    "q": "Crescent-shaped bleeding on a scan is usually",
+    "options": [
+      "In the ear",
+      "Subdural",
+      "Extradural",
+      "In the scalp"
+    ],
+    "answer": 2,
+    "why": "Bridging veins are torn. Extradural blood is lens-shaped.",
+    "note": "wounds-and-injuries/head-injuries"
+  },
+  {
+    "q": "Broken ribs in the front on both sides, with little bleeding, often come from",
+    "options": [
+      "Chest compressions",
+      "Drowning",
+      "Rats",
+      "Cold"
+    ],
+    "answer": 1,
+    "why": "The hospital record should be read first.",
+    "note": "wounds-and-injuries/ante-mortem-and-post-mortem-wounds"
+  },
+  {
+    "q": "Scorching around an entry wound is caused by the",
+    "options": [
+      "Grease",
+      "Rifling",
+      "Wad",
+      "Flame"
+    ],
+    "answer": 4,
+    "why": "The flame of a handgun reaches only about 5 to 8 cm.",
+    "note": "wounds-and-injuries/wounds-by-rifled-firearms"
+  },
+  {
+    "q": "The pellets scatter at once after passing through glass. This is the",
+    "options": [
+      "Kennedy phenomenon",
+      "Tandem bullet",
+      "Billiard ball effect",
+      "Choke"
+    ],
+    "answer": 3,
+    "why": "The gun then seems to have been fired from farther away.",
+    "note": "wounds-and-injuries/wounds-by-shotguns-and-explosions"
+  },
+  {
+    "q": "Curling’s ulcer follows",
+    "options": [
+      "Frostbite",
+      "Burns",
+      "Lightning",
+      "Drowning"
+    ],
+    "answer": 2,
+    "why": "It lies in the duodenum.",
+    "note": "wounds-and-injuries/heat-and-cold"
+  },
+  {
+    "q": "A person struck by lightning is",
+    "options": [
+      "Safe to touch",
+      "Radioactive",
+      "Always dead",
+      "Charged for an hour"
+    ],
+    "answer": 1,
+    "why": "Resuscitation should begin at once.",
+    "note": "wounds-and-injuries/electricity-lightning-and-radiation"
   }
 ]

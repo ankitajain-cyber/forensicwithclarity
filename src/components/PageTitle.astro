@@ -11,7 +11,7 @@ import { shatter } from '../lib/glass';
 import { stria, P } from '../lib/stria';
 import { titleSticks } from '../lib/spectra';
 import { band } from '../lib/lines';
-import { strand } from '../lib/strands'; import { SHEET } from '../lib/plants'; import { lane } from '../lib/gel'; import { disc } from '../lib/inkrings';
+import { strand } from '../lib/strands'; import { SHEET } from '../lib/plants'; import { lane } from '../lib/gel'; import { disc } from '../lib/inkrings'; import { person } from '../lib/person';
 import { worldAt } from '../lib/worlds';
 import { shelfOf } from '../lib/shelves';
 const { entry, lastUpdated } = Astro.locals.starlightRoute;
@@ -51,6 +51,9 @@ const broken = isNote && world === 'glass' ? shatter(30 + at * 7, 640, 300, 1000
     {isNote && world === 'strand' && <svg class="title-art strandart" viewBox="0 0 1000 420" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" set:html={`<g transform="translate(560 470) rotate(-56)">${strand((['root', 'deer', 'human', 'cotton', 'nylon'] as const)[(at - 1) % 5], 900, 62, 16, at + 2)}</g>`} />}
     {isNote && world === 'leaf' && <svg class="title-art leafart" viewBox="-150 -185 300 370" aria-hidden="true" set:html={SHEET[(at - 1) % 4]()} />}
     {isNote && world === 'gel' && <span class="title-art gelart" aria-hidden="true">{subject!.notes.map((_, i) => <i class={i === at - 1 ? 'now' : undefined}>{lane(i + 1).map(([p, a]) => <u style={`--p:${p.toFixed(3)};--a:${a.toFixed(2)}`} />)}</i>)}</span>}
+    {isNote && world === 'parade' && <svg class="title-art paradeart" viewBox="0 0 620 420" aria-hidden="true"><path class="ln" d="M0 40H620M0 110H620M0 180H620M0 250H620M0 320H620" />{[0, 1, 2, 3].map((i) => { const h = [330, 380, 300, 355][(i + at) % 4]; return <g class={i === at % 4 ? 'now' : undefined} transform={`translate(${20 + i * 150} ${420 - h}) scale(.7 ${(h * 1.25) / 458})`} set:html={person()} />; })}</svg>}
+    {isNote && world === 'chart' && <svg class="title-art chartart" viewBox="-20 -6 240 300" aria-hidden="true"><g set:html={person()} /><circle cx={[100, 30, 166, 122, 100, 76, 78, 124, 128, 24][(at - 1) % 10]} cy={[120, 180, 130, 170, 30, 210, 128, 110, 250, 236][(at - 1) % 10]} r="14" /></svg>}
+    {isNote && world === 'breath' && <svg class="title-art breathart" viewBox="0 0 700 300" preserveAspectRatio="none" aria-hidden="true"><path d={'M0 150' + Array.from({ length: 176 }, (_, k) => { const x = k * 4, f = Math.max(0, 1 - x / (430 + at * 45)); return `L${x} ${(150 - Math.sin(x / (13 + at * 2)) * 105 * f ** 0.6).toFixed(1)}`; }).join('')} /></svg>}
     {isNote && world === 'ink' && <svg class="title-art inkart" viewBox="-180 -180 360 360" aria-hidden="true" set:html={disc(at - 1)} />}
     {isNote && world === 'prism' && <span class="title-art prismart" aria-hidden="true">{Array.from({ length: 5 + (at % 3) }, (_, i) => <i style={`left:${((at * 23 + i * (19 + at * 3)) % 94) + 2}%;width:${1 + ((at + i) % 3)}px`} />)}</span>}
     {isNote && world === 'tank' && <svg class="title-art tankart" viewBox="0 0 600 420" aria-hidden="true">{Array.from({ length: 8 }, (_, i) => { const x = 46 + i * 70, t = [250, 120, 310, 190, 70, 280, 150, 225][(i + at * 3) % 8]; return <g class={i === at + 1 ? 'now' : undefined}><path d={`M${x - 20} 396Q${x - 17} ${396 - t * 0.5} ${x} ${396 - t}Q${x + 17} ${396 - t * 0.5} ${x + 20} 396`} /><circle cx={x} cy="396" r="15" /></g>; })}</svg>}

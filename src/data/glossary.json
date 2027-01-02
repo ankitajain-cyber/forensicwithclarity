@@ -10,6 +10,16 @@
     "note": "mass-spectrometry/maldi"
   },
   {
+    "term": "Abrasion",
+    "text": "Loss of the surface layer of the skin by friction or pressure.",
+    "note": "wounds-and-injuries/abrasions-and-bruises"
+  },
+  {
+    "term": "Abrasion collar",
+    "text": "The scraped ring around the entry wound of a bullet.",
+    "note": "wounds-and-injuries/wounds-by-rifled-firearms"
+  },
+  {
     "term": "Absorbance",
     "text": "The logarithm of the light entering divided by the light leaving a sample.",
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
@@ -200,6 +210,11 @@
     "note": "questioned-documents/computer-printed-documents"
   },
   {
+    "term": "Barr body",
+    "text": "The inactive X chromosome, seen as a dark spot at the edge of the nucleus in female cells.",
+    "note": "identification-of-a-person/sex-from-the-skeleton"
+  },
+  {
     "term": "Barrier filter",
     "text": "A filter that stops the exciting light and passes the fluorescence.",
     "note": "forensic-photography/filters"
@@ -223,6 +238,11 @@
     "term": "Bertillonage",
     "text": "Identification by body measurements, the system that fingerprints replaced.",
     "note": "fingerprints/history-of-fingerprints"
+  },
+  {
+    "term": "Bevelling",
+    "text": "The funnel-shaped widening of a bullet hole in bone, in the direction of travel.",
+    "note": "wounds-and-injuries/wounds-by-rifled-firearms"
   },
   {
     "term": "Bifurcation",
@@ -260,6 +280,11 @@
     "note": "questioned-documents/principles-of-handwriting"
   },
   {
+    "term": "Burking",
+    "text": "Killing by smothering together with pressure on the chest.",
+    "note": "asphyxial-deaths/suffocation"
+  },
+  {
     "term": "Burr striations",
     "text": "Fine uninked lines in a ball-point stroke that show its direction.",
     "note": "questioned-documents/inks-and-writing-instruments"
@@ -268,6 +293,11 @@
     "term": "Cadaveric spasm",
     "text": "Muscles that stay contracted from the moment of death, with no loose stage first.",
     "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Café coronary",
+    "text": "Sudden choking on food, which looks like a heart attack.",
+    "note": "asphyxial-deaths/suffocation"
   },
   {
     "term": "Camera obscura",
@@ -315,6 +345,11 @@
     "note": "indian-police/bprd-ncrb-nicfs-and-npa"
   },
   {
+    "term": "Cephalic index",
+    "text": "The greatest breadth of the skull divided by its greatest length, multiplied by 100.",
+    "note": "identification-of-a-person/identity-and-its-data"
+  },
+  {
     "term": "Chain of custody",
     "text": "The record of everyone who handled an item of evidence, and when.",
     "note": "physical-evidence/chain-of-custody"
@@ -323,6 +358,16 @@
     "term": "Cheiloscopy",
     "text": "The forensic study of lip prints for identification.",
     "note": "lip-prints/history-of-cheiloscopy"
+  },
+  {
+    "term": "Choke",
+    "text": "A narrowing of a shotgun barrel near the muzzle, which keeps the pellets together.",
+    "note": "wounds-and-injuries/wounds-by-shotguns-and-explosions"
+  },
+  {
+    "term": "Chop wound",
+    "text": "A deep wound by a heavy weapon with a sharp edge, often with a cut in the bone.",
+    "note": "wounds-and-injuries/stab-and-chop-wounds"
   },
   {
     "term": "Chopper",
@@ -445,6 +490,16 @@
     "note": "introduction-to-forensic-science/ethics-and-responsibilities"
   },
   {
+    "term": "Contrecoup",
+    "text": "Injury of the brain on the side opposite to the impact.",
+    "note": "wounds-and-injuries/head-injuries"
+  },
+  {
+    "term": "Contusion",
+    "text": "A bruise: bleeding into the tissue below unbroken skin.",
+    "note": "wounds-and-injuries/abrasions-and-bruises"
+  },
+  {
     "term": "Core",
     "text": "The approximate centre of a fingerprint pattern.",
     "note": "fingerprints/patterns-and-ridge-characteristics"
@@ -480,6 +535,11 @@
     "note": "crime-scene-investigation/sketching-the-scene"
   },
   {
+    "term": "Cutis anserina",
+    "text": "Goose skin, caused by contraction of the small muscles of the hairs.",
+    "note": "asphyxial-deaths/drowning"
+  },
+  {
     "term": "Cyanoacrylate fuming",
     "text": "The use of superglue vapour, which forms a white polymer on the ridges of a print.",
     "note": "fingerprints/powders-and-superglue"
@@ -493,6 +553,11 @@
     "term": "Daroga",
     "text": "The paid officer in charge of a thana under the regulation of 1792.",
     "note": "indian-police/police-under-british-rule"
+  },
+  {
+    "term": "Defence wounds",
+    "text": "Injuries of the hands and forearms of a person who tried to ward off an attack.",
+    "note": "wounds-and-injuries/lacerations-and-incised-wounds"
   },
   {
     "term": "Degloving",
@@ -548,6 +613,11 @@
     "term": "Differential extraction",
     "text": "A method that separates the DNA of sperm from that of other cells.",
     "note": "dna-profiling/extraction-and-quantification"
+  },
+  {
+    "term": "Disaster victim identification",
+    "text": "The INTERPOL procedure in four phases for naming the dead after a disaster.",
+    "note": "identification-of-a-person/remains-and-disaster-victims"
   },
   {
     "term": "Discovery rule",
@@ -658,6 +728,11 @@
     "term": "Entry log",
     "text": "The list of every person who enters and leaves a protected scene.",
     "note": "crime-scene-investigation/protecting-the-scene"
+  },
+  {
+    "term": "Epiphysis",
+    "text": "The end of a growing long bone, joined to the shaft by cartilage until growth stops.",
+    "note": "identification-of-a-person/age-from-bones"
   },
   {
     "term": "Error level analysis (ELA)",
@@ -785,6 +860,11 @@
     "note": "questioned-documents/characteristics-of-handwriting"
   },
   {
+    "term": "Garrotting",
+    "text": "Strangulation by a cord thrown over the head from behind and tightened.",
+    "note": "asphyxial-deaths/strangulation"
+  },
+  {
     "term": "Gastromalacia",
     "text": "Softening of the stomach wall by digestive juices after death.",
     "note": "forensic-medicine/decomposition"
@@ -815,6 +895,11 @@
     "note": "physical-evidence/search-methods"
   },
   {
+    "term": "Grievous hurt",
+    "text": "One of the eight serious kinds of harm named in Section 116 of the BNS.",
+    "note": "wounds-and-injuries/classification-and-law-of-injuries"
+  },
+  {
     "term": "Ground state",
     "text": "The lowest energy state of an atom.",
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
@@ -823,6 +908,11 @@
     "term": "Guilloche",
     "text": "A security pattern of fine continuous curves.",
     "note": "questioned-documents/passports"
+  },
+  {
+    "term": "Gustafson method",
+    "text": "An estimate of age in adults from six changes in a tooth.",
+    "note": "identification-of-a-person/age-from-teeth"
   },
   {
     "term": "Hackle marks",
@@ -863,6 +953,11 @@
     "term": "Heat stiffening",
     "text": "Stiffness caused by heat coagulating muscle proteins.",
     "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Hesitation marks",
+    "text": "Shallow, parallel trial cuts beside a deeper wound.",
+    "note": "wounds-and-injuries/lacerations-and-incised-wounds"
   },
   {
     "term": "Heteroplasmy",
@@ -930,6 +1025,11 @@
     "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire"
   },
   {
+    "term": "Incised wound",
+    "text": "A clean cut by a sharp edge, longer than it is deep.",
+    "note": "wounds-and-injuries/lacerations-and-incised-wounds"
+  },
+  {
     "term": "Indented writing",
     "text": "The impression left on a sheet by writing on a sheet above it.",
     "note": "questioned-documents/indented-and-secret-writing"
@@ -990,6 +1090,11 @@
     "note": "mass-spectrometry/electrospray-ionisation"
   },
   {
+    "term": "Ischiopubic index",
+    "text": "The length of the pubis divided by that of the ischium, multiplied by 100. It is higher in females.",
+    "note": "identification-of-a-person/sex-from-the-skeleton"
+  },
+  {
     "term": "Isoelectric point",
     "text": "The pH at which a protein has no net charge.",
     "note": "electrophoresis/principle-of-electrophoresis"
@@ -998,6 +1103,11 @@
     "term": "Isotropic",
     "text": "Having the same optical properties in every direction.",
     "note": "glass/examining-glass"
+  },
+  {
+    "term": "Joule burn",
+    "text": "A pale crater in the skin at the point of firm contact with a live conductor.",
+    "note": "wounds-and-injuries/electricity-lightning-and-radiation"
   },
   {
     "term": "Keratin",
@@ -1010,9 +1120,19 @@
     "note": "indian-police/police-in-early-india"
   },
   {
+    "term": "Laceration",
+    "text": "A tear of the skin and deeper tissue by blunt force.",
+    "note": "wounds-and-injuries/lacerations-and-incised-wounds"
+  },
+  {
     "term": "Laminated glass",
     "text": "Two sheets of glass bonded to a plastic film.",
     "note": "glass/types-of-glass"
+  },
+  {
+    "term": "Langer's lines",
+    "text": "The fixed directions in which the fibres of the skin lie.",
+    "note": "wounds-and-injuries/stab-and-chop-wounds"
   },
   {
     "term": "Lanugo",
@@ -1033,6 +1153,16 @@
     "term": "Leading question",
     "text": "A question that suggests its own answer.",
     "note": "police-science/interview-of-witnesses"
+  },
+  {
+    "term": "Lichtenberg figures",
+    "text": "Fern-like red marks on the skin after lightning. Also called filigree burns.",
+    "note": "wounds-and-injuries/electricity-lightning-and-radiation"
+  },
+  {
+    "term": "Ligature mark",
+    "text": "The groove left on the neck by a cord, cloth or wire.",
+    "note": "asphyxial-deaths/hanging"
   },
   {
     "term": "Likelihood ratio",
@@ -1063,6 +1193,11 @@
     "term": "Locus",
     "text": "A place on a chromosome.",
     "note": "dna-profiling/structure-of-dna"
+  },
+  {
+    "term": "Lucid interval",
+    "text": "A period of clear consciousness between two periods of unconsciousness after a head injury.",
+    "note": "wounds-and-injuries/head-injuries"
   },
   {
     "term": "Lysochrome",
@@ -1103,6 +1238,11 @@
     "term": "Marbling",
     "text": "A branching pattern of stained surface veins during putrefaction.",
     "note": "forensic-medicine/decomposition"
+  },
+  {
+    "term": "Marshall's triad",
+    "text": "Bruises, abrasions and punctate lacerations on skin near an explosion.",
+    "note": "wounds-and-injuries/wounds-by-shotguns-and-explosions"
   },
   {
     "term": "Mass-to-charge ratio",
@@ -1153,6 +1293,11 @@
     "term": "Misinformation effect",
     "text": "The change of a memory by information received after the event.",
     "note": "police-science/witnesses-and-memory"
+  },
+  {
+    "term": "Mixed dentition",
+    "text": "The period from about 6 to 12 years, when milk and permanent teeth are present together.",
+    "note": "identification-of-a-person/age-from-teeth"
   },
   {
     "term": "Mobile phase",
@@ -1265,9 +1410,24 @@
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
   },
   {
+    "term": "Ossification centre",
+    "text": "The point in cartilage at which bone begins to form.",
+    "note": "identification-of-a-person/age-from-bones"
+  },
+  {
+    "term": "Osteometric board",
+    "text": "A measuring board with one fixed and one sliding upright, used for the length of bones.",
+    "note": "identification-of-a-person/stature-marks-and-anthropometry"
+  },
+  {
     "term": "Outsole",
     "text": "The part of a shoe that touches the ground.",
     "note": "footprints-and-tracks/the-shoe-and-its-sole"
+  },
+  {
+    "term": "Paltauf's spots",
+    "text": "Pale red patches beneath the pleura of a drowned person.",
+    "note": "asphyxial-deaths/drowning"
   },
   {
     "term": "Palynology",
@@ -1278,6 +1438,11 @@
     "term": "Parallax error",
     "text": "A difference between the view in a viewfinder and the picture taken, because the two openings are apart.",
     "note": "forensic-photography/the-camera"
+  },
+  {
+    "term": "Partial hanging",
+    "text": "Hanging in which a part of the body touches the ground.",
+    "note": "asphyxial-deaths/hanging"
   },
   {
     "term": "Partition coefficient",
@@ -1308,6 +1473,11 @@
     "term": "Pentaprism",
     "text": "The five-sided prism that turns the image upright for the viewfinder of a reflex camera.",
     "note": "forensic-photography/the-camera"
+  },
+  {
+    "term": "Perimortem",
+    "text": "At or near the time of death.",
+    "note": "wounds-and-injuries/ante-mortem-and-post-mortem-wounds"
   },
   {
     "term": "Peroxidase",
@@ -1468,6 +1638,11 @@
     "term": "Pugilistic attitude",
     "text": "The boxer-like pose of a burnt body, caused by heat.",
     "note": "forensic-medicine/rigor-mortis"
+  },
+  {
+    "term": "Puppe's rule",
+    "text": "A crack in a skull or a pane of glass stops when it meets an older crack.",
+    "note": "wounds-and-injuries/head-injuries"
   },
   {
     "term": "Putrefaction",
@@ -1655,6 +1830,11 @@
     "note": "fingerprints/chemical-development"
   },
   {
+    "term": "Rule of nines",
+    "text": "A way of estimating the burnt area, with the body divided into parts of 9 per cent.",
+    "note": "wounds-and-injuries/heat-and-cold"
+  },
+  {
     "term": "Satellite drops",
     "text": "Stray ink drops around inkjet print.",
     "note": "questioned-documents/computer-printed-documents"
@@ -1805,6 +1985,11 @@
     "note": "forensic-medicine/decomposition"
   },
   {
+    "term": "Superimposition",
+    "text": "The comparison of a skull with a photograph of a missing person, laid over each other.",
+    "note": "identification-of-a-person/remains-and-disaster-victims"
+  },
+  {
     "term": "Supravital period",
     "text": "The time between somatic and molecular death.",
     "note": "forensic-medicine/death"
@@ -1840,6 +2025,11 @@
     "note": "mass-spectrometry/quadrupole-and-ion-trap"
   },
   {
+    "term": "Tattooing",
+    "text": "Small burns and bleeding points from grains of gunpowder around an entry wound. Also called stippling.",
+    "note": "wounds-and-injuries/wounds-by-rifled-firearms"
+  },
+  {
     "term": "Taylor cone",
     "text": "The cone of liquid at the tip of a charged electrospray capillary.",
     "note": "mass-spectrometry/electrospray-ionisation"
@@ -1868,6 +2058,11 @@
     "term": "Theoretical plate",
     "text": "An imaginary layer of a column in which a substance is balanced once between the two phases.",
     "note": "separation-techniques/principles-of-chromatography"
+  },
+  {
+    "term": "Throttling",
+    "text": "Strangulation by the hands.",
+    "note": "asphyxial-deaths/strangulation"
   },
   {
     "term": "Tilt-shift lens",
@@ -1908,6 +2103,11 @@
     "term": "Trash marks",
     "text": "Marks on a photocopy from dirt or scratches in the machine.",
     "note": "questioned-documents/photocopied-documents"
+  },
+  {
+    "term": "Traumatic asphyxia",
+    "text": "Death because the chest is fixed by a heavy weight and cannot expand.",
+    "note": "asphyxial-deaths/suffocation"
   },
   {
     "term": "Triangulation",
@@ -1980,9 +2180,19 @@
     "note": "post-mortem-examination/samples-and-preservatives"
   },
   {
+    "term": "Vital reaction",
+    "text": "The response of living tissue to an injury, which shows that the wound was ante-mortem.",
+    "note": "wounds-and-injuries/ante-mortem-and-post-mortem-wounds"
+  },
+  {
     "term": "Vitreous humour",
     "text": "The gel that fills the eyeball behind the lens, used for post-mortem chemistry.",
     "note": "post-mortem-examination/vitreous-humour"
+  },
+  {
+    "term": "Vitriolage",
+    "text": "The throwing of a corrosive liquid at a person.",
+    "note": "wounds-and-injuries/heat-and-cold"
   },
   {
     "term": "VNTR",

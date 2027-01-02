@@ -1,0 +1,10 @@
+import { name } from '../lib/marks';
+const bg = '<rect width="600" height="380" fill="#24304f"/>', top = `${bg}<ellipse cx="300" cy="190" rx="215" ry="160" fill="#f4ecd8"/>`, base = `${bg}<ellipse cx="300" cy="190" rx="215" ry="160" fill="#f4ecd8"/><path d="M140 120Q300 176 460 120M150 250Q230 214 262 236M450 250Q370 214 338 236" fill="none" stroke="#c9b98f" stroke-width="7"/><ellipse cx="300" cy="262" rx="30" ry="36" fill="#24304f"/>`, cr = (d: string, w = 5) => `<path d="${d}" fill="none" stroke="#8c1420" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"/>`;
+export default (el: HTMLElement) => name(el, 'A skull seen from above or from below', 'sku13', [
+  { name: 'Fissured', art: top + cr('M150 120L204 146L246 140L300 172L352 168L420 214'), why: 'A single line, without displacement. It comes from a broad surface, such as a road.' },
+  { name: 'Depressed', art: top + `<circle cx="330" cy="170" r="48" fill="#bfae84" stroke="#8c1420" stroke-width="6"/><circle cx="330" cy="170" r="30" fill="#8e7f5c"/>`, why: 'A piece is driven in with the outline of the weapon, here the round face of a hammer. It is also called fracture à la signature.' },
+  { name: 'Comminuted', art: top + cr('M300 180L180 96M300 180L400 82M300 180L470 210M300 180L370 320M300 180L210 320M300 180L120 210M262 154L302 126L346 148L366 188L334 228L280 230L246 200ZM222 124L306 74L384 102L430 196L352 288L244 290L176 202Z', 4), why: 'Many pieces, in the pattern of a spider’s web, from great force at one place.' },
+  { name: 'Ring', art: base + `<ellipse cx="300" cy="258" rx="68" ry="70" fill="none" stroke="#8c1420" stroke-width="7"/>`, why: 'The circle surrounds the foramen magnum. The spine was driven up, as in a fall on the feet.' },
+  { name: 'Hinge', art: base + cr('M92 176L150 192L210 182L270 196L330 184L396 194L452 182L508 192', 7), why: 'The line crosses the base from side to side and divides it into two halves.' },
+  { name: 'Gutter', art: top + `<path d="M196 214L398 138L408 158L206 236Z" fill="#8e7f5c" stroke="#8c1420" stroke-width="5"/>`, why: 'A long groove, from a bullet that struck at a slant.' },
+], 'Name the fracture.');

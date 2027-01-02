@@ -5036,5 +5036,490 @@
         "a": "Its large pores let proteins diffuse."
       }
     ]
+  },
+  {
+    "note": "identification-of-a-person/identity-and-its-data",
+    "cards": [
+      {
+        "q": "What is corpus delicti?",
+        "a": "The essential facts which show that a crime was committed."
+      },
+      {
+        "q": "Name the big four.",
+        "a": "Sex, age, stature and ancestry."
+      },
+      {
+        "q": "What is partial identity?",
+        "a": "Some facts are known, such as sex and age, but not the person."
+      },
+      {
+        "q": "How is the cephalic index found?",
+        "a": "Breadth ÷ length × 100."
+      }
+    ]
+  },
+  {
+    "note": "identification-of-a-person/sex-from-the-skeleton",
+    "cards": [
+      {
+        "q": "Which bone is best for sex?",
+        "a": "The pelvis."
+      },
+      {
+        "q": "What is the subpubic angle in the female?",
+        "a": "About 90° to 100°."
+      },
+      {
+        "q": "How does the male chin look?",
+        "a": "Square."
+      },
+      {
+        "q": "What is Hyrtl’s law?",
+        "a": "The body of the male sternum is more than twice as long as the manubrium."
+      },
+      {
+        "q": "Which gene shows sex in STR kits?",
+        "a": "Amelogenin."
+      }
+    ]
+  },
+  {
+    "note": "identification-of-a-person/age-from-teeth",
+    "cards": [
+      {
+        "q": "How many milk teeth are there?",
+        "a": "20, without premolars."
+      },
+      {
+        "q": "Which permanent tooth comes first?",
+        "a": "The first molar, at 6 to 7 years."
+      },
+      {
+        "q": "What is mixed dentition?",
+        "a": "Milk and permanent teeth are present together, at about 6 to 12 years."
+      },
+      {
+        "q": "Name Gustafson’s six changes.",
+        "a": "Attrition, periodontosis, secondary dentine, cementum, root resorption, transparency."
+      },
+      {
+        "q": "Which change is most reliable?",
+        "a": "Transparency of the root."
+      }
+    ]
+  },
+  {
+    "note": "identification-of-a-person/age-from-bones",
+    "cards": [
+      {
+        "q": "What does the centre at the lower end of the femur show?",
+        "a": "A fetus of about 36 weeks or more."
+      },
+      {
+        "q": "Which large joint unites first?",
+        "a": "The elbow."
+      },
+      {
+        "q": "Which epiphysis unites last?",
+        "a": "The inner end of the clavicle, at 21 to 22 years."
+      },
+      {
+        "q": "What is best for age after 20?",
+        "a": "The symphysis pubis."
+      },
+      {
+        "q": "Which suture closes first in the vault?",
+        "a": "The sagittal."
+      }
+    ]
+  },
+  {
+    "note": "identification-of-a-person/stature-marks-and-anthropometry",
+    "cards": [
+      {
+        "q": "Which bones give stature best?",
+        "a": "The femur and the tibia."
+      },
+      {
+        "q": "What is the factor for the femur?",
+        "a": "About 3.7."
+      },
+      {
+        "q": "What is the instrument called?",
+        "a": "Hepburn’s osteometric board."
+      },
+      {
+        "q": "What did Bertillon introduce?",
+        "a": "Anthropometry, in 1879, for living persons."
+      },
+      {
+        "q": "How is a faded tattoo made visible?",
+        "a": "With infrared light, or by wiping away loose epidermis."
+      }
+    ]
+  },
+  {
+    "note": "identification-of-a-person/remains-and-disaster-victims",
+    "cards": [
+      {
+        "q": "Name the four phases of DVI.",
+        "a": "Scene, post-mortem, ante-mortem, reconciliation."
+      },
+      {
+        "q": "Name the primary identifiers.",
+        "a": "Fingerprints, dental comparison and DNA."
+      },
+      {
+        "q": "What is superimposition best at?",
+        "a": "Excluding a person."
+      },
+      {
+        "q": "What is the minimum number of individuals?",
+        "a": "The smallest number of people who could have left the bones."
+      }
+    ]
+  },
+  {
+    "note": "asphyxial-deaths/what-is-asphyxia",
+    "cards": [
+      {
+        "q": "Name the four types of hypoxia.",
+        "a": "Hypoxic, anaemic, stagnant and histotoxic."
+      },
+      {
+        "q": "What are Tardieu spots?",
+        "a": "Petechiae from burst small veins."
+      },
+      {
+        "q": "Which load closes the carotid arteries?",
+        "a": "About 4 to 5 kg."
+      },
+      {
+        "q": "What is vagal inhibition?",
+        "a": "A reflex from the neck that stops the heart suddenly."
+      }
+    ]
+  },
+  {
+    "note": "asphyxial-deaths/hanging",
+    "cards": [
+      {
+        "q": "What gives the force in hanging?",
+        "a": "The weight of the body or a part of it."
+      },
+      {
+        "q": "Where is the knot in typical hanging?",
+        "a": "At the occiput."
+      },
+      {
+        "q": "How does the mark run?",
+        "a": "High, oblique and not complete."
+      },
+      {
+        "q": "What is the surest sign of hanging in life?",
+        "a": "Dribbling of saliva."
+      }
+    ]
+  },
+  {
+    "note": "asphyxial-deaths/strangulation",
+    "cards": [
+      {
+        "q": "How does the mark run?",
+        "a": "Low, horizontal and complete."
+      },
+      {
+        "q": "What is throttling?",
+        "a": "Strangulation by the hands."
+      },
+      {
+        "q": "What is bansdola?",
+        "a": "The neck is pressed between two sticks."
+      },
+      {
+        "q": "How are the pieces of the hyoid displaced in throttling?",
+        "a": "Inwards."
+      },
+      {
+        "q": "What is mugging?",
+        "a": "Strangulation by the bend of the elbow."
+      }
+    ]
+  },
+  {
+    "note": "asphyxial-deaths/suffocation",
+    "cards": [
+      {
+        "q": "What is burking?",
+        "a": "Smothering with pressure on the chest."
+      },
+      {
+        "q": "What is café coronary?",
+        "a": "Choking on food that looks like a heart attack."
+      },
+      {
+        "q": "What shows traumatic asphyxia?",
+        "a": "A deep purple head and neck with a sharp lower limit."
+      },
+      {
+        "q": "What is gagging?",
+        "a": "A cloth in the mouth blocks the throat."
+      }
+    ]
+  },
+  {
+    "note": "asphyxial-deaths/drowning",
+    "cards": [
+      {
+        "q": "Which outer sign is most useful?",
+        "a": "Fine, white, lasting froth."
+      },
+      {
+        "q": "What does weed gripped in the hand show?",
+        "a": "Cadaveric spasm, so the person was alive in the water."
+      },
+      {
+        "q": "Where does water move in the sea?",
+        "a": "From the blood into the lungs."
+      },
+      {
+        "q": "What is Gettler’s test?",
+        "a": "It compares chloride in the two sides of the heart."
+      },
+      {
+        "q": "What do washerwoman’s hands show?",
+        "a": "Only time in water."
+      }
+    ]
+  },
+  {
+    "note": "wounds-and-injuries/classification-and-law-of-injuries",
+    "cards": [
+      {
+        "q": "Which section defines grievous hurt?",
+        "a": "Section 116 of the BNS."
+      },
+      {
+        "q": "How long must severe pain last?",
+        "a": "Fifteen days."
+      },
+      {
+        "q": "Is a broken tooth grievous?",
+        "a": "Yes, it is in the seventh kind."
+      },
+      {
+        "q": "What happens to the energy if speed doubles?",
+        "a": "It becomes four times as great."
+      }
+    ]
+  },
+  {
+    "note": "wounds-and-injuries/abrasions-and-bruises",
+    "cards": [
+      {
+        "q": "Where does an abrasion lie?",
+        "a": "At the exact point of contact."
+      },
+      {
+        "q": "What do tags of skin show?",
+        "a": "The end of the movement."
+      },
+      {
+        "q": "Which pigment is green?",
+        "a": "Biliverdin."
+      },
+      {
+        "q": "What does yellow in a bruise show?",
+        "a": "It is more than about 18 hours old."
+      },
+      {
+        "q": "What is a tramline bruise?",
+        "a": "Two parallel lines from a rod."
+      }
+    ]
+  },
+  {
+    "note": "wounds-and-injuries/lacerations-and-incised-wounds",
+    "cards": [
+      {
+        "q": "Which wound has tissue bridges?",
+        "a": "A laceration."
+      },
+      {
+        "q": "What is tailing?",
+        "a": "The shallow end of an incised wound, where the stroke ended."
+      },
+      {
+        "q": "What are hesitation marks?",
+        "a": "Shallow trial cuts, which suggest the person made the wound."
+      },
+      {
+        "q": "Where are active defence wounds?",
+        "a": "On the palm and fingers."
+      }
+    ]
+  },
+  {
+    "note": "wounds-and-injuries/stab-and-chop-wounds",
+    "cards": [
+      {
+        "q": "What is the greatest dimension of a stab wound?",
+        "a": "Depth."
+      },
+      {
+        "q": "What does a hilt mark show?",
+        "a": "The blade went in to its full length."
+      },
+      {
+        "q": "What does a single-edged blade leave?",
+        "a": "One sharp and one blunt end."
+      },
+      {
+        "q": "What separates a chop from an incised wound?",
+        "a": "The bone below is cut or broken."
+      }
+    ]
+  },
+  {
+    "note": "wounds-and-injuries/head-injuries",
+    "cards": [
+      {
+        "q": "What is a fracture à la signature?",
+        "a": "A depressed fracture with the shape of the weapon."
+      },
+      {
+        "q": "What is Puppe’s rule?",
+        "a": "A later crack stops at an earlier one."
+      },
+      {
+        "q": "Which vessel bleeds in an extradural haemorrhage?",
+        "a": "The middle meningeal artery."
+      },
+      {
+        "q": "What is contrecoup?",
+        "a": "Injury opposite to the impact, typical of a fall."
+      }
+    ]
+  },
+  {
+    "note": "wounds-and-injuries/ante-mortem-and-post-mortem-wounds",
+    "cards": [
+      {
+        "q": "What is a vital reaction?",
+        "a": "The response of living tissue to injury."
+      },
+      {
+        "q": "Which enzyme rises first?",
+        "a": "ATPase, at about 1 hour."
+      },
+      {
+        "q": "Which stain shows haemosiderin?",
+        "a": "Perls stain, in blue."
+      },
+      {
+        "q": "How does a healed break look?",
+        "a": "Rounded edges with new bone."
+      }
+    ]
+  },
+  {
+    "note": "wounds-and-injuries/wounds-by-rifled-firearms",
+    "cards": [
+      {
+        "q": "What causes tattooing?",
+        "a": "Grains of unburnt powder."
+      },
+      {
+        "q": "What can be wiped away?",
+        "a": "Soot."
+      },
+      {
+        "q": "Where is an entry in the skull wider?",
+        "a": "On the inner table."
+      },
+      {
+        "q": "What does a star-shaped wound on the forehead show?",
+        "a": "A contact shot."
+      },
+      {
+        "q": "What is a shored exit?",
+        "a": "A small exit with a scraped edge in supported skin."
+      }
+    ]
+  },
+  {
+    "note": "wounds-and-injuries/wounds-by-shotguns-and-explosions",
+    "cards": [
+      {
+        "q": "What is a rat-hole?",
+        "a": "One scalloped hole, at about 1 to 2 m."
+      },
+      {
+        "q": "What does choke do?",
+        "a": "It keeps the pellets together for longer."
+      },
+      {
+        "q": "What is the rule for spread?",
+        "a": "About 2.5 to 3 cm for each metre."
+      },
+      {
+        "q": "Which organ is injured first by blast?",
+        "a": "The eardrum."
+      },
+      {
+        "q": "What is Marshall’s triad?",
+        "a": "Bruises, abrasions and punctate lacerations."
+      }
+    ]
+  },
+  {
+    "note": "wounds-and-injuries/heat-and-cold",
+    "cards": [
+      {
+        "q": "How much is one leg in the rule of nines?",
+        "a": "18 per cent."
+      },
+      {
+        "q": "What shows life during a fire?",
+        "a": "Soot in the bronchi and raised carboxyhaemoglobin."
+      },
+      {
+        "q": "What is the pugilistic attitude?",
+        "a": "Bending of the limbs as heat shortens muscle protein."
+      },
+      {
+        "q": "Which acid stains the skin yellow?",
+        "a": "Nitric acid."
+      },
+      {
+        "q": "What are Wischnewski spots?",
+        "a": "Bleeding points in the stomach in hypothermia."
+      }
+    ]
+  },
+  {
+    "note": "wounds-and-injuries/electricity-lightning-and-radiation",
+    "cards": [
+      {
+        "q": "What is a Joule burn?",
+        "a": "A pale crater at the point of firm contact."
+      },
+      {
+        "q": "What gives crocodile skin?",
+        "a": "High-voltage flash."
+      },
+      {
+        "q": "What are Lichtenberg figures?",
+        "a": "Fern-like marks after lightning."
+      },
+      {
+        "q": "What is the usual cause of death at low voltage?",
+        "a": "Ventricular fibrillation."
+      },
+      {
+        "q": "In which unit is absorbed dose measured?",
+        "a": "Gray."
+      }
+    ]
   }
 ]

@@ -8,7 +8,7 @@ const SHELVES: Shelf[] = [
   { name: 'Fingerprints', slug: 'fingerprints', art: 'prints', topics: [['Fingerprints', 'Fingerprints']] },
   { name: 'Questioned Documents', slug: 'questioned-documents', art: 'deed', topics: [['Questioned Documents', 'Questioned Documents']] },
   { name: 'Instrumental Techniques', slug: 'instrumental-techniques', art: 'bench', text: 'The instruments of the forensic laboratory: how each one works, what it can measure, and how its result is read.', topics: [['Separation Techniques', 'Separation Techniques'], ['Spectroscopy', 'Spectroscopy'], ['Electrophoresis', 'Electrophoresis'], ['Mass Spectrometry', 'Mass Spectrometry'], ['Atomic Absorption Spectroscopy', 'Atomic Absorption Spectroscopy']] },
-  { name: 'Forensic Medicine', slug: 'forensic-medicine', art: 'medicine', topics: [['Forensic Medicine', 'Death and its changes'], ['Post-mortem Examination', 'Post-mortem Examination'], ['Sexual Offences', 'Sexual Offences']] },
+  { name: 'Forensic Medicine', slug: 'forensic-medicine', art: 'medicine', topics: [['Forensic Medicine', 'Death and its changes'], ['Post-mortem Examination', 'Post-mortem Examination'], ['Identification of a Person', 'Identification of a Person'], ['Wounds and Injuries', 'Wounds and Injuries'], ['Asphyxial Deaths', 'Asphyxial Deaths'], ['Sexual Offences', 'Sexual Offences']] },
   { name: 'Forensic Biology', slug: 'forensic-biology', art: 'biology', topics: [['Forensic Biology', 'Blood and body fluids'], ['Hair and Fibre', 'Hair and Fibre'], ['Forensic Botany', 'Forensic Botany'], ['DNA Profiling', 'DNA Profiling']] },
   { name: 'CCTV and Video Forensics', slug: 'cctv-and-video-forensics', art: 'cctv', topics: [['CCTV and Video Forensics', 'CCTV and Video Forensics']] },
 ];

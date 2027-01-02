@@ -1,0 +1,2 @@
+import { pairs } from '../lib/games';
+export default (el: HTMLElement) => pairs(el, [['Smothering', 'A pillow over the nose and mouth'], ['Choking', 'A coin in the larynx of a child'], ['Burking', 'Weight on the chest, with the mouth and nose closed'], ['Traumatic asphyxia', 'The chest held in the pressure of a crowd'], ['Café coronary', 'A piece of meat in the larynx at dinner'], ['Overlaying', 'An infant covered by a sleeping adult']], 'Select a form of suffocation, then what happened.');

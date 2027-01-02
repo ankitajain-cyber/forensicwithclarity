@@ -1,0 +1,14 @@
+---
+/** Identification of a person: a parade in front of a height scale. One thigh bone gives the height, and the line finds who fits. */
+import { base } from '../lib/notes'; import { person } from '../lib/person';
+const { notes } = Astro.props, CM = [162, 178, 150, 170, 184, 156];
+---
+<div class="lineup13 not-content" data-parade>
+  <label><span>Length of a thigh bone <output>45.9 cm</output></span><input type="range" min="39" max="50.5" step="0.1" value="45.9" /></label>
+  <p role="status"></p>
+  <div class="wall13">{[190, 180, 170, 160, 150, 140].map((c) => <i style={`--c:${c}`}><b>{c}</b></i>)}<hr />
+    <ol>{notes.map((n: any, i: number) => <li style={`--c:${CM[i % 6]}`} data-cm={CM[i % 6]}><a href={`${base}${n.id}/`} data-note={n.id}><svg viewBox="0 0 200 458" preserveAspectRatio="none" aria-hidden="true" set:html={person()} /><strong>{n.title}</strong></a></li>)}</ol></div>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-parade]').forEach((b) => { const i = b.querySelector('input')!, o = b.querySelector('output')!, s = b.querySelector('p')!, draw = () => { const v = +i.value, h = v * 3.7; o.textContent = `${v.toFixed(1)} cm`; i.setAttribute('aria-valuetext', `${v.toFixed(1)} centimetres`); b.style.setProperty('--h', h.toFixed(1)); let hit = ''; b.querySelectorAll<HTMLElement>('li').forEach((l) => { const ok = Math.abs(+l.dataset.cm! - h) < 3; l.classList.toggle('fit', ok); if (ok) hit = l.querySelector('strong')!.textContent!; }); s.textContent = `Stature about ${Math.round(h)} cm. ${hit ? `It fits “${hit}”.` : 'No one in the parade fits.'}`; }; i.addEventListener('input', draw); draw(); });
+</script>
