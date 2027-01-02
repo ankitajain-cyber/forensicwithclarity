@@ -24,10 +24,18 @@ The State is divided into smaller and smaller areas, and each has one responsibl
 
 Names and levels vary. Small States may have no zones, and some States have no circles.
 
+The pattern follows from two needs. An officer can supervise only a limited number of persons, and a citizen must be able to reach the police quickly. Orders therefore pass **down** one line, and reports pass **up** the same line. This is called the **chain of command**. Each officer receives orders from one immediate superior, which is the principle of **unity of command**.
+
+**Example.** A robbery is reported at night. The officer at the **outpost** informs the **station**. The SHO registers the case and goes to the scene. The **DySP** visits it the next day because the offence is grave. The **SP** learns that two similar cases have occurred in the district, and the **DIG** finds a fourth in the neighbouring one. At each level the view becomes wider and the detail less.
+
+The **Superintendent of Police** is the officer in charge of the district police. The question has been asked directly. The District Magistrate has general control in matters of public order, but does not command the force.
+
 ## Civil and armed police
 
 - **Civil police** staff the police stations. They deal with crime, order and traffic.
 - **Armed police** are kept in battalions or at district headquarters. They provide guards and escorts, and assist in riots and emergencies. Examples are the PAC of Uttar Pradesh and the State armed battalions elsewhere.
+
+The civil police wear the uniform of a station and are in daily contact with the public. The armed police live in battalions under a **Commandant**, train together and move as a unit. They have no powers of their own to take over a case. In many States the District Armed Reserve supplies guards for prisoners, courts and the treasury.
 
 ## Special branches at headquarters
 
@@ -43,6 +51,8 @@ Names and levels vary. Small States may have no zones, and some States have no c
 
 The **Railway Protection Force (RPF)** is different from the GRP. It is an armed force of the Union under the Ministry of Railways, and it protects railway property and passengers.
 
+A case passes to the **CID** when it is beyond the means of a station, for example a fraud with victims in several districts, a murder that has attracted public concern, or a complaint against the local police. The transfer is ordered by the State government, the DGP or a court. Most States also place the **fingerprint bureau**, the dog squad and the photographic unit under the CID. The **State Forensic Science Laboratory** is under the police in some States and directly under the Home Department in others. The second arrangement is preferred, since it protects the independence of the scientist.
+
 ## The police station
 
 The police station is the basic unit. The FIR is registered here, and most investigations begin here. Its staff keep the main records, which include:
@@ -53,6 +63,10 @@ The police station is the basic unit. The FIR is registered here, and most inves
 - **village crime records**
 
 Under the BNSS, the officer in charge of a police station includes, in the absence of that officer, the next officer present above the rank of constable.
+
+The work of the station is divided among its staff. The **station writer**, often a Head Constable, keeps the registers. The **investigating officers** hold the cases. The **beat constables** know one area each, its residents, its habitual offenders and its vulnerable places. In recent years the registers have been entered in **CCTNS**, so that a record made in one station can be searched from another.
+
+Of these records, the **general diary** is the most useful in court. It is written in order of time and cannot easily be changed later. It shows when an officer left the station, when information arrived, and when a suspect was brought in. The **malkhana register** is the first link in the [chain of custody](../../introduction-to-forensic-science/how-a-case-moves-through-the-laboratory/) after the scene.
 
 ## The commissionerate system
 
@@ -68,6 +82,8 @@ Many large cities have a **Commissioner of Police** in place of the district sys
 Under the Commissioner are Joint and Additional Commissioners, **Deputy Commissioners** (DCP, equal to SP) and **Assistant Commissioners** (ACP, equal to DySP).
 
 The main argument **for** the system is a quick and unified response. The main argument **against** it is that a check on police power, the separate Magistrate, is reduced.
+
+Under the district system, an SP who wants to prohibit an assembly must ask the District Magistrate for the order. A Commissioner can issue it. In a riot that spreads within minutes the difference is important. The system began in the **Presidency towns** of Calcutta, Madras and Bombay in the nineteenth century, and the number of cities that use it has grown steadily since.
 
 ## Practice questions
 

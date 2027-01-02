@@ -52,6 +52,26 @@ The three new criminal laws came into force on **1 July 2024**. The CUET PG syll
 - The court considers the qualifications of the expert, the method, the reasons given, and the other evidence.
 - An opinion **without reasons** carries little weight.
 
+## When is a method good enough for a court?
+
+An expert can be honest and qualified, and still use a method that does not work. Courts therefore ask about the **method** as well. Two decisions from the United States are studied everywhere.
+
+| | Frye v. United States, 1923 | Daubert v. Merrell Dow, 1993 |
+| --- | --- | --- |
+| **Subject** | A blood pressure test for lies | The cause of birth defects |
+| **Test** | **General acceptance** in the field | **Reliability and relevance** |
+| **Who decides** | In effect, the scientific community | The **judge**, as gatekeeper |
+
+Under *Daubert* the judge considers:
+
+1. Can the method be **tested**, and has it been tested?
+2. Has it been published and **reviewed** by other scientists?
+3. What is its known or possible **rate of error**?
+4. Are there **standards** that control its use?
+5. Is it **generally accepted**?
+
+In **Kumho Tire v. Carmichael (1999)** the same approach was extended to technical and other experts who are not scientists. These decisions are not binding in India, where the court weighs the opinion under the BSA. The five questions are still a sound way to examine any forensic method.
+
 ## Duties of an expert
 
 1. Be **qualified** in the field in which the opinion is given.
@@ -70,6 +90,21 @@ The three new criminal laws came into force on **1 July 2024**. The CUET PG syll
 | **Cannot be excluded** | The person or object remains possible. This is weaker than a match |
 | **Excluded** | The person or object is not the source |
 | **Inconclusive** | The material does not permit an opinion |
+
+Some words belong to the court rather than to the laboratory:
+
+| Word | Meaning |
+| --- | --- |
+| **Probative** | Tending to **prove** a fact. Probative evidence makes a fact in issue more or less likely |
+| **Material** | Connected with a point that matters for the decision |
+| **Corroborative** | Supporting other evidence |
+| **Exculpatory** | Pointing to innocence |
+| **Inculpatory** | Pointing to guilt |
+| **Prejudicial** | Likely to influence the mind more than it proves |
+| **Perjury** | False evidence given intentionally under oath |
+| **Summons**, or **subpoena** | An order of a court to appear or to produce a document |
+
+**Example.** A knife with the blood of the victim, found in the suspect's house, is highly **probative**. A knife of a common type without any trace is hardly probative, although it may make a strong impression.
 
 ## Practice questions
 

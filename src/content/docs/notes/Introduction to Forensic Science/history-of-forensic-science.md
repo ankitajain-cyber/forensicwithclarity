@@ -77,6 +77,7 @@ The same reasoning is used today, when **soot in the airway** is taken as a sign
 | 1901 | **Karl Landsteiner** discovers the ABO blood groups |
 | **1910** | **Edmond Locard** establishes a police laboratory in Lyon, France |
 | 1910 | **Albert S. Osborn** publishes *Questioned Documents* |
+| **1923** | **August Vollmer** sets up a crime laboratory in the **Los Angeles** police. It is regarded as the first in the United States |
 | 1925 | The **Bureau of Forensic Ballistics** is formed in New York. **Calvin Goddard** becomes its best-known member |
 | 1930 | Landsteiner receives the **Nobel Prize** for the discovery of human blood groups |
 | 1932 | The **FBI** laboratory opens in the United States |

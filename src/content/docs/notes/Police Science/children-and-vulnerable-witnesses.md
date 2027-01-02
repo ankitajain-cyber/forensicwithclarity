@@ -15,6 +15,10 @@ There is **no minimum age**. Under **section 124** of the BSA, every person is c
 
 The court examines the evidence of a child with care, because a child may be **tutored**. Support from other evidence is looked for as a matter of caution.
 
+Before the evidence is taken, the judge usually asks a few simple questions, such as the name, the school and the difference between truth and a lie. This is known as the **voir dire**, and the questions and answers are recorded. An oath is not administered to a child under **twelve** who cannot understand its meaning, but the evidence is still valid.
+
+A witness who cannot speak may give evidence **in writing or by signs** (section **125**, BSA). It counts as oral evidence. The court uses an interpreter or a special educator, and the statement is recorded on video.
+
 ## Interviewing a child
 
 - Use a **friendly place**, not a police office. Do not wear uniform.
@@ -27,6 +31,17 @@ The court examines the evidence of a child with care, because a child may be **t
 - Keep it **short**, and avoid repeated interviews.
 - Do not promise a reward.
 
+Age decides what can be expected:
+
+| Age, about | What the child can usually do |
+| --- | --- |
+| **3 to 5** | Tell who and what, in a few words. Time and number are unreliable |
+| **6 to 9** | Tell a simple story in order. May agree with an adult in order to please |
+| **10 to 12** | Give a detailed account. Understands hours and dates |
+| **13 and above** | Nearly like an adult, but may hide facts from shame or loyalty |
+
+Time is best fixed by an event: *Was it before or after lunch? Was it a school day?* A drawing may help a child to explain where persons stood. The interviewer should not interpret the drawing.
+
 ## Protection under POCSO
 
 The **Protection of Children from Sexual Offences Act, 2012** applies to every person below **eighteen**. For the statement of the child:
@@ -38,6 +53,8 @@ The **Protection of Children from Sexual Offences Act, 2012** applies to every p
 5. The child is **not detained** in a police station at night.
 6. A **parent** or another person whom the child trusts is present.
 7. The **identity** of the child is not disclosed.
+
+Other provisions follow the same idea. A Magistrate's record of the statement is made in the **words of the child**. The case is tried by a **Special Court**, with the public excluded. The evidence of the child is to be recorded within **30 days** after the court takes up the offence, and the trial completed, as far as possible, within **one year**. In court the lawyers give their questions to the **judge**, who puts them to the child. The child must not be called again and again. A person who knows of an offence and does not report it can also be punished.
 
 ## Protection under the BNSS
 
@@ -52,12 +69,22 @@ They may attend a police station if they are willing. The upper age was sixty-fi
 
 When a woman reports a sexual offence against her, her statement is recorded by a **woman police officer** or any woman officer.
 
+The reason for this rule lies in experience. A police station can frighten a person, and attendance there may bring shame in the neighbourhood. An officer who orders a woman or an old man to come to the station for a statement breaks the law, and the statement may be doubted.
+
 ## Persons in fear or shock
 
 - Give **time**. A victim may need medical help, food or rest first.
 - Do not ask *why did you not resist?* It places blame.
 - An incomplete or disordered account is **common after trauma**. It is not proof of a false complaint.
 - Explain the protection that is available. The **Witness Protection Scheme, 2018** was approved by the Supreme Court, and the BNSS now requires each State to have a scheme.
+
+Shock affects memory in a particular way. A victim may remember one detail with great clearness, such as a ring on a hand, and nothing of the order of events. Gaps are often filled some days later, after sleep. It is therefore usual to take a **short first account** for urgent facts, and a full one after a day or two.
+
+**Older witnesses** may hear or see poorly and may tire quickly. Good light, a clear voice and a break are often all that is needed. Age alone is not a reason to doubt them.
+
+### Victim and witness protection
+
+Under the Scheme of 2018 the police prepare a **threat analysis report**, and a witness is placed in one of three categories according to the danger. Measures include a changed telephone number, an escort to court, a screen or a video link, and in grave cases a new place of residence.
 
 ## Practice questions
 

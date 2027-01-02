@@ -24,6 +24,10 @@ It began with research and development work. Other divisions followed:
 
 The Bureau publishes **Data on Police Organisations** each year. It also runs detective training institutes. **Forensic science** was once under the Bureau, and became a separate directorate in **2002**.
 
+The resolution of 1970 gave the Bureau two aims: to promote a speedy and systematic **study of police problems**, and to bring **science and technology** into the methods of the police. A past paper joins these two facts as assertion and reason, and both are correct. The Bureau is an office of the **Central Government**.
+
+Its work is best shown by examples. It sets standards for equipment such as body protectors and helmets, studies the workload of police stations, and prepares standard procedures and training material. Its **Central Detective Training Institutes** at Kolkata, Hyderabad, Chandigarh, Ghaziabad and Jaipur train investigating officers from every State in subjects such as fingerprints, questioned documents and cyber crime. The annual *Data on Police Organisations* gives the number of police for each lakh of the population, the number of vacancies and the share of women.
+
 ## National Crime Records Bureau
 
 - **Established:** **11 March 1986**, New Delhi
@@ -33,6 +37,8 @@ It was formed by joining existing offices, including the **Directorate of Coordi
 
 > The NCRB is the national repository of information on crime and criminals. It helps investigators to link a crime with the offender.
 
+Before 1986 each State kept its own records. An offender who was known in one State could be unknown in the next. The Task Force proposed one national office with a computer, connected with a **State Crime Records Bureau** in each State and a **District Crime Records Bureau** in each district.
+
 ### Work
 
 - **Publications:** *Crime in India*, *Accidental Deaths and Suicides in India* and *Prison Statistics India*
@@ -40,9 +46,13 @@ It was formed by joining existing offices, including the **Directorate of Coordi
 - **NAFIS**, the national automated fingerprint system
 - training in information technology and fingerprint science
 
+**NAFIS** compares a print from a scene with the records of all States, and returns the likely candidates within a short time. A human expert then makes the decision. The system is described with [fingerprint databases](../../fingerprints/facts-and-nafis/). The series *Crime in India* goes back to **1953**, long before the Bureau existed.
+
 ### Reading crime figures
 
 The NCRB counts crimes that are **registered**. A rise in the figure may show more crime, or it may show that more people came forward and more cases were recorded. The difference matters in any comparison of States.
+
+Two more cautions apply. The **crime rate** is the number of cases for each lakh of the population, so a large State can have many cases and a low rate. And under the **principal offence rule**, a case with several offences is counted once, under the gravest. A murder with robbery appears as a murder only.
 
 ## National Institute of Criminology and Forensic Science
 
@@ -53,6 +63,8 @@ The NCRB counts crimes that are **registered**. A rise in the figure may show mo
 
 It trains police officers, prosecutors, judges and scientists, and teaches criminology and forensic science. Older books describe it as a separate institute under the Ministry of Home Affairs.
 
+The University Grants Commission had studied in the 1960s whether these subjects should be taught at universities, and a central institute was proposed to train serving officers and teachers. It was the first institute of its kind in the country to teach criminology and forensic science under one roof. An investigator who knows nothing of the laboratory sends the wrong samples, and a scientist who knows nothing of the scene cannot judge them.
+
 ## National Police Academy
 
 - **Established:** **15 September 1948** at **Mount Abu**, as the Central Police Training College
@@ -60,6 +72,12 @@ It trains police officers, prosecutors, judges and scientists, and teaches crimi
 - **Named after:** **Sardar Vallabhbhai Patel**, in 1974
 
 The academy trains officers of the **Indian Police Service**, and conducts courses for serving officers. Its complex at Mount Abu was taken over by the **Internal Security Academy** of the CRPF.
+
+Training begins with the common **foundation course** of the civil services. The officers then learn law, investigation, weapons, drill and physical fitness at Hyderabad, and spend some months in a district of their own State. Training academies of the States train Deputy Superintendents and Sub-Inspectors. The **North Eastern Police Academy** is near Shillong.
+
+## Training across borders
+
+Police training is also a part of cooperation between countries. The **United States** Department of Justice set up **ICITAP**, the International Criminal Investigative Training Assistance Program, in **1986**. Its first work was to train police investigators in **Latin America**. It later worked in other parts of the world. The question of its first region has appeared in the examination.
 
 ## The four compared
 
@@ -69,6 +87,8 @@ The academy trains officers of the **Indian Police Service**, and conducts cours
 | **BPR&D** | 1970 | Research and modernisation |
 | **NICFS** | 1972 | Criminology and forensic science |
 | **NCRB** | 1986 | Records and statistics |
+
+The order of the years is a favourite question: **1948, 1970, 1972, 1986**. It can be remembered as a sequence of needs. The new country first needed **leaders**, then **research**, then **teaching**, and at last a common store of **records**.
 
 ## Practice questions
 
