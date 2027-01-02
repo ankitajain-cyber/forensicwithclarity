@@ -183,5 +183,20 @@
     "name": "Asphyxial Deaths",
     "text": "Hanging, strangulation, suffocation and drowning, and how each is told from the others.",
     "art": "breath"
+  },
+  {
+    "name": "Photochemistry",
+    "text": "What light does to a molecule, why some stains glow, and how one photon can start a chain of reactions.",
+    "art": "levels"
+  },
+  {
+    "name": "Organic Chemistry",
+    "text": "The compounds of carbon: how they are built, how they react, and the tests that name an unknown one.",
+    "art": "chain"
+  },
+  {
+    "name": "Inorganic Chemistry",
+    "text": "The periodic table, acids, the metals of the body, and the magnets hidden inside atoms.",
+    "art": "elements"
   }
 ]

@@ -1,0 +1,11 @@
+/** The elements in order, with the covalent radius in pm and the Pauling electronegativity where it is known. */
+const S = 'H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U Np Pu Am Cm Bk Cf Es Fm Md No Lr Rf Db Sg Bh Hs Mt Ds Rg Cn Nh Fl Mc Lv Ts Og'.split(' ');
+const R = [31, 28, 128, 96, 84, 76, 71, 66, 57, 58, 166, 141, 121, 111, 107, 105, 102, 106, 203, 176, 170, 160, 153, 139, 139, 132, 126, 124, 132, 122, 122, 120, 119, 120, 120, 116, 220, 195, 190, 175, 164, 154, 147, 146, 142, 139, 145, 144, 142, 139, 139, 138, 139, 140, 244, 215, 207, 204, 203, 201, 199, 198, 198, 196, 194, 192, 192, 189, 190, 187, 187, 175, 170, 162, 151, 144, 141, 136, 136, 132, 145, 146, 148, 140, 150, 150, 260, 221, 215, 206, 200, 196];
+const E = [2.2, 0, 0.98, 1.57, 2.04, 2.55, 3.04, 3.44, 3.98, 0, 0.93, 1.31, 1.61, 1.9, 2.19, 2.58, 3.16, 0, 0.82, 1, 1.36, 1.54, 1.63, 1.66, 1.55, 1.83, 1.88, 1.91, 1.9, 1.65, 1.81, 2.01, 2.18, 2.55, 2.96, 3, 0.82, 0.95, 1.22, 1.33, 1.6, 2.16, 1.9, 2.2, 2.28, 2.2, 1.93, 1.69, 1.78, 1.96, 2.05, 2.1, 2.66, 2.6, 0.79, 0.89, 1.1, 1.12, 1.13, 1.14, 1.13, 1.17, 1.2, 1.2, 1.2, 1.22, 1.23, 1.24, 1.25, 1.1, 1.27, 1.3, 1.5, 2.36, 1.9, 2.2, 2.2, 2.28, 2.54, 2, 1.62, 2.33, 2.02, 2, 2.2, 0, 0.7, 0.9, 1.1, 1.3, 1.5, 1.38];
+export type Cell = { z: number; s: string; col: number; row: number; block: 's' | 'p' | 'd' | 'f'; r?: number; e?: number };
+export const cells: Cell[] = S.map((s, i) => {
+  const z = i + 1, [row, a] = z <= 2 ? [1, 0] : z <= 10 ? [2, 2] : z <= 18 ? [3, 10] : z <= 36 ? [4, 18] : z <= 54 ? [5, 36] : z <= 86 ? [6, 54] : [7, 86], k = z - a; let col = k, r = row, block: Cell['block'] = 'd';
+  if (row === 1) col = z === 1 ? 1 : 18; else if (row < 4) col = k <= 2 ? k : k + 10; else if (row > 5) { if (k >= 3 && k <= 16) { r = row + 2; col = k + 1; block = 'f'; } else if (k > 16) col = k - 14; }
+  if (block !== 'f') block = col <= 2 || z === 2 ? 's' : col >= 13 ? 'p' : 'd';
+  return { z, s, col, row: r, block, r: R[i], e: E[i] || undefined };
+});

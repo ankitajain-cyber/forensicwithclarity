@@ -17,7 +17,7 @@ const all = list.flatMap((u) => u.topics), has = all.filter((t) => t.notes.lengt
   </header>
   <ol class="units">
     {list.map((u, i) => <li>
-      <button type="button" data-u={u.n} aria-expanded={String(i === 0)} aria-controls={`unit-${u.n}`}><b>{u.n}</b><strong>{u.name}</strong><span>{u.done === u.topics.length ? 'Complete' : u.done ? `${u.done} of ${u.topics.length} topics` : 'To follow'}</span></button>
+      <button type="button" data-u={u.n} aria-expanded={String(i === 0)} aria-controls={`unit-${u.n}`}><b>{u.n}</b><strong>{u.name}</strong><span>{u.done === u.topics.length ? (asks(u.n) ? 'Complete' : 'Notes ready') : u.done ? `${u.done} of ${u.topics.length} topics` : 'To follow'}</span></button>
       <section id={`unit-${u.n}`} hidden={i > 0} aria-label={`Unit ${u.n}`}>
         <h2>{u.name}</h2>
         <p class="had">{u.done === 0 ? 'The notes for this unit will follow. These are the topics to be covered.' : <><span data-read={JSON.stringify(u.ids.map((x) => `notes/${x}`))}>{u.ids.length} notes</span>{u.done < u.topics.length && '. The remaining topics will follow.'}</>}</p>

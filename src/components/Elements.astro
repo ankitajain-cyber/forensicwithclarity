@@ -1,0 +1,14 @@
+---
+/** Inorganic chemistry: the whole periodic table. The notes stand in its empty space, and the cells can show a trend. */
+import { base } from '../lib/notes'; import { cells } from '../lib/table';
+const { notes } = Astro.props;
+---
+<div class="ptable not-content" data-ptable data-show="block">
+  <div class="show" role="group" aria-label="Colour the table by">{[['block', 'Blocks'], ['size', 'Atomic size'], ['neg', 'Electronegativity']].map(([k, t], i) => <button type="button" data-k={k} aria-pressed={i ? 'false' : 'true'}>{t}</button>)}<p role="status"></p></div>
+  <div class="cells"><ol>{notes.map((n: any) => <li><a href={`${base}${n.id}/`} data-note={n.id}><strong>{n.title}</strong></a></li>)}</ol>
+    {cells.map((c) => <i aria-hidden="true" class={`b-${c.block}${c.r ? '' : ' nr'}${c.e ? '' : ' ne'}`} style={`--y:${c.row > 7 ? c.row + 1 : c.row};grid-column:${c.col};--r:${c.r ? Math.round(((c.r - 28) / 232) * 100) : 0}%;--e:${c.e ? Math.round(((c.e - 0.7) / 3.28) * 100) : 0}%`}>{c.s}</i>)}</div>
+</div>
+<script>
+  const T: Record<string, string> = { block: 'Four blocks: s in yellow, p in blue, d in red and f in green.', size: 'The brighter the cell, the larger the atom. The largest stand at the lower left. Dark cells have no value here.', neg: 'The brighter the cell, the more strongly it draws electrons. Fluorine is the highest. Dark cells have no value here.' };
+  document.querySelectorAll<HTMLElement>('[data-ptable]').forEach((b) => { const s = b.querySelector('p')!, set = (k: string) => { b.dataset.show = k; s.textContent = T[k]; b.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.k === k))); }; b.querySelectorAll('button').forEach((x) => x.addEventListener('click', () => set(x.dataset.k!))); set('block'); });
+</script>

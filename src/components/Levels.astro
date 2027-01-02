@@ -1,0 +1,14 @@
+---
+/** Photochemistry: the energy levels of a molecule. Each level is a note, and a photon lifts the electron. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props, AT = ['s0', 's1', 't1'];
+---
+<div class="levels not-content" data-levels>
+  <div class="send"><button type="button" data-l="uv">Send ultraviolet light</button><button type="button" data-l="red">Send red light</button></div>
+  <p role="status">The electron is at rest in the ground state.</p>
+  <ol class="at-s0">{notes.map((n: any, i: number) => <li class={AT[i % 3]}><a href={`${base}${n.id}/`} data-note={n.id}><b>{['S₀', 'S₁', 'T₁'][i % 3]}</b><strong>{n.title}</strong><span>{n.text}</span></a></li>)}<i aria-hidden="true"></i></ol>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-levels]').forEach((b) => { const s = b.querySelector('p')!, o = b.querySelector('ol')!; let t = 0, n = 0; const go = (at: string, say: string, glow = '') => { o.className = `at-${at} ${glow}`; s.textContent = say; };
+    b.querySelectorAll('button').forEach((x) => x.addEventListener('click', () => { clearTimeout(t); if (x.dataset.l === 'red') { go('s0', 'The photon carries too little energy. Nothing is absorbed, so nothing changes.', 'miss'); return; } const tri = n++ % 2; go('s1', 'Absorbed. The electron is in S₁.'); t = window.setTimeout(() => { if (!tri) { go('s0', 'Fluorescence: it fell from S₁ within nanoseconds and gave out light.', 'flu'); return; } go('t1', 'Intersystem crossing: its spin has turned, and it waits in T₁.'); t = window.setTimeout(() => go('s0', 'Phosphorescence: a slow fall from T₁, with light after the lamp is off.', 'pho'), 2200); }, 1300); })); });
+</script>

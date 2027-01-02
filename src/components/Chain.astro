@@ -1,0 +1,18 @@
+---
+/** Organic chemistry: a carbon chain in the zigzag of a skeletal formula. Each corner is a carbon atom and a note. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props, n = notes.length, P = (i: number) => (i % 2 ? 20 : 80);
+---
+<div class="chain14 not-content" data-chain style={`--n:${n}`}>
+  <label><span>Carbon atoms in the chain <output>{n}</output></span><input type="range" min="1" max={n} step="1" value={n} /></label>
+  <p role="status"></p>
+  <div class="zig">
+    <svg class="wide" viewBox={`0 0 ${n * 100} 100`} preserveAspectRatio="none" aria-hidden="true">{notes.slice(1).map((_: any, i: number) => <path data-b={i + 2} d={`M${50 + i * 100} ${P(i)}L${150 + i * 100} ${P(i + 1)}`} />)}</svg>
+    <svg class="tall" viewBox={`0 0 100 ${n * 100}`} preserveAspectRatio="none" aria-hidden="true">{notes.slice(1).map((_: any, i: number) => <path data-b={i + 2} d={`M${P(i)} ${50 + i * 100}L${P(i + 1)} ${150 + i * 100}`} />)}</svg>
+    <ol>{notes.map((x: any, i: number) => <li class={i % 2 ? 'up' : 'dn'} data-b={i + 1}><a href={`${base}${x.id}/`} data-note={x.id}><b>{i + 1}</b><strong>{x.title}</strong></a></li>)}</ol>
+  </div>
+</div>
+<script>
+  const A: [string, string, string][] = [['Methane', 'CH₄', '−161'], ['Ethane', 'C₂H₆', '−89'], ['Propane', 'C₃H₈', '−42'], ['Butane', 'C₄H₁₀', '−0.5'], ['Pentane', 'C₅H₁₂', '36'], ['Hexane', 'C₆H₁₄', '69'], ['Heptane', 'C₇H₁₆', '98']];
+  document.querySelectorAll<HTMLElement>('[data-chain]').forEach((b) => { const i = b.querySelector('input')!, o = b.querySelector('output')!, s = b.querySelector('p')!, draw = () => { const v = +i.value, a = A[v - 1]; o.textContent = String(v); i.setAttribute('aria-valuetext', `${v}, ${a[0]}`); s.textContent = `${a[0]}, ${a[1]}. It boils at ${a[2]} °C, so at 25 °C it is a ${v < 5 ? 'gas' : 'liquid'}.`; b.querySelectorAll<HTMLElement>('[data-b]').forEach((e) => e.classList.toggle('off', +e.dataset.b! > v)); }; i.addEventListener('input', draw); draw(); });
+</script>

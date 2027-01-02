@@ -666,41 +666,67 @@
   "topics": [
    {
     "name": "Photochemistry and its laws",
-    "notes": []
+    "notes": [
+     "photochemistry/light-and-chemical-change"
+    ]
    },
    {
     "name": "Jablonski diagram, fluorescence and phosphorescence",
-    "notes": []
+    "notes": [
+     "photochemistry/the-jablonski-diagram",
+     "photochemistry/quantum-yield-and-energy-transfer"
+    ]
    },
    {
     "name": "Structure and bonding",
-    "notes": []
+    "notes": [
+     "organic-chemistry/bonds-and-hybridisation",
+     "organic-chemistry/isomers",
+     "inorganic-chemistry/shapes-of-molecules"
+    ]
    },
    {
     "name": "Classes of organic compounds",
-    "notes": []
+    "notes": [
+     "organic-chemistry/how-reactions-happen",
+     "organic-chemistry/hydrocarbons",
+     "organic-chemistry/alcohols-phenols-and-ethers",
+     "organic-chemistry/aldehydes-and-ketones",
+     "organic-chemistry/carboxylic-acids"
+    ]
    },
    {
     "name": "Trends in the periodic table",
-    "notes": []
+    "notes": [
+     "inorganic-chemistry/the-periodic-table",
+     "inorganic-chemistry/periodic-trends"
+    ]
    },
    {
     "name": "Acids and bases",
-    "notes": []
+    "notes": [
+     "inorganic-chemistry/acids-and-bases"
+    ]
    },
    {
     "name": "Essential and trace elements",
-    "notes": []
+    "notes": [
+     "inorganic-chemistry/elements-in-the-body"
+    ]
    },
    {
     "name": "Metalloporphyrins and haemoglobin",
     "notes": [
+     "inorganic-chemistry/metalloporphyrins",
      "forensic-biology/haemoglobin"
     ]
    },
    {
     "name": "Magnetic behaviour and L-S coupling",
-    "notes": []
+    "notes": [
+     "inorganic-chemistry/magnetism",
+     "inorganic-chemistry/term-symbols"
+    ]
    }
   ]
  },
