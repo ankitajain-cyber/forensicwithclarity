@@ -1,0 +1,16 @@
+---
+/** Optics: Young's fringes across the page. The reader changes the colour of the light and the gap between the slits. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props;
+---
+<div class="fringes not-content" data-fringes>
+  <div class="set"><label><span>Wavelength <output></output></span><input type="range" min="420" max="680" step="10" value="530" /></label><label><span>Gap between slits <output></output></span><input type="range" min="0.2" max="1" step="0.1" value="0.4" /></label><p role="status"></p></div>
+  <div class="strip" aria-hidden="true"></div>
+  <ol>{notes.map((x: any) => <li><a href={`${base}${x.id}/`} data-note={x.id}><strong>{x.title}</strong><span>{x.text}</span></a></li>)}</ol>
+</div>
+<script>
+  import { rgb } from '../lib/colour';
+  document.querySelectorAll<HTMLElement>('[data-fringes]').forEach((c) => { const [a, b] = c.querySelectorAll('input'), [x, y] = c.querySelectorAll('output'), s = c.querySelector('p')!, d = c.querySelector<HTMLElement>('.strip')!;
+    const draw = () => { const w = +a.value, g = +b.value, f = w / g / 1000, px = f * 52; x.textContent = `${w} nm`; y.textContent = `${g.toFixed(1)} mm`; s.textContent = `On a screen 1 m away the fringes are ${f.toFixed(2)} mm apart.`; d.style.backgroundImage = `linear-gradient(90deg, ${[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => rgb(w, [0, 0.15, 0.5, 0.85, 1, 0.85, 0.5, 0.15, 0][i])).join(',')})`; d.style.backgroundSize = `${px}px 100%`; };
+    [a, b].forEach((i) => i.addEventListener('input', draw)); draw(); });
+</script>

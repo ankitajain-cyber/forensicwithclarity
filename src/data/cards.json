@@ -5521,5 +5521,362 @@
         "a": "Gray."
       }
     ]
+  },
+  {
+    "note": "motion-and-matter/mass-weight-and-density",
+    "cards": [
+      {
+        "q": "What is weight?",
+        "a": "The force of gravity on a mass, W = m g. Its unit is the newton."
+      },
+      {
+        "q": "What is relative density?",
+        "a": "The density of a substance divided by that of water. It has no unit."
+      },
+      {
+        "q": "What does a scale show in a lift that accelerates upwards?",
+        "a": "More than the true weight: m (g + a)."
+      },
+      {
+        "q": "State Archimedes’ principle.",
+        "a": "A body in a fluid is pushed up by a force equal to the weight of the fluid displaced."
+      }
+    ]
+  },
+  {
+    "note": "motion-and-matter/temperature-and-heat",
+    "cards": [
+      {
+        "q": "What is the difference between heat and temperature?",
+        "a": "Heat is energy in transfer. Temperature is the degree of hotness."
+      },
+      {
+        "q": "What is absolute zero?",
+        "a": "0 K, or −273.15°C."
+      },
+      {
+        "q": "Name the three ways in which heat travels.",
+        "a": "Conduction, convection and radiation."
+      },
+      {
+        "q": "What is latent heat?",
+        "a": "Heat taken in or given out while the state changes at a constant temperature."
+      }
+    ]
+  },
+  {
+    "note": "motion-and-matter/motion-in-a-straight-line",
+    "cards": [
+      {
+        "q": "Name the three equations of motion.",
+        "a": "v = u + at, s = ut + ½at² and v² = u² + 2as."
+      },
+      {
+        "q": "How is km/h changed into m/s?",
+        "a": "Multiply by 5/18."
+      },
+      {
+        "q": "What does the area under a speed graph give?",
+        "a": "The distance."
+      },
+      {
+        "q": "What is the acceleration of a stone released from a rising lift?",
+        "a": "g, downwards."
+      }
+    ]
+  },
+  {
+    "note": "motion-and-matter/laws-of-motion",
+    "cards": [
+      {
+        "q": "State Newton’s second law.",
+        "a": "The rate of change of momentum is proportional to the force and in its direction."
+      },
+      {
+        "q": "Why does an air bag help?",
+        "a": "It lengthens the time, so the force is smaller."
+      },
+      {
+        "q": "How is recoil found?",
+        "a": "Mass of the bullet × its speed ÷ mass of the rifle."
+      },
+      {
+        "q": "What is the angle of repose?",
+        "a": "The slope at which sliding begins. Its tangent equals μ."
+      }
+    ]
+  },
+  {
+    "note": "motion-and-matter/work-energy-and-collisions",
+    "cards": [
+      {
+        "q": "What happens to the energy if the speed doubles?",
+        "a": "It becomes four times as great."
+      },
+      {
+        "q": "What is conserved in every collision?",
+        "a": "Momentum."
+      },
+      {
+        "q": "What is the coefficient of restitution?",
+        "a": "Speed of separation ÷ speed of approach."
+      },
+      {
+        "q": "Who described the ballistic pendulum?",
+        "a": "Benjamin Robins, in 1742."
+      }
+    ]
+  },
+  {
+    "note": "motion-and-matter/circular-motion-and-projectiles",
+    "cards": [
+      {
+        "q": "What is the centripetal acceleration?",
+        "a": "v² ÷ r, towards the centre."
+      },
+      {
+        "q": "What is the optimum speed on a banked road?",
+        "a": "√(r g tan θ)."
+      },
+      {
+        "q": "State Kepler’s third law.",
+        "a": "T² is proportional to r³."
+      },
+      {
+        "q": "At what angle is the range greatest?",
+        "a": "45°, if the air is neglected."
+      }
+    ]
+  },
+  {
+    "note": "optics/refraction-and-refractive-index",
+    "cards": [
+      {
+        "q": "What is the refractive index?",
+        "a": "The speed of light in vacuum divided by its speed in the medium."
+      },
+      {
+        "q": "What stays the same in refraction?",
+        "a": "The frequency."
+      },
+      {
+        "q": "What is the critical angle of glass?",
+        "a": "About 42°."
+      },
+      {
+        "q": "Which colour is bent most by a prism?",
+        "a": "Violet."
+      }
+    ]
+  },
+  {
+    "note": "optics/interference",
+    "cards": [
+      {
+        "q": "What are coherent sources?",
+        "a": "Sources with a constant difference of phase."
+      },
+      {
+        "q": "What is the fringe width?",
+        "a": "λ D ÷ d."
+      },
+      {
+        "q": "How far does the mirror of a Michelson interferometer move for one fringe?",
+        "a": "Half a wavelength."
+      },
+      {
+        "q": "Which laboratory instrument contains a Michelson interferometer?",
+        "a": "The FTIR spectrometer."
+      }
+    ]
+  },
+  {
+    "note": "optics/diffraction",
+    "cards": [
+      {
+        "q": "When is diffraction marked?",
+        "a": "When the opening is comparable with the wavelength."
+      },
+      {
+        "q": "State Bragg’s law.",
+        "a": "n λ = 2 d sin θ."
+      },
+      {
+        "q": "Which colour does a grating turn most?",
+        "a": "Red."
+      },
+      {
+        "q": "What does XRD identify?",
+        "a": "Crystalline compounds."
+      }
+    ]
+  },
+  {
+    "note": "optics/polarisation",
+    "cards": [
+      {
+        "q": "What does polarisation prove?",
+        "a": "That light waves are transverse."
+      },
+      {
+        "q": "State Malus’ law.",
+        "a": "I = I₀ cos² θ."
+      },
+      {
+        "q": "State Brewster’s law.",
+        "a": "tan i = n."
+      },
+      {
+        "q": "What is an isotropic substance?",
+        "a": "One with a single refractive index, such as glass."
+      }
+    ]
+  },
+  {
+    "note": "optics/light-and-the-photoelectric-effect",
+    "cards": [
+      {
+        "q": "What is the work function?",
+        "a": "The least energy that frees an electron from a metal."
+      },
+      {
+        "q": "What does a brighter lamp change?",
+        "a": "The number of electrons, not their energy."
+      },
+      {
+        "q": "Give the short formula for photon energy.",
+        "a": "1,240 ÷ wavelength in nm gives eV."
+      },
+      {
+        "q": "What is the de Broglie wavelength?",
+        "a": "h ÷ mv."
+      }
+    ]
+  },
+  {
+    "note": "microscopy/how-a-microscope-forms-an-image",
+    "cards": [
+      {
+        "q": "What is the least distance of distinct vision?",
+        "a": "25 cm."
+      },
+      {
+        "q": "How is the total magnification found?",
+        "a": "Objective × eyepiece."
+      },
+      {
+        "q": "What is a photomicrograph?",
+        "a": "A photograph taken through a microscope."
+      },
+      {
+        "q": "What calibrates the eyepiece scale?",
+        "a": "A stage micrometer."
+      }
+    ]
+  },
+  {
+    "note": "microscopy/numerical-aperture-and-resolving-power",
+    "cards": [
+      {
+        "q": "What is numerical aperture?",
+        "a": "n sin θ, where θ is half the angle of the cone."
+      },
+      {
+        "q": "Give Rayleigh’s limit.",
+        "a": "0.61 λ ÷ NA."
+      },
+      {
+        "q": "Why is oil used?",
+        "a": "To raise the index between the cover glass and the lens."
+      },
+      {
+        "q": "What is empty magnification?",
+        "a": "Enlargement without further detail."
+      }
+    ]
+  },
+  {
+    "note": "microscopy/stereoscopic-and-comparison-microscopes",
+    "cards": [
+      {
+        "q": "Which microscope gives an image in depth?",
+        "a": "The stereoscopic microscope."
+      },
+      {
+        "q": "What joins the two parts of a comparison microscope?",
+        "a": "The optical bridge."
+      },
+      {
+        "q": "Who adapted it to bullets?",
+        "a": "Philip Gravelle, in 1925."
+      },
+      {
+        "q": "Who made an early binocular microscope?",
+        "a": "Chérubin d’Orléans, in the 1670s."
+      }
+    ]
+  },
+  {
+    "note": "microscopy/polarising-microscope",
+    "cards": [
+      {
+        "q": "What are crossed polars?",
+        "a": "A polariser and an analyser set at 90°."
+      },
+      {
+        "q": "What is extinction?",
+        "a": "The dark position of a crystal between crossed polars."
+      },
+      {
+        "q": "How is birefringence found?",
+        "a": "Retardation ÷ thickness."
+      },
+      {
+        "q": "Which fibre has a very high birefringence?",
+        "a": "Polyester."
+      }
+    ]
+  },
+  {
+    "note": "microscopy/contrast-and-fluorescence",
+    "cards": [
+      {
+        "q": "Who invented phase contrast?",
+        "a": "Frits Zernike."
+      },
+      {
+        "q": "What does a dichroic mirror do?",
+        "a": "It reflects short waves and passes long ones."
+      },
+      {
+        "q": "What does quinacrine show?",
+        "a": "The Y chromosome."
+      },
+      {
+        "q": "What is photobleaching?",
+        "a": "The fading of a dye under strong light."
+      }
+    ]
+  },
+  {
+    "note": "microscopy/electron-microscopes",
+    "cards": [
+      {
+        "q": "What are the lenses of an electron microscope?",
+        "a": "Magnetic coils."
+      },
+      {
+        "q": "Which one shows the inside of a cell?",
+        "a": "The TEM."
+      },
+      {
+        "q": "What does EDX show?",
+        "a": "The elements, from their X-rays."
+      },
+      {
+        "q": "What is characteristic of gunshot residue?",
+        "a": "Lead, barium and antimony in one particle."
+      }
+    ]
   }
 ]

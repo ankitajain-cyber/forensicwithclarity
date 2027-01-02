@@ -6998,5 +6998,705 @@
   ],
   "answer": 1,
   "why": "Dry bone breaks in this way, and the surface has not been stained by the soil."
+ },
+ {
+  "unit": 13,
+  "topic": "Density",
+  "note": "motion-and-matter/mass-weight-and-density",
+  "q": "A coin weighs 8.5 g in air and 7.5 g in water. Its relative density is",
+  "options": [
+   "8.5",
+   "1.0",
+   "7.5",
+   "16.0"
+  ],
+  "answer": 1,
+  "why": "The loss of weight is 1.0 g, and 8.5 ÷ 1.0 = 8.5."
+ },
+ {
+  "unit": 13,
+  "topic": "Density",
+  "note": "motion-and-matter/mass-weight-and-density",
+  "q": "Water has its greatest density at",
+  "options": [
+   "4°C",
+   "−4°C",
+   "0°C",
+   "100°C"
+  ],
+  "answer": 1,
+  "why": "Below 4°C it expands again, so ice floats."
+ },
+ {
+  "unit": 13,
+  "topic": "Density",
+  "note": "motion-and-matter/mass-weight-and-density",
+  "q": "Arrange by density, from the lowest: (A) lead, (B) window glass, (C) gold, (D) iron",
+  "options": [
+   "B, D, A, C",
+   "B, D, C, A",
+   "D, B, A, C",
+   "B, A, D, C"
+  ],
+  "answer": 1,
+  "why": "About 2.5, 7.9, 11.3 and 19.3 g/cm³."
+ },
+ {
+  "unit": 13,
+  "topic": "Density",
+  "note": "motion-and-matter/mass-weight-and-density",
+  "q": "Which property does not depend on the size of a glass fragment?",
+  "options": [
+   "Density",
+   "Mass",
+   "Weight",
+   "Volume"
+  ],
+  "answer": 1,
+  "why": "Density is an intensive property. The others depend on the amount."
+ },
+ {
+  "unit": 13,
+  "topic": "Refractive index",
+  "note": "optics/refraction-and-refractive-index",
+  "q": "Light of 600 nm in air enters a liquid of index 1.5. Its wavelength in the liquid is",
+  "options": [
+   "600 nm",
+   "400 nm",
+   "450 nm",
+   "900 nm"
+  ],
+  "answer": 2,
+  "why": "600 ÷ 1.5 = 400 nm. The frequency does not change."
+ },
+ {
+  "unit": 13,
+  "topic": "Refractive index",
+  "note": "optics/refraction-and-refractive-index",
+  "q": "A knife seems to lie 1.2 m deep in a tank of water of index 4/3. Its real depth is",
+  "options": [
+   "0.9 m",
+   "1.2 m",
+   "2.4 m",
+   "1.6 m"
+  ],
+  "answer": 4,
+  "why": "Real depth = apparent depth × n = 1.2 × 4/3."
+ },
+ {
+  "unit": 13,
+  "topic": "Refractive index",
+  "note": "optics/refraction-and-refractive-index",
+  "q": "The refractive index of a glass is √2. Its critical angle in air is",
+  "options": [
+   "45°",
+   "90°",
+   "30°",
+   "60°"
+  ],
+  "answer": 1,
+  "why": "sin C = 1 ÷ √2, so C = 45°."
+ },
+ {
+  "unit": 13,
+  "topic": "Refractive index",
+  "note": "optics/refraction-and-refractive-index",
+  "q": "A transparent fragment placed in a liquid cannot be seen. This shows that",
+  "options": [
+   "Both have the same refractive index",
+   "Both have the same density",
+   "The fragment has dissolved",
+   "The liquid is opaque"
+  ],
+  "answer": 1,
+  "why": "No light is bent at an edge where the index does not change."
+ },
+ {
+  "unit": 13,
+  "topic": "Refractive index",
+  "note": "optics/refraction-and-refractive-index",
+  "q": "In the term n with 20 and D written beside it, D stands for",
+  "options": [
+   "The yellow line of sodium",
+   "The diameter of the lens",
+   "The density",
+   "Distilled water"
+  ],
+  "answer": 1,
+  "why": "The D line lies at 589.3 nm, and 20 is the temperature in °C."
+ },
+ {
+  "unit": 13,
+  "topic": "Refractive index",
+  "note": "optics/refraction-and-refractive-index",
+  "q": "Match: (A) Ice, (B) Window glass, (C) Diamond, (D) Ethanol; (I) 2.42, (II) 1.31, (III) 1.36, (IV) 1.52",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-II, B-IV, C-I, D-III",
+   "A-III, B-IV, C-I, D-II",
+   "A-IV, B-II, C-I, D-III"
+  ],
+  "answer": 2,
+  "why": "Ice has an index slightly below that of water, and diamond the highest."
+ },
+ {
+  "unit": 13,
+  "topic": "Temperature, weight and mass, diffraction, polarisation",
+  "note": "motion-and-matter/temperature-and-heat",
+  "q": "The Celsius and Fahrenheit scales show the same number at",
+  "options": [
+   "−273°",
+   "−40°",
+   "32°",
+   "0°"
+  ],
+  "answer": 2,
+  "why": "F = 1.8 C + 32 gives −40 when F equals C."
+ },
+ {
+  "unit": 13,
+  "topic": "Temperature, weight and mass, diffraction, polarisation",
+  "note": "motion-and-matter/temperature-and-heat",
+  "q": "One kilogram of ice at 0°C turns to water at 0°C. The heat taken in is called",
+  "options": [
+   "Latent heat of vaporisation",
+   "Radiant heat",
+   "Latent heat of fusion",
+   "Specific heat"
+  ],
+  "answer": 3,
+  "why": "The temperature stays constant while the ice melts."
+ },
+ {
+  "unit": 13,
+  "topic": "Temperature, weight and mass, diffraction, polarisation",
+  "note": "motion-and-matter/temperature-and-heat",
+  "q": "The heat needed to raise the temperature of 1 kg of a substance by 1 K is its",
+  "options": [
+   "Latent heat",
+   "Heat of combustion",
+   "Specific heat capacity",
+   "Thermal conductivity"
+  ],
+  "answer": 3,
+  "why": "Its unit is J/kg K, and water has an unusually high value."
+ },
+ {
+  "unit": 13,
+  "topic": "Temperature, weight and mass, diffraction, polarisation",
+  "note": "motion-and-matter/temperature-and-heat",
+  "q": "Assertion (A): A body wrapped in woollen clothes cools slowly. Reason (R): Air held in the wool is a poor conductor of heat.",
+  "options": [
+   "A is false and R is true",
+   "Both are true, and R explains A",
+   "Both are true, but R does not explain A",
+   "A is true and R is false"
+  ],
+  "answer": 2,
+  "why": "The trapped air slows both conduction and convection."
+ },
+ {
+  "unit": 13,
+  "topic": "Temperature, weight and mass, diffraction, polarisation",
+  "note": "motion-and-matter/temperature-and-heat",
+  "q": "The absolute temperature of a black body is doubled. The energy it radiates each second becomes",
+  "options": [
+   "2 times",
+   "4 times",
+   "16 times",
+   "8 times"
+  ],
+  "answer": 3,
+  "why": "Stefan’s law contains the fourth power of the absolute temperature."
+ },
+ {
+  "unit": 13,
+  "topic": "Temperature, weight and mass, diffraction, polarisation",
+  "note": "motion-and-matter/mass-weight-and-density",
+  "q": "A person has a mass of 60 kg on the Earth. On the Moon the mass is",
+  "options": [
+   "360 kg",
+   "60 kg",
+   "Zero",
+   "10 kg"
+  ],
+  "answer": 2,
+  "why": "Only the weight becomes about one sixth."
+ },
+ {
+  "unit": 13,
+  "topic": "Temperature, weight and mass, diffraction, polarisation",
+  "note": "motion-and-matter/mass-weight-and-density",
+  "q": "A lift goes down with an acceleration of 2 m/s². With g = 10 m/s², the apparent weight of a 50 kg person is",
+  "options": [
+   "100 N",
+   "600 N",
+   "500 N",
+   "400 N"
+  ],
+  "answer": 4,
+  "why": "m (g − a) = 50 × 8 = 400 N."
+ },
+ {
+  "unit": 13,
+  "topic": "Temperature, weight and mass, diffraction, polarisation",
+  "note": "optics/diffraction",
+  "q": "X-rays are used to study crystals because",
+  "options": [
+   "They travel faster than light",
+   "They carry a charge",
+   "They are reflected like light from a mirror",
+   "Their wavelength is close to the distance between atoms"
+  ],
+  "answer": 4,
+  "why": "Diffraction is marked only when the opening is comparable with the wavelength."
+ },
+ {
+  "unit": 13,
+  "topic": "Temperature, weight and mass, diffraction, polarisation",
+  "note": "optics/diffraction",
+  "q": "In Bragg’s law, n λ = 2 d sin θ, the angle θ is measured between the ray and the",
+  "options": [
+   "Normal to the layer",
+   "Axis of the detector",
+   "Edge of the crystal",
+   "Layer of atoms"
+  ],
+  "answer": 4,
+  "why": "This differs from the laws of reflection and refraction, where the normal is used."
+ },
+ {
+  "unit": 13,
+  "topic": "Temperature, weight and mass, diffraction, polarisation",
+  "note": "optics/polarisation",
+  "q": "Light reflected from glass of index 1.5 is completely polarised when the angle of incidence is about",
+  "options": [
+   "90°",
+   "30°",
+   "42°",
+   "56°"
+  ],
+  "answer": 4,
+  "why": "Brewster’s law: tan i = 1.5."
+ },
+ {
+  "unit": 13,
+  "topic": "Temperature, weight and mass, diffraction, polarisation",
+  "note": "optics/polarisation",
+  "q": "Arrange in order of time: (A) Nicol prism, (B) Malus and reflection, (C) Bartholin and calcite, (D) Land and the sheet polariser",
+  "options": [
+   "B, C, A, D",
+   "C, B, A, D",
+   "C, A, B, D",
+   "B, A, C, D"
+  ],
+  "answer": 2,
+  "why": "The years are 1669, 1808, 1828 and 1929."
+ },
+ {
+  "unit": 13,
+  "topic": "Temperature, weight and mass, diffraction, polarisation",
+  "note": "optics/polarisation",
+  "q": "Unpolarised light passes through two polarisers whose axes are parallel. The part of the original light that comes out of ideal filters is",
+  "options": [
+   "None",
+   "All",
+   "One quarter",
+   "One half"
+  ],
+  "answer": 4,
+  "why": "The first removes half, and the second lets all of the rest pass."
+ },
+ {
+  "unit": 13,
+  "topic": "Laws of motion",
+  "note": "motion-and-matter/motion-in-a-straight-line",
+  "q": "A driver brakes at 30 m/s with a steady retardation of 5 m/s². The braking distance is",
+  "options": [
+   "90 m",
+   "60 m",
+   "150 m",
+   "180 m"
+  ],
+  "answer": 1,
+  "why": "v² = u² + 2as gives 900 ÷ 10 = 90 m."
+ },
+ {
+  "unit": 13,
+  "topic": "Laws of motion",
+  "note": "motion-and-matter/motion-in-a-straight-line",
+  "q": "A wall clock falls from a balcony and takes 2 s to reach the ground. With g = 10 m/s², the height is",
+  "options": [
+   "40 m",
+   "10 m",
+   "20 m",
+   "5 m"
+  ],
+  "answer": 3,
+  "why": "h = ½ × 10 × 4 = 20 m."
+ },
+ {
+  "unit": 13,
+  "topic": "Laws of motion",
+  "note": "motion-and-matter/motion-in-a-straight-line",
+  "q": "A camera takes 20 frames a second. A scooter covers 9 m in 15 frames. Its speed is",
+  "options": [
+   "15 m/s",
+   "9 m/s",
+   "12 m/s",
+   "6 m/s"
+  ],
+  "answer": 3,
+  "why": "The time is 15 ÷ 20 = 0.75 s, and 9 ÷ 0.75 = 12 m/s."
+ },
+ {
+  "unit": 13,
+  "topic": "Laws of motion",
+  "note": "motion-and-matter/motion-in-a-straight-line",
+  "q": "The distances covered by a body falling from rest in the 1st, 2nd and 3rd second are in the ratio",
+  "options": [
+   "1 : 2 : 3",
+   "1 : 3 : 5",
+   "1 : 4 : 9",
+   "1 : 1 : 1"
+  ],
+  "answer": 2,
+  "why": "The distance in the nth second varies as 2n − 1. The totals are as 1 : 4 : 9."
+ },
+ {
+  "unit": 13,
+  "topic": "Laws of motion",
+  "note": "motion-and-matter/laws-of-motion",
+  "q": "Blocks of 2 kg and 3 kg, joined by a string, lie on a smooth table. A force of 20 N pulls the 3 kg block. The tension is",
+  "options": [
+   "12 N",
+   "10 N",
+   "20 N",
+   "8 N"
+  ],
+  "answer": 4,
+  "why": "a = 20 ÷ 5 = 4 m/s², and the string pulls 2 kg: 8 N."
+ },
+ {
+  "unit": 13,
+  "topic": "Laws of motion",
+  "note": "motion-and-matter/laws-of-motion",
+  "q": "Assertion (A): When a lorry strikes a car, the car suffers the greater change of speed. Reason (R): The force on the car is greater than the force on the lorry.",
+  "options": [
+   "A is true and R is false",
+   "Both are true, but R does not explain A",
+   "Both are true, and R explains A",
+   "A is false and R is true"
+  ],
+  "answer": 1,
+  "why": "The forces are equal. The smaller mass has the larger acceleration."
+ },
+ {
+  "unit": 13,
+  "topic": "Laws of motion",
+  "note": "motion-and-matter/laws-of-motion",
+  "q": "The area under a graph of force against time gives the",
+  "options": [
+   "Work",
+   "Acceleration",
+   "Power",
+   "Impulse"
+  ],
+  "answer": 4,
+  "why": "Impulse equals the change of momentum."
+ },
+ {
+  "unit": 13,
+  "topic": "Laws of motion",
+  "note": "motion-and-matter/laws-of-motion",
+  "q": "A box just begins to slide when the board is raised to 30°. The coefficient of static friction is about",
+  "options": [
+   "1.73",
+   "0.58",
+   "0.87",
+   "0.50"
+  ],
+  "answer": 2,
+  "why": "At the angle of repose, μ = tan θ = tan 30°."
+ },
+ {
+  "unit": 13,
+  "topic": "Laws of motion",
+  "note": "motion-and-matter/work-energy-and-collisions",
+  "q": "A bullet of 20 g at 400 m/s stays in a hanging block of 3.98 kg. The speed of the block just after the impact is",
+  "options": [
+   "20 m/s",
+   "0.5 m/s",
+   "2 m/s",
+   "4 m/s"
+  ],
+  "answer": 3,
+  "why": "0.020 × 400 ÷ 4.00 = 2 m/s, by conservation of momentum."
+ },
+ {
+  "unit": 13,
+  "topic": "Laws of motion",
+  "note": "motion-and-matter/work-energy-and-collisions",
+  "q": "In an elastic collision between two bodies, what is conserved?",
+  "options": [
+   "Kinetic energy only",
+   "Momentum only",
+   "Both momentum and kinetic energy",
+   "Neither of them"
+  ],
+  "answer": 3,
+  "why": "In an inelastic collision only the momentum is conserved."
+ },
+ {
+  "unit": 13,
+  "topic": "Laws of motion",
+  "note": "motion-and-matter/circular-motion-and-projectiles",
+  "q": "A fan is switched on and reaches 300 turns a minute in 10 s. Its angular acceleration is",
+  "options": [
+   "30 rad/s²",
+   "2π rad/s²",
+   "10π rad/s²",
+   "π rad/s²"
+  ],
+  "answer": 4,
+  "why": "300 rpm is 10π rad/s, and 10π ÷ 10 = π."
+ },
+ {
+  "unit": 13,
+  "topic": "Laws of motion",
+  "note": "motion-and-matter/circular-motion-and-projectiles",
+  "q": "Match: (A) Law of periods, (B) Law of areas, (C) Centripetal force, (D) Recoil; (I) conservation of momentum, (II) T² ∝ r³, (III) m v² ÷ r, (IV) conservation of angular momentum",
+  "options": [
+   "A-III, B-IV, C-II, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "answer": 2,
+  "why": "The law of periods is Kepler’s third law."
+ },
+ {
+  "unit": 13,
+  "topic": "Basic optics and interference",
+  "note": "optics/interference",
+  "q": "Which statement about the Michelson interferometer is correct?",
+  "options": [
+   "It measures small lengths by interference",
+   "It needs two separate lamps",
+   "It measures small lengths by diffraction",
+   "It counts photons"
+  ],
+  "answer": 1,
+  "why": "One beam is divided in two by a half-silvered plate."
+ },
+ {
+  "unit": 13,
+  "topic": "Basic optics and interference",
+  "note": "optics/interference",
+  "q": "Two waves of equal amplitude meet in step. Compared with one wave alone, the intensity is",
+  "options": [
+   "Twice",
+   "Four times",
+   "Zero",
+   "The same"
+  ],
+  "answer": 2,
+  "why": "The amplitude doubles, and the intensity varies as its square."
+ },
+ {
+  "unit": 13,
+  "topic": "Basic optics and interference",
+  "note": "optics/interference",
+  "q": "In a double slit experiment blue light is replaced by red. The fringes become",
+  "options": [
+   "Invisible",
+   "Narrower",
+   "Wider",
+   "Coloured in all shades"
+  ],
+  "answer": 3,
+  "why": "The fringe width is proportional to the wavelength."
+ },
+ {
+  "unit": 13,
+  "topic": "Basic optics and interference",
+  "note": "optics/interference",
+  "q": "The colours of a soap bubble are due to",
+  "options": [
+   "Interference in a thin film",
+   "Scattering by dust",
+   "Dispersion by a prism",
+   "Polarisation by reflection"
+  ],
+  "answer": 1,
+  "why": "Light from the outer and the inner surface of the film combines."
+ },
+ {
+  "unit": 13,
+  "topic": "Basic optics and interference",
+  "note": "optics/light-and-the-photoelectric-effect",
+  "q": "The greatest kinetic energy of photoelectrons depends on the",
+  "options": [
+   "Frequency of the light",
+   "Area of the plate",
+   "Time of exposure",
+   "Intensity of the light"
+  ],
+  "answer": 1,
+  "why": "The intensity decides only how many electrons leave."
+ },
+ {
+  "unit": 13,
+  "topic": "Basic optics and interference",
+  "note": "optics/light-and-the-photoelectric-effect",
+  "q": "Light of 310 nm falls on a metal with a work function of 2.5 eV. The fastest electrons carry",
+  "options": [
+   "2.5 eV",
+   "1.5 eV",
+   "6.5 eV",
+   "4.0 eV"
+  ],
+  "answer": 2,
+  "why": "The photon has 1,240 ÷ 310 = 4.0 eV, and 2.5 eV is spent on the escape."
+ },
+ {
+  "unit": 13,
+  "topic": "Microscopy: numerical aperture and resolving power",
+  "note": "microscopy/numerical-aperture-and-resolving-power",
+  "q": "With light of 560 nm and a numerical aperture of 1.4, Abbe’s limit of resolution is",
+  "options": [
+   "400 nm",
+   "100 nm",
+   "200 nm",
+   "784 nm"
+  ],
+  "answer": 3,
+  "why": "d = λ ÷ 2 NA = 560 ÷ 2.8."
+ },
+ {
+  "unit": 13,
+  "topic": "Microscopy: numerical aperture and resolving power",
+  "note": "microscopy/numerical-aperture-and-resolving-power",
+  "q": "A dry objective cannot have a numerical aperture above 1 because",
+  "options": [
+   "The eye cannot resolve more",
+   "The index of air is 1 and sin θ cannot exceed 1",
+   "Glass absorbs the light",
+   "The condenser is too small"
+  ],
+  "answer": 2,
+  "why": "NA = n sin θ. Oil raises n to about 1.515."
+ },
+ {
+  "unit": 13,
+  "topic": "Microscopy: numerical aperture and resolving power",
+  "note": "microscopy/numerical-aperture-and-resolving-power",
+  "q": "Assertion (A): An eyepiece of very high power does not show finer detail. Reason (R): The resolution is set by the objective and the wavelength.",
+  "options": [
+   "Both are true, but R does not explain A",
+   "A is false and R is true",
+   "Both are true, and R explains A",
+   "A is true and R is false"
+  ],
+  "answer": 3,
+  "why": "The result is called empty magnification."
+ },
+ {
+  "unit": 13,
+  "topic": "Microscopy: numerical aperture and resolving power",
+  "note": "microscopy/numerical-aperture-and-resolving-power",
+  "q": "When the numerical aperture of an objective is increased, the depth of field",
+  "options": [
+   "Does not change",
+   "Becomes infinite",
+   "Becomes smaller",
+   "Becomes larger"
+  ],
+  "answer": 3,
+  "why": "The wide cone of light is in focus over a shorter distance."
+ },
+ {
+  "unit": 13,
+  "topic": "Types of microscope",
+  "note": "microscopy/how-a-microscope-forms-an-image",
+  "q": "The first image formed by the objective of a compound microscope is",
+  "options": [
+   "Virtual, upright and enlarged",
+   "Real, inverted and enlarged",
+   "Virtual, inverted and smaller",
+   "Real, upright and smaller"
+  ],
+  "answer": 2,
+  "why": "The eyepiece then acts on it as a magnifying glass."
+ },
+ {
+  "unit": 13,
+  "topic": "Types of microscope",
+  "note": "microscopy/stereoscopic-and-comparison-microscopes",
+  "q": "Two images are brought into one divided field of view by the",
+  "options": [
+   "Compensator",
+   "Barrier filter",
+   "Field diaphragm",
+   "Optical bridge"
+  ],
+  "answer": 4,
+  "why": "It joins two microscopes into a comparison microscope."
+ },
+ {
+  "unit": 13,
+  "topic": "Types of microscope",
+  "note": "microscopy/polarising-microscope",
+  "q": "A fibre 20 µm thick has a retardation of 3,200 nm. Its birefringence and likely type are",
+  "options": [
+   "0.016, acrylic",
+   "1.6, nylon",
+   "0.05, nylon",
+   "0.16, polyester"
+  ],
+  "answer": 4,
+  "why": "3,200 ÷ 20,000 = 0.16, which lies in the range of polyester."
+ },
+ {
+  "unit": 13,
+  "topic": "Types of microscope",
+  "note": "microscopy/contrast-and-fluorescence",
+  "q": "In a fluorescence microscope the barrier filter",
+  "options": [
+   "Polarises the light",
+   "Focuses the electrons",
+   "Produces the ultraviolet light",
+   "Stops the exciting light before it reaches the eye"
+  ],
+  "answer": 4,
+  "why": "It passes only the longer waves given out by the specimen."
+ },
+ {
+  "unit": 13,
+  "topic": "Types of microscope",
+  "note": "microscopy/electron-microscopes",
+  "q": "In the SEM, heavy elements appear bright when the image is made with",
+  "options": [
+   "Transmitted light",
+   "Secondary electrons only",
+   "Backscattered electrons",
+   "Visible light"
+  ],
+  "answer": 3,
+  "why": "Their number rises with the atomic number, which helps to find gunshot particles."
+ },
+ {
+  "unit": 13,
+  "topic": "Types of microscope",
+  "note": "microscopy/contrast-and-fluorescence",
+  "q": "Match: (A) Phase contrast, (B) Dark field, (C) Confocal, (D) Bright field; (I) pinhole and laser, (II) Zernike, (III) stained tissue, (IV) scattered light only",
+  "options": [
+   "A-II, B-IV, C-I, D-III",
+   "A-III, B-IV, C-I, D-II",
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-II, C-I, D-III"
+  ],
+  "answer": 1,
+  "why": "Zernike received the Nobel Prize for Physics in 1953."
  }
 ]

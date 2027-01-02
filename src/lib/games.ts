@@ -31,12 +31,12 @@ export function duel(el: HTMLElement, A: [number, string][]) {
   const tell = () => { run.textContent = `In a row: ${streak}. Best: ${best}.`; }; el.append(h('div', { class: 'first' }, run, row, s, next)); tell(); ask();
 }
 /** Steps are chosen in sequence. A wrong choice is refused with a hint. */
-export function order(el: HTMLElement, S: [string, string][], ask = 'Which step comes first?') {
+export function order(el: HTMLElement, S: [string, string][], ask = 'Which step comes first?', w = { no: (p: string) => (p ? `Not yet. ${p} has just been completed.` : 'Not yet. Nothing has been done so far.'), next: 'Which step follows?', slip: 'out of sequence', good: 'Complete, with every step in sequence.' }) {
   const done = h('ol', { class: 'steps' }), pool = h('div', { class: 'pool' }), s = say(); let at = 0, slips = 0;
   const start = () => { at = slips = 0; done.replaceChildren(); s.textContent = ask; again.hidden = true; pool.replaceChildren(...S.map((x, i) => [x, i] as const).sort(() => Math.random() - 0.5).map(([x, i]) => h('button', { type: 'button', onclick: (e: Event) => {
     const b = e.currentTarget as HTMLButtonElement;
-    if (i !== at) { slips++; b.animate([{ translate: '0' }, { translate: '-6px' }, { translate: '6px' }, { translate: '0' }], 220); s.textContent = `Not yet. ${at ? `${S[at - 1][0]} has just been completed.` : 'Nothing has been done so far.'}`; return; }
-    at++; done.append(h('li', {}, h('strong', {}, x[0]), h('span', {}, x[1]))); b.remove(); s.textContent = at < S.length ? 'Which step follows?' : slips ? `Complete, with ${slips} out of sequence.` : 'Complete, with every step in sequence.'; again.hidden = at < S.length;
+    if (i !== at) { slips++; b.animate([{ translate: '0' }, { translate: '-6px' }, { translate: '6px' }, { translate: '0' }], 220); s.textContent = w.no(at ? S[at - 1][0] : ''); return; }
+    at++; done.append(h('li', {}, h('strong', {}, x[0]), h('span', {}, x[1]))); b.remove(); s.textContent = at < S.length ? w.next : slips ? `Complete, with ${slips} ${w.slip}.` : w.good; again.hidden = at < S.length;
   } }, x[0]))); };
   const again = btn('Start again', start); el.append(h('div', { class: 'two' }, h('div', { class: 'side' }, s, pool, again), done)); start();
 }

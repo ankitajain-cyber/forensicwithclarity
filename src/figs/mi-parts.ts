@@ -1,0 +1,8 @@
+import { rounds } from '../lib/rounds'; import { mix } from '../lib/bench'; import { beside, pan } from '../lib/target';
+type X = [string, string, string];
+const A: X[] = [['Eyepiece', '<path d="M300 20L366 42L352 84L286 62Z"/>', 'It enlarges the image of the objective but adds no new detail.'], ['Nosepiece', '<path d="M196 176L292 176L280 200H208Z"/>', 'It turns to bring another objective into place.'], ['Objective', '<path d="M224 202H264V238L254 252H234L224 238Z"/>', 'It forms the first image and decides the resolution.'], ['Stage', '<rect x="140" y="262" width="210" height="15"/>', 'It carries the slide.'], ['Condenser', '<path d="M216 282H272L262 312H226Z"/>', 'It gathers the light into a cone on the specimen.'], ['Lamp', '<rect x="206" y="336" width="76" height="26"/>', 'It lights the specimen from below.'], ['Focus', '<circle cx="384" cy="262" r="24"/>', 'The coarse and fine knobs change the distance to the specimen.'], ['Arm', '<path d="M300 110Q420 130 404 330H368Q376 190 290 150Z"/>', 'It joins the tube to the base and is held when the instrument is carried.']];
+export default (el: HTMLElement) => {
+  const d = pan('A compound microscope with one part in yellow'), O = new Map(A.map((x) => [x, mix([x[0], ...mix(A.filter((y) => y !== x)).slice(0, 3).map((y) => y[0])])]));
+  const r = rounds<X>(el, A, { word: 'part', ask: 'Name the part in yellow.', opts: (x) => O.get(x)!, ans: (x) => x[0], why: (x) => x[2], show: (x) => d.set(`<g class="mc">${'<rect x="130" y="362" width="300" height="14"/><path d="M288 62L340 78L286 176H210L236 140Z"/>'}${[7, 0, 1, 2, 3, 4, 5, 6].map((i) => `<g class="${A[i] === x ? 'on' : ''}">${A[i][1]}</g>`).join('')}</g>`) });
+  el.append(beside(d.el, r)); r.open();
+};

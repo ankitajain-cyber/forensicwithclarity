@@ -1,0 +1,9 @@
+import { range } from '../lib/ui'; import { one } from '../lib/bench'; import { pan, target, tx } from '../lib/target';
+type X = { a: number; b: number; v: number };
+const A: X[] = [{ a: 1000, b: 1000, v: 20 }, { a: 1500, b: 1000, v: 15 }, { a: 1000, b: 3000, v: 24 }, { a: 2000, b: 1000, v: 18 }, { a: 800, b: 1200, v: 25 }, { a: 1200, b: 800, v: 20 }];
+const car = (x: number, w: number, c: string, t: string) => `<g transform="translate(${x} 0)"><path class="${c}" d="M0 236V190L${w * 0.2} 184L${w * 0.34} 148H${w * 0.72}L${w * 0.84} 184L${w} 192V236Z"/><circle class="dk" cx="${w * 0.24}" cy="238" r="20"/><circle class="dk" cx="${w * 0.78}" cy="238" r="20"/>${tx(w / 2, 222, t, 'w')}</g>`;
+export default (el: HTMLElement) => {
+  const d = pan('A moving car runs into a standing car', 340), s = range('Speed together', 0, 25, 0.5, 20, (v) => `${v} m/s`, () => {}), V = (x: X) => (x.a * x.v) / (x.a + x.b);
+  target<X>(el, [s], d.el, { word: 'crash', make: () => one(A), ask: (x) => `The red car comes at ${x.v} m/s, and the cars lock together. What is their speed just after the impact?`, ans: (x) => [V(x)], near: [0.5], miss: (x) => `Before the impact the momentum is ${x.a} × ${x.v} = ${x.a * x.v} kg m/s. At your speed it would be ${Math.round((x.a + x.b) * s.v)}.`, why: (x) => `${x.a * x.v} ÷ ${x.a + x.b} = ${V(x)} m/s. Of ${(x.a * x.v * x.v) / 2000} kJ of kinetic energy, ${Math.round(((x.a * x.v * x.v) / 2000) * (x.b / (x.a + x.b)))} kJ went into bending metal and heat.`,
+    draw: (x, done) => d.set(`<path class="wh" d="M0 260H600"/>${car(done ? 150 : 24, 190, 're', `${x.a} kg`)}${car(done ? 328 : 380, 190, 'bu', `${x.b} kg`)}${done ? `<path class="ar" d="M250 90H390M362 66L394 90L362 114"/>${tx(300, 318, `${V(x)} m/s`, 'w')}` : `<path class="ar" d="M70 90H190M162 66L194 90L162 114"/>${tx(120, 318, `${x.v} m/s`, 'w')}${tx(475, 318, 'At rest', 'w')}`}`) });
+};

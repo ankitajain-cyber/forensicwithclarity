@@ -736,37 +736,58 @@
    {
     "name": "Density",
     "notes": [
-     "glass/density"
+     "glass/density",
+     "motion-and-matter/mass-weight-and-density"
     ]
    },
    {
     "name": "Refractive index",
     "notes": [
-     "glass/refractive-index-and-elements"
+     "glass/refractive-index-and-elements",
+     "optics/refraction-and-refractive-index"
     ]
    },
    {
     "name": "Temperature, weight and mass, diffraction, polarisation",
-    "notes": []
+    "notes": [
+     "motion-and-matter/temperature-and-heat",
+     "optics/diffraction",
+     "optics/polarisation"
+    ]
    },
    {
     "name": "Laws of motion",
-    "notes": []
+    "notes": [
+     "motion-and-matter/motion-in-a-straight-line",
+     "motion-and-matter/laws-of-motion",
+     "motion-and-matter/work-energy-and-collisions",
+     "motion-and-matter/circular-motion-and-projectiles"
+    ]
    },
    {
     "name": "Basic optics and interference",
     "notes": [
      "forensic-photography/lenses",
-     "forensic-photography/depth-of-field"
+     "forensic-photography/depth-of-field",
+     "optics/interference",
+     "optics/light-and-the-photoelectric-effect"
     ]
    },
    {
     "name": "Microscopy: numerical aperture and resolving power",
-    "notes": []
+    "notes": [
+     "microscopy/numerical-aperture-and-resolving-power"
+    ]
    },
    {
     "name": "Types of microscope",
-    "notes": []
+    "notes": [
+     "microscopy/how-a-microscope-forms-an-image",
+     "microscopy/stereoscopic-and-comparison-microscopes",
+     "microscopy/polarising-microscope",
+     "microscopy/contrast-and-fluorescence",
+     "microscopy/electron-microscopes"
+    ]
    }
   ]
  }

@@ -1,0 +1,17 @@
+---
+/** Microscopy: one specimen of cloth under four objectives, with the notes beside the field of view. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props, L = [...Array(13).keys()];
+---
+<div class="eyepiece not-content" data-eyepiece>
+  <div class="see">
+    <svg viewBox="0 0 400 400" role="img" aria-label="Woven cloth with a grain of pollen and a few specks, seen through an eyepiece with cross-hairs"><defs><clipPath id="eyefd"><circle cx="200" cy="200" r="196" /></clipPath></defs><circle class="fd" cx="200" cy="200" r="196" /><g clip-path="url(#eyefd)"><g class="sp">{L.map((i) => <path class="yn" d={`M${-40 + i * 40} -60V460`} />)}{L.map((i) => <path class="yn b" d={`M-60 ${-40 + i * 40}H460`} style={`stroke-dasharray:40;stroke-dashoffset:${i % 2 ? 0 : 40}`} />)}<circle class="ye" cx="204" cy="196" r="7" />{[...Array(10).keys()].map((i) => <circle class="dt" cx={204 + 5 * Math.cos(i * 0.63)} cy={196 + 5 * Math.sin(i * 0.63)} r="0.7" />)}<circle class="dt" cx="188" cy="208" r="1.2" /><circle class="dt" cx="214" cy="213" r="0.8" /></g></g><path class="hr" d="M200 4V396M4 200H396" /></svg>
+    <div class="power" role="group" aria-label="Objective">{[4, 10, 40, 100].map((k, i) => <button type="button" data-k={k} aria-pressed={i ? 'false' : 'true'}>{k}×</button>)}</div>
+    <p role="status"></p>
+  </div>
+  <ol>{notes.map((x: any) => <li><a href={`${base}${x.id}/`} data-note={x.id}><strong>{x.title}</strong><span>{x.text}</span></a></li>)}</ol>
+</div>
+<script>
+  const T: Record<string, [number, string]> = { 4: [1, '40 times in all. The weave of the cloth is seen.'], 10: [2.5, '100 times in all. Something lies on the threads.'], 40: [9, '400 times in all. It is a grain of pollen.'], 100: [20, '1,000 times in all, with oil. The spines on its wall can be counted.'] };
+  document.querySelectorAll<HTMLElement>('[data-eyepiece]').forEach((c) => { const g = c.querySelector<SVGGElement>('.sp')!, s = c.querySelector('p')!, bs = c.querySelectorAll('button'), set = (k: string) => { g.style.transform = `scale(${T[k][0]}) translate(${k === '4' ? 0 : -4}px, ${k === '4' ? 0 : 4}px)`; s.textContent = T[k][1]; bs.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.k === k))); }; bs.forEach((b) => b.addEventListener('click', () => set(b.dataset.k!))); set('4'); });
+</script>

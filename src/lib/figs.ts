@@ -4,7 +4,7 @@
  * `instead` names a drawing in the note that the figure replaces on screen. Print keeps the drawing.
  */
 export type Fig = { id: string; note: string; after: string; title: string; text: string; instead?: string };
-const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/', trk = 'footprints-and-tracks/', pho = 'forensic-photography/', pme = 'post-mortem-examination/', sxo = 'sexual-offences/', hai = 'hair-and-fibre/', bot = 'forensic-botany/', dna = 'dna-profiling/', sep = 'separation-techniques/', spe = 'spectroscopy/', ele = 'electrophoresis/', ide = 'identification-of-a-person/', asp = 'asphyxial-deaths/', wou = 'wounds-and-injuries/';
+const med = 'forensic-medicine/', bio = 'forensic-biology/', cam = 'cctv-and-video-forensics/', lip = 'lip-prints/', gla = 'glass/', ifs = 'introduction-to-forensic-science/', mas = 'mass-spectrometry/', aas = 'atomic-absorption-spectroscopy/', phy = 'physical-evidence/', pol = 'indian-police/', sci = 'police-science/', csi = 'crime-scene-investigation/', rec = 'crime-scene-reconstruction/', fin = 'fingerprints/', que = 'questioned-documents/', trk = 'footprints-and-tracks/', pho = 'forensic-photography/', pme = 'post-mortem-examination/', sxo = 'sexual-offences/', hai = 'hair-and-fibre/', bot = 'forensic-botany/', dna = 'dna-profiling/', sep = 'separation-techniques/', mot = 'motion-and-matter/', opt = 'optics/', mic = 'microscopy/', spe = 'spectroscopy/', ele = 'electrophoresis/', ide = 'identification-of-a-person/', asp = 'asphyxial-deaths/', wou = 'wounds-and-injuries/';
 export const FIGS: Fig[] = [
   { id: 'scene-order', note: `${med}introduction`, after: 'conduct-of-the-scene-examination', title: 'Put the examination in order', text: 'Select the steps in the sequence you would carry them out.' },
   { id: 'inquest', note: `${med}inquest-and-dying-declaration`, after: 'medical-examiners-system', title: 'Who holds the inquest?', text: 'Assign each death to the authority that would inquire into it.' },
@@ -316,4 +316,31 @@ export const FIGS: Fig[] = [
   { id: 'wo-fire', note: `${wou}heat-and-cold`, after: 'three-effects-of-heat-that-mislead', title: 'Alive or dead in the fire?', text: 'Seven findings. Some prove neither.' },
   { id: 'wo-current', note: `${wou}electricity-lightning-and-radiation`, after: 'current-and-its-effect', title: 'What does the current do?', text: 'Change the voltage, the skin and the time.' },
   { id: 'wo-sky', note: `${wou}electricity-lightning-and-radiation`, after: 'lightning', title: 'House current, high voltage or lightning?', text: 'Seven findings to sort.' },
+  { id: 'mo-weight', note: `${mot}mass-weight-and-density`, after: 'mass-and-weight', title: 'What does the scale in the lift show?', text: 'Seven rides with a sack of 60 kg.' },
+  { id: 'mo-ring', note: `${mot}mass-weight-and-density`, after: 'archimedes-principle', title: 'Is the ring gold?', text: 'Two weighings name the metal.' },
+  { id: 'mo-degree', note: `${mot}temperature-and-heat`, after: 'the-three-scales', title: 'Set the thermometer', text: 'Change Fahrenheit and kelvin into Celsius.' },
+  { id: 'mo-path', note: `${mot}temperature-and-heat`, after: 'transfer-of-heat', title: 'How did the heat travel?', text: 'Eight situations to sort.' },
+  { id: 'mo-graph', note: `${mot}motion-in-a-straight-line`, after: 'graphs', title: 'Read the graph', text: 'Say what the car is doing.' },
+  { id: 'mo-fall', note: `${mot}motion-in-a-straight-line`, after: 'motion-under-gravity', title: 'From what height?', text: 'Work back from the speed at the ground.' },
+  { id: 'mo-law', note: `${mot}laws-of-motion`, after: 'third-law-action-and-reaction', title: 'First, second or third law?', text: 'Nine events from daily life and casework.' },
+  { id: 'mo-crash', note: `${mot}laws-of-motion`, after: 'conservation-of-momentum', title: 'Two cars lock together', text: 'Find their speed just after the impact.' },
+  { id: 'mo-string', note: `${mot}laws-of-motion`, after: 'bodies-joined-by-strings', title: 'The tension in the string', text: 'Three blocks, two strings and one pull.' },
+  { id: 'mo-energy', note: `${mot}work-energy-and-collisions`, after: 'energy', title: 'Twice as fast, how much more energy?', text: 'Change the mass and the speed.' },
+  { id: 'mo-bend', note: `${mot}circular-motion-and-projectiles`, after: 'cars-on-a-bend', title: 'How fast round the bend?', text: 'Find the greatest safe speed on five roads.' },
+  { id: 'mo-throw', note: `${mot}circular-motion-and-projectiles`, after: 'motion-in-a-uniform-field', title: 'Land the ball on the mark', text: 'Only the angle can be changed.' },
+  { id: 'op-critical', note: `${opt}refraction-and-refractive-index`, after: 'total-internal-reflection', title: 'Find the critical angle', text: 'Turn the ray until no light escapes.' },
+  { id: 'op-slits', note: `${opt}interference`, after: 'youngs-two-slits', title: 'Match the fringes', text: 'Change the colour of the light and the gap between the slits.' },
+  { id: 'op-michelson', note: `${opt}interference`, after: 'the-michelson-interferometer', title: 'Measure with fringes', text: 'Turn a count of fringes into a distance.' },
+  { id: 'op-effect', note: `${opt}diffraction`, after: 'meaning', title: 'Which effect is it?', text: 'Ten things that light does.' },
+  { id: 'op-malus', note: `${opt}polarisation`, after: 'malus-law', title: 'Turn the filter', text: 'Let a chosen part of the light pass.' },
+  { id: 'op-who', note: `${opt}polarisation`, after: 'the-order-of-the-discoveries', title: 'Who came first?', text: 'Put seven steps in the history of polarisation in order.' },
+  { id: 'op-electron', note: `${opt}light-and-the-photoelectric-effect`, after: 'the-photoelectric-effect', title: 'Free an electron', text: 'Find the longest wavelength that still works.' },
+  { id: 'mi-parts', note: `${mic}how-a-microscope-forms-an-image`, after: 'parts', title: 'Name the part', text: 'Eight parts of a compound microscope.' },
+  { id: 'mi-two', note: `${mic}numerical-aperture-and-resolving-power`, after: 'the-limit-of-resolution', title: 'One point or two?', text: 'Choose the light and the objective that separate them.' },
+  { id: 'mi-useful', note: `${mic}numerical-aperture-and-resolving-power`, after: 'useful-and-empty-magnification', title: 'Useful or empty?', text: 'Judge eight combinations of lenses.' },
+  { id: 'mi-bullets', note: `${mic}stereoscopic-and-comparison-microscopes`, after: 'comparing-two-bullets', title: 'Do the two bullets match?', text: 'Turn the test bullet until the lines run on.' },
+  { id: 'mi-fibre', note: `${mic}polarising-microscope`, after: 'interference-colours', title: 'Name the fibre', text: 'Turn the stage, read the retardation and work out the birefringence.' },
+  { id: 'mi-light', note: `${mic}contrast-and-fluorescence`, after: 'fluorescence', title: 'Follow the light', text: 'Put the parts of a fluorescence microscope in order.' },
+  { id: 'mi-which', note: `${mic}contrast-and-fluorescence`, after: 'which-one-to-choose', title: 'Choose the microscope', text: 'Ten pieces of work and six instruments.' },
+  { id: 'mi-particle', note: `${mic}electron-microscopes`, after: 'adding-chemical-analysis-edx', title: 'Is it gunshot residue?', text: 'Read the spectrum of a single particle.' },
 ];

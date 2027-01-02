@@ -1,0 +1,9 @@
+import { rounds } from '../lib/rounds'; import { beside, pan, tx } from '../lib/target';
+type X = [string, number, number, string];
+const A: X[] = [['It stands still', 0, 1, 'Without acceleration the scale shows m g.'], ['It rises at a steady 3 m/s', 1, 1, 'The speed does not matter. There is no acceleration.'], ['It starts upwards at 2 m/s²', 1, 1.2, 'The floor must also accelerate the sack: m (g + a) = 720 N.'], ['It starts downwards at 2 m/s²', -1, 0.8, 'The floor gives way a little: m (g − a) = 480 N.'], ['It moves up and slows down at 2 m/s²', 1, 0.8, 'The acceleration points downwards although the lift still rises.'], ['It moves down and slows down at 2 m/s²', -1, 1.2, 'The acceleration points upwards, as the lift is being stopped.'], ['The cable breaks and it falls freely', -1, 0, 'The floor and the sack fall together, so nothing presses on the scale.']];
+const N: Record<string, string> = { '1': 'Normal', '1.2': 'Heavier', '0.8': 'Lighter', '0': 'Zero' };
+export default (el: HTMLElement) => {
+  const d = pan('A sack of 60 kg on a scale inside a lift');
+  const r = rounds<X>(el, A, { word: 'ride', ask: 'What does the scale show?', opts: ['Heavier', 'Normal', 'Lighter', 'Zero'], ans: (x) => N[String(x[2])], why: (x) => x[3], show: (x, done) => d.set(`<path class="wh" d="M200 0V60M400 0V60"/><rect class="cab" x="120" y="60" width="360" height="270"/><path class="dk" d="M240 250Q230 160 285 150L275 126H325L315 150Q370 160 360 250Z"/>${tx(300, 218, '60 kg', 'w')}<rect class="rd" x="210" y="250" width="180" height="52"/>${tx(300, 288, done ? `${Math.round(x[2] * 600)} N` : '? N', 'w')}${x[1] ? `<path class="ar" d="${x[1] > 0 ? 'M540 270V120M515 150L540 116L565 150' : 'M540 120V270M515 240L540 274L565 240'}"/>` : ''}${tx(300, 366, x[0], 'w')}`) });
+  el.append(beside(d.el, r)); r.open();
+};

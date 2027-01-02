@@ -198,5 +198,20 @@
     "name": "Inorganic Chemistry",
     "text": "The periodic table, acids, the metals of the body, and the magnets hidden inside atoms.",
     "art": "elements"
+  },
+  {
+    "name": "Motion and Matter",
+    "text": "Density, heat, force and energy: the physics of falls, crashes and everything that moves.",
+    "art": "cradle"
+  },
+  {
+    "name": "Optics",
+    "text": "How light bends, adds, cancels, turns corners and knocks electrons out of metal.",
+    "art": "fringes"
+  },
+  {
+    "name": "Microscopy",
+    "text": "What each microscope shows, how fine a detail it can reach, and which one to use.",
+    "art": "eyepiece"
   }
 ]

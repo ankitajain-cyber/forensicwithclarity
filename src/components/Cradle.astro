@@ -1,0 +1,18 @@
+---
+/** Motion and matter: a Newton's cradle. Lift one, two or three balls and the same number leaves on the other side. */
+import { base } from '../lib/notes';
+const { notes } = Astro.props, n = notes.length, X = (i: number) => 500 + (i - (n - 1) / 2) * 76;
+---
+<div class="cradle not-content" data-cradle>
+  <div class="lift" role="group" aria-label="Lift the balls">{[1, 2, 3].map((k) => <button type="button" data-k={k}>{['Lift one', 'Lift two', 'Lift three'][k - 1]}</button>)}<p role="status">Lift a ball and let it go.</p></div>
+  <svg viewBox="0 0 1000 250" aria-hidden="true"><path class="bm" d="M150 6H850" />{notes.map((_: any, i: number) => <g data-x={X(i)}><path d={`M${X(i)} 6V176`} /><circle cx={X(i)} cy="204" r="38" /><text x={X(i)} y="216">{i + 1}</text></g>)}</svg>
+  <ol>{notes.map((x: any, i: number) => <li><a href={`${base}${x.id}/`} data-note={x.id}><b>{i + 1}</b><strong>{x.title}</strong></a></li>)}</ol>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-cradle]').forEach((c) => { const g = [...c.querySelectorAll<SVGGElement>('g')], s = c.querySelector('p')!; let run = 0;
+    const turn = (i: number, a: number) => g[i].setAttribute('transform', `rotate(${a} ${g[i].dataset.x} 6)`);
+    c.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { const k = +b.dataset.k!, me = ++run, t0 = performance.now(), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      s.textContent = `${['One ball strikes, and one leaves', 'Two balls strike, and two leave', 'Three balls strike, and three leave'][k - 1]}. Momentum and energy are both conserved.`;
+      const tick = (t: number) => { if (me !== run) return; const q = (t - t0) / 1000, amp = 38 * Math.exp(-q / 5), a = amp * Math.cos(q * 4.4); g.forEach((_, i) => turn(i, i < k && a > 0 ? a : i >= g.length - k && a < 0 ? a : 0)); if (q < 14) requestAnimationFrame(tick); else g.forEach((_, i) => turn(i, 0)); };
+      if (calm) g.forEach((_, i) => turn(i, i >= g.length - k ? -30 : 0)); else requestAnimationFrame(tick); })); });
+</script>

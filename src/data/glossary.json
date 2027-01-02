@@ -20,6 +20,11 @@
     "note": "wounds-and-injuries/wounds-by-rifled-firearms"
   },
   {
+    "term": "Absolute zero",
+    "text": "The lowest temperature, 0 K or −273.15°C.",
+    "note": "motion-and-matter/temperature-and-heat"
+  },
+  {
     "term": "Absorbance",
     "text": "The logarithm of the light entering divided by the light leaving a sample.",
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
@@ -125,6 +130,11 @@
     "note": "crime-scene-reconstruction/angle-and-area-of-origin"
   },
   {
+    "term": "Anisotropic",
+    "text": "Having more than one refractive index, according to the direction.",
+    "note": "optics/polarisation"
+  },
+  {
     "term": "Annealing",
     "text": "Slow cooling that removes stress from glass.",
     "note": "glass/types-of-glass"
@@ -200,9 +210,19 @@
     "note": "forensic-biology/semen"
   },
   {
+    "term": "Backscattered electrons",
+    "text": "Electrons of the beam that are thrown back by a specimen, more strongly by heavy elements.",
+    "note": "microscopy/electron-microscopes"
+  },
+  {
     "term": "Backward fragmentation",
     "text": "The flight of glass fragments back towards the person who strikes the pane.",
     "note": "glass/collecting-glass"
+  },
+  {
+    "term": "Ballistic pendulum",
+    "text": "A hanging block that stops a bullet and shows its speed by the height of the swing.",
+    "note": "motion-and-matter/work-energy-and-collisions"
   },
   {
     "term": "Banding",
@@ -345,6 +365,11 @@
     "note": "indian-police/bprd-ncrb-nicfs-and-npa"
   },
   {
+    "term": "Centripetal force",
+    "text": "The force towards the centre that keeps a body in a circle.",
+    "note": "motion-and-matter/circular-motion-and-projectiles"
+  },
+  {
     "term": "Cephalic index",
     "text": "The greatest breadth of the skull divided by its greatest length, multiplied by 100.",
     "note": "identification-of-a-person/identity-and-its-data"
@@ -420,9 +445,19 @@
     "note": "crime-scene-reconstruction/skid-marks-and-speed"
   },
   {
+    "term": "Coefficient of restitution",
+    "text": "The speed of separation after a collision divided by the speed of approach.",
+    "note": "motion-and-matter/work-energy-and-collisions"
+  },
+  {
     "term": "Cognitive interview",
     "text": "A method of questioning that uses the principles of memory to increase recall.",
     "note": "police-science/the-cognitive-interview"
+  },
+  {
+    "term": "Coherent sources",
+    "text": "Sources of waves that keep a constant difference of phase.",
+    "note": "optics/interference"
   },
   {
     "term": "Coma",
@@ -530,6 +565,11 @@
     "note": "introduction-to-forensic-science/what-is-forensic-science"
   },
   {
+    "term": "Critical angle",
+    "text": "The angle above which light inside a denser medium is totally reflected.",
+    "note": "optics/refraction-and-refractive-index"
+  },
+  {
     "term": "Cross projection",
     "text": "A floor plan with the walls laid flat around it. Also called the exploded view.",
     "note": "crime-scene-investigation/sketching-the-scene"
@@ -575,6 +615,11 @@
     "note": "forensic-botany/wood"
   },
   {
+    "term": "Density",
+    "text": "The mass of unit volume of a substance.",
+    "note": "motion-and-matter/mass-weight-and-density"
+  },
+  {
     "term": "Density gradient column",
     "text": "A tube of liquid whose density increases from top to bottom, used to compare small fragments.",
     "note": "glass/density"
@@ -610,9 +655,24 @@
     "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
   },
   {
+    "term": "Dichroic mirror",
+    "text": "A mirror that reflects short wavelengths and passes long ones.",
+    "note": "microscopy/contrast-and-fluorescence"
+  },
+  {
     "term": "Differential extraction",
     "text": "A method that separates the DNA of sperm from that of other cells.",
     "note": "dna-profiling/extraction-and-quantification"
+  },
+  {
+    "term": "Diffraction",
+    "text": "The spreading of waves round an edge or through a narrow opening.",
+    "note": "optics/diffraction"
+  },
+  {
+    "term": "Diffraction grating",
+    "text": "A plate with many fine parallel lines that separates light into its colours.",
+    "note": "optics/diffraction"
   },
   {
     "term": "Disaster victim identification",
@@ -628,6 +688,11 @@
     "term": "Dispersion",
     "text": "The variation of refractive index with the wavelength of light.",
     "note": "glass/refractive-index-and-elements"
+  },
+  {
+    "term": "Displacement",
+    "text": "The straight distance from start to finish, with its direction.",
+    "note": "motion-and-matter/motion-in-a-straight-line"
   },
   {
     "term": "Dopant",
@@ -715,6 +780,11 @@
     "note": "questioned-documents/typewritten-documents"
   },
   {
+    "term": "Empty magnification",
+    "text": "Enlargement that shows no further detail.",
+    "note": "microscopy/numerical-aperture-and-resolving-power"
+  },
+  {
     "term": "En bloc",
     "text": "Removal of related organs together as one block, as in the Ghon method.",
     "note": "post-mortem-examination/methods-of-removing-organs"
@@ -773,6 +843,11 @@
     "term": "Expert witness",
     "text": "A person with special knowledge who may give an opinion in court.",
     "note": "introduction-to-forensic-science/ethics-and-responsibilities"
+  },
+  {
+    "term": "Extinction",
+    "text": "The dark position of a crystal turned between crossed polars.",
+    "note": "microscopy/polarising-microscope"
   },
   {
     "term": "f-number",
@@ -1020,6 +1095,11 @@
     "note": "hair-and-fibre/human-or-animal-hair"
   },
   {
+    "term": "Impulse",
+    "text": "Force multiplied by time. It equals the change of momentum.",
+    "note": "motion-and-matter/laws-of-motion"
+  },
+  {
     "term": "Incendiary fire",
     "text": "A fire set on purpose where it should not be.",
     "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire"
@@ -1050,6 +1130,11 @@
     "note": "spectroscopy/emission-spectroscopy"
   },
   {
+    "term": "Inertia",
+    "text": "The tendency of a body to keep its state of rest or motion.",
+    "note": "motion-and-matter/laws-of-motion"
+  },
+  {
     "term": "Infrared photography",
     "text": "Recording reflected near-infrared, at about 700 to 900 nm.",
     "note": "forensic-photography/infrared-photography"
@@ -1065,9 +1150,19 @@
     "note": "questioned-documents/indian-currency"
   },
   {
+    "term": "Interference",
+    "text": "The strengthening or weakening of waves that meet.",
+    "note": "optics/interference"
+  },
+  {
     "term": "Interferogram",
     "text": "The signal of an FTIR instrument before the Fourier transform.",
     "note": "spectroscopy/infrared-spectroscopy"
+  },
+  {
+    "term": "Interferometer",
+    "text": "An instrument that measures very small lengths by interference.",
+    "note": "optics/interference"
   },
   {
     "term": "Internalised confession",
@@ -1138,6 +1233,11 @@
     "term": "Lanugo",
     "text": "The fine hair that covers the body of a fetus.",
     "note": "post-mortem-examination/fetal-autopsy"
+  },
+  {
+    "term": "Latent heat",
+    "text": "Heat that changes the state of a substance without changing its temperature.",
+    "note": "motion-and-matter/temperature-and-heat"
   },
   {
     "term": "Latent image",
@@ -1320,6 +1420,11 @@
     "note": "mass-spectrometry/reading-a-mass-spectrum"
   },
   {
+    "term": "Momentum",
+    "text": "Mass multiplied by velocity.",
+    "note": "motion-and-matter/laws-of-motion"
+  },
+  {
     "term": "Monochromator",
     "text": "A device that selects light of one wavelength.",
     "note": "atomic-absorption-spectroscopy/monochromator-and-detector"
@@ -1380,6 +1485,11 @@
     "note": "mass-spectrometry/reading-a-mass-spectrum"
   },
   {
+    "term": "Numerical aperture",
+    "text": "The product of the refractive index and the sine of half the angle of the cone of light that an objective accepts.",
+    "note": "microscopy/numerical-aperture-and-resolving-power"
+  },
+  {
     "term": "Nysten's law",
     "text": "The order in which rigor appears, from the head downwards.",
     "note": "forensic-medicine/rigor-mortis"
@@ -1403,6 +1513,11 @@
     "term": "Obscure autopsy",
     "text": "An autopsy with findings too slight or indefinite to give a definite cause.",
     "note": "post-mortem-examination/report-and-negative-autopsy"
+  },
+  {
+    "term": "Optical bridge",
+    "text": "The part that joins two microscopes into a comparison microscope.",
+    "note": "microscopy/stereoscopic-and-comparison-microscopes"
   },
   {
     "term": "Oscillator strength",
@@ -1500,9 +1615,19 @@
     "note": "spectroscopy/electromagnetic-spectrum"
   },
   {
+    "term": "Photobleaching",
+    "text": "The fading of a fluorescent dye under strong light.",
+    "note": "microscopy/contrast-and-fluorescence"
+  },
+  {
     "term": "Photogrammetry",
     "text": "The science of obtaining reliable measurements from photographs.",
     "note": "forensic-photography/photogrammetry"
+  },
+  {
+    "term": "Photomicrograph",
+    "text": "A photograph taken through a microscope.",
+    "note": "microscopy/how-a-microscope-forms-an-image"
   },
   {
     "term": "Photomicrography",
@@ -1513,6 +1638,11 @@
     "term": "Photomultiplier tube",
     "text": "A detector that turns light into electrons and multiplies them.",
     "note": "atomic-absorption-spectroscopy/monochromator-and-detector"
+  },
+  {
+    "term": "Photon",
+    "text": "A packet of light energy, equal to h multiplied by the frequency.",
+    "note": "optics/light-and-the-photoelectric-effect"
   },
   {
     "term": "Physical developer",
@@ -1553,6 +1683,11 @@
     "term": "Polar coordinates",
     "text": "A distance and an angle from one fixed point.",
     "note": "crime-scene-investigation/measuring-the-scene"
+  },
+  {
+    "term": "Polarised light",
+    "text": "Light whose electric field vibrates in one plane only.",
+    "note": "optics/polarisation"
   },
   {
     "term": "Police range",
@@ -1623,6 +1758,11 @@
     "term": "Proficiency testing",
     "text": "Checking a laboratory with samples whose composition is known to the organiser.",
     "note": "introduction-to-forensic-science/organisation-of-forensic-laboratories"
+  },
+  {
+    "term": "Projectile",
+    "text": "A body thrown into the air that moves under gravity alone.",
+    "note": "motion-and-matter/circular-motion-and-projectiles"
   },
   {
     "term": "Prosecutor's fallacy",
@@ -1750,6 +1890,11 @@
     "note": "glass/refractive-index-and-elements"
   },
   {
+    "term": "Relative density",
+    "text": "The density of a substance divided by the density of water at 4°C.",
+    "note": "motion-and-matter/mass-weight-and-density"
+  },
+  {
     "term": "Releasing agent",
     "text": "A substance that binds an interfering ion and leaves the analyte free.",
     "note": "atomic-absorption-spectroscopy/interferences"
@@ -1765,6 +1910,11 @@
     "note": "post-mortem-examination/rules-and-authorisation"
   },
   {
+    "term": "Resolution (microscope)",
+    "text": "The smallest distance between two points that can be seen as separate.",
+    "note": "microscopy/numerical-aperture-and-resolving-power"
+  },
+  {
     "term": "Resonance line",
     "text": "The wavelength that raises an atom from its ground state to an excited state.",
     "note": "atomic-absorption-spectroscopy/principle-of-aas"
@@ -1773,6 +1923,11 @@
     "term": "Restriction enzyme",
     "text": "An enzyme that cuts DNA at a fixed short sequence.",
     "note": "dna-profiling/rflp"
+  },
+  {
+    "term": "Retardation",
+    "text": "The distance by which one ray falls behind the other in a birefringent crystal.",
+    "note": "microscopy/polarising-microscope"
   },
   {
     "term": "Retention time",
@@ -1930,6 +2085,11 @@
     "note": "crime-scene-reconstruction/origin-and-cause-of-a-fire"
   },
   {
+    "term": "Specific heat capacity",
+    "text": "The heat that raises 1 kg of a substance by 1 K.",
+    "note": "motion-and-matter/temperature-and-heat"
+  },
+  {
     "term": "Spinneret",
     "text": "A plate with fine holes through which man-made fibres are formed.",
     "note": "hair-and-fibre/types-of-fibre"
@@ -2050,6 +2210,11 @@
     "note": "forensic-medicine/rigor-mortis"
   },
   {
+    "term": "Terminal velocity",
+    "text": "The steady speed of a falling body when the resistance of the air equals its weight.",
+    "note": "motion-and-matter/motion-in-a-straight-line"
+  },
+  {
     "term": "Thanatochemistry",
     "text": "The study of chemical changes in the body fluids after death.",
     "note": "post-mortem-examination/chemistry-after-death"
@@ -2143,6 +2308,11 @@
     "term": "Two-finger test",
     "text": "An unscientific examination that the Supreme Court has declared to be misconduct.",
     "note": "sexual-offences/medical-examination"
+  },
+  {
+    "term": "Upthrust",
+    "text": "The upward force of a fluid on a body placed in it.",
+    "note": "motion-and-matter/mass-weight-and-density"
   },
   {
     "term": "Vacuum metal deposition",
@@ -2253,6 +2423,16 @@
     "term": "White balance",
     "text": "The removal of a colour cast, so that white objects are recorded as white.",
     "note": "forensic-photography/depth-of-field"
+  },
+  {
+    "term": "Work function",
+    "text": "The least energy needed to free an electron from a metal surface.",
+    "note": "optics/light-and-the-photoelectric-effect"
+  },
+  {
+    "term": "Working distance",
+    "text": "The gap between the front lens and a specimen in focus.",
+    "note": "microscopy/how-a-microscope-forms-an-image"
   },
   {
     "term": "Xerography",

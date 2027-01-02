@@ -1,0 +1,9 @@
+import { range } from '../lib/ui'; import { pan, target, tx } from '../lib/target';
+const A = [40, 30, 35, 20, 39, 25], R = (a: number) => (400 / 9.8) * Math.sin((2 * a * Math.PI) / 180);
+export default (el: HTMLElement) => {
+  const d = pan('A ball thrown over level ground towards a mark', 340), s = range('Angle', 5, 85, 1, 45, (v) => `${v}°`, () => t?.draw()), X = (m: number) => 40 + m * 12.5;
+  const path = (a: number, c: string) => { const q = (a * Math.PI) / 180, T = (40 * Math.sin(q)) / 9.8; return `<path class="${c}" d="M${Array.from({ length: 31 }, (_, i) => { const k = (T * i) / 30; return `${X(20 * Math.cos(q) * k).toFixed(1)} ${(290 - (20 * Math.sin(q) * k - 4.9 * k * k) * 12.5).toFixed(1)}`; }).join('L')}"/>`; };
+  let t: { draw: () => void } | undefined; t = target<number>(el, [s], d.el, { word: 'mark', make: (i) => A[i % A.length], ask: (m) => `The ball leaves at 20 m/s. Land it on the mark at ${m} m.`, ans: (m) => [Math.round((Math.asin(Math.min(1, (m * 9.8) / 400)) * 90) / Math.PI)], near: [1], ok: (m) => Math.abs(R(s.v) - m) <= 1.3, miss: (m) => { const r = R(s.v); d.set(scene(m) + path(s.v, 'yl')); return `It lands at ${r.toFixed(0)} m, which is too ${r > m ? 'far' : 'short'}. ${r > m ? 'Move away from 45°.' : 'The range is greatest at 45°.'}`; }, why: () => { const o = 90 - s.v; return `${s.v}° reaches ${R(s.v).toFixed(0)} m. An angle of ${o}° would land at the same place, as the two add up to 90°.`; },
+    draw: (m, done) => d.set(scene(m) + (done ? path(90 - s.v, 'yd') + path(s.v, 'yl') : '')) });
+  function scene(m: number) { const q = (s.v * Math.PI) / 180; return `<path class="wh" d="M0 292H600"/><path class="re" d="M${X(m)} 290V230L${X(m) + 44} 246L${X(m)} 262"/><path class="wh" d="M${X(m)} 292V228"/>${tx(X(m), 328, `${m} m`, 'w')}<path class="ar" d="M40 290L${40 + 76 * Math.cos(q)} ${290 - 76 * Math.sin(q)}"/><circle class="ye" cx="40" cy="284" r="11"/>`; }
+};

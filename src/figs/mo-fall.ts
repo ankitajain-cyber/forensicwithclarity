@@ -1,0 +1,7 @@
+import { range } from '../lib/ui'; import { pan, target, tx } from '../lib/target';
+const A = [50, 36, 71, 30, 60, 80, 25]; const H = (k: number) => (k / 3.6) ** 2 / 19.6;
+export default (el: HTMLElement) => {
+  const d = pan('A building with a stone at a chosen height'), s = range('Height', 1, 30, 0.5, 3, (v) => `${v} m`, () => t?.draw()), Y = (m: number) => 340 - m * 10.4;
+  let t: { draw: () => void } | undefined; t = target<number>(el, [s], d.el, { word: 'fall', make: (i) => A[i % A.length], ask: (k) => `A stone reached the ground at ${k} km/h. From what height did it fall?`, ans: (k) => [Math.round(H(k) * 2) / 2], near: [0.5], miss: (k) => `From there it would arrive at ${Math.round(Math.sqrt(19.6 * s.v) * 3.6)} km/h, which is ${s.v > H(k) ? 'too fast' : 'too slow'}.`, why: (k) => `${k} km/h is ${(k / 3.6).toFixed(1)} m/s, and h = v² ÷ 2g = ${H(k).toFixed(1)} m. Air resistance is neglected.`,
+    draw: (_, done) => d.set(`<rect class="dk" x="60" y="20" width="230" height="320"/>${Array.from({ length: 10 }, (_, f) => [0, 1, 2].map((c) => `<rect class="wi" x="${84 + c * 68}" y="${34 + f * 31}" width="44" height="18"/>`).join('')).join('')}<path class="wh" d="M0 342H600"/>${done ? `<path class="yd" d="M350 ${Y(s.v)}V330"/>` : ''}<circle class="ye" cx="350" cy="${done ? 326 : Y(s.v) - 12}" r="15"/><path class="wh" d="M330 ${Y(s.v) + 4}H400"/>${tx(416, Y(s.v) + 14, `${s.v} m`, 'w', 'start')}`) });
+};

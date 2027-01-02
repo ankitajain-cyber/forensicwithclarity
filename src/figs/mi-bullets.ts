@@ -1,0 +1,12 @@
+import { btn, h, range, say } from '../lib/ui'; import { int, rnd } from '../lib/bench'; import { pan } from '../lib/target';
+/** Two bullets under a comparison microscope. The right one is turned until the lines run on across the dividing line, or never do. */
+export default (el: HTMLElement) => {
+  const d = pan('Two bullets side by side with fine lines and a dividing line', 360), s = say(), turn = range('Turn the test bullet', 0, 350, 10, 0, (v) => `${v}°`, () => draw()), next = btn('Next pair', () => open()); let L: number[][] = [], R: number[][] = [], shift = 0, same = true, n = 0, good = 0, done = false;
+  const marks = () => Array.from({ length: 72 }, () => [rnd(0, 360), rnd(1.5, 7), rnd(0.35, 1)]);
+  const side = (m: number[][], off: number, x: number) => m.map(([a, w, o]) => { const q = (((a + off) % 360) + 360) % 360; return q < 90 ? `<rect class="st" x="${x}" y="${20 + q * 3.55}" width="290" height="${w}" style="fill-opacity:${o}"/>` : ''; }).join('');
+  const draw = () => d.set(`<rect class="cu" x="5" y="20" width="290" height="320"/><rect class="cu" x="305" y="20" width="290" height="320"/>${side(L, 0, 5)}${side(R, turn.v - shift, 305)}<path class="wh" d="M300 0V360"/>`);
+  const end = (said: boolean) => { if (done) return; if (said && same && turn.v !== shift) { s.textContent = 'These marks do not run on from one side to the other. Turn the bullet further.'; return; } done = true; n++; const ok = said === same; if (ok) good++; turn.v = same ? shift : turn.v; draw(); s.replaceChildren(h('strong', {}, ok ? 'Correct. ' : 'Not so. '), same ? `The lines agree at ${shift}°, in position and in width. ` : 'The lines do not run on at any position. Single lines may meet by chance. ', `${good} of ${n} correct.`); yes.hidden = no.hidden = true; next.hidden = false; };
+  const yes = btn('They agree here', () => end(true)), no = btn('They never agree', () => end(false));
+  const open = () => { done = false; same = n % 3 !== 1; shift = int(4, 32) * 10; L = marks(); R = same ? L.map(([a, w, o]) => [a, Math.max(1.5, w + rnd(-0.6, 0.6)), o]) : marks(); turn.v = 0; el.dataset.a = same ? String(shift) : 'no'; s.textContent = 'The questioned bullet is on the left. Turn the test bullet through a full circle before you decide.'; yes.hidden = no.hidden = false; next.hidden = true; draw(); };
+  el.append(h('div', { class: 'two fig-body' }, d.el, h('div', { class: 'side' }, s, turn.el, h('div', { class: 'act14' }, yes, no, next)))); open();
+};

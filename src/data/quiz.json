@@ -2321,5 +2321,209 @@
     "answer": 1,
     "why": "Resuscitation should begin at once.",
     "note": "wounds-and-injuries/electricity-lightning-and-radiation"
+  },
+  {
+    "q": "Which instrument measures the relative density of a liquid by floating in it?",
+    "options": [
+      "Hydrometer",
+      "Barometer",
+      "Pycnometer",
+      "Calorimeter"
+    ],
+    "answer": 1,
+    "why": "It sinks deeper in a lighter liquid.",
+    "note": "motion-and-matter/mass-weight-and-density"
+  },
+  {
+    "q": "Which of these heats a room mainly by moving air?",
+    "options": [
+      "Conduction",
+      "Latent heat",
+      "Radiation",
+      "Convection"
+    ],
+    "answer": 4,
+    "why": "Warm air rises and cool air takes its place.",
+    "note": "motion-and-matter/temperature-and-heat"
+  },
+  {
+    "q": "A car at 90 km/h moves at",
+    "options": [
+      "18 m/s",
+      "90 m/s",
+      "25 m/s",
+      "45 m/s"
+    ],
+    "answer": 3,
+    "why": "90 × 5/18 = 25.",
+    "note": "motion-and-matter/motion-in-a-straight-line"
+  },
+  {
+    "q": "Passengers fall forward when a bus stops because of",
+    "options": [
+      "Inertia of rest",
+      "Inertia of motion",
+      "The third law",
+      "Friction of the road"
+    ],
+    "answer": 2,
+    "why": "The body tends to keep its motion.",
+    "note": "motion-and-matter/laws-of-motion"
+  },
+  {
+    "q": "The kilowatt hour is a unit of",
+    "options": [
+      "Energy",
+      "Force",
+      "Power",
+      "Current"
+    ],
+    "answer": 1,
+    "why": "It is 3.6 million joules.",
+    "note": "motion-and-matter/work-energy-and-collisions"
+  },
+  {
+    "q": "On a level bend the centripetal force on a car comes from",
+    "options": [
+      "The air",
+      "Gravity",
+      "The engine",
+      "Friction"
+    ],
+    "answer": 4,
+    "why": "Without friction the car would leave along the tangent.",
+    "note": "motion-and-matter/circular-motion-and-projectiles"
+  },
+  {
+    "q": "Livescan fingerprint readers depend on",
+    "options": [
+      "Diffraction",
+      "Polarisation",
+      "Total internal reflection",
+      "Dispersion"
+    ],
+    "answer": 3,
+    "why": "Where a ridge touches the glass, the reflection fails.",
+    "note": "optics/refraction-and-refractive-index"
+  },
+  {
+    "q": "The central fringe in Young’s experiment is",
+    "options": [
+      "Missing",
+      "Bright",
+      "Dark",
+      "Coloured red"
+    ],
+    "answer": 2,
+    "why": "Both paths are equal there.",
+    "note": "optics/interference"
+  },
+  {
+    "q": "The colours on a compact disc arise from",
+    "options": [
+      "Diffraction by a fine grating",
+      "Pigments",
+      "Refraction in a prism",
+      "Fluorescence"
+    ],
+    "answer": 1,
+    "why": "The tracks lie very close together.",
+    "note": "optics/diffraction"
+  },
+  {
+    "q": "Two crossed polarisers pass",
+    "options": [
+      "Only red light",
+      "Half the light",
+      "All the light",
+      "No light"
+    ],
+    "answer": 4,
+    "why": "cos² 90° is zero.",
+    "note": "optics/polarisation"
+  },
+  {
+    "q": "Which of these explains the threshold frequency?",
+    "options": [
+      "Light is a transverse wave",
+      "Light is slower in glass",
+      "Light consists of photons",
+      "Light bends round edges"
+    ],
+    "answer": 3,
+    "why": "One photon gives its energy to one electron.",
+    "note": "optics/light-and-the-photoelectric-effect"
+  },
+  {
+    "q": "In a simple microscope the object lies",
+    "options": [
+      "At infinity",
+      "Inside the focus",
+      "Beyond 2F",
+      "At 2F"
+    ],
+    "answer": 2,
+    "why": "The image is then virtual, upright and enlarged.",
+    "note": "microscopy/how-a-microscope-forms-an-image"
+  },
+  {
+    "q": "Which change improves the resolution?",
+    "options": [
+      "A shorter wavelength",
+      "A brighter lamp",
+      "A larger screen",
+      "A stronger eyepiece"
+    ],
+    "answer": 1,
+    "why": "The limit is proportional to the wavelength.",
+    "note": "microscopy/numerical-aperture-and-resolving-power"
+  },
+  {
+    "q": "The best instrument for searching a shirt for loose fibres is the",
+    "options": [
+      "Comparison microscope",
+      "Transmission electron microscope",
+      "Polarising microscope",
+      "Stereoscopic microscope"
+    ],
+    "answer": 4,
+    "why": "It has a wide field and a long working distance.",
+    "note": "microscopy/stereoscopic-and-comparison-microscopes"
+  },
+  {
+    "q": "Which specimen stays dark between crossed polars?",
+    "options": [
+      "Nylon",
+      "Quartz",
+      "Glass",
+      "Starch"
+    ],
+    "answer": 3,
+    "why": "Glass without strain is isotropic.",
+    "note": "microscopy/polarising-microscope"
+  },
+  {
+    "q": "Living, unstained cells are best seen with",
+    "options": [
+      "A hand lens",
+      "Phase contrast",
+      "An SEM",
+      "Bright field"
+    ],
+    "answer": 2,
+    "why": "It changes differences of phase into differences of brightness.",
+    "note": "microscopy/contrast-and-fluorescence"
+  },
+  {
+    "q": "A particle from the hand is tested for lead, barium and antimony with",
+    "options": [
+      "SEM-EDX",
+      "A stereoscopic microscope",
+      "A refractometer",
+      "Phase contrast"
+    ],
+    "answer": 1,
+    "why": "It gives the shape and the elements of one particle.",
+    "note": "microscopy/electron-microscopes"
   }
 ]
